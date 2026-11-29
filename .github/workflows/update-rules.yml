@@ -35,6 +35,8 @@ jobs:
           python-version: "3.11"
 
       - name: Refresh, build and audit Quantumult X rules
+        id: refresh_qx
+        continue-on-error: true
         run: >-
           python tools/ruleforge.py build
           --manifest sources/quantumultx.yaml
@@ -43,12 +45,35 @@ jobs:
           --diagnostics-dir "${{ runner.temp }}/diagnostics-quantumultx"
 
       - name: Refresh, build and audit Mihomo rules
+        id: refresh_mihomo
+        continue-on-error: true
         run: >-
           python tools/ruleforge.py build
           --manifest sources/mihomo.yaml
           --refresh
           --fail-on-conflict
           --diagnostics-dir "${{ runner.temp }}/diagnostics-mihomo"
+
+      - name: Keep the published output for each failed client
+        shell: bash
+        env:
+          QX_OUTCOME: ${{ steps.refresh_qx.outcome }}
+          MIHOMO_OUTCOME: ${{ steps.refresh_mihomo.outcome }}
+        run: |
+          set -euo pipefail
+          printf 'Quantumult X: %s; Mihomo: %s\n' "$QX_OUTCOME" "$MIHOMO_OUTCOME" | tee -a "$GITHUB_STEP_SUMMARY"
+          # RuleForge builds in staging and replaces the output only on success.
+          # Refuse publication if a failed build nevertheless changed its output.
+          if [[ "$QX_OUTCOME" != success ]]; then
+            test -z "$(git status --porcelain -- outputs/quantumult-x profiles/quantumult-x/config.example.conf)"
+          fi
+          if [[ "$MIHOMO_OUTCOME" != success ]]; then
+            test -z "$(git status --porcelain -- outputs/mihomo profiles/mihomo/config.example.yaml)"
+          fi
+          if [[ "$QX_OUTCOME" != success && "$MIHOMO_OUTCOME" != success ]]; then
+            echo "Neither client refreshed. Public rules were left unchanged." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
 
       - name: Check for rule loss before publishing
         shell: bash
@@ -59,13 +84,20 @@ jobs:
           python tools/ruleforge.py check-release --baseline published/outputs --candidate outputs \
             | tee -a "$GITHUB_STEP_SUMMARY"
 
-      - name: Sync example profile and test freshly generated outputs
+      - name: Sync Quantumult X example profile
+        if: steps.refresh_qx.outcome == 'success'
         run: |
           python tools/ruleforge.py sync-qx-profile
           python tools/ruleforge.py sync-qx-profile --check
+
+      - name: Sync Mihomo example profile
+        if: steps.refresh_mihomo.outcome == 'success'
+        run: |
           python tools/ruleforge.py sync-mihomo-profile
           python tools/ruleforge.py sync-mihomo-profile --check
-          python -m unittest discover -s tests -v
+
+      - name: Test current and freshly generated outputs
+        run: python -m unittest discover -s tests -v
 
       - name: Install pinned Mihomo validator
         shell: bash
@@ -149,7 +181,7 @@ jobs:
           fi
 
       - name: Commit refreshed rules
-        if: steps.changes.outputs.changed == 'true'
+        if: github.ref == 'refs/heads/main' && steps.changes.outputs.changed == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -266,6 +298,13 @@ jobs:
               test -s "$downloaded"
             done
           done
+
+      - name: Report partial refresh
+        if: success() && (steps.refresh_qx.outcome != 'success' || steps.refresh_mihomo.outcome != 'success')
+        shell: bash
+        run: |
+          echo "A client failed to refresh; its last verified rules were retained." | tee -a "$GITHUB_STEP_SUMMARY"
+          exit 1
 
       - name: Preserve refresh diagnosis
         if: always()

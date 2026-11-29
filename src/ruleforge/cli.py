@@ -160,6 +160,14 @@ def _build(args: argparse.Namespace) -> int:
         )
 
     if fetch_errors or parse_issues:
+        if diagnostics_dir is not None:
+            render_json({
+                "generated_at_utc": datetime.now(timezone.utc).isoformat(),
+                "target": target,
+                "fetch_errors": fetch_errors,
+                "parse_issues": parse_issues,
+                "sources": source_metadata,
+            }, diagnostics_dir / "build-failure.json")
         print(
             f"error: fetch_errors={len(fetch_errors)} parse_issues={len(parse_issues)}; "
             "existing outputs were left unchanged",
