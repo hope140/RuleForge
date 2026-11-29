@@ -95,9 +95,23 @@ def fetch_source(
         raise ValueError("attempts must be at least 1")
     resolved_url = source.url
     if source.resolver == "magicrule":
+        index_url = source.url.split("#", 1)[0]
+
+        def download_magicrule(url: str) -> bytes:
+            if url == index_url:
+                stage = "client index"
+            elif "/data/rules/" in url:
+                stage = "category manifest"
+            else:
+                stage = "rule artifact"
+            try:
+                return _download(url, source.id, timeout, max_bytes, attempts)
+            except FetchError as exc:
+                raise FetchError(f"{exc} [MagicRule {stage}]") from exc
+
         try:
             raw, resolved_url = resolve_resource(
-                source, lambda url: _download(url, source.id, timeout, max_bytes, attempts),
+                source, download_magicrule,
                 metadata_cache if metadata_cache is not None else {},
             )
         except (ValueError, KeyError, TypeError, AttributeError) as exc:

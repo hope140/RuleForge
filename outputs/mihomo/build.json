@@ -1,5 +1,15 @@
 {
   "generated_at_utc": "2026-11-27T11:00:00.218827+00:00",
+  "published_overlays": [
+    {
+      "category": "game-download",
+      "note": "The published safe category count includes this narrow overlay. Source, candidate and resolution totals still describe the last fully generated build.",
+      "added_rules": [
+        "DOMAIN,dl.steam.clngaa.com",
+        "DOMAIN,st.dl.eccdnx.com"
+      ]
+    }
+  ],
   "generator_version": "0.1.1",
   "manifest": {
     "schema_version": 1,
@@ -2464,7 +2474,7 @@
       "policies": [
         "游戏下载"
       ],
-      "rule_count": 11,
+      "rule_count": 13,
       "source_count": 11
     },
     {
