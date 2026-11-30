@@ -66,24 +66,42 @@ class DiagnosticsTests(unittest.TestCase):
             for conflict in audit.conflicts:
                 self.assertIsNone(_value_category_rule(conflict))
 
-    def test_restored_magicrule_sources_use_live_client_indexes(self):
+    def test_replacement_sources_use_direct_client_files(self):
         from ruleforge.manifest import load_manifest
-        categories = {
-            'magicrule-apple': 'Apple',
-            'magicrule-apple-proxy': 'AppleProxy',
-            'magicrule-telegram': 'Telegram',
-            'magicrule-direct': 'Direct',
-        }
-        for name, client in [('quantumultx', 'QuantumultX'), ('mihomo', 'Mihomo')]:
-            with self.subTest(client=client):
+        for name, directory, ext in [
+            ('quantumultx', 'QuantumultX', 'list'), ('mihomo', 'Clash', 'yaml')
+        ]:
+            with self.subTest(client=name):
                 _, sources = load_manifest(ROOT / 'sources' / (name + '.yaml'))
-                by_id = {source.id: source for source in sources}
-                self.assertFalse(any(key.startswith('snapshot-reviewed-') for key in by_id))
-                for key, category in categories.items():
-                    source = by_id[key]
+                available = {s.id: s for s in sources if s.id.startswith('blackmatrix-')}
+                self.assertEqual(len(available), 77)
+                self.assertFalse(any(s.resolver == 'magicrule' for s in sources))
+                self.assertFalse(any('magicrule.pages.dev' in s.url for s in sources))
+                base = f'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/{directory}'
+                for s in available.values():
+                    with self.subTest(source=s.id):
+                        self.assertTrue(s.enabled)
+                        self.assertFalse(s.resolver)
+                        self.assertTrue(s.url.startswith(base + '/'))
+                        folder, filename = s.url.removeprefix(base + '/').split('/')
+                        split_classical = directory == 'Clash' and folder in {
+                            'Apple', 'Netflix', 'Alibaba', 'Tencent'
+                        }
+                        expected = f'{folder}_Classical.{ext}' if split_classical else f'{folder}.{ext}'
+                        self.assertEqual(filename, expected)
+                self.assertEqual(available['blackmatrix-developer-npmjs'].url,
+                                 f'{base}/Npmjs/Npmjs.{ext}')
+                pinned = {s.category: s for s in sources if s.id.startswith('continuity-')}
+                self.assertEqual(set(pinned), {'ai', 'github', 'google', 'netflix', 'telegram', 'tiktok'})
+                for category, source in pinned.items():
                     self.assertTrue(source.enabled)
-                    self.assertEqual(source.resolver, 'magicrule')
-                    self.assertEqual(source.url, f'https://magicrule.pages.dev/data/index/{client}.json#{category}')
+                    self.assertEqual(source.category, category)
+                    self.assertRegex(source.url, rf'/RuleForge/[0-9a-f]{{40}}/outputs/[^/]+/categories/safe/{category}\.list$')
+                expected_direct = {'officecdn.microsoft.com', 'ctldl.windowsupdate.com'}
+                direct = {source.url.rsplit(',', 1)[-1] for source in sources
+                          if source.enabled and source.category == 'direct-exception'
+                          and source.policy == 'direct'}
+                self.assertTrue(expected_direct <= direct)
 
     def test_shared_facebook_cdn_is_not_pinned_to_ai(self):
         from ruleforge.curation import curate_rules

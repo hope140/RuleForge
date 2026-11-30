@@ -358,6 +358,8 @@ def _drop_reason(rule: Rule, policy: CurationPolicy) -> str | None:
         and rule.value in policy.ai_excluded_hosts
     ):
         return "shared-microsoft-infrastructure-host"
+    if rule.source_id == "blackmatrix-copilot" and not _copilot_selector(rule):
+        return "copilot-source-business-boundary"
     if rule.category != "ai":
         if (rule.category, rule.rule_type, rule.value) in policy.routing_rule_exclusions:
             return "specificity-routing-correction"

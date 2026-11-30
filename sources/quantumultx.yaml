@@ -20,43 +20,39 @@ sources:
     parser: surge
     enabled: true
 
-  - id: magicrule-openai
+  - id: blackmatrix-openai
     kind: filter
     format: quantumult-x
     category: ai
     policy: AI
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#OpenAI
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/OpenAI/OpenAI.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-gemini
+  - id: blackmatrix-gemini
     kind: filter
     format: quantumult-x
     category: ai
     policy: AI
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Gemini
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Gemini/Gemini.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-copilot
+  - id: blackmatrix-copilot
     kind: filter
     format: quantumult-x
     category: ai
     policy: AI
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Copilot
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Copilot/Copilot.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-anthropic
+  - id: blackmatrix-anthropic
     kind: filter
     format: quantumult-x
     category: ai
     policy: AI
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Anthropic
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Anthropic/Anthropic.list
     parser: quantumult-x
     enabled: true
 
@@ -90,393 +86,354 @@ sources:
     enabled: true
     notes: QX 没有 Mihomo 的 GEOSITE,openai 兜底，补充 OpenAI Statsig telemetry 根域。
 
-  - id: magicrule-apple
+  - id: blackmatrix-apple
     kind: filter
     format: quantumult-x
     category: apple
     policy: 苹果服务
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Apple
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Apple/Apple.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-apple-media
+  - id: blackmatrix-apple-media
     kind: filter
     format: quantumult-x
     category: apple
     policy: 苹果服务
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#AppleMedia
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleMedia/AppleMedia.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-apple-music
+  - id: blackmatrix-apple-music
     kind: filter
     format: quantumult-x
     category: apple
     policy: 苹果服务
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#AppleMusic
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleMusic/AppleMusic.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-apple-news
+  - id: blackmatrix-apple-news
     kind: filter
     format: quantumult-x
     category: apple
     policy: 苹果服务
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#AppleNews
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleNews/AppleNews.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-apple-proxy
+  - id: blackmatrix-apple-proxy
     kind: filter
     format: quantumult-x
     category: apple
     policy: 苹果服务
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#AppleProxy
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleProxy/AppleProxy.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-apple-tv
+  - id: blackmatrix-apple-tv
     kind: filter
     format: quantumult-x
     category: apple
     policy: 苹果服务
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#AppleTV
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleTV/AppleTV.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-appstore
+  - id: blackmatrix-appstore
     kind: filter
     format: quantumult-x
     category: apple
     policy: 苹果服务
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#AppStore
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppStore/AppStore.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-youtube
+  - id: blackmatrix-youtube
     kind: filter
     format: quantumult-x
     category: youtube
     policy: YouTube
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#YouTube
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/YouTube/YouTube.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-netflix
+  - id: blackmatrix-netflix
     kind: filter
     format: quantumult-x
     category: netflix
     policy: Netflix
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Netflix
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Netflix/Netflix.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-tiktok
+  - id: blackmatrix-tiktok
     kind: filter
     format: quantumult-x
     category: tiktok
     policy: 海外抖音
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#TikTok
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/TikTok/TikTok.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-google-voice
+  - id: blackmatrix-google-voice
     kind: filter
     format: quantumult-x
     category: google-voice
     policy: 美国节点
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#GoogleVoice
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GoogleVoice/GoogleVoice.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-google
+  - id: blackmatrix-google
     kind: filter
     format: quantumult-x
     category: google
     policy: 谷歌服务
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Google
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Google/Google.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-google-earth
+  - id: blackmatrix-google-earth
     kind: filter
     format: quantumult-x
     category: google
     policy: 谷歌服务
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#GoogleEarth
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GoogleEarth/GoogleEarth.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-microsoft
+  - id: blackmatrix-microsoft
     kind: filter
     format: quantumult-x
     category: microsoft
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Microsoft
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Microsoft/Microsoft.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-onedrive
+  - id: blackmatrix-onedrive
     kind: filter
     format: quantumult-x
     category: cloud
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#OneDrive
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/OneDrive/OneDrive.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-dropbox
+  - id: blackmatrix-dropbox
     kind: filter
     format: quantumult-x
     category: cloud
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Dropbox
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Dropbox/Dropbox.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-mega
+  - id: blackmatrix-mega
     kind: filter
     format: quantumult-x
     category: cloud
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#MEGA
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/MEGA/MEGA.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-bing
+  - id: blackmatrix-bing
     kind: filter
     format: quantumult-x
     category: microsoft
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Bing
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Bing/Bing.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-github
+  - id: blackmatrix-github
     kind: filter
     format: quantumult-x
     category: github
     policy: GitHub
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#GitHub
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GitHub/GitHub.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-spotify
+  - id: blackmatrix-spotify
     kind: filter
     format: quantumult-x
     category: spotify
     policy: Spotify
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Spotify
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Spotify/Spotify.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-telegram
+  - id: blackmatrix-telegram
     kind: filter
     format: quantumult-x
     category: telegram
     policy: 电报代理
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Telegram
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Telegram/Telegram.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-social-twitter
+  - id: blackmatrix-social-twitter
     kind: filter
     format: quantumult-x
     category: social
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Twitter
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Twitter/Twitter.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-social-facebook
+  - id: blackmatrix-social-facebook
     kind: filter
     format: quantumult-x
     category: social
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Facebook
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Facebook/Facebook.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-social-instagram
+  - id: blackmatrix-social-instagram
     kind: filter
     format: quantumult-x
     category: social
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Instagram
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Instagram/Instagram.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-social-whatsapp
+  - id: blackmatrix-social-whatsapp
     kind: filter
     format: quantumult-x
     category: social
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Whatsapp
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Whatsapp/Whatsapp.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-social-line
+  - id: blackmatrix-social-line
     kind: filter
     format: quantumult-x
     category: social
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Line
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Line/Line.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-social-kakaotalk
+  - id: blackmatrix-social-kakaotalk
     kind: filter
     format: quantumult-x
     category: social
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#KakaoTalk
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/KakaoTalk/KakaoTalk.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-social-discord
+  - id: blackmatrix-social-discord
     kind: filter
     format: quantumult-x
     category: social
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Discord
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Discord/Discord.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-social-reddit
+  - id: blackmatrix-social-reddit
     kind: filter
     format: quantumult-x
     category: social
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Reddit
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Reddit/Reddit.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-social-threads
+  - id: blackmatrix-social-threads
     kind: filter
     format: quantumult-x
     category: social
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Threads
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Threads/Threads.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-developer-gitlab
+  - id: blackmatrix-developer-gitlab
     kind: filter
     format: quantumult-x
     category: developer
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#GitLab
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GitLab/GitLab.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-developer-docker
+  - id: blackmatrix-developer-docker
     kind: filter
     format: quantumult-x
     category: developer
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Docker
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Docker/Docker.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-developer-figma
+  - id: blackmatrix-developer-figma
     kind: filter
     format: quantumult-x
     category: developer
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Figma
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Figma/Figma.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-developer-notion
+  - id: blackmatrix-developer-notion
     kind: filter
     format: quantumult-x
     category: developer
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Notion
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Notion/Notion.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-developer-npmjs
+  - id: blackmatrix-developer-npmjs
     kind: filter
     format: quantumult-x
     category: developer
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#NPM
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Npmjs/Npmjs.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-developer-jetbrains
+  - id: blackmatrix-developer-jetbrains
     kind: filter
     format: quantumult-x
     category: developer
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Jetbrains
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Jetbrains/Jetbrains.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-developer-sourceforge
+  - id: blackmatrix-developer-sourceforge
     kind: filter
     format: quantumult-x
     category: developer
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#SourceForge
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/SourceForge/SourceForge.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-developer-vercel
+  - id: blackmatrix-developer-vercel
     kind: filter
     format: quantumult-x
     category: developer
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Vercel
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Vercel/Vercel.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-developer-slack
+  - id: blackmatrix-developer-slack
     kind: filter
     format: quantumult-x
     category: developer
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Slack
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Slack/Slack.list
     parser: quantumult-x
     enabled: true
 
@@ -498,333 +455,300 @@ sources:
     parser: surge
     enabled: true
 
-  - id: magicrule-global-media-disney
+  - id: blackmatrix-global-media-disney
     kind: filter
     format: quantumult-x
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Disney
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Disney/Disney.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-global-media-hbo
+  - id: blackmatrix-global-media-hbo
     kind: filter
     format: quantumult-x
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#HBO
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/HBO/HBO.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-global-media-hulu
+  - id: blackmatrix-global-media-hulu
     kind: filter
     format: quantumult-x
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Hulu
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Hulu/Hulu.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-global-media-amazon-prime-video
+  - id: blackmatrix-global-media-amazon-prime-video
     kind: filter
     format: quantumult-x
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#AmazonPrimeVideo
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AmazonPrimeVideo/AmazonPrimeVideo.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-global-media-prime-video
+  - id: blackmatrix-global-media-prime-video
     kind: filter
     format: quantumult-x
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#PrimeVideo
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/PrimeVideo/PrimeVideo.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-global-media-twitch
+  - id: blackmatrix-global-media-twitch
     kind: filter
     format: quantumult-x
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Twitch
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Twitch/Twitch.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-global-media-abema-tv
+  - id: blackmatrix-global-media-abema-tv
     kind: filter
     format: quantumult-x
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#AbemaTV
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AbemaTV/AbemaTV.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-global-media-iqiyi-intl
+  - id: blackmatrix-global-media-iqiyi-intl
     kind: filter
     format: quantumult-x
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#iQIYIIntl
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/iQIYIIntl/iQIYIIntl.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-global-media-naver-tv
+  - id: blackmatrix-global-media-naver-tv
     kind: filter
     format: quantumult-x
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#NaverTV
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/NaverTV/NaverTV.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-global-media-tvb
+  - id: blackmatrix-global-media-tvb
     kind: filter
     format: quantumult-x
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#TVB
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/TVB/TVB.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-global-media-asian
+  - id: blackmatrix-global-media-asian
     kind: filter
     format: quantumult-x
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#AsianMedia
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AsianMedia/AsianMedia.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-global-media-joox
+  - id: blackmatrix-global-media-joox
     kind: filter
     format: quantumult-x
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#JOOX
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/JOOX/JOOX.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-global-media-kkbox
+  - id: blackmatrix-global-media-kkbox
     kind: filter
     format: quantumult-x
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#KKBOX
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/KKBOX/KKBOX.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-youtube-music
+  - id: blackmatrix-youtube-music
     kind: filter
     format: quantumult-x
     category: youtube
     policy: YouTube
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#YouTubeMusic
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/YouTubeMusic/YouTubeMusic.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-china-streaming-bilibili
+  - id: blackmatrix-china-streaming-bilibili
     kind: filter
     format: quantumult-x
     category: china-streaming
     policy: direct
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#BiliBili
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/BiliBili/BiliBili.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-china-streaming-youku
+  - id: blackmatrix-china-streaming-youku
     kind: filter
     format: quantumult-x
     category: china-streaming
     policy: direct
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Youku
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Youku/Youku.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-china-streaming-iqiyi
+  - id: blackmatrix-china-streaming-iqiyi
     kind: filter
     format: quantumult-x
     category: china-streaming
     policy: direct
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#iQIYI
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/iQIYI/iQIYI.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-china-streaming-acfun
+  - id: blackmatrix-china-streaming-acfun
     kind: filter
     format: quantumult-x
     category: china-streaming
     policy: direct
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#AcFun
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AcFun/AcFun.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-china-services-alibaba
+  - id: blackmatrix-china-services-alibaba
     kind: filter
     format: quantumult-x
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Alibaba
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Alibaba/Alibaba.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-china-services-baidu
+  - id: blackmatrix-china-services-baidu
     kind: filter
     format: quantumult-x
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Baidu
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Baidu/Baidu.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-china-services-tencent
+  - id: blackmatrix-china-services-tencent
     kind: filter
     format: quantumult-x
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Tencent
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Tencent/Tencent.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-china-services-xiaomi
+  - id: blackmatrix-china-services-xiaomi
     kind: filter
     format: quantumult-x
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#XiaoMi
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/XiaoMi/XiaoMi.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-china-services-jingdong
+  - id: blackmatrix-china-services-jingdong
     kind: filter
     format: quantumult-x
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#JingDong
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/JingDong/JingDong.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-china-services-pinduoduo
+  - id: blackmatrix-china-services-pinduoduo
     kind: filter
     format: quantumult-x
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Pinduoduo
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Pinduoduo/Pinduoduo.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-china-services-meituan
+  - id: blackmatrix-china-services-meituan
     kind: filter
     format: quantumult-x
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#MeiTuan
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/MeiTuan/MeiTuan.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-china-services-didi
+  - id: blackmatrix-china-services-didi
     kind: filter
     format: quantumult-x
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#DiDi
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/DiDi/DiDi.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-china-services-12306
+  - id: blackmatrix-china-services-12306
     kind: filter
     format: quantumult-x
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#12306
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/12306/12306.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-china-services-sina
+  - id: blackmatrix-china-services-sina
     kind: filter
     format: quantumult-x
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Sina
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Sina/Sina.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-china-services-weibo
+  - id: blackmatrix-china-services-weibo
     kind: filter
     format: quantumult-x
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Weibo
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Weibo/Weibo.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-china-services-zhihu
+  - id: blackmatrix-china-services-zhihu
     kind: filter
     format: quantumult-x
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Zhihu
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Zhihu/Zhihu.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-china-services-douban
+  - id: blackmatrix-china-services-douban
     kind: filter
     format: quantumult-x
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#DouBan
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/DouBan/DouBan.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-alipay
+  - id: blackmatrix-alipay
     kind: filter
     format: quantumult-x
     category: alipay
     policy: direct
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#AliPay
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AliPay/AliPay.list
     parser: quantumult-x
     enabled: true
 
-  - id: magicrule-wechat
+  - id: blackmatrix-wechat
     kind: filter
     format: quantumult-x
     category: wechat
     policy: direct
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#WeChat
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/WeChat/WeChat.list
     parser: quantumult-x
     enabled: true
 
@@ -837,13 +761,12 @@ sources:
     parser: surge
     enabled: true
 
-  - id: magicrule-direct
+  - id: blackmatrix-direct
     kind: filter
     format: quantumult-x
     category: china-direct
     policy: direct
-    url: https://magicrule.pages.dev/data/index/QuantumultX.json#Direct
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Direct/Direct.list
     parser: quantumult-x
     enabled: true
 
@@ -1716,5 +1639,77 @@ sources:
     category: china-direct
     policy: direct
     url: "inline:HOST,127.skk.moe"
+    parser: quantumult-x
+    enabled: true
+
+  - id: continuity-ai
+    kind: filter
+    format: quantumult-x
+    category: ai
+    policy: AI
+    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/ai.list
+    parser: quantumult-x
+    enabled: true
+
+  - id: continuity-github
+    kind: filter
+    format: quantumult-x
+    category: github
+    policy: GitHub
+    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/github.list
+    parser: quantumult-x
+    enabled: true
+
+  - id: continuity-google
+    kind: filter
+    format: quantumult-x
+    category: google
+    policy: 谷歌服务
+    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/google.list
+    parser: quantumult-x
+    enabled: true
+
+  - id: continuity-netflix
+    kind: filter
+    format: quantumult-x
+    category: netflix
+    policy: Netflix
+    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/netflix.list
+    parser: quantumult-x
+    enabled: true
+
+  - id: continuity-telegram
+    kind: filter
+    format: quantumult-x
+    category: telegram
+    policy: 电报代理
+    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/telegram.list
+    parser: quantumult-x
+    enabled: true
+
+  - id: continuity-tiktok
+    kind: filter
+    format: quantumult-x
+    category: tiktok
+    policy: 海外抖音
+    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/tiktok.list
+    parser: quantumult-x
+    enabled: true
+
+  - id: local-officecdn-direct
+    kind: inline
+    format: quantumult-x
+    category: direct-exception
+    policy: direct
+    url: "inline:HOST-SUFFIX,officecdn.microsoft.com"
+    parser: quantumult-x
+    enabled: true
+
+  - id: local-windowsupdate-ctldl-direct
+    kind: inline
+    format: quantumult-x
+    category: direct-exception
+    policy: direct
+    url: "inline:HOST-SUFFIX,ctldl.windowsupdate.com"
     parser: quantumult-x
     enabled: true
