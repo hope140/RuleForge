@@ -13,13 +13,13 @@
 - `policy`：目标客户端通过规则分类使用的策略
 - `url`：公开 HTTP(S) 资源地址或 `inline:` 本地规则数据
 - `parser`：解析方式
-- `resolver`：可选动态下载解析器；MagicRule 使用 `magicrule`
+- `resolver`：可选动态下载解析器；历史 MagicRule 来源使用 `magicrule`
 - `enabled`：是否纳入构建
 - `notes`：特殊处理或保留原因
 
 `inline:` 地址只用于稳定、可审计的本地补充规则，不访问网络，也不应放入订阅或凭据。除 Apple 的 `cma2.itunes.apple.com` 和 QX 的 `oaistatsig.com` 外，也保留上游迁移时缺少独立分类的少量服务规则；两端的游戏商店、游戏下载和 Apple 中继补充，以及 Mihomo 的 Windows 下载工具进程规则，也通过本地条目维护。
 
-MagicRule 的 `url` 使用 `https://magicrule.pages.dev/data/index/<客户端>.json#<分类名>`，例如 `QuantumultX.json#OpenAI` 或 `Mihomo.json#NPM`，并显式设置 `resolver: magicrule`。客户端名称、来源格式和解析器必须对应。刷新时先从索引查找唯一分类，再读取其 manifest，QX 选择 `rules` 文本、Mihomo 选择 `classical` 文本；不选择二进制 MRS 或仅含域名的变体。上游若提供文件 SHA256 则必须一致。实际下载 URL 和文件哈希记录在构建摘要中，离线构建复用已解析文件；索引和 manifest 的内存复用只限单次构建，不跨刷新固定地址。
+历史 MagicRule 来源的 `url` 使用 `https://magicrule.pages.dev/data/index/<客户端>.json#<分类名>`，例如 `QuantumultX.json#OpenAI` 或 `Mihomo.json#NPM`，并显式设置 `resolver: magicrule`。客户端名称、来源格式和解析器必须对应。刷新时先从索引查找唯一分类，再读取其 manifest，QX 选择 `rules` 文本、Mihomo 选择 `classical` 文本；不选择二进制 MRS 或仅含域名的变体。上游若提供文件 SHA256 则必须一致。实际下载 URL 和文件哈希记录在构建摘要中，离线构建复用已解析文件；索引和 manifest 的内存复用只限单次构建，不跨刷新固定地址。
 
 ## 命名约定
 
@@ -31,7 +31,7 @@ MagicRule 的 `url` 使用 `https://magicrule.pages.dev/data/index/<客户端>.j
 
 ## 来源角色
 
-- `MagicRule`：QX 文本列表与 Mihomo classical YAML，作为主要来源。
+- `Blackmatrix7/ios_rule_script`：QX 文本列表与 Clash classical YAML，作为主要来源。
 - `ConnersHua/RuleGo`：补充 Surge 格式的跨客户端分类规则，经过本项目转换后使用。
 - `ACL4SSR/ACL4SSR`：作为交叉来源，优先用于发现主来源遗漏的规则；不把它的客户端配置格式直接当作 Quantumult X 输出。
 
@@ -39,8 +39,8 @@ MagicRule 的 `url` 使用 `https://magicrule.pages.dev/data/index/<客户端>.j
 
 ## 双目标来源
 
-- `quantumultx.yaml` 使用 MagicRule 原生 Quantumult X 列表。
-- `mihomo.yaml` 是独立清单，沿用相同业务分类与策略边界，但使用 MagicRule 原生 Mihomo classical YAML；兼容的 RuleGo Surge 与 ACL4SSR Clash 文本继续作为补充。
+- `quantumultx.yaml` 使用 Blackmatrix7 Quantumult X 列表。
+- `mihomo.yaml` 是独立清单，沿用相同业务分类与策略边界，但使用 Blackmatrix7 Clash classical YAML；兼容的 RuleGo Surge 与 ACL4SSR Clash 文本继续作为补充。
 - 两份清单的来源 ID 保持对应，便于比较覆盖差异；生成结果不互相作为输入。
 - Mihomo 构建严格拒绝 `USER-AGENT`、`URL-REGEX` 等核心不支持的规则类型，避免静默降级。
 
@@ -52,5 +52,5 @@ MagicRule 的 `url` 使用 `https://magicrule.pages.dev/data/index/<客户端>.j
 2. 显式 value/category override 优先于一般规则，例如 GitHub Copilot、Grok 和 Apple 服务端点的明确业务归属。
 3. 规则 specificity 优先于业务分类：`HOST` > `HOST-SUFFIX`，更长的 `HOST-SUFFIX` > 更短的后缀，非关键词规则 > `HOST-KEYWORD`，更具体的 CIDR > 更宽的 CIDR。
 4. specificity 无法判断时，才使用业务 category preference，例如 AI > Google、YouTube > Google，以及已登记的国内/国际媒体边界。
-5. 来源优先级只用于同一 category 内部的冲突；其中 MagicRule 仅作为同类来源的 tie-breaker，不决定跨分类的业务归属。
+5. 来源优先级只用于同一 category 内部的冲突；其中主来源优先级只用于同类冲突，不决定跨分类的业务归属。
 6. 仍无法按上述规则区分的 exclusive conflict 保留为 unresolved 并从已裁决输出中排除；稳定的 category fallback 只用于 semantic overlap 的 first-match 排序。ordered overlap 不因无法自动决定类别胜负而删除整条规则。

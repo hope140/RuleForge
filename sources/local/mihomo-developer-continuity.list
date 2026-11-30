@@ -1,0 +1,20 @@
+# Previously published RuleForge selectors preserved during source migration.
+DOMAIN,docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
+DOMAIN,docker-pinata-support.s3.amazonaws.com
+DOMAIN-SUFFIX,ai-sdk.dev
+DOMAIN-SUFFIX,dockerstatic.com
+DOMAIN-SUFFIX,gitlab.io
+DOMAIN-SUFFIX,jb.gg
+DOMAIN-SUFFIX,jetbrains.cloud
+DOMAIN-SUFFIX,jetbrains.com.cn
+DOMAIN-SUFFIX,jetbrains.dev
+DOMAIN-SUFFIX,jetbrains.ru
+DOMAIN-SUFFIX,kotl.in
+DOMAIN-SUFFIX,ktor.io
+DOMAIN-SUFFIX,myjetbrains.com
+DOMAIN-SUFFIX,notion-status.com
+DOMAIN-SUFFIX,notionusercontent.com
+DOMAIN-SUFFIX,skills.sh
+DOMAIN-SUFFIX,talkingkotlin.com
+DOMAIN-SUFFIX,vercel.dev
+DOMAIN-SUFFIX,youtrack.cloud

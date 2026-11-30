@@ -182,7 +182,19 @@ def load_manifest(path: str | Path) -> tuple[dict[str, Any], list[Source]]:
             raise ManifestError(f"duplicate source id: {source_id}")
         if url in seen_urls:
             raise ManifestError(f"duplicate source url: {url}")
-        if not url.startswith(("https://", "http://", "inline:")):
+        local_path = ""
+        if url.startswith("local:"):
+            filename = url.removeprefix("local:")
+            if (item["kind"] != "inline" or resolver
+                    or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*\.list", filename)
+                    or re.fullmatch(r"(?:con|prn|aux|nul|com[0-9]|lpt[0-9])\.list", filename)):
+                raise ManifestError(f"invalid local rule list for source {source_id}")
+            directory = manifest_path.resolve().parent / "local"
+            candidate = directory / filename
+            if directory.resolve() != directory or candidate.resolve() != candidate:
+                raise ManifestError(f"local rule list must stay in sources/local: {source_id}")
+            local_path = str(candidate)
+        elif not url.startswith(("https://", "http://", "inline:")):
             raise ManifestError(f"source {source_id} must use HTTP(S) or inline data: {url}")
         seen_ids.add(source_id)
         seen_urls.add(url)
@@ -206,6 +218,7 @@ def load_manifest(path: str | Path) -> tuple[dict[str, Any], list[Source]]:
                 enabled=item["enabled"],
                 notes=item.get("notes", ""),
                 resolver=resolver,
+                local_path=local_path,
             )
         )
     if not any(source.enabled for source in sources):

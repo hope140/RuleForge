@@ -20,43 +20,39 @@ sources:
     parser: surge
     enabled: true
 
-  - id: magicrule-openai
+  - id: blackmatrix-openai
     kind: filter
     format: clash
     category: ai
     policy: AI
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#OpenAI
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-gemini
+  - id: blackmatrix-gemini
     kind: filter
     format: clash
     category: ai
     policy: AI
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Gemini
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Gemini/Gemini.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-copilot
+  - id: blackmatrix-copilot
     kind: filter
     format: clash
     category: ai
     policy: AI
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Copilot
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Copilot/Copilot.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-anthropic
+  - id: blackmatrix-anthropic
     kind: filter
     format: clash
     category: ai
     policy: AI
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Anthropic
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Anthropic/Anthropic.yaml
     parser: clash-classical
     enabled: true
 
@@ -80,393 +76,354 @@ sources:
     enabled: true
     notes: 作为 AI 交叉来源，按 Mihomo Classical 规则参与统一去重和冲突审计。
 
-  - id: magicrule-apple
+  - id: blackmatrix-apple
     kind: filter
     format: clash
     category: apple
     policy: 苹果服务
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Apple
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple_Classical.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-apple-media
+  - id: blackmatrix-apple-media
     kind: filter
     format: clash
     category: apple
     policy: 苹果服务
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#AppleMedia
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleMedia/AppleMedia.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-apple-music
+  - id: blackmatrix-apple-music
     kind: filter
     format: clash
     category: apple
     policy: 苹果服务
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#AppleMusic
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleMusic/AppleMusic.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-apple-news
+  - id: blackmatrix-apple-news
     kind: filter
     format: clash
     category: apple
     policy: 苹果服务
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#AppleNews
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleNews/AppleNews.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-apple-proxy
+  - id: blackmatrix-apple-proxy
     kind: filter
     format: clash
     category: apple
     policy: 苹果服务
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#AppleProxy
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleProxy/AppleProxy.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-apple-tv
+  - id: blackmatrix-apple-tv
     kind: filter
     format: clash
     category: apple
     policy: 苹果服务
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#AppleTV
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleTV/AppleTV.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-appstore
+  - id: blackmatrix-appstore
     kind: filter
     format: clash
     category: apple
     policy: 苹果服务
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#AppStore
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppStore/AppStore.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-youtube
+  - id: blackmatrix-youtube
     kind: filter
     format: clash
     category: youtube
     policy: YouTube
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#YouTube
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-netflix
+  - id: blackmatrix-netflix
     kind: filter
     format: clash
     category: netflix
     policy: Netflix
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Netflix
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Netflix/Netflix_Classical.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-tiktok
+  - id: blackmatrix-tiktok
     kind: filter
     format: clash
     category: tiktok
     policy: 海外抖音
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#TikTok
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TikTok/TikTok.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-google-voice
+  - id: blackmatrix-google-voice
     kind: filter
     format: clash
     category: google-voice
     policy: 美国节点
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#GoogleVoice
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleVoice/GoogleVoice.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-google
+  - id: blackmatrix-google
     kind: filter
     format: clash
     category: google
     policy: 谷歌服务
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Google
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-google-earth
+  - id: blackmatrix-google-earth
     kind: filter
     format: clash
     category: google
     policy: 谷歌服务
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#GoogleEarth
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleEarth/GoogleEarth.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-microsoft
+  - id: blackmatrix-microsoft
     kind: filter
     format: clash
     category: microsoft
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Microsoft
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-onedrive
+  - id: blackmatrix-onedrive
     kind: filter
     format: clash
     category: cloud
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#OneDrive
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OneDrive/OneDrive.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-dropbox
+  - id: blackmatrix-dropbox
     kind: filter
     format: clash
     category: cloud
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Dropbox
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Dropbox/Dropbox.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-mega
+  - id: blackmatrix-mega
     kind: filter
     format: clash
     category: cloud
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#MEGA
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/MEGA/MEGA.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-bing
+  - id: blackmatrix-bing
     kind: filter
     format: clash
     category: microsoft
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Bing
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Bing/Bing.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-github
+  - id: blackmatrix-github
     kind: filter
     format: clash
     category: github
     policy: GitHub
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#GitHub
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitHub/GitHub.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-spotify
+  - id: blackmatrix-spotify
     kind: filter
     format: clash
     category: spotify
     policy: Spotify
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Spotify
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-telegram
+  - id: blackmatrix-telegram
     kind: filter
     format: clash
     category: telegram
     policy: 电报代理
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Telegram
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-social-twitter
+  - id: blackmatrix-social-twitter
     kind: filter
     format: clash
     category: social
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Twitter
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitter/Twitter.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-social-facebook
+  - id: blackmatrix-social-facebook
     kind: filter
     format: clash
     category: social
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Facebook
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Facebook/Facebook.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-social-instagram
+  - id: blackmatrix-social-instagram
     kind: filter
     format: clash
     category: social
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Instagram
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Instagram/Instagram.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-social-whatsapp
+  - id: blackmatrix-social-whatsapp
     kind: filter
     format: clash
     category: social
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Whatsapp
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Whatsapp/Whatsapp.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-social-line
+  - id: blackmatrix-social-line
     kind: filter
     format: clash
     category: social
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Line
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Line/Line.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-social-kakaotalk
+  - id: blackmatrix-social-kakaotalk
     kind: filter
     format: clash
     category: social
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#KakaoTalk
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/KakaoTalk/KakaoTalk.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-social-discord
+  - id: blackmatrix-social-discord
     kind: filter
     format: clash
     category: social
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Discord
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Discord/Discord.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-social-reddit
+  - id: blackmatrix-social-reddit
     kind: filter
     format: clash
     category: social
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Reddit
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Reddit/Reddit.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-social-threads
+  - id: blackmatrix-social-threads
     kind: filter
     format: clash
     category: social
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Threads
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Threads/Threads.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-developer-gitlab
+  - id: blackmatrix-developer-gitlab
     kind: filter
     format: clash
     category: developer
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#GitLab
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitLab/GitLab.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-developer-docker
+  - id: blackmatrix-developer-docker
     kind: filter
     format: clash
     category: developer
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Docker
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Docker/Docker.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-developer-figma
+  - id: blackmatrix-developer-figma
     kind: filter
     format: clash
     category: developer
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Figma
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Figma/Figma.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-developer-notion
+  - id: blackmatrix-developer-notion
     kind: filter
     format: clash
     category: developer
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Notion
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Notion/Notion.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-developer-npmjs
+  - id: blackmatrix-developer-npmjs
     kind: filter
     format: clash
     category: developer
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#NPM
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Npmjs/Npmjs.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-developer-jetbrains
+  - id: blackmatrix-developer-jetbrains
     kind: filter
     format: clash
     category: developer
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Jetbrains
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Jetbrains/Jetbrains.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-developer-sourceforge
+  - id: blackmatrix-developer-sourceforge
     kind: filter
     format: clash
     category: developer
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#SourceForge
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/SourceForge/SourceForge.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-developer-vercel
+  - id: blackmatrix-developer-vercel
     kind: filter
     format: clash
     category: developer
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Vercel
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Vercel/Vercel.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-developer-slack
+  - id: blackmatrix-developer-slack
     kind: filter
     format: clash
     category: developer
     policy: 全球加速
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Slack
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Slack/Slack.yaml
     parser: clash-classical
     enabled: true
 
@@ -488,333 +445,300 @@ sources:
     parser: surge
     enabled: true
 
-  - id: magicrule-global-media-disney
+  - id: blackmatrix-global-media-disney
     kind: filter
     format: clash
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Disney
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Disney/Disney.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-global-media-hbo
+  - id: blackmatrix-global-media-hbo
     kind: filter
     format: clash
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#HBO
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/HBO/HBO.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-global-media-hulu
+  - id: blackmatrix-global-media-hulu
     kind: filter
     format: clash
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Hulu
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Hulu/Hulu.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-global-media-amazon-prime-video
+  - id: blackmatrix-global-media-amazon-prime-video
     kind: filter
     format: clash
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#AmazonPrimeVideo
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AmazonPrimeVideo/AmazonPrimeVideo.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-global-media-prime-video
+  - id: blackmatrix-global-media-prime-video
     kind: filter
     format: clash
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#PrimeVideo
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/PrimeVideo/PrimeVideo.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-global-media-twitch
+  - id: blackmatrix-global-media-twitch
     kind: filter
     format: clash
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Twitch
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitch/Twitch.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-global-media-abema-tv
+  - id: blackmatrix-global-media-abema-tv
     kind: filter
     format: clash
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#AbemaTV
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AbemaTV/AbemaTV.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-global-media-iqiyi-intl
+  - id: blackmatrix-global-media-iqiyi-intl
     kind: filter
     format: clash
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#iQIYIIntl
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/iQIYIIntl/iQIYIIntl.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-global-media-naver-tv
+  - id: blackmatrix-global-media-naver-tv
     kind: filter
     format: clash
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#NaverTV
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/NaverTV/NaverTV.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-global-media-tvb
+  - id: blackmatrix-global-media-tvb
     kind: filter
     format: clash
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#TVB
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TVB/TVB.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-global-media-asian
+  - id: blackmatrix-global-media-asian
     kind: filter
     format: clash
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#AsianMedia
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AsianMedia/AsianMedia.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-global-media-joox
+  - id: blackmatrix-global-media-joox
     kind: filter
     format: clash
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#JOOX
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/JOOX/JOOX.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-global-media-kkbox
+  - id: blackmatrix-global-media-kkbox
     kind: filter
     format: clash
     category: global-media
     policy: 国际媒体
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#KKBOX
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/KKBOX/KKBOX.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-youtube-music
+  - id: blackmatrix-youtube-music
     kind: filter
     format: clash
     category: youtube
     policy: YouTube
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#YouTubeMusic
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTubeMusic/YouTubeMusic.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-china-streaming-bilibili
+  - id: blackmatrix-china-streaming-bilibili
     kind: filter
     format: clash
     category: china-streaming
     policy: direct
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#BiliBili
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBili/BiliBili.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-china-streaming-youku
+  - id: blackmatrix-china-streaming-youku
     kind: filter
     format: clash
     category: china-streaming
     policy: direct
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Youku
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Youku/Youku.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-china-streaming-iqiyi
+  - id: blackmatrix-china-streaming-iqiyi
     kind: filter
     format: clash
     category: china-streaming
     policy: direct
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#iQIYI
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/iQIYI/iQIYI.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-china-streaming-acfun
+  - id: blackmatrix-china-streaming-acfun
     kind: filter
     format: clash
     category: china-streaming
     policy: direct
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#AcFun
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AcFun/AcFun.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-china-services-alibaba
+  - id: blackmatrix-china-services-alibaba
     kind: filter
     format: clash
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Alibaba
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Alibaba/Alibaba_Classical.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-china-services-baidu
+  - id: blackmatrix-china-services-baidu
     kind: filter
     format: clash
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Baidu
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Baidu/Baidu.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-china-services-tencent
+  - id: blackmatrix-china-services-tencent
     kind: filter
     format: clash
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Tencent
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Tencent/Tencent_Classical.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-china-services-xiaomi
+  - id: blackmatrix-china-services-xiaomi
     kind: filter
     format: clash
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#XiaoMi
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/XiaoMi/XiaoMi.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-china-services-jingdong
+  - id: blackmatrix-china-services-jingdong
     kind: filter
     format: clash
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#JingDong
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/JingDong/JingDong.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-china-services-pinduoduo
+  - id: blackmatrix-china-services-pinduoduo
     kind: filter
     format: clash
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Pinduoduo
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Pinduoduo/Pinduoduo.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-china-services-meituan
+  - id: blackmatrix-china-services-meituan
     kind: filter
     format: clash
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#MeiTuan
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/MeiTuan/MeiTuan.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-china-services-didi
+  - id: blackmatrix-china-services-didi
     kind: filter
     format: clash
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#DiDi
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/DiDi/DiDi.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-china-services-12306
+  - id: blackmatrix-china-services-12306
     kind: filter
     format: clash
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#12306
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/12306/12306.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-china-services-sina
+  - id: blackmatrix-china-services-sina
     kind: filter
     format: clash
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Sina
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Sina/Sina.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-china-services-weibo
+  - id: blackmatrix-china-services-weibo
     kind: filter
     format: clash
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Weibo
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Weibo/Weibo.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-china-services-zhihu
+  - id: blackmatrix-china-services-zhihu
     kind: filter
     format: clash
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Zhihu
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Zhihu/Zhihu.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-china-services-douban
+  - id: blackmatrix-china-services-douban
     kind: filter
     format: clash
     category: china-services
     policy: direct
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#DouBan
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/DouBan/DouBan.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-alipay
+  - id: blackmatrix-alipay
     kind: filter
     format: clash
     category: alipay
     policy: direct
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#AliPay
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AliPay/AliPay.yaml
     parser: clash-classical
     enabled: true
 
-  - id: magicrule-wechat
+  - id: blackmatrix-wechat
     kind: filter
     format: clash
     category: wechat
     policy: direct
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#WeChat
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/WeChat/WeChat.yaml
     parser: clash-classical
     enabled: true
 
@@ -827,13 +751,12 @@ sources:
     parser: surge
     enabled: true
 
-  - id: magicrule-direct
+  - id: blackmatrix-direct
     kind: filter
     format: clash
     category: china-direct
     policy: direct
-    url: https://magicrule.pages.dev/data/index/Mihomo.json#Direct
-    resolver: magicrule
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Direct/Direct.yaml
     parser: clash-classical
     enabled: true
 
@@ -1715,5 +1638,176 @@ sources:
     category: china-direct
     policy: direct
     url: "inline:HOST,127.skk.moe"
+    parser: inline
+    enabled: true
+
+  - id: continuity-ai
+    kind: filter
+    format: clash
+    category: ai
+    policy: AI
+    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/ai.list
+    parser: clash-classical
+    enabled: true
+
+  - id: continuity-github
+    kind: filter
+    format: clash
+    category: github
+    policy: GitHub
+    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/github.list
+    parser: clash-classical
+    enabled: true
+
+  - id: continuity-google
+    kind: filter
+    format: clash
+    category: google
+    policy: 谷歌服务
+    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/google.list
+    parser: clash-classical
+    enabled: true
+
+  - id: continuity-netflix
+    kind: filter
+    format: clash
+    category: netflix
+    policy: Netflix
+    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/netflix.list
+    parser: clash-classical
+    enabled: true
+
+  - id: continuity-telegram
+    kind: filter
+    format: clash
+    category: telegram
+    policy: 电报代理
+    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/telegram.list
+    parser: clash-classical
+    enabled: true
+
+  - id: continuity-tiktok
+    kind: filter
+    format: clash
+    category: tiktok
+    policy: 海外抖音
+    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/tiktok.list
+    parser: clash-classical
+    enabled: true
+
+  - id: local-officecdn-direct
+    kind: inline
+    format: clash
+    category: direct-exception
+    policy: direct
+    url: "inline:HOST-SUFFIX,officecdn.microsoft.com"
+    parser: inline
+    enabled: true
+
+  - id: local-windowsupdate-ctldl-direct
+    kind: inline
+    format: clash
+    category: direct-exception
+    policy: direct
+    url: "inline:HOST-SUFFIX,ctldl.windowsupdate.com"
+    parser: inline
+    enabled: true
+
+  - id: restore-direct-china-direct
+    kind: inline
+    format: clash
+    category: china-direct
+    policy: direct
+    url: local:direct-china-direct.list
+    parser: inline
+    enabled: true
+
+  - id: restore-direct-china-services
+    kind: inline
+    format: clash
+    category: china-services
+    policy: direct
+    url: local:direct-china-services.list
+    parser: inline
+    enabled: true
+
+  - id: restore-direct-china-streaming
+    kind: inline
+    format: clash
+    category: china-streaming
+    policy: direct
+    url: local:direct-china-streaming.list
+    parser: inline
+    enabled: true
+
+  - id: restore-published-apple
+    kind: inline
+    format: clash
+    category: apple
+    policy: 苹果服务
+    url: local:mihomo-apple-continuity.list
+    parser: inline
+    enabled: true
+
+  - id: restore-published-cloud
+    kind: inline
+    format: clash
+    category: cloud
+    policy: 全球加速
+    url: local:mihomo-cloud-continuity.list
+    parser: inline
+    enabled: true
+
+  - id: restore-published-developer
+    kind: inline
+    format: clash
+    category: developer
+    policy: 全球加速
+    url: local:mihomo-developer-continuity.list
+    parser: inline
+    enabled: true
+
+  - id: restore-published-global-media
+    kind: inline
+    format: clash
+    category: global-media
+    policy: 国际媒体
+    url: local:mihomo-global-media-continuity.list
+    parser: inline
+    enabled: true
+
+  - id: restore-published-microsoft
+    kind: inline
+    format: clash
+    category: microsoft
+    policy: 全球加速
+    url: local:mihomo-microsoft-continuity.list
+    parser: inline
+    enabled: true
+
+  - id: restore-published-social
+    kind: inline
+    format: clash
+    category: social
+    policy: 全球加速
+    url: local:mihomo-social-continuity.list
+    parser: inline
+    enabled: true
+
+  - id: restore-published-china-services
+    kind: inline
+    format: clash
+    category: china-services
+    policy: direct
+    url: local:mihomo-china-services-continuity.list
+    parser: inline
+    enabled: true
+
+  - id: restore-published-youtube
+    kind: inline
+    format: clash
+    category: youtube
+    policy: YouTube
+    url: local:mihomo-youtube-continuity.list
     parser: inline
     enabled: true

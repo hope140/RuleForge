@@ -4,6 +4,7 @@
 # Source SHA256: 4faf1d19f096fdbf857085e2e5fb964c467f1e017dacb5ded3d6894d20f1fa99
 # Reviewed 2026-10-28; /32 endpoint rules are retained.
 # Known Netflix domains continue to use the Netflix strategy.
+# CloudFront additions verified against the AWS range list dated 2026-11-30.
 
 NETFLIX_SHARED_AWS_CIDRS = (
     '107.20.0.0/14',
@@ -16,6 +17,8 @@ NETFLIX_SHARED_AWS_CIDRS = (
     '13.244.0.0/14',
     '13.248.128.0/17',
     '13.250.0.0/15',
+    '13.32.0.0/15',
+    '13.35.0.0/16',
     '13.36.0.0/14',
     '13.40.0.0/14',
     '13.48.0.0/12',

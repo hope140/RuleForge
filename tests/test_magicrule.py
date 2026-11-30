@@ -140,13 +140,23 @@ class MagicRuleTests(unittest.TestCase):
                 with self.assertRaisesRegex(FetchError, "SHA256"):
                     fetch_source(source, cache, refresh=True)
 
-    def test_manifests_replace_old_dependencies_and_validate_resolver(self):
+    def test_legacy_magicrule_manifest_still_validates_resolver(self):
         for filename in ("quantumultx.yaml", "mihomo.yaml"):
             text = (ROOT / "sources" / filename).read_text(encoding="utf-8")
-            self.assertNotIn("blackmatrix7/ios_rule_script", text)
-            _, sources = load_manifest(ROOT / "sources" / filename)
-            self.assertEqual(sum(s.resolver == "magicrule" and s.enabled for s in sources), 77)
-            self.assertTrue(any(s.url.endswith("#NPM") for s in sources))
+            client, old = (
+                ("QuantumultX", "QuantumultX/OpenAI/OpenAI.list") if filename == "quantumultx.yaml"
+                else ("Mihomo", "Clash/OpenAI/OpenAI.yaml")
+            )
+            text = text.replace(
+                "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/" + old,
+                f"https://magicrule.pages.dev/data/index/{client}.json#OpenAI\n    resolver: magicrule",
+                1,
+            )
+            with tempfile.TemporaryDirectory() as temp:
+                path = Path(temp) / filename
+                path.write_text(text, encoding="utf-8")
+                _, sources = load_manifest(path)
+                self.assertEqual(sum(s.resolver == "magicrule" and s.enabled for s in sources), 1)
             for before, after in (("resolver: magicrule", "resolver: unknown"),
                                   (".json#OpenAI", ".json"),
                                   ("https://magicrule.pages.dev", "http://magicrule.pages.dev")):

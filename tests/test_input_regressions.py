@@ -50,6 +50,46 @@ class InputRegressionTests(unittest.TestCase):
                 self.assertEqual(after, before)
                 self.assertEqual(list(root.glob(".ruleforge-staging-*")), [])
 
+    def test_local_rule_list_builds_offline_from_the_manifest_directory(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            manifest = root / "manifest.yaml"
+            manifest.write_text(self.manifest().replace("inline:HOST,example.com", "local:retained.list"),
+                                encoding="utf-8")
+            (root / "local").mkdir()
+            (root / "local" / "retained.list").write_text(
+                "# retained selectors\nHOST,example.com\nHOST-SUFFIX,example.net\n", encoding="utf-8"
+            )
+            output = root / "output"
+            args = ["build", "--manifest", str(manifest), "--offline", "--output-dir", str(output)]
+            with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                self.assertEqual(main(args), 0)
+            category = output / "categories" / "safe" / "demo.list"
+            before = category.read_bytes()
+            self.assertIn(b"host,example.com,direct", before)
+            self.assertIn(b"host-suffix,example.net,direct", before)
+            for bad in (b"# nothing\n", b"\xff"):
+                (root / "local" / "retained.list").write_bytes(bad)
+                with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                    self.assertEqual(main(args), 1)
+                self.assertEqual(category.read_bytes(), before)
+            (root / "local" / "retained.list").unlink()
+            with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                self.assertEqual(main(args), 1)
+            self.assertEqual(category.read_bytes(), before)
+
+    def test_local_rule_lists_reject_paths_outside_the_local_list_directory(self):
+        urls = ("local:../retained.list", "local:sub/retained.list",
+                "local:C:/example.list", "local:retained.list?x=y", "local:retained.yaml", "local:nul.list")
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "manifest.yaml"
+            base = self.manifest()
+            for url in urls:
+                with self.subTest(url=url):
+                    path.write_text(base.replace("inline:HOST,example.com", url), encoding="utf-8")
+                    with self.assertRaisesRegex(ManifestError, "invalid local rule list"):
+                        load_manifest(path)
+
     def test_manifest_rejects_duplicate_keys_and_sources_sections(self):
         base = self.manifest()
         cases = (
