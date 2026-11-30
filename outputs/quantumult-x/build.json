@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-27T10:59:14.577685+00:00",
+  "generated_at_utc": "2026-11-30T13:38:21.211948+00:00",
   "generator_version": "0.1.1",
   "manifest": {
     "schema_version": 1,
@@ -27,46 +27,42 @@
         "enabled": true
       },
       {
-        "id": "magicrule-openai",
+        "id": "blackmatrix-openai",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "ai",
         "policy": "AI",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#OpenAI",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/OpenAI/OpenAI.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-gemini",
+        "id": "blackmatrix-gemini",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "ai",
         "policy": "AI",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Gemini",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Gemini/Gemini.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-copilot",
+        "id": "blackmatrix-copilot",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "ai",
         "policy": "AI",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Copilot",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Copilot/Copilot.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-anthropic",
+        "id": "blackmatrix-anthropic",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "ai",
         "policy": "AI",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Anthropic",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Anthropic/Anthropic.list",
         "parser": "quantumult-x",
         "enabled": true
       },
@@ -104,431 +100,392 @@
         "notes": "QX 没有 Mihomo 的 GEOSITE,openai 兜底，补充 OpenAI Statsig telemetry 根域。"
       },
       {
-        "id": "magicrule-apple",
+        "id": "blackmatrix-apple",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "apple",
         "policy": "苹果服务",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Apple",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Apple/Apple.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-apple-media",
+        "id": "blackmatrix-apple-media",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "apple",
         "policy": "苹果服务",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AppleMedia",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleMedia/AppleMedia.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-apple-music",
+        "id": "blackmatrix-apple-music",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "apple",
         "policy": "苹果服务",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AppleMusic",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleMusic/AppleMusic.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-apple-news",
+        "id": "blackmatrix-apple-news",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "apple",
         "policy": "苹果服务",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AppleNews",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleNews/AppleNews.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-apple-proxy",
+        "id": "blackmatrix-apple-proxy",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "apple",
         "policy": "苹果服务",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AppleProxy",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleProxy/AppleProxy.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-apple-tv",
+        "id": "blackmatrix-apple-tv",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "apple",
         "policy": "苹果服务",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AppleTV",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleTV/AppleTV.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-appstore",
+        "id": "blackmatrix-appstore",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "apple",
         "policy": "苹果服务",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AppStore",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppStore/AppStore.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-youtube",
+        "id": "blackmatrix-youtube",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "youtube",
         "policy": "YouTube",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#YouTube",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/YouTube/YouTube.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-netflix",
+        "id": "blackmatrix-netflix",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "netflix",
         "policy": "Netflix",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Netflix",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Netflix/Netflix.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-tiktok",
+        "id": "blackmatrix-tiktok",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "tiktok",
         "policy": "海外抖音",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#TikTok",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/TikTok/TikTok.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-google-voice",
+        "id": "blackmatrix-google-voice",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "google-voice",
         "policy": "美国节点",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#GoogleVoice",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GoogleVoice/GoogleVoice.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-google",
+        "id": "blackmatrix-google",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "google",
         "policy": "谷歌服务",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Google",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Google/Google.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-google-earth",
+        "id": "blackmatrix-google-earth",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "google",
         "policy": "谷歌服务",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#GoogleEarth",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GoogleEarth/GoogleEarth.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-microsoft",
+        "id": "blackmatrix-microsoft",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "microsoft",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Microsoft",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Microsoft/Microsoft.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-onedrive",
+        "id": "blackmatrix-onedrive",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "cloud",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#OneDrive",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/OneDrive/OneDrive.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-dropbox",
+        "id": "blackmatrix-dropbox",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "cloud",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Dropbox",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Dropbox/Dropbox.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-mega",
+        "id": "blackmatrix-mega",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "cloud",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#MEGA",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/MEGA/MEGA.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-bing",
+        "id": "blackmatrix-bing",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "microsoft",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Bing",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Bing/Bing.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-github",
+        "id": "blackmatrix-github",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "github",
         "policy": "GitHub",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#GitHub",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GitHub/GitHub.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-spotify",
+        "id": "blackmatrix-spotify",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "spotify",
         "policy": "Spotify",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Spotify",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Spotify/Spotify.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-telegram",
+        "id": "blackmatrix-telegram",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "telegram",
         "policy": "电报代理",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Telegram",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Telegram/Telegram.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-social-twitter",
+        "id": "blackmatrix-social-twitter",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "social",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Twitter",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Twitter/Twitter.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-social-facebook",
+        "id": "blackmatrix-social-facebook",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "social",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Facebook",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Facebook/Facebook.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-social-instagram",
+        "id": "blackmatrix-social-instagram",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "social",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Instagram",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Instagram/Instagram.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-social-whatsapp",
+        "id": "blackmatrix-social-whatsapp",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "social",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Whatsapp",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Whatsapp/Whatsapp.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-social-line",
+        "id": "blackmatrix-social-line",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "social",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Line",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Line/Line.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-social-kakaotalk",
+        "id": "blackmatrix-social-kakaotalk",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "social",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#KakaoTalk",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/KakaoTalk/KakaoTalk.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-social-discord",
+        "id": "blackmatrix-social-discord",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "social",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Discord",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Discord/Discord.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-social-reddit",
+        "id": "blackmatrix-social-reddit",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "social",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Reddit",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Reddit/Reddit.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-social-threads",
+        "id": "blackmatrix-social-threads",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "social",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Threads",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Threads/Threads.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-developer-gitlab",
+        "id": "blackmatrix-developer-gitlab",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "developer",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#GitLab",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GitLab/GitLab.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-developer-docker",
+        "id": "blackmatrix-developer-docker",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "developer",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Docker",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Docker/Docker.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-developer-figma",
+        "id": "blackmatrix-developer-figma",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "developer",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Figma",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Figma/Figma.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-developer-notion",
+        "id": "blackmatrix-developer-notion",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "developer",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Notion",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Notion/Notion.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-developer-npmjs",
+        "id": "blackmatrix-developer-npmjs",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "developer",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#NPM",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Npmjs/Npmjs.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-developer-jetbrains",
+        "id": "blackmatrix-developer-jetbrains",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "developer",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Jetbrains",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Jetbrains/Jetbrains.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-developer-sourceforge",
+        "id": "blackmatrix-developer-sourceforge",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "developer",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#SourceForge",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/SourceForge/SourceForge.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-developer-vercel",
+        "id": "blackmatrix-developer-vercel",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "developer",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Vercel",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Vercel/Vercel.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-developer-slack",
+        "id": "blackmatrix-developer-slack",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "developer",
         "policy": "全球加速",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Slack",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Slack/Slack.list",
         "parser": "quantumult-x",
         "enabled": true
       },
@@ -553,365 +510,332 @@
         "enabled": true
       },
       {
-        "id": "magicrule-global-media-disney",
+        "id": "blackmatrix-global-media-disney",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "global-media",
         "policy": "国际媒体",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Disney",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Disney/Disney.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-global-media-hbo",
+        "id": "blackmatrix-global-media-hbo",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "global-media",
         "policy": "国际媒体",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#HBO",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/HBO/HBO.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-global-media-hulu",
+        "id": "blackmatrix-global-media-hulu",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "global-media",
         "policy": "国际媒体",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Hulu",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Hulu/Hulu.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-global-media-amazon-prime-video",
+        "id": "blackmatrix-global-media-amazon-prime-video",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "global-media",
         "policy": "国际媒体",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AmazonPrimeVideo",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AmazonPrimeVideo/AmazonPrimeVideo.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-global-media-prime-video",
+        "id": "blackmatrix-global-media-prime-video",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "global-media",
         "policy": "国际媒体",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#PrimeVideo",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/PrimeVideo/PrimeVideo.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-global-media-twitch",
+        "id": "blackmatrix-global-media-twitch",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "global-media",
         "policy": "国际媒体",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Twitch",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Twitch/Twitch.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-global-media-abema-tv",
+        "id": "blackmatrix-global-media-abema-tv",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "global-media",
         "policy": "国际媒体",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AbemaTV",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AbemaTV/AbemaTV.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-global-media-iqiyi-intl",
+        "id": "blackmatrix-global-media-iqiyi-intl",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "global-media",
         "policy": "国际媒体",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#iQIYIIntl",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/iQIYIIntl/iQIYIIntl.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-global-media-naver-tv",
+        "id": "blackmatrix-global-media-naver-tv",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "global-media",
         "policy": "国际媒体",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#NaverTV",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/NaverTV/NaverTV.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-global-media-tvb",
+        "id": "blackmatrix-global-media-tvb",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "global-media",
         "policy": "国际媒体",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#TVB",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/TVB/TVB.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-global-media-asian",
+        "id": "blackmatrix-global-media-asian",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "global-media",
         "policy": "国际媒体",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AsianMedia",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AsianMedia/AsianMedia.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-global-media-joox",
+        "id": "blackmatrix-global-media-joox",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "global-media",
         "policy": "国际媒体",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#JOOX",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/JOOX/JOOX.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-global-media-kkbox",
+        "id": "blackmatrix-global-media-kkbox",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "global-media",
         "policy": "国际媒体",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#KKBOX",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/KKBOX/KKBOX.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-youtube-music",
+        "id": "blackmatrix-youtube-music",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "youtube",
         "policy": "YouTube",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#YouTubeMusic",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/YouTubeMusic/YouTubeMusic.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-china-streaming-bilibili",
+        "id": "blackmatrix-china-streaming-bilibili",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "china-streaming",
         "policy": "direct",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#BiliBili",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/BiliBili/BiliBili.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-china-streaming-youku",
+        "id": "blackmatrix-china-streaming-youku",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "china-streaming",
         "policy": "direct",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Youku",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Youku/Youku.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-china-streaming-iqiyi",
+        "id": "blackmatrix-china-streaming-iqiyi",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "china-streaming",
         "policy": "direct",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#iQIYI",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/iQIYI/iQIYI.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-china-streaming-acfun",
+        "id": "blackmatrix-china-streaming-acfun",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "china-streaming",
         "policy": "direct",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AcFun",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AcFun/AcFun.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-china-services-alibaba",
+        "id": "blackmatrix-china-services-alibaba",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "china-services",
         "policy": "direct",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Alibaba",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Alibaba/Alibaba.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-china-services-baidu",
+        "id": "blackmatrix-china-services-baidu",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "china-services",
         "policy": "direct",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Baidu",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Baidu/Baidu.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-china-services-tencent",
+        "id": "blackmatrix-china-services-tencent",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "china-services",
         "policy": "direct",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Tencent",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Tencent/Tencent.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-china-services-xiaomi",
+        "id": "blackmatrix-china-services-xiaomi",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "china-services",
         "policy": "direct",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#XiaoMi",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/XiaoMi/XiaoMi.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-china-services-jingdong",
+        "id": "blackmatrix-china-services-jingdong",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "china-services",
         "policy": "direct",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#JingDong",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/JingDong/JingDong.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-china-services-pinduoduo",
+        "id": "blackmatrix-china-services-pinduoduo",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "china-services",
         "policy": "direct",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Pinduoduo",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Pinduoduo/Pinduoduo.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-china-services-meituan",
+        "id": "blackmatrix-china-services-meituan",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "china-services",
         "policy": "direct",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#MeiTuan",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/MeiTuan/MeiTuan.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-china-services-didi",
+        "id": "blackmatrix-china-services-didi",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "china-services",
         "policy": "direct",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#DiDi",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/DiDi/DiDi.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-china-services-12306",
+        "id": "blackmatrix-china-services-12306",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "china-services",
         "policy": "direct",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#12306",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/12306/12306.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-china-services-sina",
+        "id": "blackmatrix-china-services-sina",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "china-services",
         "policy": "direct",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Sina",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Sina/Sina.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-china-services-weibo",
+        "id": "blackmatrix-china-services-weibo",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "china-services",
         "policy": "direct",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Weibo",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Weibo/Weibo.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-china-services-zhihu",
+        "id": "blackmatrix-china-services-zhihu",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "china-services",
         "policy": "direct",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Zhihu",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Zhihu/Zhihu.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-china-services-douban",
+        "id": "blackmatrix-china-services-douban",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "china-services",
         "policy": "direct",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#DouBan",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/DouBan/DouBan.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-alipay",
+        "id": "blackmatrix-alipay",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "alipay",
         "policy": "direct",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AliPay",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AliPay/AliPay.list",
         "parser": "quantumult-x",
         "enabled": true
       },
       {
-        "id": "magicrule-wechat",
+        "id": "blackmatrix-wechat",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "wechat",
         "policy": "direct",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#WeChat",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/WeChat/WeChat.list",
         "parser": "quantumult-x",
         "enabled": true
       },
@@ -926,13 +850,12 @@
         "enabled": true
       },
       {
-        "id": "magicrule-direct",
+        "id": "blackmatrix-direct",
         "kind": "filter",
         "format": "quantumult-x",
         "category": "china-direct",
         "policy": "direct",
-        "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Direct",
-        "resolver": "magicrule",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Direct/Direct.list",
         "parser": "quantumult-x",
         "enabled": true
       },
@@ -1894,69 +1817,259 @@
         "url": "inline:HOST,127.skk.moe",
         "parser": "quantumult-x",
         "enabled": true
+      },
+      {
+        "id": "continuity-ai",
+        "kind": "filter",
+        "format": "quantumult-x",
+        "category": "ai",
+        "policy": "AI",
+        "url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/ai.list",
+        "parser": "quantumult-x",
+        "enabled": true
+      },
+      {
+        "id": "continuity-github",
+        "kind": "filter",
+        "format": "quantumult-x",
+        "category": "github",
+        "policy": "GitHub",
+        "url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/github.list",
+        "parser": "quantumult-x",
+        "enabled": true
+      },
+      {
+        "id": "continuity-google",
+        "kind": "filter",
+        "format": "quantumult-x",
+        "category": "google",
+        "policy": "谷歌服务",
+        "url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/google.list",
+        "parser": "quantumult-x",
+        "enabled": true
+      },
+      {
+        "id": "continuity-netflix",
+        "kind": "filter",
+        "format": "quantumult-x",
+        "category": "netflix",
+        "policy": "Netflix",
+        "url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/netflix.list",
+        "parser": "quantumult-x",
+        "enabled": true
+      },
+      {
+        "id": "continuity-telegram",
+        "kind": "filter",
+        "format": "quantumult-x",
+        "category": "telegram",
+        "policy": "电报代理",
+        "url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/telegram.list",
+        "parser": "quantumult-x",
+        "enabled": true
+      },
+      {
+        "id": "continuity-tiktok",
+        "kind": "filter",
+        "format": "quantumult-x",
+        "category": "tiktok",
+        "policy": "海外抖音",
+        "url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/tiktok.list",
+        "parser": "quantumult-x",
+        "enabled": true
+      },
+      {
+        "id": "local-officecdn-direct",
+        "kind": "inline",
+        "format": "quantumult-x",
+        "category": "direct-exception",
+        "policy": "direct",
+        "url": "inline:HOST-SUFFIX,officecdn.microsoft.com",
+        "parser": "quantumult-x",
+        "enabled": true
+      },
+      {
+        "id": "local-windowsupdate-ctldl-direct",
+        "kind": "inline",
+        "format": "quantumult-x",
+        "category": "direct-exception",
+        "policy": "direct",
+        "url": "inline:HOST-SUFFIX,ctldl.windowsupdate.com",
+        "parser": "quantumult-x",
+        "enabled": true
+      },
+      {
+        "id": "restore-direct-china-direct",
+        "kind": "inline",
+        "format": "quantumult-x",
+        "category": "china-direct",
+        "policy": "direct",
+        "url": "local:direct-china-direct.list",
+        "parser": "quantumult-x",
+        "enabled": true
+      },
+      {
+        "id": "restore-direct-china-services",
+        "kind": "inline",
+        "format": "quantumult-x",
+        "category": "china-services",
+        "policy": "direct",
+        "url": "local:direct-china-services.list",
+        "parser": "quantumult-x",
+        "enabled": true
+      },
+      {
+        "id": "restore-direct-china-streaming",
+        "kind": "inline",
+        "format": "quantumult-x",
+        "category": "china-streaming",
+        "policy": "direct",
+        "url": "local:direct-china-streaming.list",
+        "parser": "quantumult-x",
+        "enabled": true
+      },
+      {
+        "id": "restore-published-apple",
+        "kind": "inline",
+        "format": "quantumult-x",
+        "category": "apple",
+        "policy": "苹果服务",
+        "url": "local:quantumult-x-apple-continuity.list",
+        "parser": "quantumult-x",
+        "enabled": true
+      },
+      {
+        "id": "restore-published-cloud",
+        "kind": "inline",
+        "format": "quantumult-x",
+        "category": "cloud",
+        "policy": "全球加速",
+        "url": "local:quantumult-x-cloud-continuity.list",
+        "parser": "quantumult-x",
+        "enabled": true
+      },
+      {
+        "id": "restore-published-developer",
+        "kind": "inline",
+        "format": "quantumult-x",
+        "category": "developer",
+        "policy": "全球加速",
+        "url": "local:quantumult-x-developer-continuity.list",
+        "parser": "quantumult-x",
+        "enabled": true
+      },
+      {
+        "id": "restore-published-global-media",
+        "kind": "inline",
+        "format": "quantumult-x",
+        "category": "global-media",
+        "policy": "国际媒体",
+        "url": "local:quantumult-x-global-media-continuity.list",
+        "parser": "quantumult-x",
+        "enabled": true
+      },
+      {
+        "id": "restore-published-microsoft",
+        "kind": "inline",
+        "format": "quantumult-x",
+        "category": "microsoft",
+        "policy": "全球加速",
+        "url": "local:quantumult-x-microsoft-continuity.list",
+        "parser": "quantumult-x",
+        "enabled": true
+      },
+      {
+        "id": "restore-published-social",
+        "kind": "inline",
+        "format": "quantumult-x",
+        "category": "social",
+        "policy": "全球加速",
+        "url": "local:quantumult-x-social-continuity.list",
+        "parser": "quantumult-x",
+        "enabled": true
+      },
+      {
+        "id": "restore-published-china-services",
+        "kind": "inline",
+        "format": "quantumult-x",
+        "category": "china-services",
+        "policy": "direct",
+        "url": "local:quantumult-x-china-services-continuity.list",
+        "parser": "quantumult-x",
+        "enabled": true
+      },
+      {
+        "id": "restore-published-youtube",
+        "kind": "inline",
+        "format": "quantumult-x",
+        "category": "youtube",
+        "policy": "YouTube",
+        "url": "local:quantumult-x-youtube-continuity.list",
+        "parser": "quantumult-x",
+        "enabled": true
       }
     ]
   },
-  "source_count": 176,
-  "enabled_source_count": 176,
-  "parsed_rule_count": 16718,
-  "curated_rule_count": 15176,
-  "curation_drop_count": 1542,
-  "curation_move_count": 32,
-  "candidate_kept_rule_count": 15877,
-  "kept_rule_count": 14489,
-  "safe_rule_count": 14176,
-  "resolved_rule_count": 14176,
-  "conflicted_rule_count": 1845,
-  "duplicate_count": 687,
-  "conflict_count": 2040,
-  "resolved_conflict_count": 2040,
+  "source_count": 195,
+  "enabled_source_count": 195,
+  "parsed_rule_count": 16279,
+  "curated_rule_count": 15132,
+  "curation_drop_count": 1147,
+  "curation_move_count": 20,
+  "candidate_kept_rule_count": 14810,
+  "kept_rule_count": 13693,
+  "safe_rule_count": 13493,
+  "resolved_rule_count": 13493,
+  "conflicted_rule_count": 1627,
+  "duplicate_count": 1439,
+  "conflict_count": 1723,
+  "resolved_conflict_count": 1723,
   "blackmatrix_preferred_conflict_count": 0,
   "source_preferred_conflict_count": 0,
   "direct_preferred_conflict_count": 0,
   "specific_preferred_conflict_count": 0,
-  "category_preferred_conflict_count": 228,
-  "value_category_preferred_conflict_count": 71,
-  "protective_reject_conflict_count": 24,
+  "category_preferred_conflict_count": 122,
+  "value_category_preferred_conflict_count": 69,
+  "protective_reject_conflict_count": 14,
   "fallback_conflict_count": 0,
-  "ordered_overlap_count": 1717,
-  "routing_constraint_count": 1717,
-  "priority_override_rule_count": 92,
+  "ordered_overlap_count": 1518,
+  "routing_constraint_count": 1518,
+  "priority_override_rule_count": 96,
   "unresolved_conflict_count": 0,
-  "shared_infrastructure_risk_count": 15,
+  "shared_infrastructure_risk_count": 16,
   "resolution": {
-    "resolved_rule_count": 14176,
-    "rejected_rule_count": 313,
-    "resolved_conflict_count": 2040,
+    "resolved_rule_count": 13493,
+    "rejected_rule_count": 200,
+    "resolved_conflict_count": 1723,
     "blackmatrix_preferred_conflict_count": 0,
     "source_preferred_conflict_count": 0,
     "direct_preferred_conflict_count": 0,
     "specific_preferred_conflict_count": 0,
-    "category_preferred_conflict_count": 228,
-    "value_category_preferred_conflict_count": 71,
-    "protective_reject_conflict_count": 24,
+    "category_preferred_conflict_count": 122,
+    "value_category_preferred_conflict_count": 69,
+    "protective_reject_conflict_count": 14,
     "fallback_conflict_count": 0,
-    "priority_override_rule_count": 92,
-    "ordered_overlap_count": 1717,
+    "priority_override_rule_count": 96,
+    "ordered_overlap_count": 1518,
     "unresolved_conflict_count": 0
   },
   "priority_preview": {
     "mode": "preview-only",
     "active": false,
     "target": "quantumult-x",
-    "ordered_overlap_count": 1717,
-    "live_cross_category_count": 760,
-    "discarded_overlap_count": 957,
+    "ordered_overlap_count": 1518,
+    "live_cross_category_count": 702,
+    "discarded_overlap_count": 816,
     "apple_contract_gap_count": 0,
-    "actual_policy_mismatch_count": 4,
-    "preview_candidate_decision_count": 2,
-    "preview_candidate_rule_count": 2,
+    "actual_policy_mismatch_count": 6,
+    "preview_candidate_decision_count": 4,
+    "preview_candidate_rule_count": 4,
     "review_required_count": 2,
     "unwitnessed_count": 0,
     "status_counts": {
-      "enforced": 671,
-      "equivalent-policy": 85,
-      "preview-candidate": 2,
+      "enforced": 627,
+      "equivalent-policy": 69,
+      "preview-candidate": 4,
       "review-required": 2
     }
   },
@@ -1969,8 +2082,8 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 21,
-      "source_count": 1
+      "rule_count": 23,
+      "source_count": 3
     },
     {
       "category": "reject",
@@ -2002,8 +2115,8 @@
       "policies": [
         "AI"
       ],
-      "rule_count": 448,
-      "source_count": 6
+      "rule_count": 230,
+      "source_count": 10
     },
     {
       "category": "google-voice",
@@ -2024,7 +2137,7 @@
       "policies": [
         "YouTube"
       ],
-      "rule_count": 193,
+      "rule_count": 197,
       "source_count": 2
     },
     {
@@ -2035,8 +2148,8 @@
       "policies": [
         "Netflix"
       ],
-      "rule_count": 1622,
-      "source_count": 3
+      "rule_count": 1566,
+      "source_count": 2
     },
     {
       "category": "tiktok",
@@ -2047,7 +2160,7 @@
         "海外抖音"
       ],
       "rule_count": 66,
-      "source_count": 1
+      "source_count": 2
     },
     {
       "category": "telegram",
@@ -2057,8 +2170,8 @@
       "policies": [
         "电报代理"
       ],
-      "rule_count": 65,
-      "source_count": 4
+      "rule_count": 68,
+      "source_count": 2
     },
     {
       "category": "spotify",
@@ -2068,7 +2181,7 @@
       "policies": [
         "Spotify"
       ],
-      "rule_count": 39,
+      "rule_count": 30,
       "source_count": 1
     },
     {
@@ -2079,8 +2192,8 @@
       "policies": [
         "全球加速"
       ],
-      "rule_count": 97,
-      "source_count": 8
+      "rule_count": 98,
+      "source_count": 10
     },
     {
       "category": "github",
@@ -2090,8 +2203,8 @@
       "policies": [
         "GitHub"
       ],
-      "rule_count": 74,
-      "source_count": 1
+      "rule_count": 72,
+      "source_count": 2
     },
     {
       "category": "apple",
@@ -2101,8 +2214,8 @@
       "policies": [
         "苹果服务"
       ],
-      "rule_count": 2108,
-      "source_count": 17
+      "rule_count": 1914,
+      "source_count": 14
     },
     {
       "category": "social",
@@ -2112,8 +2225,8 @@
       "policies": [
         "全球加速"
       ],
-      "rule_count": 801,
-      "source_count": 9
+      "rule_count": 781,
+      "source_count": 10
     },
     {
       "category": "google",
@@ -2123,8 +2236,8 @@
       "policies": [
         "谷歌服务"
       ],
-      "rule_count": 1164,
-      "source_count": 8
+      "rule_count": 1106,
+      "source_count": 5
     },
     {
       "category": "microsoft",
@@ -2134,7 +2247,7 @@
       "policies": [
         "全球加速"
       ],
-      "rule_count": 917,
+      "rule_count": 770,
       "source_count": 2
     },
     {
@@ -2145,8 +2258,8 @@
       "policies": [
         "全球加速"
       ],
-      "rule_count": 49,
-      "source_count": 2
+      "rule_count": 48,
+      "source_count": 4
     },
     {
       "category": "china-media",
@@ -2167,8 +2280,8 @@
       "policies": [
         "国际媒体"
       ],
-      "rule_count": 717,
-      "source_count": 21
+      "rule_count": 709,
+      "source_count": 18
     },
     {
       "category": "game-download",
@@ -2200,7 +2313,7 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 10,
+      "rule_count": 12,
       "source_count": 1
     },
     {
@@ -2211,7 +2324,7 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 2,
+      "rule_count": 32,
       "source_count": 1
     },
     {
@@ -2222,8 +2335,8 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 5399,
-      "source_count": 12
+      "rule_count": 4972,
+      "source_count": 14
     },
     {
       "category": "china-streaming",
@@ -2233,8 +2346,8 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 279,
-      "source_count": 4
+      "rule_count": 244,
+      "source_count": 5
     },
     {
       "category": "china-direct",
@@ -2244,8 +2357,8 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 252,
-      "source_count": 3
+      "rule_count": 308,
+      "source_count": 4
     },
     {
       "category": "proxy-exception",
@@ -2266,7 +2379,7 @@
       "policies": [
         "全球加速"
       ],
-      "rule_count": 439,
+      "rule_count": 449,
       "source_count": 1
     }
   ],
@@ -2279,8 +2392,8 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 20,
-      "source_count": 1
+      "rule_count": 22,
+      "source_count": 3
     },
     {
       "category": "reject",
@@ -2312,8 +2425,8 @@
       "policies": [
         "AI"
       ],
-      "rule_count": 191,
-      "source_count": 8
+      "rule_count": 194,
+      "source_count": 11
     },
     {
       "category": "google-voice",
@@ -2334,7 +2447,7 @@
       "policies": [
         "YouTube"
       ],
-      "rule_count": 193,
+      "rule_count": 197,
       "source_count": 2
     },
     {
@@ -2345,8 +2458,8 @@
       "policies": [
         "Netflix"
       ],
-      "rule_count": 489,
-      "source_count": 3
+      "rule_count": 490,
+      "source_count": 2
     },
     {
       "category": "tiktok",
@@ -2357,7 +2470,7 @@
         "海外抖音"
       ],
       "rule_count": 64,
-      "source_count": 1
+      "source_count": 2
     },
     {
       "category": "telegram",
@@ -2367,8 +2480,8 @@
       "policies": [
         "电报代理"
       ],
-      "rule_count": 65,
-      "source_count": 4
+      "rule_count": 68,
+      "source_count": 2
     },
     {
       "category": "spotify",
@@ -2378,7 +2491,7 @@
       "policies": [
         "Spotify"
       ],
-      "rule_count": 39,
+      "rule_count": 30,
       "source_count": 1
     },
     {
@@ -2389,8 +2502,8 @@
       "policies": [
         "全球加速"
       ],
-      "rule_count": 99,
-      "source_count": 9
+      "rule_count": 98,
+      "source_count": 10
     },
     {
       "category": "github",
@@ -2401,7 +2514,7 @@
         "GitHub"
       ],
       "rule_count": 68,
-      "source_count": 1
+      "source_count": 2
     },
     {
       "category": "apple",
@@ -2411,8 +2524,8 @@
       "policies": [
         "苹果服务"
       ],
-      "rule_count": 2105,
-      "source_count": 18
+      "rule_count": 1912,
+      "source_count": 16
     },
     {
       "category": "social",
@@ -2422,8 +2535,8 @@
       "policies": [
         "全球加速"
       ],
-      "rule_count": 798,
-      "source_count": 9
+      "rule_count": 779,
+      "source_count": 10
     },
     {
       "category": "google",
@@ -2434,7 +2547,7 @@
         "谷歌服务"
       ],
       "rule_count": 1090,
-      "source_count": 8
+      "source_count": 5
     },
     {
       "category": "microsoft",
@@ -2444,8 +2557,8 @@
       "policies": [
         "全球加速"
       ],
-      "rule_count": 848,
-      "source_count": 3
+      "rule_count": 768,
+      "source_count": 2
     },
     {
       "category": "cloud",
@@ -2455,8 +2568,8 @@
       "policies": [
         "全球加速"
       ],
-      "rule_count": 49,
-      "source_count": 2
+      "rule_count": 48,
+      "source_count": 4
     },
     {
       "category": "china-media",
@@ -2477,8 +2590,8 @@
       "policies": [
         "国际媒体"
       ],
-      "rule_count": 673,
-      "source_count": 22
+      "rule_count": 651,
+      "source_count": 17
     },
     {
       "category": "game-download",
@@ -2510,7 +2623,7 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 10,
+      "rule_count": 12,
       "source_count": 1
     },
     {
@@ -2521,7 +2634,7 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 2,
+      "rule_count": 31,
       "source_count": 1
     },
     {
@@ -2532,8 +2645,8 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 5384,
-      "source_count": 12
+      "rule_count": 4966,
+      "source_count": 14
     },
     {
       "category": "china-streaming",
@@ -2543,8 +2656,8 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 250,
-      "source_count": 4
+      "rule_count": 218,
+      "source_count": 5
     },
     {
       "category": "china-direct",
@@ -2554,7 +2667,7 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 256,
+      "rule_count": 301,
       "source_count": 4
     },
     {
@@ -2576,7 +2689,7 @@
       "policies": [
         "全球加速"
       ],
-      "rule_count": 368,
+      "rule_count": 371,
       "source_count": 1
     }
   ],
@@ -2602,39 +2715,39 @@
       "issue_count": 0
     },
     {
-      "id": "magicrule-openai",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#OpenAI",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/OpenAI_rules_194f9925afa57744.list",
-      "sha256": "6cfee5a232cca0e47d988e486dab9c727e8a991f85a40ab74b1b8ce9d9a3264d",
+      "id": "blackmatrix-openai",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/OpenAI/OpenAI.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/OpenAI/OpenAI.list",
+      "sha256": "6ec16f5da986a15c62e80192f5b445dcdaf88607987923120761c1388eeb243d",
       "from_cache": false,
-      "rule_count": 53,
+      "rule_count": 35,
       "issue_count": 0
     },
     {
-      "id": "magicrule-gemini",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Gemini",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Gemini_rules_636eeb64c51e7ee6.list",
-      "sha256": "f388bcb9cda4fd893857bd7b4e3008164d0600fe3e23e0201731e177bbe18863",
+      "id": "blackmatrix-gemini",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Gemini/Gemini.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Gemini/Gemini.list",
+      "sha256": "9e488fd027a55ec5bfeeeda1ab4a9022364c1d47dfd140293e02835d3303980f",
       "from_cache": false,
-      "rule_count": 54,
+      "rule_count": 13,
       "issue_count": 0
     },
     {
-      "id": "magicrule-copilot",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Copilot",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Copilot_rules_019506b27dd4c36a.list",
-      "sha256": "68b1da20d649adced57a6518f5f9eb4a93418be4a5987bf045195a2f79778cd3",
+      "id": "blackmatrix-copilot",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Copilot/Copilot.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Copilot/Copilot.list",
+      "sha256": "b6bd07a9aaa109d44915b23b19d1d05948cc137dc7e2a5c3240d9a81c6e6b3a4",
       "from_cache": false,
-      "rule_count": 389,
+      "rule_count": 51,
       "issue_count": 0
     },
     {
-      "id": "magicrule-anthropic",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Anthropic",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Anthropic_rules_c755bfcadd066598.list",
-      "sha256": "e3f0e6b41332533b6ce7680caaf021096184d5a49793d75da55d889f2143571f",
+      "id": "blackmatrix-anthropic",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Anthropic/Anthropic.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Anthropic/Anthropic.list",
+      "sha256": "b1e7ccfe4a5d39e297d030ad53ee93b1b0b1d558dd1134956ca114321eb0bd3a",
       "from_cache": false,
-      "rule_count": 49,
+      "rule_count": 3,
       "issue_count": 0
     },
     {
@@ -2665,352 +2778,352 @@
       "issue_count": 0
     },
     {
-      "id": "magicrule-apple",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Apple",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Apple_rules_60fc94eb42cdb5a8.list",
-      "sha256": "dfead8caf2bfc4c848e6a32710148d025befb246ab318c301a25abde3501a1f8",
+      "id": "blackmatrix-apple",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Apple/Apple.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Apple/Apple.list",
+      "sha256": "966cb314803464ea516243104ed97aaa695d44da71f46b4c72bf8a14e7c67931",
       "from_cache": false,
-      "rule_count": 2092,
+      "rule_count": 1880,
       "issue_count": 0
     },
     {
-      "id": "magicrule-apple-media",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AppleMedia",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/AppleMedia_rules_aad33b7ffdee304d.list",
-      "sha256": "7ef832ffbc63ef7e4eedcd8b79863f574ac309894693850950fe7c724e3b168b",
+      "id": "blackmatrix-apple-media",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleMedia/AppleMedia.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleMedia/AppleMedia.list",
+      "sha256": "53e7a5f64d5f4c956226ea52622a517b5e4e245407fc3d311bcdb94bc9b44def",
       "from_cache": false,
       "rule_count": 52,
       "issue_count": 0
     },
     {
-      "id": "magicrule-apple-music",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AppleMusic",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/AppleMusic_rules_aa9d57e007c42162.list",
-      "sha256": "cf870c7b048e400771bfde0e9b65abd7d55aa4418597d58e42b732947012d0bc",
-      "from_cache": false,
-      "rule_count": 18,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-apple-news",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AppleNews",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/AppleNews_rules_e7b82caad7a8e119.list",
-      "sha256": "dea15f68956ddd20b28bf1472a364ab452d479bc4e1dd922bedc07baa5a48761",
-      "from_cache": false,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-apple-proxy",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AppleProxy",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/AppleProxy_rules_a318a47a0aff2ce7.list",
-      "sha256": "2658848b8f167548b334189cbd857d12a13a2654d024977d2134935f04a4b3e9",
-      "from_cache": false,
-      "rule_count": 64,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-apple-tv",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AppleTV",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/AppleTV_rules_cf771653fa2d2e61.list",
-      "sha256": "55e38a633115701fe965cccdaebe846ebeaba3d4ce3d79fb375ff34fe4b0b696",
-      "from_cache": false,
-      "rule_count": 8,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-appstore",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AppStore",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/AppStore_rules_e5cd4e256705da82.list",
-      "sha256": "eb4f945c23398a96bcf20c7736504826595acf7db5d63fa5057467b0ea701c9c",
-      "from_cache": false,
-      "rule_count": 2,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-youtube",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#YouTube",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/YouTube_rules_82fafe057cef879f.list",
-      "sha256": "9e7155e560853e8669305a731eed278fe2e236761e8f2acee3cf56b98dad3863",
-      "from_cache": false,
-      "rule_count": 192,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-netflix",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Netflix",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Netflix_rules_6baa6e1abb8b7973.list",
-      "sha256": "42ad6b974787ed72052e2126eb449931f4dc95e6910f4b4cc6d446b700ec1f08",
-      "from_cache": false,
-      "rule_count": 1620,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-tiktok",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#TikTok",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/TikTok_rules_91f7adc5c25cabca.list",
-      "sha256": "9db4fd0ba2f4d548fffe02ecf84f5ca67a4d37f33c6b57eb26c44703c47a6d51",
-      "from_cache": false,
-      "rule_count": 66,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-google-voice",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#GoogleVoice",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/GoogleVoice_rules_d7ad73d5b3292164.list",
-      "sha256": "71271ab1df4a38b15b2ca26343fbcdbdbf5d4798057e8e9acf264b83f029673c",
-      "from_cache": false,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-google",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Google",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Google_rules_d1123fc9c30418d4.list",
-      "sha256": "cec7f068480e6c8f9a3ea78622720d90708d4b3bb31e1eed5bcd454c9c2bb7b9",
-      "from_cache": false,
-      "rule_count": 1142,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-google-earth",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#GoogleEarth",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/GoogleEarth_rules_a8e26a1a012c3ebf.list",
-      "sha256": "08844b3a77576f0ba41bb453e1a425e3c91d895a9a7f16d9adbaebb53d27c005",
-      "from_cache": false,
-      "rule_count": 16,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-microsoft",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Microsoft",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_rules_de644bdb97d4d9ff.list",
-      "sha256": "b0b1f57d1784187dfea71ea6f6afc231f580c8714299b5eff8d11cc22e743863",
-      "from_cache": false,
-      "rule_count": 916,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-onedrive",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#OneDrive",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/OneDrive_rules_73ae902f418a9bc0.list",
-      "sha256": "c89170b762cee0e6a0f8def413bcd88a7262aac42c54713efca80628c597d8f4",
-      "from_cache": false,
-      "rule_count": 22,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-dropbox",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Dropbox",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Dropbox_rules_a9b45d64639554bb.list",
-      "sha256": "f409d151a45e41d8a2a2c891f5a067771e148330e62402d51336932a3a27fb76",
-      "from_cache": false,
-      "rule_count": 27,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-mega",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#MEGA",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/MEGA_rules_cc9587baaf5421aa.list",
-      "sha256": "07f5c64bc90c370a1f4ce0effd6dbe8304264b9b9252c944f30d48b61693bd47",
-      "from_cache": false,
-      "rule_count": 22,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-bing",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Bing",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Bing_rules_b25bcc7b82afa012.list",
-      "sha256": "a06a1a490a369fd1fb3d3998b3e2977aed2b3c060f526fd08516ec1145165c71",
-      "from_cache": false,
-      "rule_count": 41,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-github",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#GitHub",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/GitHub_rules_8ae314ae6a73a225.list",
-      "sha256": "0de1da6d43d94f056d4f3f3cda76f3e185cbfbcce18310104c5e6630d5b7d367",
-      "from_cache": false,
-      "rule_count": 74,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-spotify",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Spotify",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Spotify_rules_e2de74aedecac710.list",
-      "sha256": "e18e7610ca6634ce9ffa1e1548c567a5cd3d748bc021c5be7fe19d5c8fae2a9c",
-      "from_cache": false,
-      "rule_count": 39,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-telegram",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Telegram",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Telegram_rules_d7c1725f903c116d.list",
-      "sha256": "39973d6fe89654613ad9a277198e5ceb993dcd8aac9ee31a0937dec3f4ad6dd6",
-      "from_cache": false,
-      "rule_count": 62,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-social-twitter",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Twitter",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Twitter_rules_35d2852b8ae02eef.list",
-      "sha256": "2b84647d7332faae0d6be9be1ad450d30bb835faf7b53c515053a3865b1c2bf3",
-      "from_cache": false,
-      "rule_count": 36,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-social-facebook",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Facebook",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Facebook_rules_47e83cad9c0e1fd2.list",
-      "sha256": "886f67756b281e2b5ab1471d1973af731b56ee00a4b9a5d717f6d9e797c4a1dd",
-      "from_cache": false,
-      "rule_count": 592,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-social-instagram",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Instagram",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Instagram_rules_be400ee3be6dcbd1.list",
-      "sha256": "fd79b9d02d4c1cd0a2e1e654dd296dc594c28ba65e78f55f88fc268856e504a8",
-      "from_cache": false,
-      "rule_count": 76,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-social-whatsapp",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Whatsapp",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Whatsapp_rules_540ba7d38c630590.list",
-      "sha256": "a6f9274ed1478f4c013833628d4a555f61342ecdd877c01e6e7cad125b509f7c",
-      "from_cache": false,
-      "rule_count": 30,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-social-line",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Line",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Line_rules_f82449963c701072.list",
-      "sha256": "d9c71284f816aa0d55d1c260b40c2420b74678753460f039fe9acb25b72d9831",
-      "from_cache": false,
-      "rule_count": 41,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-social-kakaotalk",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#KakaoTalk",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/KakaoTalk_rules_e6aa6906b170151b.list",
-      "sha256": "348a1017b18b4499a8e1b79c30a3f7a0d983d4c925bfeb8ac70955438fd30431",
-      "from_cache": false,
-      "rule_count": 65,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-social-discord",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Discord",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Discord_rules_c05c363f062b9558.list",
-      "sha256": "e7a903e44d03ec607876eb87597a8024422430930e850c7989b8293fc3df90a9",
-      "from_cache": false,
-      "rule_count": 31,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-social-reddit",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Reddit",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Reddit_rules_23e8e269eb8c40d2.list",
-      "sha256": "60fc6d3f1663f7e5c27d507713745bba3610fa1c6e375fe5a884f0311af3edcc",
-      "from_cache": false,
-      "rule_count": 15,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-social-threads",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Threads",
-      "resolved_url": "https://rule-26r.pages.dev/data/_shared/artifacts/Threads_rules_6ad78fe6c0460829.list",
-      "sha256": "c7b2aa50f634f7991631ae7557e33856fc95bc902b94b3c4270731bb5a9022fa",
-      "from_cache": false,
-      "rule_count": 2,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-developer-gitlab",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#GitLab",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/GitLab_rules_7435224c094f2142.list",
-      "sha256": "2b25603c6d9dd4046304dfd5b5ce0abba92e795fee446b3afcf57e4170270d88",
-      "from_cache": false,
-      "rule_count": 8,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-developer-docker",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Docker",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Docker_rules_f90eb19f7cb25c86.list",
-      "sha256": "9275170a55249fa81ab4844406a16b9f7a26484a35ced781ecd83bd8756193ed",
+      "id": "blackmatrix-apple-music",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleMusic/AppleMusic.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleMusic/AppleMusic.list",
+      "sha256": "47a5e04d517816386eedd2761806ccc8c63fbb6af10c82d3a800271e2da23343",
       "from_cache": false,
       "rule_count": 10,
       "issue_count": 0
     },
     {
-      "id": "magicrule-developer-figma",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Figma",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Figma_rules_08091bdf0cbbef27.list",
-      "sha256": "5afc890881728f87ef380e2fa78b278e981dad27752d2d62f128f25b0c123e44",
+      "id": "blackmatrix-apple-news",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleNews/AppleNews.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleNews/AppleNews.list",
+      "sha256": "5f330ee83e017d6edbde0cfbf73fc2ac6a9f741bea69d766d40bb9a4c0f0fa1b",
+      "from_cache": false,
+      "rule_count": 2,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-apple-proxy",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleProxy/AppleProxy.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleProxy/AppleProxy.list",
+      "sha256": "ef0acbccd04a766b052d1a1c6473315fc3795484882c89e9601bc08976c290ad",
+      "from_cache": false,
+      "rule_count": 44,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-apple-tv",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleTV/AppleTV.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleTV/AppleTV.list",
+      "sha256": "20226007d5a0268b70fc3adf56d6152f9efce614cf8dab9fdc0976eeb93c04ee",
+      "from_cache": false,
+      "rule_count": 9,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-appstore",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppStore/AppStore.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppStore/AppStore.list",
+      "sha256": "8189ba2f921fe1c25e6c4a78ee5ab1fee35ac9c62ed80d744925b93994fcc6d7",
+      "from_cache": false,
+      "rule_count": 2,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-youtube",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/YouTube/YouTube.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/YouTube/YouTube.list",
+      "sha256": "6c011f1b2d03f664799bd8f01718bef9c8b071209d5602bfed18bb5db4a8c9e4",
+      "from_cache": false,
+      "rule_count": 196,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-netflix",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Netflix/Netflix.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Netflix/Netflix.list",
+      "sha256": "eb95ba340fc9b3013e6b66a64270d20e4142b0f9b8cde1bac060725742331ec7",
+      "from_cache": false,
+      "rule_count": 1158,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-tiktok",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/TikTok/TikTok.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/TikTok/TikTok.list",
+      "sha256": "b1a9cc643f72d4f105bf2eb1ba916ae7c56d34014355d97c1ff98f41006b9f75",
+      "from_cache": false,
+      "rule_count": 35,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-google-voice",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GoogleVoice/GoogleVoice.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GoogleVoice/GoogleVoice.list",
+      "sha256": "b0e49655ed123a5ed8f6c492f4693853c05bf015e82c4bbbdbbfcbeb9bf3e496",
       "from_cache": false,
       "rule_count": 1,
       "issue_count": 0
     },
     {
-      "id": "magicrule-developer-notion",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Notion",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Notion_rules_ca839208a396a5a9.list",
-      "sha256": "6cdd64e71908070b22a1bb905d8a707dd5a998931a6c46e18bb6dfb6d46eae0e",
+      "id": "blackmatrix-google",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Google/Google.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Google/Google.list",
+      "sha256": "eb56706413fab41ded77194ae73f690af583bd56ad7d470273e026fa5ccb7b93",
       "from_cache": false,
-      "rule_count": 7,
+      "rule_count": 711,
       "issue_count": 0
     },
     {
-      "id": "magicrule-developer-npmjs",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#NPM",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/NPM_rules_91d6f9b1db747080.list",
-      "sha256": "ac61ced3eb96c57c49980b1ca2146b97bcc9a652a07fb4a47dd46e260d1bed42",
+      "id": "blackmatrix-google-earth",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GoogleEarth/GoogleEarth.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GoogleEarth/GoogleEarth.list",
+      "sha256": "56dde6bbd6b8ed9f1f46fcc2dd9ff57196b019df796d0fc0582df421e909cd45",
       "from_cache": false,
-      "rule_count": 3,
+      "rule_count": 16,
       "issue_count": 0
     },
     {
-      "id": "magicrule-developer-jetbrains",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Jetbrains",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Jetbrains_rules_62ab5956fbd0399b.list",
-      "sha256": "8ae450718a9d751c54fd7fd0bdabbaf363154d66078ebc47ab4eda3b2663b2cb",
+      "id": "blackmatrix-microsoft",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Microsoft/Microsoft.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Microsoft/Microsoft.list",
+      "sha256": "7de40c9424a4a1ab793a38f58dbf64c25ef68f9e812618abf3751a853561c800",
       "from_cache": false,
-      "rule_count": 26,
+      "rule_count": 712,
       "issue_count": 0
     },
     {
-      "id": "magicrule-developer-sourceforge",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#SourceForge",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/SourceForge_rules_2b326b01fccadb44.list",
-      "sha256": "0f89b3b101a1465ac155d292245bcf56142af8a88e4747d293fd996be2e54f8e",
+      "id": "blackmatrix-onedrive",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/OneDrive/OneDrive.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/OneDrive/OneDrive.list",
+      "sha256": "ff3c4a9b4bf9ff4a5095b653e8c9af69a90c4074b3d136a8a82f8cfbb701f676",
       "from_cache": false,
-      "rule_count": 4,
+      "rule_count": 17,
       "issue_count": 0
     },
     {
-      "id": "magicrule-developer-vercel",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Vercel",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Vercel_rules_312ec5423618f477.list",
-      "sha256": "64b242ffba46f4739c704a7cce35dca6ea4a9461aab8bc68ae2db5f3e5049c95",
+      "id": "blackmatrix-dropbox",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Dropbox/Dropbox.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Dropbox/Dropbox.list",
+      "sha256": "2dab7fdb4ebeb89e2012e23a85bb5a6c7f074ff3911160291923e51242937f82",
+      "from_cache": false,
+      "rule_count": 17,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-mega",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/MEGA/MEGA.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/MEGA/MEGA.list",
+      "sha256": "0530860f50f5afbb96bf0a74699cfbf3566b7904872505fb7464cbffd057bf60",
+      "from_cache": false,
+      "rule_count": 13,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-bing",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Bing/Bing.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Bing/Bing.list",
+      "sha256": "104a58946d9e1411c3d18db64754ea667888ce42224209a3707888a9430655c6",
+      "from_cache": false,
+      "rule_count": 9,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-github",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GitHub/GitHub.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GitHub/GitHub.list",
+      "sha256": "413f664aa29692e83879422ee6d35ced46dd135ebd85f67afaf554ab14391f77",
+      "from_cache": false,
+      "rule_count": 31,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-spotify",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Spotify/Spotify.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Spotify/Spotify.list",
+      "sha256": "d29fa087d00317231e7de7c8cd4aa9ca91ed0c51660fbf76101b719d8ac5e78c",
       "from_cache": false,
       "rule_count": 30,
       "issue_count": 0
     },
     {
-      "id": "magicrule-developer-slack",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Slack",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Slack_rules_de7177b2992a9bc1.list",
-      "sha256": "52af2e9969275fe57ada5f4f5a0a8d17b963da2e9e223e21ccc18caf09580fe2",
+      "id": "blackmatrix-telegram",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Telegram/Telegram.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Telegram/Telegram.list",
+      "sha256": "986f8e7d587ce42c3bb472e6a2e9cffd42a413240d32c02cc363c4d6367141fe",
+      "from_cache": false,
+      "rule_count": 40,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-social-twitter",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Twitter/Twitter.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Twitter/Twitter.list",
+      "sha256": "71cc825be928852e43158d45075e036fad558d0d212c0703c192ed5651bbfcb4",
+      "from_cache": false,
+      "rule_count": 33,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-social-facebook",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Facebook/Facebook.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Facebook/Facebook.list",
+      "sha256": "9f437681b4e84671e9cfab5c85e29bc74dc85d071486c259e19cac78edf3b521",
+      "from_cache": false,
+      "rule_count": 570,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-social-instagram",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Instagram/Instagram.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Instagram/Instagram.list",
+      "sha256": "6e38a62bfb1681ec875882c95a3df94b4180ccb45d17ef716289b0c7dd9f56c9",
+      "from_cache": false,
+      "rule_count": 4,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-social-whatsapp",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Whatsapp/Whatsapp.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Whatsapp/Whatsapp.list",
+      "sha256": "ed5d84c175a72357092e6013d828fa94135aee5b41d1515254bcd168ad4747f8",
+      "from_cache": false,
+      "rule_count": 17,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-social-line",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Line/Line.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Line/Line.list",
+      "sha256": "65589a46f0ed967ffa9825923f9739bfa504f9a196a55af093ef40fd429091dc",
+      "from_cache": false,
+      "rule_count": 24,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-social-kakaotalk",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/KakaoTalk/KakaoTalk.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/KakaoTalk/KakaoTalk.list",
+      "sha256": "fd7f297ccf8a53337972d8678f9201c09d32f606eb725a7adf96394b48a796ef",
+      "from_cache": false,
+      "rule_count": 15,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-social-discord",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Discord/Discord.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Discord/Discord.list",
+      "sha256": "8b4ea92aa617fc9697f45a1cd276b47d3b96bd07019584aebcde5f6aae0fddf2",
+      "from_cache": false,
+      "rule_count": 29,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-social-reddit",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Reddit/Reddit.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Reddit/Reddit.list",
+      "sha256": "628f0a3341498af9717559996d611c78c2e7abfccd5eb5b2e84debb1f23b8c8e",
+      "from_cache": false,
+      "rule_count": 8,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-social-threads",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Threads/Threads.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Threads/Threads.list",
+      "sha256": "9c0e3bfffd65fb7f551f35de72630605f9380abfbae9656ddad0d0933844e5a3",
+      "from_cache": false,
+      "rule_count": 1,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-developer-gitlab",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GitLab/GitLab.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GitLab/GitLab.list",
+      "sha256": "a6cf1745a19aa5ca7396be9bb6761c4126e5c285a072829f597f5a07deed9e58",
+      "from_cache": false,
+      "rule_count": 6,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-developer-docker",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Docker/Docker.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Docker/Docker.list",
+      "sha256": "bc9e5e88fed658b202e3beebcb977f93070cc18ca4e2bbb955db6bdfda8d6d09",
+      "from_cache": false,
+      "rule_count": 7,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-developer-figma",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Figma/Figma.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Figma/Figma.list",
+      "sha256": "befb9ad2d976cb57591484d8bdbeb045f28ee1bc7a414cc2da86faa098564b13",
+      "from_cache": false,
+      "rule_count": 1,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-developer-notion",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Notion/Notion.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Notion/Notion.list",
+      "sha256": "51f54ca90d78a61cd321fbfc266d8025d9eeb506b92157464140e15aa14b3872",
+      "from_cache": false,
+      "rule_count": 6,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-developer-npmjs",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Npmjs/Npmjs.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Npmjs/Npmjs.list",
+      "sha256": "5cc48c7ebaa1df807c653332028a8c1b73b665934feffe9083282fd9c97943fd",
+      "from_cache": false,
+      "rule_count": 3,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-developer-jetbrains",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Jetbrains/Jetbrains.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Jetbrains/Jetbrains.list",
+      "sha256": "3eecf0dd67c07548516282292c4033fe2ae9434bb376f5f27da0df076d145d09",
+      "from_cache": false,
+      "rule_count": 14,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-developer-sourceforge",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/SourceForge/SourceForge.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/SourceForge/SourceForge.list",
+      "sha256": "79682e0dc681a224aafe695aa73e73b1c207b6902e80366462fedf331c3df791",
+      "from_cache": false,
+      "rule_count": 4,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-developer-vercel",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Vercel/Vercel.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Vercel/Vercel.list",
+      "sha256": "309e068b794cef2c2c9e5580ca9b8f3137e21e0f3de322249e6b18bddcca174d",
+      "from_cache": false,
+      "rule_count": 27,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-developer-slack",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Slack/Slack.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Slack/Slack.list",
+      "sha256": "efb342b17ca908c48a0ac645f20a9b176fb0b3ac21333fce246c3733aca049a2",
       "from_cache": false,
       "rule_count": 11,
       "issue_count": 0
@@ -3034,300 +3147,300 @@
       "issue_count": 0
     },
     {
-      "id": "magicrule-global-media-disney",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Disney",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Disney_rules_9dcd23156c2640aa.list",
-      "sha256": "8e9058002ec68d74ce7691a6062eb57616e9b6ee78bc4a286c48ec1bc5f90d62",
+      "id": "blackmatrix-global-media-disney",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Disney/Disney.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Disney/Disney.list",
+      "sha256": "f2682e12018f9019b2edae52ceee57cb1964d792ae4b3647c88b81f30fe41022",
       "from_cache": false,
-      "rule_count": 248,
+      "rule_count": 174,
       "issue_count": 0
     },
     {
-      "id": "magicrule-global-media-hbo",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#HBO",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/HBO_rules_7bb2b26b5a13c71b.list",
-      "sha256": "d02cc0dd70082be9561cba9741098e4e954548dfb66b06fe77117b2c18af5b96",
+      "id": "blackmatrix-global-media-hbo",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/HBO/HBO.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/HBO/HBO.list",
+      "sha256": "824fcce1ad8bee157a94e048a4130832cc1d21d843cbdea86def1c378ec59b3d",
       "from_cache": false,
-      "rule_count": 94,
+      "rule_count": 49,
       "issue_count": 0
     },
     {
-      "id": "magicrule-global-media-hulu",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Hulu",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Hulu_rules_99e27aae4f80b90f.list",
-      "sha256": "d5fc86046351bf138e06473901d2f884c8bc4b4f5f110d8e8261d4c8ca8798aa",
+      "id": "blackmatrix-global-media-hulu",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Hulu/Hulu.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Hulu/Hulu.list",
+      "sha256": "1ce2813c7b9060e99ae8c0ebee8313c6fb330acbbcaa78826098e4735249015a",
       "from_cache": false,
       "rule_count": 58,
       "issue_count": 0
     },
     {
-      "id": "magicrule-global-media-amazon-prime-video",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AmazonPrimeVideo",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/AmazonPrimeVideo_rules_732981d9832821ea.list",
-      "sha256": "35a50971b3ee7e5e5c5a75f715dcbbafca3f00e4dc9d6331612bc7cff8a10fb4",
+      "id": "blackmatrix-global-media-amazon-prime-video",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AmazonPrimeVideo/AmazonPrimeVideo.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AmazonPrimeVideo/AmazonPrimeVideo.list",
+      "sha256": "e4e39b8ae62781e543268f1829af15b4c904da4e3126b1fbfdde92fa6cdf3a6b",
       "from_cache": false,
       "rule_count": 27,
       "issue_count": 0
     },
     {
-      "id": "magicrule-global-media-prime-video",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#PrimeVideo",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/PrimeVideo_rules_cad791b7223d2bc6.list",
-      "sha256": "4c5b05946755a08a21b4cf631bc906624d8a2c73046eb9701e93bae6d06d152d",
+      "id": "blackmatrix-global-media-prime-video",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/PrimeVideo/PrimeVideo.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/PrimeVideo/PrimeVideo.list",
+      "sha256": "c51ccfea4d51a4b259a2cabb7988cd28c02c60b7265617d2f866ace7a150f4af",
+      "from_cache": false,
+      "rule_count": 18,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-global-media-twitch",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Twitch/Twitch.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Twitch/Twitch.list",
+      "sha256": "1f79f5ec91170a7ab00bfbe3fb13a44be7e693de10b0ac9810d2bd850867b1b6",
+      "from_cache": false,
+      "rule_count": 21,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-global-media-abema-tv",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AbemaTV/AbemaTV.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AbemaTV/AbemaTV.list",
+      "sha256": "38e06aed84cdafe32e4b44a3cccb9f8a36a1b2c0d733fbe866cac2b6719184ca",
       "from_cache": false,
       "rule_count": 24,
       "issue_count": 0
     },
     {
-      "id": "magicrule-global-media-twitch",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Twitch",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Twitch_rules_567d40522d52ef93.list",
-      "sha256": "d286b8740f1de90da903e4072d3d40639f57d01725319d34e69d3b8c8de05c6c",
-      "from_cache": false,
-      "rule_count": 58,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-global-media-abema-tv",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AbemaTV",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/AbemaTV_rules_afa0f4fc4ae90287.list",
-      "sha256": "f9377eba2dc43d2e9765646a48d595093b6b6f2d8114d96aeb90d6017c185058",
-      "from_cache": false,
-      "rule_count": 24,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-global-media-iqiyi-intl",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#iQIYIIntl",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/iQIYIIntl_rules_bba58ec9df2bdacf.list",
-      "sha256": "f1352c7921ae120240ddc2ed6487d9c3c056abe459778e5b0c51e578155c12c6",
-      "from_cache": false,
-      "rule_count": 20,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-global-media-naver-tv",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#NaverTV",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/NaverTV_rules_424efb2273155f3b.list",
-      "sha256": "c40b8884d939e8d5396a47a8690d23636db21db6629700132f20a1664369424b",
-      "from_cache": false,
-      "rule_count": 3,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-global-media-tvb",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#TVB",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/TVB_rules_39cbc3d9c70fff8a.list",
-      "sha256": "9916c403b24140cb7b0704c40b77daf4816036f59f0d7c7466a1396271531bbd",
-      "from_cache": false,
-      "rule_count": 22,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-global-media-asian",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AsianMedia",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/AsianMedia_rules_01ba9a26ab3e7141.list",
-      "sha256": "06665adb0760b46412a9e63a6b0f9a030869899a8311249c07b116feba18d761",
+      "id": "blackmatrix-global-media-iqiyi-intl",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/iQIYIIntl/iQIYIIntl.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/iQIYIIntl/iQIYIIntl.list",
+      "sha256": "80e677f8af295ca2b7c0806f9330dd4d97e3ed67b9e9af086d132e47f6be7cb5",
       "from_cache": false,
       "rule_count": 19,
       "issue_count": 0
     },
     {
-      "id": "magicrule-global-media-joox",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#JOOX",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/JOOX_rules_ae1d2092413a04ee.list",
-      "sha256": "399fee0e56184fa4054717cef577941fbe69e2504e20c8620d84440771493df6",
+      "id": "blackmatrix-global-media-naver-tv",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/NaverTV/NaverTV.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/NaverTV/NaverTV.list",
+      "sha256": "c25bbd8e688077ebd7486b4586d38ae091e80fe6ee5047771f0570a84eaeaa7d",
       "from_cache": false,
-      "rule_count": 4,
+      "rule_count": 3,
       "issue_count": 0
     },
     {
-      "id": "magicrule-global-media-kkbox",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#KKBOX",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/KKBOX_rules_2f3c16fdc3989522.list",
-      "sha256": "479267cdce1687d6dd69787622a48ba463b502232d5c189e12ae55d33d5dbdf4",
+      "id": "blackmatrix-global-media-tvb",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/TVB/TVB.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/TVB/TVB.list",
+      "sha256": "5681f12279fea07dece1400ae75f642efb9a99bec7bf50099ec205afc30a5e8a",
+      "from_cache": false,
+      "rule_count": 23,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-global-media-asian",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AsianMedia/AsianMedia.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AsianMedia/AsianMedia.list",
+      "sha256": "9f46dd3665fe85ad5f3572260c2f3a508caf7a43451676a96c2abe1a3a2f7eb4",
+      "from_cache": false,
+      "rule_count": 31,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-global-media-joox",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/JOOX/JOOX.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/JOOX/JOOX.list",
+      "sha256": "492f77be9a9941a050c9dd093e041386bfc69cccfbe833d1ffb2f5027bd05d23",
+      "from_cache": false,
+      "rule_count": 8,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-global-media-kkbox",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/KKBOX/KKBOX.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/KKBOX/KKBOX.list",
+      "sha256": "1434fdafab0fcc7f28e66568f471f92e0aae600c70303bf71846e7801c110003",
       "from_cache": false,
       "rule_count": 9,
       "issue_count": 0
     },
     {
-      "id": "magicrule-youtube-music",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#YouTubeMusic",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/YouTubeMusic_rules_987066cad8e6a281.list",
-      "sha256": "5f7b8c7f320dbc9b1a108c3cc52cabb532fd1885f82cbf34f69522d4c4196d40",
+      "id": "blackmatrix-youtube-music",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/YouTubeMusic/YouTubeMusic.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/YouTubeMusic/YouTubeMusic.list",
+      "sha256": "33730080645d727e4e9ab44f18a3f1dbe730e27e00d3f6e11faf48927237359f",
       "from_cache": false,
-      "rule_count": 1,
+      "rule_count": 5,
       "issue_count": 0
     },
     {
-      "id": "magicrule-china-streaming-bilibili",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#BiliBili",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/BiliBili_rules_eaa7f3f129f365c0.list",
-      "sha256": "7735548f072e151edb029fd5a83630efa6ed2a46cec4eed4b30f1c8d87c6fc5c",
+      "id": "blackmatrix-china-streaming-bilibili",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/BiliBili/BiliBili.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/BiliBili/BiliBili.list",
+      "sha256": "fd0f422e30fb78a490adfd23cae3cb02ddc9c85a1a1c46a1e620c2de5b987df6",
       "from_cache": false,
-      "rule_count": 125,
+      "rule_count": 127,
       "issue_count": 0
     },
     {
-      "id": "magicrule-china-streaming-youku",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Youku",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Youku_rules_b4d6f14725e52440.list",
-      "sha256": "a29edd591ea4785b30406e378cb253e5132d6438d69078ecde16cfa82fbe3769",
+      "id": "blackmatrix-china-streaming-youku",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Youku/Youku.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Youku/Youku.list",
+      "sha256": "f5269239fd71ffe59bb6550d09b2f635ee8ab83f818e2698ad76244ee4ec1500",
+      "from_cache": false,
+      "rule_count": 37,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-streaming-iqiyi",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/iQIYI/iQIYI.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/iQIYI/iQIYI.list",
+      "sha256": "4d69e50dab93a60f970b96dc7ce8c9be5b6e532606b467da85b21b32a903c54c",
       "from_cache": false,
       "rule_count": 62,
       "issue_count": 0
     },
     {
-      "id": "magicrule-china-streaming-iqiyi",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#iQIYI",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/iQIYI_rules_3c9494ad00352fe5.list",
-      "sha256": "b36271e77682dab21343c51031ab91acbc6d1dad622bd3883d003efd1ef486d2",
+      "id": "blackmatrix-china-streaming-acfun",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AcFun/AcFun.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AcFun/AcFun.list",
+      "sha256": "357e820efa98fb9c497e95a4af6a26e60514b5b77a6924da72fc976692713fa9",
       "from_cache": false,
-      "rule_count": 81,
+      "rule_count": 5,
       "issue_count": 0
     },
     {
-      "id": "magicrule-china-streaming-acfun",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AcFun",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/AcFun_rules_95f6708090e93107.list",
-      "sha256": "009822594993b0e341f95136edc5b0eaef26fd7faaa3b3dd9a4c595b5c5ca8a5",
+      "id": "blackmatrix-china-services-alibaba",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Alibaba/Alibaba.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Alibaba/Alibaba.list",
+      "sha256": "176fe8d2c87403be0d7bdec6d5f6731a4b1491f96ba97f0a827aa9a6df1f14c4",
       "from_cache": false,
-      "rule_count": 11,
+      "rule_count": 1320,
       "issue_count": 0
     },
     {
-      "id": "magicrule-china-services-alibaba",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Alibaba",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Alibaba_rules_3f5cfbafcebd3c82.list",
-      "sha256": "0624ecc3cfd3d43fa2cde39747a3ea0f81d80cdbddee156e711424c2a42bc0ae",
+      "id": "blackmatrix-china-services-baidu",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Baidu/Baidu.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Baidu/Baidu.list",
+      "sha256": "6d5b61a7b6aa286f46ef1a9660462a7d5159c01ff87804d1c1aa7857fe7e3e69",
       "from_cache": false,
-      "rule_count": 1624,
+      "rule_count": 251,
       "issue_count": 0
     },
     {
-      "id": "magicrule-china-services-baidu",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Baidu",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Baidu_rules_cfa3f390b0cce394.list",
-      "sha256": "88c9f84293b725de4c9f81218e44a1f765f6a88e788bfdd53517464ae93ccf82",
+      "id": "blackmatrix-china-services-tencent",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Tencent/Tencent.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Tencent/Tencent.list",
+      "sha256": "2389edcd00c769b59073cff27ce27d69f9d7b2f00c8da79ff7f4f89a13eaade3",
       "from_cache": false,
-      "rule_count": 337,
+      "rule_count": 2523,
       "issue_count": 0
     },
     {
-      "id": "magicrule-china-services-tencent",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Tencent",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Tencent_rules_a85c384378e7fe8b.list",
-      "sha256": "4a0be1f42fbceaafd532863f01ff58502b9354503971106df96d2ab1f1503b84",
+      "id": "blackmatrix-china-services-xiaomi",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/XiaoMi/XiaoMi.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/XiaoMi/XiaoMi.list",
+      "sha256": "a396fb0ebf3e72a31bcc2f274dda2409c80a28f2d76782b38342adbc6218825a",
       "from_cache": false,
-      "rule_count": 2781,
+      "rule_count": 157,
       "issue_count": 0
     },
     {
-      "id": "magicrule-china-services-xiaomi",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#XiaoMi",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/XiaoMi_rules_29d3ea69ec2ba703.list",
-      "sha256": "fcd200b03e98e1735884841ddc4c7529efb0b0f5643a59791d41b020771a87a5",
+      "id": "blackmatrix-china-services-jingdong",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/JingDong/JingDong.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/JingDong/JingDong.list",
+      "sha256": "0fbd12756395e4357fff89acc861e4ae7bb0d93cbdbdcbee11d83028ac032af3",
       "from_cache": false,
-      "rule_count": 195,
+      "rule_count": 249,
       "issue_count": 0
     },
     {
-      "id": "magicrule-china-services-jingdong",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#JingDong",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/JingDong_rules_20c96f0a9ef1e588.list",
-      "sha256": "0ce6a623440a871d1eb5c87315f46e8e4b9cc5f5dfab72279cb3c9ee01fd9120",
-      "from_cache": false,
-      "rule_count": 277,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-china-services-pinduoduo",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Pinduoduo",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Pinduoduo_rules_fffa017794886f08.list",
-      "sha256": "05adfb0a6c1e2bdc70b585c08d47edb60c641708cbd8ad2215e99b87b4c48c7d",
-      "from_cache": false,
-      "rule_count": 7,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-china-services-meituan",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#MeiTuan",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/MeiTuan_rules_9bab0ba131b6016b.list",
-      "sha256": "5ece4a38f2ed50d558e6e2276f40da40ba004b52e8aeb9814ab182b6513f2617",
-      "from_cache": false,
-      "rule_count": 19,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-china-services-didi",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#DiDi",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/DiDi_rules_fb38d3f925ee9fc1.list",
-      "sha256": "ad80afecca055200e93753829e32aba564ba70f718f66835c4a5227bfe36029e",
-      "from_cache": false,
-      "rule_count": 26,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-china-services-12306",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#12306",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/12306_rules_9e9de21cca6d702e.list",
-      "sha256": "d600eb2937b1c8b2f579c0635c07341456e56e9c7f04f4922ae45ceb575b89ef",
-      "from_cache": false,
-      "rule_count": 15,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-china-services-sina",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Sina",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Sina_rules_08cf2139ef44babe.list",
-      "sha256": "8b5c5912394f860433c0b10f00672ca0dad5e815eff23e591044e5e8ed173b8b",
-      "from_cache": false,
-      "rule_count": 142,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-china-services-weibo",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Weibo",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Weibo_rules_b2fd8d4ac71c9351.list",
-      "sha256": "4116f8216f9df33e5429498871a6dd3271f5650c7f4edc67c327977c35886321",
-      "from_cache": false,
-      "rule_count": 4,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-china-services-zhihu",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Zhihu",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Zhihu_rules_f24fc11ab0421a09.list",
-      "sha256": "f5a00473197379a4e7f489c1afc7f926f4a118630ec7704df452191d1264324b",
-      "from_cache": false,
-      "rule_count": 6,
-      "issue_count": 0
-    },
-    {
-      "id": "magicrule-china-services-douban",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#DouBan",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/DouBan_rules_0fb34d449fb84b2b.list",
-      "sha256": "3fe8f1bb3b65c2193ab1b49969a65353e601cf431eb3438d54b110c21c36499e",
+      "id": "blackmatrix-china-services-pinduoduo",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Pinduoduo/Pinduoduo.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Pinduoduo/Pinduoduo.list",
+      "sha256": "0c4769294b6b3408253b576a0fce24d86922a56725936763a588aee4be915080",
       "from_cache": false,
       "rule_count": 3,
       "issue_count": 0
     },
     {
-      "id": "magicrule-alipay",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#AliPay",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/AliPay_rules_3ced55bb5c2f7596.list",
-      "sha256": "d86022d1c3f0479e3227f682a169f96d70d5850a2d535acb091432b3f22db143",
+      "id": "blackmatrix-china-services-meituan",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/MeiTuan/MeiTuan.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/MeiTuan/MeiTuan.list",
+      "sha256": "11ff7a8666db242133af2691d851cac9b838c1514bab54c477061d2fc5355160",
+      "from_cache": false,
+      "rule_count": 7,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-services-didi",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/DiDi/DiDi.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/DiDi/DiDi.list",
+      "sha256": "adec00b9905ada06850643266715a43d57a799889ac17ba8bf21b59c3bf312e4",
+      "from_cache": false,
+      "rule_count": 25,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-services-12306",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/12306/12306.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/12306/12306.list",
+      "sha256": "ac4cb2f7805b48e261b24b22d048b7e9cb9d94bd0e793598187a55f138119755",
+      "from_cache": false,
+      "rule_count": 15,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-services-sina",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Sina/Sina.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Sina/Sina.list",
+      "sha256": "6c520a3a174f90cd444c001ed2fcdbd423569dc507bfff2e857b78f36628d4cc",
+      "from_cache": false,
+      "rule_count": 108,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-services-weibo",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Weibo/Weibo.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Weibo/Weibo.list",
+      "sha256": "1699c8fbc366874880b1b96c4288269c41c595213bb23b5dbce702e56066d6a6",
+      "from_cache": false,
+      "rule_count": 4,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-services-zhihu",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Zhihu/Zhihu.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Zhihu/Zhihu.list",
+      "sha256": "6ae5266b68dc3a6a23eea99b86bf97f77e5bedad072750c64282ca3200239b69",
+      "from_cache": false,
+      "rule_count": 7,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-services-douban",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/DouBan/DouBan.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/DouBan/DouBan.list",
+      "sha256": "db24f402138457ef1844b5a38149bba377e8cfa19c55a36f07ce55c4744040b2",
+      "from_cache": false,
+      "rule_count": 3,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-alipay",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AliPay/AliPay.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AliPay/AliPay.list",
+      "sha256": "80b1c0e09de197f235ded8abb53a6d65b2093b9fbdbe62fdd57cb8d591d5e72d",
       "from_cache": false,
       "rule_count": 21,
       "issue_count": 0
     },
     {
-      "id": "magicrule-wechat",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#WeChat",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/WeChat_rules_5edae392a8febe8e.list",
-      "sha256": "54405354ffc928b6b77616f35099552d054a2f1ff80adcaa03237a19cd776f3e",
+      "id": "blackmatrix-wechat",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/WeChat/WeChat.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/WeChat/WeChat.list",
+      "sha256": "f2b1097292162858845d3b4f99058f047e0715bef4a0e6202b40a10af5c38e2c",
       "from_cache": false,
-      "rule_count": 21,
+      "rule_count": 43,
       "issue_count": 0
     },
     {
@@ -3340,12 +3453,12 @@
       "issue_count": 0
     },
     {
-      "id": "magicrule-direct",
-      "url": "https://magicrule.pages.dev/data/index/QuantumultX.json#Direct",
-      "resolved_url": "https://magicrule.pages.dev/data/_shared/artifacts/Direct_rules_5f402d63e48a2f60.list",
-      "sha256": "df0d966b80d2bb347d8ffaf83687069027980e4bac162cfc4e2dbad1e8d60d67",
+      "id": "blackmatrix-direct",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Direct/Direct.list",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Direct/Direct.list",
+      "sha256": "5ba475db11bd85c7f92699760c15d935d6011616143c99fff54827783772dc7a",
       "from_cache": false,
-      "rule_count": 259,
+      "rule_count": 232,
       "issue_count": 0
     },
     {
@@ -4164,6 +4277,177 @@
       "resolved_url": "inline:HOST,127.skk.moe",
       "sha256": "e5afa2aaef10e4653c98681268b997a68fda4129f2741ac6742a338127bf540f",
       "from_cache": true,
+      "rule_count": 1,
+      "issue_count": 0
+    },
+    {
+      "id": "continuity-ai",
+      "url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/ai.list",
+      "resolved_url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/ai.list",
+      "sha256": "fcf1a56c8cd0a92319a50f2bb60f9adb0898dac86c641cf93d1b94ada8009b53",
+      "from_cache": false,
+      "rule_count": 191,
+      "issue_count": 0
+    },
+    {
+      "id": "continuity-github",
+      "url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/github.list",
+      "resolved_url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/github.list",
+      "sha256": "6dc084ab8657184daed23049544ad66402ed6b8e11b5af453326c2ada18c1353",
+      "from_cache": false,
+      "rule_count": 68,
+      "issue_count": 0
+    },
+    {
+      "id": "continuity-google",
+      "url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/google.list",
+      "resolved_url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/google.list",
+      "sha256": "12f54f0da21611cdbd0d58949d3ec36739e849cc4d2127bc164b4fec20732a4f",
+      "from_cache": false,
+      "rule_count": 1090,
+      "issue_count": 0
+    },
+    {
+      "id": "continuity-netflix",
+      "url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/netflix.list",
+      "resolved_url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/netflix.list",
+      "sha256": "3b418ef6643610ccd7be41f99e3458a1d4e2f42ee408422c939fff8a666adca0",
+      "from_cache": false,
+      "rule_count": 489,
+      "issue_count": 0
+    },
+    {
+      "id": "continuity-telegram",
+      "url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/telegram.list",
+      "resolved_url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/telegram.list",
+      "sha256": "54060d7bfb301ef8267ecc017baccf5ba9b53aa166631070e2846e112b4f2338",
+      "from_cache": false,
+      "rule_count": 65,
+      "issue_count": 0
+    },
+    {
+      "id": "continuity-tiktok",
+      "url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/tiktok.list",
+      "resolved_url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/tiktok.list",
+      "sha256": "2485e95efd907a0d8bb93d8507504e3f6e779888dad89d1b52824913a94a0800",
+      "from_cache": false,
+      "rule_count": 64,
+      "issue_count": 0
+    },
+    {
+      "id": "local-officecdn-direct",
+      "url": "inline:HOST-SUFFIX,officecdn.microsoft.com",
+      "resolved_url": "inline:HOST-SUFFIX,officecdn.microsoft.com",
+      "sha256": "357dd53089173a128d6846f951801c29b9d52d393904cf6b5effa0ba31541e46",
+      "from_cache": true,
+      "rule_count": 1,
+      "issue_count": 0
+    },
+    {
+      "id": "local-windowsupdate-ctldl-direct",
+      "url": "inline:HOST-SUFFIX,ctldl.windowsupdate.com",
+      "resolved_url": "inline:HOST-SUFFIX,ctldl.windowsupdate.com",
+      "sha256": "6a7c1c14d5e89fbf384e7e021e71acbdccb89a24ef0c6924a52309a5a76c8bd3",
+      "from_cache": true,
+      "rule_count": 1,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-direct-china-direct",
+      "url": "local:direct-china-direct.list",
+      "resolved_url": "local:direct-china-direct.list",
+      "sha256": "e11b3d8fc0e4b7a788468c103f7b0506086433c01a078f2ec08deff0acfb939b",
+      "from_cache": false,
+      "rule_count": 92,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-direct-china-services",
+      "url": "local:direct-china-services.list",
+      "resolved_url": "local:direct-china-services.list",
+      "sha256": "36b0d722ba97caf453e0eb2fdcf7edbd7167cbd52eb1db69925b7d08b3fca5ea",
+      "from_cache": false,
+      "rule_count": 287,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-direct-china-streaming",
+      "url": "local:direct-china-streaming.list",
+      "resolved_url": "local:direct-china-streaming.list",
+      "sha256": "7720dbe45fddfde5faae98e76ee825ca30c15cc2a7dfa5b134496bcecca73365",
+      "from_cache": false,
+      "rule_count": 13,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-published-apple",
+      "url": "local:quantumult-x-apple-continuity.list",
+      "resolved_url": "local:quantumult-x-apple-continuity.list",
+      "sha256": "2957e6cc70ca475b47664dae064678bca18c777450fbccb940c806262d8aa919",
+      "from_cache": false,
+      "rule_count": 8,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-published-cloud",
+      "url": "local:quantumult-x-cloud-continuity.list",
+      "resolved_url": "local:quantumult-x-cloud-continuity.list",
+      "sha256": "73ef72eeff8a189699ac788aeb9e44c20c37e508643f1fba6dcb7b4b2b725186",
+      "from_cache": false,
+      "rule_count": 12,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-published-developer",
+      "url": "local:quantumult-x-developer-continuity.list",
+      "resolved_url": "local:quantumult-x-developer-continuity.list",
+      "sha256": "5681d23570028f779216957f95c4b092b6892f1a1ce23d8cad30107b365b48eb",
+      "from_cache": false,
+      "rule_count": 19,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-published-global-media",
+      "url": "local:quantumult-x-global-media-continuity.list",
+      "resolved_url": "local:quantumult-x-global-media-continuity.list",
+      "sha256": "ba724a285e4d3c8bbfe205d3c71cddc3a247349f1f6c82460f95d734e8b2e05a",
+      "from_cache": false,
+      "rule_count": 94,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-published-microsoft",
+      "url": "local:quantumult-x-microsoft-continuity.list",
+      "resolved_url": "local:quantumult-x-microsoft-continuity.list",
+      "sha256": "b2826a87110b8ff387984d56d1dabb960ac227bfb17f42ffa858b66f3d377ba0",
+      "from_cache": false,
+      "rule_count": 58,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-published-social",
+      "url": "local:quantumult-x-social-continuity.list",
+      "resolved_url": "local:quantumult-x-social-continuity.list",
+      "sha256": "857d0495e91e0e59b2c1652456e7aaab0f750d7a321b2eff3db445f32ab1596d",
+      "from_cache": false,
+      "rule_count": 87,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-published-china-services",
+      "url": "local:quantumult-x-china-services-continuity.list",
+      "resolved_url": "local:quantumult-x-china-services-continuity.list",
+      "sha256": "e11284a897df78901068dd5087bebceb333158c254507dc1648665d957a5051e",
+      "from_cache": false,
+      "rule_count": 23,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-published-youtube",
+      "url": "local:quantumult-x-youtube-continuity.list",
+      "resolved_url": "local:quantumult-x-youtube-continuity.list",
+      "sha256": "3d15752f40adf42017b08864643b4a9c9dbad3aef6fdcd7e1d2b2e91fd48810f",
+      "from_cache": false,
       "rule_count": 1,
       "issue_count": 0
     }

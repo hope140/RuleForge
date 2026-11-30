@@ -2,30 +2,30 @@
   "mode": "preview-only",
   "active": false,
   "target": "quantumult-x",
-  "ordered_overlap_count": 1717,
-  "live_cross_category_count": 760,
-  "discarded_overlap_count": 957,
+  "ordered_overlap_count": 1518,
+  "live_cross_category_count": 702,
+  "discarded_overlap_count": 816,
   "apple_contract_gap_count": 0,
-  "actual_policy_mismatch_count": 4,
-  "preview_candidate_decision_count": 2,
-  "preview_candidate_rule_count": 2,
+  "actual_policy_mismatch_count": 6,
+  "preview_candidate_decision_count": 4,
+  "preview_candidate_rule_count": 4,
   "review_required_count": 2,
   "unwitnessed_count": 0,
   "status_counts": {
-    "enforced": 671,
-    "equivalent-policy": 85,
-    "preview-candidate": 2,
+    "enforced": 627,
+    "equivalent-policy": 69,
+    "preview-candidate": 4,
     "review-required": 2
   },
   "override_candidates": [
     {
       "rule": {
-        "source_id": "magicrule-google",
+        "source_id": "continuity-google",
         "category": "google",
         "policy": "谷歌服务",
         "rule_type": "HOST",
         "value": "googletraveladservices-cn.com",
-        "line_number": 111
+        "line_number": 35
       },
       "rendered_rule": "host,googletraveladservices-cn.com,谷歌服务",
       "confidence": "medium",
@@ -36,18 +36,50 @@
     },
     {
       "rule": {
-        "source_id": "magicrule-google",
+        "source_id": "continuity-google",
         "category": "google",
         "policy": "谷歌服务",
         "rule_type": "HOST",
         "value": "googletraveladservices.com",
-        "line_number": 112
+        "line_number": 47
       },
       "rendered_rule": "host,googletraveladservices.com,谷歌服务",
       "confidence": "medium",
       "evidence_count": 1,
       "witnesses": [
         "googletraveladservices.com"
+      ]
+    },
+    {
+      "rule": {
+        "source_id": "blackmatrix-microsoft",
+        "category": "microsoft",
+        "policy": "全球加速",
+        "rule_type": "HOST",
+        "value": "ctldl.windowsupdate.com",
+        "line_number": 16
+      },
+      "rendered_rule": "host,ctldl.windowsupdate.com,全球加速",
+      "confidence": "medium",
+      "evidence_count": 1,
+      "witnesses": [
+        "ctldl.windowsupdate.com"
+      ]
+    },
+    {
+      "rule": {
+        "source_id": "blackmatrix-microsoft",
+        "category": "microsoft",
+        "policy": "全球加速",
+        "rule_type": "HOST",
+        "value": "officecdn.microsoft.com",
+        "line_number": 30
+      },
+      "rendered_rule": "host,officecdn.microsoft.com,全球加速",
+      "confidence": "medium",
+      "evidence_count": 1,
+      "witnesses": [
+        "officecdn.microsoft.com"
       ]
     }
   ],
@@ -67,12 +99,12 @@
         "inbound_port": null
       },
       "expected_rule": {
-        "source_id": "magicrule-google",
+        "source_id": "continuity-google",
         "category": "google",
         "policy": "谷歌服务",
         "rule_type": "HOST",
         "value": "googletraveladservices-cn.com",
-        "line_number": 111
+        "line_number": 35
       },
       "compared_rule": {
         "source_id": "rulego-direct-plus",
@@ -108,12 +140,12 @@
         "inbound_port": null
       },
       "expected_rule": {
-        "source_id": "magicrule-google",
+        "source_id": "continuity-google",
         "category": "google",
         "policy": "谷歌服务",
         "rule_type": "HOST",
         "value": "googletraveladservices.com",
-        "line_number": 112
+        "line_number": 47
       },
       "compared_rule": {
         "source_id": "rulego-direct-plus",
@@ -132,6 +164,88 @@
         "line_number": 17
       },
       "expected_policy": "谷歌服务",
+      "actual_policy": "direct"
+    },
+    {
+      "relation": "host-inside-host-suffix",
+      "confidence": "medium",
+      "method": "specificity",
+      "status": "preview-candidate",
+      "disposition_reason": "direct-blocker-candidate",
+      "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap.",
+      "probe": {
+        "domain": "ctldl.windowsupdate.com",
+        "ip": null,
+        "process": null,
+        "destination_port": null,
+        "inbound_port": null
+      },
+      "expected_rule": {
+        "source_id": "blackmatrix-microsoft",
+        "category": "microsoft",
+        "policy": "全球加速",
+        "rule_type": "HOST",
+        "value": "ctldl.windowsupdate.com",
+        "line_number": 16
+      },
+      "compared_rule": {
+        "source_id": "local-windowsupdate-ctldl-direct",
+        "category": "direct-exception",
+        "policy": "direct",
+        "rule_type": "HOST-SUFFIX",
+        "value": "ctldl.windowsupdate.com",
+        "line_number": 1
+      },
+      "actual_rule": {
+        "source_id": "local-windowsupdate-ctldl-direct",
+        "category": "direct-exception",
+        "policy": "direct",
+        "rule_type": "HOST-SUFFIX",
+        "value": "ctldl.windowsupdate.com",
+        "line_number": 1
+      },
+      "expected_policy": "全球加速",
+      "actual_policy": "direct"
+    },
+    {
+      "relation": "host-inside-host-suffix",
+      "confidence": "medium",
+      "method": "specificity",
+      "status": "preview-candidate",
+      "disposition_reason": "direct-blocker-candidate",
+      "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap.",
+      "probe": {
+        "domain": "officecdn.microsoft.com",
+        "ip": null,
+        "process": null,
+        "destination_port": null,
+        "inbound_port": null
+      },
+      "expected_rule": {
+        "source_id": "blackmatrix-microsoft",
+        "category": "microsoft",
+        "policy": "全球加速",
+        "rule_type": "HOST",
+        "value": "officecdn.microsoft.com",
+        "line_number": 30
+      },
+      "compared_rule": {
+        "source_id": "local-officecdn-direct",
+        "category": "direct-exception",
+        "policy": "direct",
+        "rule_type": "HOST-SUFFIX",
+        "value": "officecdn.microsoft.com",
+        "line_number": 1
+      },
+      "actual_rule": {
+        "source_id": "local-officecdn-direct",
+        "category": "direct-exception",
+        "policy": "direct",
+        "rule_type": "HOST-SUFFIX",
+        "value": "officecdn.microsoft.com",
+        "line_number": 1
+      },
+      "expected_policy": "全球加速",
       "actual_policy": "direct"
     },
     {
@@ -157,12 +271,12 @@
         "line_number": 3
       },
       "compared_rule": {
-        "source_id": "magicrule-google",
+        "source_id": "continuity-google",
         "category": "google",
         "policy": "谷歌服务",
         "rule_type": "HOST",
         "value": "googletraveladservices-cn.com",
-        "line_number": 111
+        "line_number": 35
       },
       "actual_rule": {
         "source_id": "rulego-direct-plus",
@@ -198,12 +312,12 @@
         "line_number": 3
       },
       "compared_rule": {
-        "source_id": "magicrule-google",
+        "source_id": "continuity-google",
         "category": "google",
         "policy": "谷歌服务",
         "rule_type": "HOST",
         "value": "googletraveladservices.com",
-        "line_number": 112
+        "line_number": 47
       },
       "actual_rule": {
         "source_id": "rulego-direct-plus",

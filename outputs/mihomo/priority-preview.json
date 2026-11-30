@@ -2,9 +2,9 @@
   "mode": "preview-only",
   "active": false,
   "target": "mihomo",
-  "ordered_overlap_count": 1719,
-  "live_cross_category_count": 762,
-  "discarded_overlap_count": 957,
+  "ordered_overlap_count": 1415,
+  "live_cross_category_count": 624,
+  "discarded_overlap_count": 791,
   "apple_contract_gap_count": 0,
   "actual_policy_mismatch_count": 4,
   "preview_candidate_decision_count": 2,
@@ -12,20 +12,21 @@
   "review_required_count": 2,
   "unwitnessed_count": 0,
   "status_counts": {
-    "enforced": 673,
-    "equivalent-policy": 85,
+    "enforced": 575,
+    "enforced-by-specific-service-rule": 2,
+    "equivalent-policy": 43,
     "preview-candidate": 2,
     "review-required": 2
   },
   "override_candidates": [
     {
       "rule": {
-        "source_id": "magicrule-google",
+        "source_id": "continuity-google",
         "category": "google",
         "policy": "谷歌服务",
         "rule_type": "HOST",
         "value": "googletraveladservices-cn.com",
-        "line_number": 114
+        "line_number": 35
       },
       "rendered_rule": "DOMAIN,googletraveladservices-cn.com",
       "confidence": "medium",
@@ -36,12 +37,12 @@
     },
     {
       "rule": {
-        "source_id": "magicrule-google",
+        "source_id": "continuity-google",
         "category": "google",
         "policy": "谷歌服务",
         "rule_type": "HOST",
         "value": "googletraveladservices.com",
-        "line_number": 115
+        "line_number": 47
       },
       "rendered_rule": "DOMAIN,googletraveladservices.com",
       "confidence": "medium",
@@ -67,12 +68,12 @@
         "inbound_port": null
       },
       "expected_rule": {
-        "source_id": "magicrule-google",
+        "source_id": "continuity-google",
         "category": "google",
         "policy": "谷歌服务",
         "rule_type": "HOST",
         "value": "googletraveladservices-cn.com",
-        "line_number": 114
+        "line_number": 35
       },
       "compared_rule": {
         "source_id": "rulego-direct-plus",
@@ -108,12 +109,12 @@
         "inbound_port": null
       },
       "expected_rule": {
-        "source_id": "magicrule-google",
+        "source_id": "continuity-google",
         "category": "google",
         "policy": "谷歌服务",
         "rule_type": "HOST",
         "value": "googletraveladservices.com",
-        "line_number": 115
+        "line_number": 47
       },
       "compared_rule": {
         "source_id": "rulego-direct-plus",
@@ -157,12 +158,12 @@
         "line_number": 3
       },
       "compared_rule": {
-        "source_id": "magicrule-google",
+        "source_id": "continuity-google",
         "category": "google",
         "policy": "谷歌服务",
         "rule_type": "HOST",
         "value": "googletraveladservices-cn.com",
-        "line_number": 114
+        "line_number": 35
       },
       "actual_rule": {
         "source_id": "rulego-direct-plus",
@@ -198,12 +199,12 @@
         "line_number": 3
       },
       "compared_rule": {
-        "source_id": "magicrule-google",
+        "source_id": "continuity-google",
         "category": "google",
         "policy": "谷歌服务",
         "rule_type": "HOST",
         "value": "googletraveladservices.com",
-        "line_number": 115
+        "line_number": 47
       },
       "actual_rule": {
         "source_id": "rulego-direct-plus",

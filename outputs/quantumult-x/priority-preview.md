@@ -5,10 +5,10 @@
 ## 摘要
 
 - 目标：`quantumult-x`
-- 存活的跨分类重叠：760
-- 实际策略不一致：4
+- 存活的跨分类重叠：702
+- 实际策略不一致：6
 - Apple 统一策略缺口：0
-- 可自动生成的候选规则：2
+- 可自动生成的候选规则：4
 - 仍需审阅：2
 - 无法构造验证样例：0
 
@@ -18,6 +18,8 @@
 | --- | --- | --- | --- | ---: | --- |
 | `host,googletraveladservices-cn.com,谷歌服务` | `google` | `谷歌服务` | medium | 1 | `googletraveladservices-cn.com` |
 | `host,googletraveladservices.com,谷歌服务` | `google` | `谷歌服务` | medium | 1 | `googletraveladservices.com` |
+| `host,ctldl.windowsupdate.com,全球加速` | `microsoft` | `全球加速` | medium | 1 | `ctldl.windowsupdate.com` |
+| `host,officecdn.microsoft.com,全球加速` | `microsoft` | `全球加速` | medium | 1 | `officecdn.microsoft.com` |
 
 ## 未自动处理的差异
 

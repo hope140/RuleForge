@@ -4,8 +4,7 @@ rules:
   - RULE-SET,reject,REJECT
   - RULE-SET,privacy,REJECT
   - DOMAIN,api-glb-sea.smoot.apple.com,苹果服务
-  - DOMAIN,guzzoni.smoot.apple.com,苹果服务
-  - DOMAIN-SUFFIX,guzzoni.smoot.apple.com,苹果服务
+  - DOMAIN-SUFFIX,mzstatic.com,苹果服务
   - DOMAIN-SUFFIX,apple.com,苹果服务
   - DOMAIN,redirector.offline-maps.gvt1.com,谷歌服务
   - DOMAIN,s3-ap-southeast-1.amazonaws.com,全球加速
@@ -81,8 +80,6 @@ rules:
   - DOMAIN-SUFFIX,redirector.snap.gvt1.com,谷歌服务
   - DOMAIN-SUFFIX,hbo.com.edgesuite.net,国际媒体
   - DOMAIN-SUFFIX,beacons.gcp.gvt2.com,谷歌服务
-  - DOMAIN-SUFFIX,ctldl.windowsupdate.com,DIRECT
-  - DOMAIN-SUFFIX,officecdn.microsoft.com,DIRECT
   - DOMAIN-SUFFIX,storeedge.microsoft.com,DIRECT
   - DOMAIN-SUFFIX,abcnews.edgesuite.net,国际媒体
   - DOMAIN-SUFFIX,cn.windowssearch.com,DIRECT
