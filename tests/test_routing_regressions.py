@@ -11,6 +11,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from ruleforge.model import Rule
 from ruleforge.routing import order_rules_for_category_providers
 from ruleforge.runtime import RouteProbe, simulate_route
+from route_helpers import active_routes
 
 
 class ProviderOrderRegressionTests(unittest.TestCase):
@@ -34,6 +35,24 @@ class ProviderOrderRegressionTests(unittest.TestCase):
                     route = simulate_route(actual, RouteProbe(domain=priority.value))
                     self.assertIsNotNone(route)
                     self.assertEqual(route.policy, selected[0].policy if selected else "Google")
+
+    def test_published_routes_retained_during_source_migration(self) -> None:
+        expected = {
+            "router.asus.com": "direct",
+            "res-h3.public.cdn.office.net": "direct",
+            "dispatcher.is.autonavi.com": "direct",
+            "cdn.jsdelivr.net": "全球加速",
+            "apple-relay.fastly-edge.com": "苹果服务",
+            "mail.me.com.akadns.net": "苹果服务",
+            "yt3.googleusercontent.com": "YouTube",
+        }
+        for target in ("quantumult-x", "mihomo"):
+            routes = active_routes(ROOT, target)
+            for host, policy in expected.items():
+                with self.subTest(target=target, host=host):
+                    route = simulate_route(routes, RouteProbe(domain=host))
+                    self.assertIsNotNone(route)
+                    self.assertEqual(route.policy, policy)
 
     def test_priority_resource_keeps_the_resolved_constraint_order(self) -> None:
         owner = Rule("ai", "clash", "ai", "AI", "HOST-SUFFIX", "x.ai")

@@ -1713,3 +1713,102 @@ sources:
     url: "inline:HOST-SUFFIX,ctldl.windowsupdate.com"
     parser: quantumult-x
     enabled: true
+
+  - id: restore-direct-china-direct
+    kind: inline
+    format: quantumult-x
+    category: china-direct
+    policy: direct
+    url: local:direct-china-direct.list
+    parser: quantumult-x
+    enabled: true
+
+  - id: restore-direct-china-services
+    kind: inline
+    format: quantumult-x
+    category: china-services
+    policy: direct
+    url: local:direct-china-services.list
+    parser: quantumult-x
+    enabled: true
+
+  - id: restore-direct-china-streaming
+    kind: inline
+    format: quantumult-x
+    category: china-streaming
+    policy: direct
+    url: local:direct-china-streaming.list
+    parser: quantumult-x
+    enabled: true
+
+  - id: restore-published-apple
+    kind: inline
+    format: quantumult-x
+    category: apple
+    policy: 苹果服务
+    url: local:quantumult-x-apple-continuity.list
+    parser: quantumult-x
+    enabled: true
+
+  - id: restore-published-cloud
+    kind: inline
+    format: quantumult-x
+    category: cloud
+    policy: 全球加速
+    url: local:quantumult-x-cloud-continuity.list
+    parser: quantumult-x
+    enabled: true
+
+  - id: restore-published-developer
+    kind: inline
+    format: quantumult-x
+    category: developer
+    policy: 全球加速
+    url: local:quantumult-x-developer-continuity.list
+    parser: quantumult-x
+    enabled: true
+
+  - id: restore-published-global-media
+    kind: inline
+    format: quantumult-x
+    category: global-media
+    policy: 国际媒体
+    url: local:quantumult-x-global-media-continuity.list
+    parser: quantumult-x
+    enabled: true
+
+  - id: restore-published-microsoft
+    kind: inline
+    format: quantumult-x
+    category: microsoft
+    policy: 全球加速
+    url: local:quantumult-x-microsoft-continuity.list
+    parser: quantumult-x
+    enabled: true
+
+  - id: restore-published-social
+    kind: inline
+    format: quantumult-x
+    category: social
+    policy: 全球加速
+    url: local:quantumult-x-social-continuity.list
+    parser: quantumult-x
+    enabled: true
+
+  - id: restore-published-china-services
+    kind: inline
+    format: quantumult-x
+    category: china-services
+    policy: direct
+    url: local:quantumult-x-china-services-continuity.list
+    parser: quantumult-x
+    enabled: true
+
+  - id: restore-published-youtube
+    kind: inline
+    format: quantumult-x
+    category: youtube
+    policy: YouTube
+    url: local:quantumult-x-youtube-continuity.list
+    parser: quantumult-x
+    enabled: true

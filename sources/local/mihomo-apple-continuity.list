@@ -1,0 +1,9 @@
+# Previously published RuleForge selectors preserved during source migration.
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
+DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com
+DOMAIN-SUFFIX,apple
+DOMAIN-SUFFIX,apple-studies.com
+DOMAIN-SUFFIX,axm-usercontent-apple.com
+DOMAIN-SUFFIX,mail.me.com.akadns.net
+DOMAIN-SUFFIX,me.com.akadns.net

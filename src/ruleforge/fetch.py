@@ -67,6 +67,18 @@ def fetch_source(
     attempts: int = 3,
     metadata_cache: dict[str, bytes] | None = None,
 ) -> FetchedResource:
+    if source.local_path:
+        try:
+            with Path(source.local_path).open("rb") as stream:
+                raw = stream.read(max_bytes + 1)
+            if len(raw) > max_bytes:
+                raise FetchError(f"{source.id}: local list exceeds {max_bytes} bytes")
+            content = raw.decode("utf-8-sig")
+        except (OSError, UnicodeError) as exc:
+            raise FetchError(f"{source.id}: cannot read local rule list: {exc}") from exc
+        if not any(line.strip() and not line.lstrip().startswith("#") for line in content.splitlines()):
+            raise FetchError(f"{source.id}: local rule list is empty")
+        return FetchedResource(source, content, hashlib.sha256(raw).hexdigest(), False)
     if source.url.startswith("inline:"):
         raw = source.url.removeprefix("inline:").encode("utf-8")
         return FetchedResource(

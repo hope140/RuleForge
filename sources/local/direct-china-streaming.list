@@ -1,0 +1,14 @@
+# Previously published direct selectors missing after the MagicRule migration.
+HOST-SUFFIX,ac.fun
+HOST-SUFFIX,acfun.net
+HOST-SUFFIX,acfunchina.cn
+HOST-SUFFIX,acfunchina.com
+HOST-SUFFIX,acfunchina.net
+HOST-SUFFIX,bilicomic.com
+HOST-SUFFIX,huasheng.cn
+HOST-SUFFIX,maoer.com
+HOST-SUFFIX,missevan.com
+HOST-SUFFIX,updream.cn
+HOST-SUFFIX,youku.tv
+HOST-SUFFIX,youkuhonor.com
+HOST-SUFFIX,youkuplay.com

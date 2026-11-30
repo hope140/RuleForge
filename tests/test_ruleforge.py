@@ -169,7 +169,7 @@ class RuleForgeTests(unittest.TestCase):
             self.assertEqual(list(root.glob(".ruleforge-backup-*")), [])
 
     def test_manifest_has_unique_seed_sources(self) -> None:
-        expected_counts = {"quantumultx.yaml": 184, "mihomo.yaml": 184}
+        expected_counts = {"quantumultx.yaml": 195, "mihomo.yaml": 195}
         for filename, target in (("quantumultx.yaml", "quantumult-x"), ("mihomo.yaml", "mihomo")):
             manifest, sources = load_manifest(ROOT / "sources" / filename)
             self.assertEqual(manifest["target"], target)
@@ -1381,7 +1381,7 @@ sources:
                         and item["rule"] == "HOST-SUFFIX,us-west-2.amazonaws.com"
                         and item["risk"] == "high"
                         and item["reason"] == "shared-infrastructure-root"
-                        and item["source_id"] == "magicrule-netflix"
+                        and item["source_id"] in {"magicrule-netflix", "blackmatrix-netflix"}
                         for item in risks
                     )
                 )

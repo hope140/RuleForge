@@ -108,6 +108,9 @@ ROUTING_RULE_EXCLUSIONS = frozenset(
 BUSINESS_RULE_EXCLUSIONS = frozenset(
     {
         ("proxy", "HOST", "gateway.icloud.com"),
+        # Do not reclassify these pre-existing routes when replacing MagicRule.
+        ("china-direct", "HOST", "cdn.jsdelivr.net"),
+        ("apple", "HOST-SUFFIX", "dispatcher.is.autonavi.com"),
         # Shared Facebook CDN wildcard has no verified AI-only boundary.
         # Keep the established social fbcdn.net route; do not exclude precise
         # AI hosts or all Facebook content from other business categories.

@@ -62,6 +62,7 @@ class Source:
     enabled: bool = True
     notes: str = ""
     resolver: str = ""
+    local_path: str = ""
 
 
 @dataclass(frozen=True)

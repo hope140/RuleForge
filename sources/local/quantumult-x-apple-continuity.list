@@ -1,0 +1,9 @@
+# Previously published RuleForge selectors preserved during source migration.
+host,apple-relay.fastly-edge.com,苹果服务
+host,notary-submissions-prod.s3-accelerate.amazonaws.com,苹果服务
+host,notary-submissions-prod.s3.us-west-2.amazonaws.com,苹果服务
+host-suffix,apple,苹果服务
+host-suffix,apple-studies.com,苹果服务
+host-suffix,axm-usercontent-apple.com,苹果服务
+host-suffix,mail.me.com.akadns.net,苹果服务
+host-suffix,me.com.akadns.net,苹果服务

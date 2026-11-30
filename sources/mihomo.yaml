@@ -1712,3 +1712,102 @@ sources:
     url: "inline:HOST-SUFFIX,ctldl.windowsupdate.com"
     parser: inline
     enabled: true
+
+  - id: restore-direct-china-direct
+    kind: inline
+    format: clash
+    category: china-direct
+    policy: direct
+    url: local:direct-china-direct.list
+    parser: inline
+    enabled: true
+
+  - id: restore-direct-china-services
+    kind: inline
+    format: clash
+    category: china-services
+    policy: direct
+    url: local:direct-china-services.list
+    parser: inline
+    enabled: true
+
+  - id: restore-direct-china-streaming
+    kind: inline
+    format: clash
+    category: china-streaming
+    policy: direct
+    url: local:direct-china-streaming.list
+    parser: inline
+    enabled: true
+
+  - id: restore-published-apple
+    kind: inline
+    format: clash
+    category: apple
+    policy: 苹果服务
+    url: local:mihomo-apple-continuity.list
+    parser: inline
+    enabled: true
+
+  - id: restore-published-cloud
+    kind: inline
+    format: clash
+    category: cloud
+    policy: 全球加速
+    url: local:mihomo-cloud-continuity.list
+    parser: inline
+    enabled: true
+
+  - id: restore-published-developer
+    kind: inline
+    format: clash
+    category: developer
+    policy: 全球加速
+    url: local:mihomo-developer-continuity.list
+    parser: inline
+    enabled: true
+
+  - id: restore-published-global-media
+    kind: inline
+    format: clash
+    category: global-media
+    policy: 国际媒体
+    url: local:mihomo-global-media-continuity.list
+    parser: inline
+    enabled: true
+
+  - id: restore-published-microsoft
+    kind: inline
+    format: clash
+    category: microsoft
+    policy: 全球加速
+    url: local:mihomo-microsoft-continuity.list
+    parser: inline
+    enabled: true
+
+  - id: restore-published-social
+    kind: inline
+    format: clash
+    category: social
+    policy: 全球加速
+    url: local:mihomo-social-continuity.list
+    parser: inline
+    enabled: true
+
+  - id: restore-published-china-services
+    kind: inline
+    format: clash
+    category: china-services
+    policy: direct
+    url: local:mihomo-china-services-continuity.list
+    parser: inline
+    enabled: true
+
+  - id: restore-published-youtube
+    kind: inline
+    format: clash
+    category: youtube
+    policy: YouTube
+    url: local:mihomo-youtube-continuity.list
+    parser: inline
+    enabled: true
