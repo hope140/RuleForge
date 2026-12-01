@@ -1,14 +1,14 @@
 # RuleForge conflict report
 
-These 1723 entries were evaluated by the business-priority resolver.
+These 1722 entries were evaluated by the business-priority resolver.
 Exact conflicts use security, explicit override, specificity, category semantics and same-category source priority; semantic overlaps retain both rules and record first-match ordering.
 Conflicts that match none of these priorities remain unresolved and are excluded.
 
 ## Summary
 
 - exact-policy: 205
-- semantic-overlap: 1518
-- resolved: 1723
+- semantic-overlap: 1517
+- resolved: 1722
 - blackmatrix-preferred: 0
 - source-preferred: 0
 - direct-preferred: 0
@@ -17,7 +17,7 @@ Conflicts that match none of these priorities remain unresolved and are excluded
 - value-category-preferred: 69
 - protective-reject: 14
 - fallback: 0
-- ordered-overlap: 1518
+- ordered-overlap: 1517
 - unresolved: 0
 
 ## direct-exception ↔ reject
@@ -7684,1103 +7684,1098 @@ Conflicts that match none of these priorities remain unresolved and are excluded
 - decision: `ordered-overlap` -> `HOST-SUFFIX,abcnews.edgesuite.net -> 国际媒体 (blackmatrix-global-media-disney)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ### 1508. semantic-overlap / nested-host-suffix
-- left: `HOST-SUFFIX,cdn.optimizely.com -> 国际媒体 (blackmatrix-global-media-disney)`
-- right: `HOST-SUFFIX,optimizely.com -> 全球加速 (blackmatrix-microsoft)`
-- decision: `ordered-overlap` -> `HOST-SUFFIX,cdn.optimizely.com -> 国际媒体 (blackmatrix-global-media-disney)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
-
-### 1509. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,edgesuite.net -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,hbo.com.edgesuite.net -> 国际媒体 (blackmatrix-global-media-hbo)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,hbo.com.edgesuite.net -> 国际媒体 (blackmatrix-global-media-hbo)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## microsoft ↔ china-direct
 
-### 1510. semantic-overlap / host-inside-host-suffix
+### 1509. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cn.windowssearch.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,cn.windowssearch.com -> direct (local-windows-search-cn)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,cn.windowssearch.com -> direct (local-windows-search-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1511. semantic-overlap / host-inside-host-suffix
+### 1510. semantic-overlap / host-inside-host-suffix
 - left: `HOST,sdx.microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,sdx.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,sdx.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1512. semantic-overlap / host-inside-host-suffix
+### 1511. semantic-overlap / host-inside-host-suffix
 - left: `HOST,res-1.cdn.office.net -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,office.net -> 全球加速 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,res-1.cdn.office.net -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1513. semantic-overlap / host-inside-host-suffix
+### 1512. semantic-overlap / host-inside-host-suffix
 - left: `HOST,res-2.cdn.office.net -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,office.net -> 全球加速 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,res-2.cdn.office.net -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1514. semantic-overlap / host-inside-host-suffix
+### 1513. semantic-overlap / host-inside-host-suffix
 - left: `HOST,res-h3.public.cdn.office.net -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,office.net -> 全球加速 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,res-h3.public.cdn.office.net -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1515. semantic-overlap / host-inside-host-suffix
+### 1514. semantic-overlap / host-inside-host-suffix
 - left: `HOST,res.cdn.office.net -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,office.net -> 全球加速 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,res.cdn.office.net -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1516. semantic-overlap / nested-host-suffix
+### 1515. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,azuremigrate.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,azuremigrate.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1517. semantic-overlap / nested-host-suffix
+### 1516. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,azuremigratetest.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,azuremigratetest.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1518. semantic-overlap / nested-host-suffix
+### 1517. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,azurestackhub.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,azurestackhub.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1519. semantic-overlap / nested-host-suffix
+### 1518. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,azurestackhubuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,azurestackhubuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1520. semantic-overlap / nested-host-suffix
+### 1519. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,b.c2r.ts.cdn.office.net -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,office.net -> 全球加速 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,b.c2r.ts.cdn.office.net -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1521. semantic-overlap / nested-host-suffix
+### 1520. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,cbdstest.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,cbdstest.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1522. semantic-overlap / nested-host-suffix
+### 1521. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,cn.windowssearch.com -> direct (local-windows-search-cn)`
 - right: `HOST-SUFFIX,windowssearch.com -> 全球加速 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,cn.windowssearch.com -> direct (local-windows-search-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1523. semantic-overlap / nested-host-suffix
+### 1522. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,collaborate.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,collaborate.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1524. semantic-overlap / nested-host-suffix
+### 1523. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,collaborateppe.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,collaborateppe.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1525. semantic-overlap / nested-host-suffix
+### 1524. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,dreamspark.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,dreamspark.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1526. semantic-overlap / nested-host-suffix
+### 1525. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,dreamsparkuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,dreamsparkuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1527. semantic-overlap / nested-host-suffix
+### 1526. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,f.c2r.ts.cdn.office.net -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,office.net -> 全球加速 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,f.c2r.ts.cdn.office.net -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1528. semantic-overlap / nested-host-suffix
+### 1527. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,itacademy.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,itacademy.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1529. semantic-overlap / nested-host-suffix
+### 1528. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,itacademyuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,itacademyuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1530. semantic-overlap / nested-host-suffix
+### 1529. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,lex.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,lex.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1531. semantic-overlap / nested-host-suffix
+### 1530. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,lexuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,lexuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1532. semantic-overlap / nested-host-suffix
+### 1531. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,mbs.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mbs.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1533. semantic-overlap / nested-host-suffix
+### 1532. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,mpnbenefits.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mpnbenefits.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1534. semantic-overlap / nested-host-suffix
+### 1533. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,mpnbenefitsrtl.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mpnbenefitsrtl.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1535. semantic-overlap / nested-host-suffix
+### 1534. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,mpnbenefitsrtluat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mpnbenefitsrtluat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1536. semantic-overlap / nested-host-suffix
+### 1535. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,msdn.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,msdn.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1537. semantic-overlap / nested-host-suffix
+### 1536. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,msdprod-ad.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,msdprod-ad.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1538. semantic-overlap / nested-host-suffix
+### 1537. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,msproduct.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,msproduct.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1539. semantic-overlap / nested-host-suffix
+### 1538. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,myvs.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,myvs.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1540. semantic-overlap / nested-host-suffix
+### 1539. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,oemsoc.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,oemsoc.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1541. semantic-overlap / nested-host-suffix
+### 1540. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,oemsocuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,oemsocuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1542. semantic-overlap / nested-host-suffix
+### 1541. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,officemkt.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,officemkt.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1543. semantic-overlap / nested-host-suffix
+### 1542. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,officemktuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,officemktuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1544. semantic-overlap / nested-host-suffix
+### 1543. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,osrelease.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,osrelease.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1545. semantic-overlap / nested-host-suffix
+### 1544. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,rsm.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,rsm.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1546. semantic-overlap / nested-host-suffix
+### 1545. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,sdx.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,sdx.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1547. semantic-overlap / nested-host-suffix
+### 1546. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,software.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,software.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1548. semantic-overlap / nested-host-suffix
+### 1547. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,storecorefulfillment.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,storecorefulfillment.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1549. semantic-overlap / nested-host-suffix
+### 1548. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,storeedge.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,storeedge.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1550. semantic-overlap / nested-host-suffix
+### 1549. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,surface.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,surface.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1551. semantic-overlap / nested-host-suffix
+### 1550. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,surface.downloads.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,surface.downloads.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1552. semantic-overlap / nested-host-suffix
+### 1551. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,vlportal.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,vlportal.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1553. semantic-overlap / nested-host-suffix
+### 1552. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,volic.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,volic.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1554. semantic-overlap / nested-host-suffix
+### 1553. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,vscode.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,vscode.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1555. semantic-overlap / nested-host-suffix
+### 1554. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,vz.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,vz.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1556. semantic-overlap / nested-host-suffix
+### 1555. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,windbg.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,windbg.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1557. semantic-overlap / host-keyword-overlap
+### 1556. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,azuremigrate.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,azuremigrate.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1558. semantic-overlap / host-keyword-overlap
+### 1557. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,azuremigratetest.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,azuremigratetest.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1559. semantic-overlap / host-keyword-overlap
+### 1558. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,azurestackhub.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,azurestackhub.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1560. semantic-overlap / host-keyword-overlap
+### 1559. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,azurestackhubuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,azurestackhubuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1561. semantic-overlap / host-keyword-overlap
+### 1560. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,cbdstest.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,cbdstest.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1562. semantic-overlap / host-keyword-overlap
+### 1561. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,collaborate.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,collaborate.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1563. semantic-overlap / host-keyword-overlap
+### 1562. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,collaborateppe.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,collaborateppe.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1564. semantic-overlap / host-keyword-overlap
+### 1563. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,dreamspark.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,dreamspark.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1565. semantic-overlap / host-keyword-overlap
+### 1564. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,dreamsparkuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,dreamsparkuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1566. semantic-overlap / host-keyword-overlap
+### 1565. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,itacademy.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,itacademy.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1567. semantic-overlap / host-keyword-overlap
+### 1566. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,itacademyuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,itacademyuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1568. semantic-overlap / host-keyword-overlap
+### 1567. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,lex.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,lex.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1569. semantic-overlap / host-keyword-overlap
+### 1568. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,lexuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,lexuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1570. semantic-overlap / host-keyword-overlap
+### 1569. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,mbs.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mbs.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1571. semantic-overlap / host-keyword-overlap
+### 1570. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,mpnbenefits.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mpnbenefits.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1572. semantic-overlap / host-keyword-overlap
+### 1571. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,mpnbenefitsrtl.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mpnbenefitsrtl.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1573. semantic-overlap / host-keyword-overlap
+### 1572. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,mpnbenefitsrtluat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mpnbenefitsrtluat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1574. semantic-overlap / host-keyword-overlap
+### 1573. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,msdn.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,msdn.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1575. semantic-overlap / host-keyword-overlap
+### 1574. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,msdprod-ad.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,msdprod-ad.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1576. semantic-overlap / host-keyword-overlap
+### 1575. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,msproduct.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,msproduct.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1577. semantic-overlap / host-keyword-overlap
+### 1576. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,myvs.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,myvs.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1578. semantic-overlap / host-keyword-overlap
+### 1577. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,oemsoc.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,oemsoc.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1579. semantic-overlap / host-keyword-overlap
+### 1578. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,oemsocuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,oemsocuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1580. semantic-overlap / host-keyword-overlap
+### 1579. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,officemkt.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,officemkt.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1581. semantic-overlap / host-keyword-overlap
+### 1580. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,officemktuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,officemktuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1582. semantic-overlap / host-keyword-overlap
+### 1581. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,osrelease.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,osrelease.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1583. semantic-overlap / host-keyword-overlap
+### 1582. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,rsm.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,rsm.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1584. semantic-overlap / host-keyword-overlap
+### 1583. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,sdx.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,sdx.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1585. semantic-overlap / host-keyword-overlap
+### 1584. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,software.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,software.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1586. semantic-overlap / host-keyword-overlap
+### 1585. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,storecorefulfillment.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,storecorefulfillment.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1587. semantic-overlap / host-keyword-overlap
+### 1586. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,storeedge.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,storeedge.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1588. semantic-overlap / host-keyword-overlap
+### 1587. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,surface.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,surface.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1589. semantic-overlap / host-keyword-overlap
+### 1588. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,surface.downloads.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,surface.downloads.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1590. semantic-overlap / host-keyword-overlap
+### 1589. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,vlportal.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,vlportal.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1591. semantic-overlap / host-keyword-overlap
+### 1590. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,volic.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,volic.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1592. semantic-overlap / host-keyword-overlap
+### 1591. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,vscode.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,vscode.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1593. semantic-overlap / host-keyword-overlap
+### 1592. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,vz.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,vz.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1594. semantic-overlap / host-keyword-overlap
+### 1593. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 全球加速 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,windbg.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,windbg.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## china-media ↔ global-media
 
-### 1595. exact-policy / same-rule-different-policy
+### 1594. exact-policy / same-rule-different-policy
 - left: `HOST,cache.video.iqiyi.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST,cache.video.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - decision: `prefer-category` -> `HOST,cache.video.iqiyi.com -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1596. exact-policy / same-rule-different-policy
+### 1595. exact-policy / same-rule-different-policy
 - left: `HOST,api.biliapi.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST,api.biliapi.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,api.biliapi.com -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1597. exact-policy / same-rule-different-policy
+### 1596. exact-policy / same-rule-different-policy
 - left: `HOST,api.biliapi.net -> 港台番剧 (rulego-china-media)`
 - right: `HOST,api.biliapi.net -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,api.biliapi.net -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1598. exact-policy / same-rule-different-policy
+### 1597. exact-policy / same-rule-different-policy
 - left: `HOST,api.bilibili.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST,api.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,api.bilibili.com -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1599. exact-policy / same-rule-different-policy
+### 1598. exact-policy / same-rule-different-policy
 - left: `HOST,app.biliapi.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST,app.biliapi.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,app.biliapi.com -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1600. exact-policy / same-rule-different-policy
+### 1599. exact-policy / same-rule-different-policy
 - left: `HOST,app.biliapi.net -> 港台番剧 (rulego-china-media)`
 - right: `HOST,app.biliapi.net -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,app.biliapi.net -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1601. exact-policy / same-rule-different-policy
+### 1600. exact-policy / same-rule-different-policy
 - left: `HOST,app.bilibili.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST,app.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,app.bilibili.com -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1602. exact-policy / same-rule-different-policy
+### 1601. exact-policy / same-rule-different-policy
 - left: `HOST,grpc.biliapi.net -> 港台番剧 (rulego-china-media)`
 - right: `HOST,grpc.biliapi.net -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,grpc.biliapi.net -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1603. exact-policy / same-rule-different-policy
+### 1602. exact-policy / same-rule-different-policy
 - left: `HOST,m.bilibili.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST,m.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,m.bilibili.com -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1604. exact-policy / same-rule-different-policy
+### 1603. exact-policy / same-rule-different-policy
 - left: `HOST,mobileso.bz.mgtv.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST,mobileso.bz.mgtv.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,mobileso.bz.mgtv.com -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1605. exact-policy / same-rule-different-policy
+### 1604. exact-policy / same-rule-different-policy
 - left: `HOST,upos-hz-mirrorakam.akamaized.net -> 港台番剧 (rulego-china-media)`
 - right: `HOST,upos-hz-mirrorakam.akamaized.net -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,upos-hz-mirrorakam.akamaized.net -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1606. exact-policy / same-rule-different-policy
+### 1605. exact-policy / same-rule-different-policy
 - left: `HOST,www.bilibili.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST,www.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,www.bilibili.com -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1607. exact-policy / same-rule-different-policy
+### 1606. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,api.mgtv.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,api.mgtv.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST-SUFFIX,api.mgtv.com -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1608. exact-policy / same-rule-different-policy
+### 1607. exact-policy / same-rule-different-policy
 - left: `HOST-KEYWORD,cn-hk-eq-bcache- -> 港台番剧 (rulego-china-media)`
 - right: `HOST-KEYWORD,cn-hk-eq-bcache- -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST-KEYWORD,cn-hk-eq-bcache- -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1609. exact-policy / same-rule-different-policy
+### 1608. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,116.211.202.206/32 -> 港台番剧 (rulego-china-media)`
 - right: `IP-CIDR,116.211.202.206/32 -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `IP-CIDR,116.211.202.206/32 -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1610. exact-policy / same-rule-different-policy
+### 1609. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,116.211.202.216/32 -> 港台番剧 (rulego-china-media)`
 - right: `IP-CIDR,116.211.202.216/32 -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `IP-CIDR,116.211.202.216/32 -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1611. semantic-overlap / host-keyword-overlap
+### 1610. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,cn-hk-eq-bcache- -> 港台番剧 (rulego-china-media)`
 - right: `HOST-KEYWORD,cn-hk-eq-bcache- -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,cn-hk-eq-bcache- -> 港台番剧 (rulego-china-media)` (Both rules are retained. The configured business-category priority provides the first-match order.)
 
 ## china-media ↔ china-streaming
 
-### 1612. semantic-overlap / host-inside-host-suffix
+### 1611. semantic-overlap / host-inside-host-suffix
 - left: `HOST,api.biliapi.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,biliapi.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,api.biliapi.com -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1613. semantic-overlap / host-inside-host-suffix
+### 1612. semantic-overlap / host-inside-host-suffix
 - left: `HOST,api.biliapi.net -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,biliapi.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,api.biliapi.net -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1614. semantic-overlap / host-inside-host-suffix
+### 1613. semantic-overlap / host-inside-host-suffix
 - left: `HOST,api.bilibili.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,bilibili.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,api.bilibili.com -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1615. semantic-overlap / host-inside-host-suffix
+### 1614. semantic-overlap / host-inside-host-suffix
 - left: `HOST,app.biliapi.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,biliapi.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,app.biliapi.com -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1616. semantic-overlap / host-inside-host-suffix
+### 1615. semantic-overlap / host-inside-host-suffix
 - left: `HOST,app.biliapi.net -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,biliapi.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,app.biliapi.net -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1617. semantic-overlap / host-inside-host-suffix
+### 1616. semantic-overlap / host-inside-host-suffix
 - left: `HOST,app.bilibili.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,bilibili.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,app.bilibili.com -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1618. semantic-overlap / host-inside-host-suffix
+### 1617. semantic-overlap / host-inside-host-suffix
 - left: `HOST,grpc.biliapi.net -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,biliapi.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,grpc.biliapi.net -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1619. semantic-overlap / host-inside-host-suffix
+### 1618. semantic-overlap / host-inside-host-suffix
 - left: `HOST,m.bilibili.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,bilibili.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,m.bilibili.com -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1620. semantic-overlap / host-inside-host-suffix
+### 1619. semantic-overlap / host-inside-host-suffix
 - left: `HOST,upos-hz-mirrorakam.akamaized.net -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,upos-hz-mirrorakam.akamaized.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,upos-hz-mirrorakam.akamaized.net -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1621. semantic-overlap / host-inside-host-suffix
+### 1620. semantic-overlap / host-inside-host-suffix
 - left: `HOST,www.bilibili.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,bilibili.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,www.bilibili.com -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1622. semantic-overlap / host-inside-host-suffix
+### 1621. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cache.video.iqiyi.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,cache.video.iqiyi.com -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1623. semantic-overlap / host-keyword-overlap
+### 1622. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST,cache.video.iqiyi.com -> 港台番剧 (rulego-china-media)`
 - decision: `ordered-overlap` -> `HOST,cache.video.iqiyi.com -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## global-media ↔ china-streaming
 
-### 1624. exact-policy / same-rule-different-policy
+### 1623. exact-policy / same-rule-different-policy
 - left: `HOST,p-bstarstatic.akamaized.net -> 国际媒体 (rulego-global-media)`
 - right: `HOST,p-bstarstatic.akamaized.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `prefer-category` -> `HOST,p-bstarstatic.akamaized.net -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1625. exact-policy / same-rule-different-policy
+### 1624. exact-policy / same-rule-different-policy
 - left: `HOST,p.bstarstatic.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST,p.bstarstatic.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `prefer-category` -> `HOST,p.bstarstatic.com -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1626. exact-policy / same-rule-different-policy
+### 1625. exact-policy / same-rule-different-policy
 - left: `HOST,upos-bstar-mirrorakam.akamaized.net -> 国际媒体 (rulego-global-media)`
 - right: `HOST,upos-bstar-mirrorakam.akamaized.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `prefer-category` -> `HOST,upos-bstar-mirrorakam.akamaized.net -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1627. exact-policy / same-rule-different-policy
+### 1626. exact-policy / same-rule-different-policy
 - left: `HOST,upos-bstar1-mirrorakam.akamaized.net -> 国际媒体 (rulego-global-media)`
 - right: `HOST,upos-bstar1-mirrorakam.akamaized.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `prefer-category` -> `HOST,upos-bstar1-mirrorakam.akamaized.net -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1628. exact-policy / same-rule-different-policy
+### 1627. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,biliintl.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,biliintl.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `prefer-category` -> `HOST-SUFFIX,biliintl.com -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1629. exact-policy / same-rule-different-policy
+### 1628. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,iq.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,iq.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `HOST-SUFFIX,iq.com -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1630. exact-policy / same-rule-different-policy
+### 1629. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,103.44.56.0/22 -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `IP-CIDR,103.44.56.0/22 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,103.44.56.0/22 -> 国际媒体 (blackmatrix-global-media-asian)` (The configured business-category priority applies to this exact conflict.)
 
-### 1631. exact-policy / same-rule-different-policy
+### 1630. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,103.5.34.153/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,103.5.34.153/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,103.5.34.153/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1632. exact-policy / same-rule-different-policy
+### 1631. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,104.109.129.153/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,104.109.129.153/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,104.109.129.153/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1633. exact-policy / same-rule-different-policy
+### 1632. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,110.238.107.47/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,110.238.107.47/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,110.238.107.47/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1634. exact-policy / same-rule-different-policy
+### 1633. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,118.26.120.0/24 -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `IP-CIDR,118.26.120.0/24 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,118.26.120.0/24 -> 国际媒体 (blackmatrix-global-media-asian)` (The configured business-category priority applies to this exact conflict.)
 
-### 1635. exact-policy / same-rule-different-policy
+### 1634. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,118.26.32.0/23 -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `IP-CIDR,118.26.32.0/23 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,118.26.32.0/23 -> 国际媒体 (blackmatrix-global-media-asian)` (The configured business-category priority applies to this exact conflict.)
 
-### 1636. exact-policy / same-rule-different-policy
+### 1635. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,203.211.4.169/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,203.211.4.169/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,203.211.4.169/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1637. exact-policy / same-rule-different-policy
+### 1636. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,203.211.4.193/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,203.211.4.193/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,203.211.4.193/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1638. exact-policy / same-rule-different-policy
+### 1637. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,203.74.95.131/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,203.74.95.131/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,203.74.95.131/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1639. exact-policy / same-rule-different-policy
+### 1638. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,203.74.95.139/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,203.74.95.139/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,203.74.95.139/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1640. exact-policy / same-rule-different-policy
+### 1639. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,203.74.95.153/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,203.74.95.153/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,203.74.95.153/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1641. exact-policy / same-rule-different-policy
+### 1640. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,210.201.32.11/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,210.201.32.11/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,210.201.32.11/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1642. exact-policy / same-rule-different-policy
+### 1641. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,210.201.32.8/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,210.201.32.8/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,210.201.32.8/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1643. exact-policy / same-rule-different-policy
+### 1642. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,210.71.227.200/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,210.71.227.200/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,210.71.227.200/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1644. exact-policy / same-rule-different-policy
+### 1643. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,210.71.227.202/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,210.71.227.202/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,210.71.227.202/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1645. exact-policy / same-rule-different-policy
+### 1644. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,23.211.15.99/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,23.211.15.99/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,23.211.15.99/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1646. exact-policy / same-rule-different-policy
+### 1645. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,23.40.241.251/32 -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `IP-CIDR,23.40.241.251/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,23.40.241.251/32 -> 国际媒体 (blackmatrix-global-media-asian)` (The configured business-category priority applies to this exact conflict.)
 
-### 1647. exact-policy / same-rule-different-policy
+### 1646. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,23.40.242.10/32 -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - right: `IP-CIDR,23.40.242.10/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,23.40.242.10/32 -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (The configured business-category priority applies to this exact conflict.)
 
-### 1648. exact-policy / same-rule-different-policy
+### 1647. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,23.53.32.88/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,23.53.32.88/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,23.53.32.88/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 1649. exact-policy / same-rule-different-policy
+### 1648. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,bilibili.tv -> direct (blackmatrix-china-streaming-bilibili)`
 - right: `HOST-SUFFIX,bilibili.tv -> 国际媒体 (local-global-media-bilibili-intl-1)`
 - decision: `prefer-category` -> `HOST-SUFFIX,bilibili.tv -> 国际媒体 (local-global-media-bilibili-intl-1)` (The configured business-category priority applies to this exact conflict.)
 
-### 1650. semantic-overlap / host-inside-host-suffix
+### 1649. semantic-overlap / host-inside-host-suffix
 - left: `HOST,api.biliapi.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,biliapi.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,api.biliapi.com -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1651. semantic-overlap / host-inside-host-suffix
+### 1650. semantic-overlap / host-inside-host-suffix
 - left: `HOST,api.biliapi.net -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,biliapi.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,api.biliapi.net -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1652. semantic-overlap / host-inside-host-suffix
+### 1651. semantic-overlap / host-inside-host-suffix
 - left: `HOST,api.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,bilibili.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,api.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1653. semantic-overlap / host-inside-host-suffix
+### 1652. semantic-overlap / host-inside-host-suffix
 - left: `HOST,app.biliapi.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,biliapi.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,app.biliapi.com -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1654. semantic-overlap / host-inside-host-suffix
+### 1653. semantic-overlap / host-inside-host-suffix
 - left: `HOST,app.biliapi.net -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,biliapi.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,app.biliapi.net -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1655. semantic-overlap / host-inside-host-suffix
+### 1654. semantic-overlap / host-inside-host-suffix
 - left: `HOST,app.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,bilibili.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,app.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1656. semantic-overlap / host-inside-host-suffix
+### 1655. semantic-overlap / host-inside-host-suffix
 - left: `HOST,grpc.biliapi.net -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,biliapi.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,grpc.biliapi.net -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1657. semantic-overlap / host-inside-host-suffix
+### 1656. semantic-overlap / host-inside-host-suffix
 - left: `HOST,m.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,bilibili.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,m.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1658. semantic-overlap / host-inside-host-suffix
+### 1657. semantic-overlap / host-inside-host-suffix
 - left: `HOST,upos-hz-mirrorakam.akamaized.net -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,upos-hz-mirrorakam.akamaized.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,upos-hz-mirrorakam.akamaized.net -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1659. semantic-overlap / host-inside-host-suffix
+### 1658. semantic-overlap / host-inside-host-suffix
 - left: `HOST,www.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,bilibili.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,www.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1660. semantic-overlap / host-inside-host-suffix
+### 1659. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cache.video.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,cache.video.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1661. semantic-overlap / host-inside-host-suffix
+### 1660. semantic-overlap / host-inside-host-suffix
 - left: `HOST,apm-misaka.biliapi.net -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,biliapi.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,apm-misaka.biliapi.net -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1662. semantic-overlap / host-inside-host-suffix
+### 1661. semantic-overlap / host-inside-host-suffix
 - left: `HOST,intl.iqiyi.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,intl.iqiyi.com -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1663. semantic-overlap / host-inside-host-suffix
+### 1662. semantic-overlap / host-inside-host-suffix
 - left: `HOST,intl-rcd.iqiyi.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,intl-rcd.iqiyi.com -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1664. semantic-overlap / host-inside-host-suffix
+### 1663. semantic-overlap / host-inside-host-suffix
 - left: `HOST,intl-subscription.iqiyi.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,intl-subscription.iqiyi.com -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1665. semantic-overlap / host-inside-host-suffix
+### 1664. semantic-overlap / host-inside-host-suffix
 - left: `HOST,akmcdnoversea-tw.inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,akmcdnoversea-tw.inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1666. semantic-overlap / host-inside-host-suffix
+### 1665. semantic-overlap / host-inside-host-suffix
 - left: `HOST,akmcdnoversea-tw.inter.ptqy.gitv.tv -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,gitv.tv -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,akmcdnoversea-tw.inter.ptqy.gitv.tv -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1667. semantic-overlap / host-inside-host-suffix
+### 1666. semantic-overlap / host-inside-host-suffix
 - left: `HOST,chuangcachecdnoversea-tw.inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,chuangcachecdnoversea-tw.inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1668. semantic-overlap / host-inside-host-suffix
+### 1667. semantic-overlap / host-inside-host-suffix
 - left: `HOST,chuangcachecdnoversea-tw.inter.ptqy.gitv.tv -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,gitv.tv -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,chuangcachecdnoversea-tw.inter.ptqy.gitv.tv -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1669. semantic-overlap / nested-host-suffix
+### 1668. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1670. semantic-overlap / nested-host-suffix
+### 1669. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,intl-rcd.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,intl-rcd.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1671. semantic-overlap / nested-host-suffix
+### 1670. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,intl-subscription.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,intl-subscription.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1672. semantic-overlap / nested-host-suffix
+### 1671. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,intl.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,intl.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1673. semantic-overlap / host-keyword-overlap
+### 1672. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST,intl.iqiyi.com -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST,intl.iqiyi.com -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1674. semantic-overlap / host-keyword-overlap
+### 1673. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST,intl-rcd.iqiyi.com -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST,intl-rcd.iqiyi.com -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1675. semantic-overlap / host-keyword-overlap
+### 1674. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST,intl-subscription.iqiyi.com -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST,intl-subscription.iqiyi.com -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1676. semantic-overlap / host-keyword-overlap
+### 1675. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST,cache.video.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - decision: `ordered-overlap` -> `HOST,cache.video.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1677. semantic-overlap / host-keyword-overlap
+### 1676. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST-SUFFIX,inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1678. semantic-overlap / host-keyword-overlap
+### 1677. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST-SUFFIX,intl-rcd.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,intl-rcd.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1679. semantic-overlap / host-keyword-overlap
+### 1678. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST-SUFFIX,intl-subscription.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,intl-subscription.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1680. semantic-overlap / host-keyword-overlap
+### 1679. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST-SUFFIX,intl.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,intl.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1681. semantic-overlap / host-keyword-overlap
+### 1680. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST,akmcdnoversea-tw.inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `ordered-overlap` -> `HOST,akmcdnoversea-tw.inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1682. semantic-overlap / host-keyword-overlap
+### 1681. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST,chuangcachecdnoversea-tw.inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `ordered-overlap` -> `HOST,chuangcachecdnoversea-tw.inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1683. semantic-overlap / ip-cidr-overlap
+### 1682. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,118.26.32.178/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,118.26.32.0/23 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `IP-CIDR,118.26.32.178/32 -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1684. semantic-overlap / ip-cidr-overlap
+### 1683. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,118.26.32.162/32 -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - right: `IP-CIDR,118.26.32.0/23 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `IP-CIDR,118.26.32.162/32 -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1685. semantic-overlap / ip-cidr-overlap
+### 1684. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,23.211.15.0/24 -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - right: `IP-CIDR,23.211.15.99/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `IP-CIDR,23.211.15.99/32 -> direct (blackmatrix-china-streaming-iqiyi)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1686. semantic-overlap / ip-cidr-overlap
+### 1685. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,203.74.95.131/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `IP-CIDR,203.74.95.130/28 -> 国际媒体 (restore-published-global-media)`
 - decision: `ordered-overlap` -> `IP-CIDR,203.74.95.131/32 -> direct (blackmatrix-china-streaming-iqiyi)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1687. semantic-overlap / ip-cidr-overlap
+### 1686. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,203.74.95.139/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `IP-CIDR,203.74.95.130/28 -> 国际媒体 (restore-published-global-media)`
 - decision: `ordered-overlap` -> `IP-CIDR,203.74.95.139/32 -> direct (blackmatrix-china-streaming-iqiyi)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## global-media ↔ china-direct
 
-### 1688. semantic-overlap / host-keyword-overlap
+### 1687. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,trip.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,disneychannelroadtrip.com -> 国际媒体 (blackmatrix-global-media-disney)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,disneychannelroadtrip.com -> 国际媒体 (blackmatrix-global-media-disney)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## global-media ↔ proxy
 
-### 1689. exact-policy / same-rule-different-policy
+### 1688. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,abc.com -> 国际媒体 (blackmatrix-global-media-disney)`
 - right: `HOST-SUFFIX,abc.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,abc.com -> 国际媒体 (blackmatrix-global-media-disney)` (The configured business-category priority applies to this exact conflict.)
 
-### 1690. exact-policy / same-rule-different-policy
+### 1689. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,naver.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,naver.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,naver.com -> 国际媒体 (rulego-global-media)` (An explicit value-category override applies to this exact conflict.)
 
-### 1691. exact-policy / same-rule-different-policy
+### 1690. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,now.com -> 国际媒体 (blackmatrix-global-media-hbo)`
 - right: `HOST-SUFFIX,now.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,now.com -> 国际媒体 (blackmatrix-global-media-hbo)` (The configured business-category priority applies to this exact conflict.)
 
-### 1692. exact-policy / same-rule-different-policy
+### 1691. exact-policy / same-rule-different-policy
 - left: `HOST,s3-ap-southeast-1.amazonaws.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST,s3-ap-southeast-1.amazonaws.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,s3-ap-southeast-1.amazonaws.com -> 全球加速 (rulego-proxy)` (An explicit value-category override applies to this exact conflict.)
 
-### 1693. semantic-overlap / host-inside-host-suffix
+### 1692. semantic-overlap / host-inside-host-suffix
 - left: `HOST,s3-ap-southeast-1.amazonaws.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,s3-ap-southeast-1.amazonaws.com -> 国际媒体 (restore-published-global-media)`
 - decision: `ordered-overlap` -> `HOST,s3-ap-southeast-1.amazonaws.com -> 全球加速 (rulego-proxy)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1694. semantic-overlap / host-inside-host-suffix
+### 1693. semantic-overlap / host-inside-host-suffix
 - left: `HOST,api.viu.now.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,now.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,api.viu.now.com -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1695. semantic-overlap / host-keyword-overlap
+### 1694. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlevideo.com -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlevideo.com -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1696. semantic-overlap / host-keyword-overlap
+### 1695. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,youtubei.googleapis.com -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST,youtubei.googleapis.com -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## game-download ↔ game-store
 
-### 1697. semantic-overlap / host-inside-host-suffix
+### 1696. semantic-overlap / host-inside-host-suffix
 - left: `HOST,client-update.steamstatic.com -> 游戏下载 (local-game-download-client-update-steamstatic-com)`
 - right: `HOST-SUFFIX,steamstatic.com -> 游戏商店 (local-game-store-steamstatic-com)`
 - decision: `ordered-overlap` -> `HOST,client-update.steamstatic.com -> 游戏下载 (local-game-download-client-update-steamstatic-com)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1698. semantic-overlap / host-inside-host-suffix
+### 1697. semantic-overlap / host-inside-host-suffix
 - left: `HOST,client-update.fastly.steamstatic.com -> 游戏下载 (local-game-download-client-update-fastly-steamstatic-com)`
 - right: `HOST-SUFFIX,steamstatic.com -> 游戏商店 (local-game-store-steamstatic-com)`
 - decision: `ordered-overlap` -> `HOST,client-update.fastly.steamstatic.com -> 游戏下载 (local-game-download-client-update-fastly-steamstatic-com)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1699. semantic-overlap / host-inside-host-suffix
+### 1698. semantic-overlap / host-inside-host-suffix
 - left: `HOST,client-update.akamai.steamstatic.com -> 游戏下载 (local-game-download-client-update-akamai-steamstatic-com)`
 - right: `HOST-SUFFIX,steamstatic.com -> 游戏商店 (local-game-store-steamstatic-com)`
 - decision: `ordered-overlap` -> `HOST,client-update.akamai.steamstatic.com -> 游戏下载 (local-game-download-client-update-akamai-steamstatic-com)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## game-store ↔ china-direct
 
-### 1700. semantic-overlap / host-inside-host-suffix
+### 1699. semantic-overlap / host-inside-host-suffix
 - left: `HOST,account-public-service-prod03.ol.epicgames.com -> 游戏商店 (local-game-store-account-public-service-prod03-ol-epicgames-com)`
 - right: `HOST-SUFFIX,ol.epicgames.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,account-public-service-prod03.ol.epicgames.com -> 游戏商店 (local-game-store-account-public-service-prod03-ol-epicgames-com)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1701. semantic-overlap / host-inside-host-suffix
+### 1700. semantic-overlap / host-inside-host-suffix
 - left: `HOST,launcher-public-service-prod06.ol.epicgames.com -> 游戏商店 (local-game-store-launcher-public-service-prod06-ol-epicgames-com)`
 - right: `HOST-SUFFIX,ol.epicgames.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,launcher-public-service-prod06.ol.epicgames.com -> 游戏商店 (local-game-store-launcher-public-service-prod06-ol-epicgames-com)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1702. semantic-overlap / host-inside-host-suffix
+### 1701. semantic-overlap / host-inside-host-suffix
 - left: `HOST,entitlement-public-service-prod08.ol.epicgames.com -> 游戏商店 (local-game-store-entitlement-public-service-prod08-ol-epicgames-com)`
 - right: `HOST-SUFFIX,ol.epicgames.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,entitlement-public-service-prod08.ol.epicgames.com -> 游戏商店 (local-game-store-entitlement-public-service-prod08-ol-epicgames-com)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1703. semantic-overlap / host-inside-host-suffix
+### 1702. semantic-overlap / host-inside-host-suffix
 - left: `HOST,catalog-public-service-prod06.ol.epicgames.com -> 游戏商店 (local-game-store-catalog-public-service-prod06-ol-epicgames-com)`
 - right: `HOST-SUFFIX,ol.epicgames.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,catalog-public-service-prod06.ol.epicgames.com -> 游戏商店 (local-game-store-catalog-public-service-prod06-ol-epicgames-com)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1704. semantic-overlap / host-inside-host-suffix
+### 1703. semantic-overlap / host-inside-host-suffix
 - left: `HOST,orderprocessor-public-service-ecomprod01.ol.epicgames.com -> 游戏商店 (local-game-store-orderprocessor-public-service-ecomprod01-ol-epicgames-com)`
 - right: `HOST-SUFFIX,ol.epicgames.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,orderprocessor-public-service-ecomprod01.ol.epicgames.com -> 游戏商店 (local-game-store-orderprocessor-public-service-ecomprod01-ol-epicgames-com)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1705. semantic-overlap / host-inside-host-suffix
+### 1704. semantic-overlap / host-inside-host-suffix
 - left: `HOST,launcherwaitingroom-public-service-prod06.ol.epicgames.com -> 游戏商店 (local-game-store-launcherwaitingroom-public-service-prod06-ol-epicgames-com)`
 - right: `HOST-SUFFIX,ol.epicgames.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,launcherwaitingroom-public-service-prod06.ol.epicgames.com -> 游戏商店 (local-game-store-launcherwaitingroom-public-service-prod06-ol-epicgames-com)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1706. semantic-overlap / host-inside-host-suffix
+### 1705. semantic-overlap / host-inside-host-suffix
 - left: `HOST,launcher-website-prod07.ol.epicgames.com -> 游戏商店 (local-game-store-launcher-website-prod07-ol-epicgames-com)`
 - right: `HOST-SUFFIX,ol.epicgames.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,launcher-website-prod07.ol.epicgames.com -> 游戏商店 (local-game-store-launcher-website-prod07-ol-epicgames-com)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1707. semantic-overlap / host-inside-host-suffix
+### 1706. semantic-overlap / host-inside-host-suffix
 - left: `HOST,accounts.launcher-website-prod07.ol.epicgames.com -> 游戏商店 (local-game-store-accounts-launcher-website-prod07-ol-epicgames-com)`
 - right: `HOST-SUFFIX,ol.epicgames.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,accounts.launcher-website-prod07.ol.epicgames.com -> 游戏商店 (local-game-store-accounts-launcher-website-prod07-ol-epicgames-com)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1708. semantic-overlap / host-inside-host-suffix
+### 1707. semantic-overlap / host-inside-host-suffix
 - left: `HOST,accountportal-website-prod07.ol.epicgames.com -> 游戏商店 (local-game-store-accountportal-website-prod07-ol-epicgames-com)`
 - right: `HOST-SUFFIX,ol.epicgames.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,accountportal-website-prod07.ol.epicgames.com -> 游戏商店 (local-game-store-accountportal-website-prod07-ol-epicgames-com)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## game-store ↔ proxy
 
-### 1709. exact-policy / same-rule-different-policy
+### 1708. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,steamcommunity.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,steamcommunity.com -> 游戏商店 (local-game-store-steamcommunity-com)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,steamcommunity.com -> 游戏商店 (local-game-store-steamcommunity-com)` (An explicit value-category override applies to this exact conflict.)
 
 ## china-services ↔ proxy
 
-### 1710. semantic-overlap / host-inside-host-suffix
+### 1709. semantic-overlap / host-inside-host-suffix
 - left: `HOST,login.alibaba.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,alibaba.com -> direct (blackmatrix-china-services-alibaba)`
 - decision: `ordered-overlap` -> `HOST,login.alibaba.com -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1711. semantic-overlap / host-inside-host-suffix
+### 1710. semantic-overlap / host-inside-host-suffix
 - left: `HOST,merchant-rating.alibaba.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,alibaba.com -> direct (blackmatrix-china-services-alibaba)`
 - decision: `ordered-overlap` -> `HOST,merchant-rating.alibaba.com -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1712. semantic-overlap / host-inside-host-suffix
+### 1711. semantic-overlap / host-inside-host-suffix
 - left: `HOST,c.mi.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,mi.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,c.mi.com -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1713. semantic-overlap / host-inside-host-suffix
+### 1712. semantic-overlap / host-inside-host-suffix
 - left: `HOST,new.c.mi.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,mi.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,new.c.mi.com -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## china-direct ↔ proxy
 
-### 1714. exact-policy / same-rule-different-policy
+### 1713. exact-policy / same-rule-different-policy
 - left: `HOST,itunes.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,itunes.apple.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST,itunes.apple.com -> direct (blackmatrix-direct)` (The configured business-category priority applies to this exact conflict.)
 
-### 1715. semantic-overlap / host-keyword-overlap
+### 1714. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alt1-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt1-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1716. semantic-overlap / host-keyword-overlap
+### 1715. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alt2-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt2-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1717. semantic-overlap / host-keyword-overlap
+### 1716. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alt3-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt3-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1718. semantic-overlap / host-keyword-overlap
+### 1717. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alt4-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt4-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1719. semantic-overlap / host-keyword-overlap
+### 1718. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alt5-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt5-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1720. semantic-overlap / host-keyword-overlap
+### 1719. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alt6-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt6-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1721. semantic-overlap / host-keyword-overlap
+### 1720. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alt7-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt7-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1722. semantic-overlap / host-keyword-overlap
+### 1721. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alt8-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt8-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1723. semantic-overlap / host-keyword-overlap
+### 1722. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)

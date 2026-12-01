@@ -360,7 +360,6 @@ rules:
   - DOMAIN-SUFFIX,abcnews.edgesuite.net,国际媒体
   - DOMAIN-SUFFIX,cn.windowssearch.com,DIRECT
   - DOMAIN-SUFFIX,redirector.gvt1.com,谷歌服务
-  - DOMAIN-SUFFIX,cdn.optimizely.com,国际媒体
   - DOMAIN-SUFFIX,beacons2.gvt2.com,谷歌服务
   - DOMAIN-SUFFIX,beacons3.gvt2.com,谷歌服务
   - DOMAIN-SUFFIX,sdx.microsoft.com,DIRECT

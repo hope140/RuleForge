@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from collections import Counter, defaultdict
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 import ipaddress
 from pathlib import Path
 
@@ -246,6 +246,7 @@ class PriorityPreviewItem:
     status: str
     disposition_reason: str
     reason: str
+    candidate_rule: Rule | None = None
 
     def to_dict(self) -> dict[str, object]:
         return {
@@ -298,8 +299,8 @@ class PriorityPreviewResult:
     def to_dict(self) -> dict[str, object]:
         evidence_by_rule: dict[Rule, list[PriorityPreviewItem]] = defaultdict(list)
         for item in self.items:
-            if item.status == "preview-candidate":
-                evidence_by_rule[item.expected_rule].append(item)
+            if item.candidate_rule is not None:
+                evidence_by_rule[item.candidate_rule].append(item)
         candidates = []
         for rule in self.candidate_rules:
             evidence = evidence_by_rule[rule]
@@ -331,9 +332,10 @@ class PriorityPreviewResult:
 
 def build_priority_preview(resolution: ResolutionResult, *, target: str) -> PriorityPreviewResult:
     live_rules = frozenset(resolution.rules)
+    active_priority = resolution.priority_override_rules
     ordered_rules = order_rules_for_category_providers(
         resolution.rules,
-        priority_rules=resolution.priority_override_rules,
+        priority_rules=active_priority,
     )
     issue_items: list[PriorityPreviewItem] = []
     statuses: Counter[str] = Counter()
@@ -473,26 +475,51 @@ def build_priority_preview(resolution: ResolutionResult, *, target: str) -> Prio
             )
         )
 
+    # Append proposals after the security providers and the resolved priority
+    # rules. Keep an addition only when it changes one of its own witnesses.
+    # Try a covering same-policy suffix first so that a narrower copy is only
+    # kept if it actually contributes another route.
+    proposals = sorted(candidates, key=lambda rule: (
+        any(_candidate_covers(other, rule) for other in candidates),
+        rule_sort_key(rule),
+    ))
+    evidence: dict[Rule, list[RouteProbe]] = defaultdict(list)
+    for item in issue_items:
+        if item.status == "preview-candidate" and item.probe is not None:
+            evidence[item.expected_rule].append(item.probe)
+    candidate_rules: list[Rule] = []
+    preview_routes = ordered_rules
+    for proposal in proposals:
+        if proposal in active_priority:
+            continue
+        trial = order_rules_for_category_providers(
+            resolution.rules, priority_rules=(*active_priority, *candidate_rules, proposal),
+        )
+        if any((hit := simulate_route(trial, witness)) is not None and hit.rule == proposal
+               for witness in evidence[proposal]):
+            candidate_rules.append(proposal)
+            preview_routes = trial
+
+    for index, item in enumerate(issue_items):
+        if item.status != "preview-candidate" or item.probe is None:
+            continue
+        hit = simulate_route(preview_routes, item.probe)
+        if hit is not None and hit.policy == item.expected_rule.policy and hit.rule in candidate_rules:
+            issue_items[index] = replace(item, candidate_rule=hit.rule)
+        else:
+            issue_items[index] = replace(item, status="review-required",
+                                         disposition_reason="priority-insertion-ineffective")
+            statuses["preview-candidate"] -= 1
+            statuses["review-required"] += 1
+    if not statuses["preview-candidate"]:
+        statuses.pop("preview-candidate", None)
+
     issue_items.sort(
         key=lambda item: (
             item.status,
             -_CONFIDENCE_RANK[item.confidence],
             rule_sort_key(item.expected_rule),
             item.relation,
-        )
-    )
-    candidate_rules = tuple(
-        sorted(
-            (
-                candidate
-                for candidate in candidates
-                if not any(
-                    _candidate_covers(other, candidate)
-                    for other in candidates
-                    if other != candidate
-                )
-            ),
-            key=rule_sort_key,
         )
     )
     return PriorityPreviewResult(
@@ -503,7 +530,7 @@ def build_priority_preview(resolution: ResolutionResult, *, target: str) -> Prio
         apple_contract_gap_count=apple_contract_gap_count,
         status_counts=dict(statuses),
         items=tuple(issue_items),
-        candidate_rules=candidate_rules,
+        candidate_rules=tuple(candidate_rules),
     )
 
 

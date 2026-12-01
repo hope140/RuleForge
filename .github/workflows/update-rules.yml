@@ -130,8 +130,9 @@ jobs:
           printf '%s\n' 'proxies:' '  - { name: "Validation Node 2", type: http, server: 127.0.0.1, port: 8081 }' \
             > "$home/proxy_providers/provider-2.yaml"
           "$RUNNER_TEMP/mihomo" -t -d "$home" -f "$GITHUB_WORKSPACE/profiles/mihomo/config.example.yaml"
-          python tools/ruleforge.py sync-mihomo-profile --output "$home/generated-profile.yaml"
-          "$RUNNER_TEMP/mihomo" -t -d "$home" -f "$home/generated-profile.yaml"
+          python tools/validate_mihomo_providers.py --kernel "$RUNNER_TEMP/mihomo" --geodata-dir "$home"
+          RULEFORGE_MIHOMO_BIN="$RUNNER_TEMP/mihomo" RULEFORGE_GEODATA_DIR="$home" \
+            python -m unittest discover -s tests -p 'test_mihomo_dns_runtime.py' -v
 
           test -f outputs/mihomo/curation.json
           test -f outputs/quantumult-x/curation.json
@@ -236,7 +237,7 @@ jobs:
             "https://raw.githubusercontent.com/hope140/RuleForge/${revision}/outputs/quantumult-x/filter_remote.safe.conf"
           cmp -- "$filter" "$filter_download"
 
-          for relative in outputs/quantumult-x/priority-overrides.safe.list outputs/mihomo/rules.safe.yaml profiles/mihomo/config.example.yaml profiles/quantumult-x/config.example.conf; do
+          for relative in outputs/quantumult-x/priority-overrides.safe.list outputs/mihomo/rules.safe.yaml outputs/mihomo/rule-providers.safe.yaml profiles/mihomo/config.example.yaml profiles/quantumult-x/config.example.conf; do
             downloaded="$download_dir/$(basename "$relative")"
             curl --fail --silent --show-error --location --retry 5 --retry-all-errors --retry-delay 3 \
               --output "$downloaded" "https://raw.githubusercontent.com/hope140/RuleForge/${revision}/$relative"

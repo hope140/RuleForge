@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 import fnmatch
 import heapq
 import ipaddress
@@ -319,13 +319,27 @@ def _wildcard_matches_value(pattern: str, value: str) -> bool:
     )
 
 
-def audit_rules(rules: Iterable[Rule]) -> AuditResult:
+def audit_rules(rules: Iterable[Rule], *, target: str | None = None) -> AuditResult:
+    # Conflict identity ignores no-resolve for overlapping literal IPs. In
+    # Mihomo it still controls DNS lookups. Retain that restriction if any
+    # copy for the same selector and policy supplies it, keeping the original
+    # category owner and the upstream raw lines for the duplicate report.
+    restricted_cidrs = set()
+    if target == "mihomo":
+        rules = tuple(rules)
+        restricted_cidrs = {
+            (rule.identity_key, rule.policy)
+            for rule in rules
+            if rule.rule_type in _NETWORK_RULE_TYPES
+            and any(option.casefold() == "no-resolve" for option in rule.options)
+        }
     kept: list[Rule] = []
     duplicates: list[Duplicate] = []
     conflicts: list[Conflict] = []
     exact: dict[tuple[str, str, tuple[str, ...]], list[Rule]] = {}
     for rule in rules:
-        group = exact.setdefault(rule.identity_key, [])
+        identity = rule.identity_key
+        group = exact.setdefault(identity, [])
         previous_same_policy = next(
             (previous for previous in group if previous.policy == rule.policy),
             None,
@@ -333,6 +347,11 @@ def audit_rules(rules: Iterable[Rule]) -> AuditResult:
         if previous_same_policy is not None:
             duplicates.append(Duplicate(previous_same_policy, rule))
             continue
+        if (
+            (identity, rule.policy) in restricted_cidrs
+            and not any(option.casefold() == "no-resolve" for option in rule.options)
+        ):
+            rule = replace(rule, options=(*rule.options, "no-resolve"))
         for previous in group:
             if previous.policy != rule.policy:
                 conflicts.append(
@@ -373,17 +392,18 @@ def audit_rules(rules: Iterable[Rule]) -> AuditResult:
                 for exact_rule in exact_rules:
                     add_overlap(exact_rule, suffix_rule, "host-inside-host-suffix")
 
-    suffix_values = sorted(host_suffix)
-    for index, left_value in enumerate(suffix_values):
-        for right_value in suffix_values[index + 1 :]:
-            if left_value.endswith("." + right_value):
-                for left in host_suffix[left_value]:
-                    for right in host_suffix[right_value]:
-                        add_overlap(left, right, "nested-host-suffix")
-            elif right_value.endswith("." + left_value):
-                for left in host_suffix[left_value]:
-                    for right in host_suffix[right_value]:
-                        add_overlap(left, right, "nested-host-suffix")
+    # Only a label ancestor can be a containing suffix. Sort the matching
+    # pairs lexically to retain the ordering used in reports and decisions.
+    nested_pairs = (
+        tuple(sorted((child, parent)))
+        for child in host_suffix
+        for parent in _parent_domains(child)
+        if parent in host_suffix
+    )
+    for left_value, right_value in sorted(nested_pairs):
+        for left in host_suffix[left_value]:
+            for right in host_suffix[right_value]:
+                add_overlap(left, right, "nested-host-suffix")
 
     specific_domain_rules = [
         rule
@@ -814,8 +834,21 @@ def resolve_conflicts(audit: AuditResult) -> ResolutionResult:
         if len(winners) == 1:
             dominant_exact_rules[identity] = winners[0]
 
+    # A fully decided group with no dominant candidate contains a cycle.
+    # Treat the whole selector as unresolved instead of silently publishing
+    # an empty result after removing each pair's loser.
+    undecided_groups = {
+        conflict.left.identity_key for conflict, result in exact_results.items() if result is None
+    }
+    cyclic_groups = exact_groups.keys() - dominant_exact_rules.keys() - undecided_groups
     for conflict in audit.conflicts:
         if conflict.kind == "exact-policy":
+            if conflict.left.identity_key in cyclic_groups:
+                unresolved_rules.update((conflict.left, conflict.right))
+                decisions.append(ConflictDecision(
+                    conflict, "unresolved", reason="Exact-selector preferences form a cycle with no dominant winner.",
+                ))
+                continue
             exact = exact_results[conflict]
             if exact is not None:
                 winner, loser, decision, reason = exact

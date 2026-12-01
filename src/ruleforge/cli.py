@@ -16,7 +16,6 @@ from .audit import RoutingOrderError, audit_rules, resolve_conflicts
 from .curation import curate_rules
 from .fetch import FetchError, fetch_source
 from .manifest import ManifestError, load_manifest
-from .parsers import parse_resource
 from .preflight import TARGETS, render_target
 from .release_guard import check_release
 from .preview import build_priority_preview, render_priority_preview_markdown
@@ -118,6 +117,7 @@ def _build(args: argparse.Namespace) -> int:
     all_rules = []
     parse_issues = []
     fetch_errors = []
+    unsupported = []
     source_metadata = []
     metadata_cache: dict[str, bytes] = {}
     for source in sources:
@@ -127,6 +127,7 @@ def _build(args: argparse.Namespace) -> int:
             resource = fetch_source(
                 source,
                 cache_dir,
+                target=target,
                 timeout=args.timeout,
                 offline=args.offline,
                 refresh=args.refresh,
@@ -135,7 +136,9 @@ def _build(args: argparse.Namespace) -> int:
         except FetchError as exc:
             fetch_errors.append(str(exc))
             continue
-        result = parse_resource(resource.text, source)
+        result = resource.parsed
+        if target == "mihomo":
+            unsupported.extend(resource.unsupported_mihomo_rules)
         all_rules.extend(result.rules)
         parse_issues.extend(issue.to_dict() for issue in result.issues)
         if not result.rules:
@@ -182,9 +185,16 @@ def _build(args: argparse.Namespace) -> int:
             )
         return 1
 
-    candidate_audit = audit_rules(all_rules)
+    if unsupported:
+        sample = ", ".join(
+            f"{rule.source_id}:{rule.line_number}:{rule.rule_type}" for rule in unsupported[:10]
+        )
+        print(f"error: unsupported Mihomo rules={len(unsupported)} sample={sample}", file=sys.stderr)
+        return 3
+
+    candidate_audit = audit_rules(all_rules, target=target)
     curation = curate_rules(all_rules)
-    audit = audit_rules(curation.rules)
+    audit = audit_rules(curation.rules, target=target)
     resolution = resolve_conflicts(audit)
     priority_override_rules = resolution.priority_override_rules
     priority_preview = build_priority_preview(resolution, target=target)
@@ -200,22 +210,6 @@ def _build(args: argparse.Namespace) -> int:
                 f"{previous_policy!r} and {source.policy!r}"
             )
         category_policies[source.category] = source.policy
-    if target == "mihomo":
-        unsupported = []
-        for rule in all_rules:
-            try:
-                rule.to_mihomo()
-            except ValueError:
-                unsupported.append(rule)
-        if unsupported:
-            sample = ", ".join(
-                f"{rule.source_id}:{rule.line_number}:{rule.rule_type}" for rule in unsupported[:10]
-            )
-            print(
-                f"error: unsupported Mihomo rules={len(unsupported)} sample={sample}",
-                file=sys.stderr,
-            )
-            return 3
     if diagnostics_dir is not None:
         unresolved = resolution.unresolved_decisions
         counts = Counter(

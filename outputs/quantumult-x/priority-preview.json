@@ -2,24 +2,45 @@
   "mode": "preview-only",
   "active": false,
   "target": "quantumult-x",
-  "ordered_overlap_count": 1518,
-  "live_cross_category_count": 702,
+  "ordered_overlap_count": 1517,
+  "live_cross_category_count": 701,
   "discarded_overlap_count": 816,
   "apple_contract_gap_count": 0,
   "actual_policy_mismatch_count": 6,
-  "preview_candidate_decision_count": 4,
-  "preview_candidate_rule_count": 4,
-  "review_required_count": 2,
+  "preview_candidate_decision_count": 0,
+  "preview_candidate_rule_count": 0,
+  "review_required_count": 6,
   "unwitnessed_count": 0,
   "status_counts": {
-    "enforced": 627,
+    "enforced": 626,
     "equivalent-policy": 69,
-    "preview-candidate": 4,
-    "review-required": 2
+    "review-required": 6
   },
-  "override_candidates": [
+  "override_candidates": [],
+  "items": [
     {
-      "rule": {
+      "relation": "host-keyword-overlap",
+      "confidence": "high",
+      "method": "security-contract",
+      "status": "review-required",
+      "disposition_reason": "third-rule-interference",
+      "reason": "Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.",
+      "probe": {
+        "domain": "googletraveladservices-cn.com",
+        "ip": null,
+        "process": null,
+        "destination_port": null,
+        "inbound_port": null
+      },
+      "expected_rule": {
+        "source_id": "rulego-advertising",
+        "category": "reject",
+        "policy": "reject",
+        "rule_type": "HOST-KEYWORD",
+        "value": "adservice",
+        "line_number": 3
+      },
+      "compared_rule": {
         "source_id": "continuity-google",
         "category": "google",
         "policy": "谷歌服务",
@@ -27,15 +48,40 @@
         "value": "googletraveladservices-cn.com",
         "line_number": 35
       },
-      "rendered_rule": "host,googletraveladservices-cn.com,谷歌服务",
-      "confidence": "medium",
-      "evidence_count": 1,
-      "witnesses": [
-        "googletraveladservices-cn.com"
-      ]
+      "actual_rule": {
+        "source_id": "rulego-direct-plus",
+        "category": "direct-exception",
+        "policy": "direct",
+        "rule_type": "HOST-SUFFIX",
+        "value": "googletraveladservices-cn.com",
+        "line_number": 18
+      },
+      "expected_policy": "reject",
+      "actual_policy": "direct"
     },
     {
-      "rule": {
+      "relation": "host-keyword-overlap",
+      "confidence": "high",
+      "method": "security-contract",
+      "status": "review-required",
+      "disposition_reason": "third-rule-interference",
+      "reason": "Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.",
+      "probe": {
+        "domain": "googletraveladservices.com",
+        "ip": null,
+        "process": null,
+        "destination_port": null,
+        "inbound_port": null
+      },
+      "expected_rule": {
+        "source_id": "rulego-advertising",
+        "category": "reject",
+        "policy": "reject",
+        "rule_type": "HOST-KEYWORD",
+        "value": "adservice",
+        "line_number": 3
+      },
+      "compared_rule": {
         "source_id": "continuity-google",
         "category": "google",
         "policy": "谷歌服务",
@@ -43,53 +89,23 @@
         "value": "googletraveladservices.com",
         "line_number": 47
       },
-      "rendered_rule": "host,googletraveladservices.com,谷歌服务",
-      "confidence": "medium",
-      "evidence_count": 1,
-      "witnesses": [
-        "googletraveladservices.com"
-      ]
-    },
-    {
-      "rule": {
-        "source_id": "blackmatrix-microsoft",
-        "category": "microsoft",
-        "policy": "全球加速",
-        "rule_type": "HOST",
-        "value": "ctldl.windowsupdate.com",
-        "line_number": 16
+      "actual_rule": {
+        "source_id": "rulego-direct-plus",
+        "category": "direct-exception",
+        "policy": "direct",
+        "rule_type": "HOST-SUFFIX",
+        "value": "googletraveladservices.com",
+        "line_number": 17
       },
-      "rendered_rule": "host,ctldl.windowsupdate.com,全球加速",
-      "confidence": "medium",
-      "evidence_count": 1,
-      "witnesses": [
-        "ctldl.windowsupdate.com"
-      ]
+      "expected_policy": "reject",
+      "actual_policy": "direct"
     },
-    {
-      "rule": {
-        "source_id": "blackmatrix-microsoft",
-        "category": "microsoft",
-        "policy": "全球加速",
-        "rule_type": "HOST",
-        "value": "officecdn.microsoft.com",
-        "line_number": 30
-      },
-      "rendered_rule": "host,officecdn.microsoft.com,全球加速",
-      "confidence": "medium",
-      "evidence_count": 1,
-      "witnesses": [
-        "officecdn.microsoft.com"
-      ]
-    }
-  ],
-  "items": [
     {
       "relation": "host-inside-host-suffix",
       "confidence": "medium",
       "method": "specificity",
-      "status": "preview-candidate",
-      "disposition_reason": "direct-blocker-candidate",
+      "status": "review-required",
+      "disposition_reason": "priority-insertion-ineffective",
       "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap.",
       "probe": {
         "domain": "googletraveladservices-cn.com",
@@ -129,8 +145,8 @@
       "relation": "host-inside-host-suffix",
       "confidence": "medium",
       "method": "specificity",
-      "status": "preview-candidate",
-      "disposition_reason": "direct-blocker-candidate",
+      "status": "review-required",
+      "disposition_reason": "priority-insertion-ineffective",
       "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap.",
       "probe": {
         "domain": "googletraveladservices.com",
@@ -170,8 +186,8 @@
       "relation": "host-inside-host-suffix",
       "confidence": "medium",
       "method": "specificity",
-      "status": "preview-candidate",
-      "disposition_reason": "direct-blocker-candidate",
+      "status": "review-required",
+      "disposition_reason": "priority-insertion-ineffective",
       "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap.",
       "probe": {
         "domain": "ctldl.windowsupdate.com",
@@ -211,8 +227,8 @@
       "relation": "host-inside-host-suffix",
       "confidence": "medium",
       "method": "specificity",
-      "status": "preview-candidate",
-      "disposition_reason": "direct-blocker-candidate",
+      "status": "review-required",
+      "disposition_reason": "priority-insertion-ineffective",
       "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap.",
       "probe": {
         "domain": "officecdn.microsoft.com",
@@ -246,88 +262,6 @@
         "line_number": 1
       },
       "expected_policy": "全球加速",
-      "actual_policy": "direct"
-    },
-    {
-      "relation": "host-keyword-overlap",
-      "confidence": "high",
-      "method": "security-contract",
-      "status": "review-required",
-      "disposition_reason": "third-rule-interference",
-      "reason": "Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.",
-      "probe": {
-        "domain": "googletraveladservices-cn.com",
-        "ip": null,
-        "process": null,
-        "destination_port": null,
-        "inbound_port": null
-      },
-      "expected_rule": {
-        "source_id": "rulego-advertising",
-        "category": "reject",
-        "policy": "reject",
-        "rule_type": "HOST-KEYWORD",
-        "value": "adservice",
-        "line_number": 3
-      },
-      "compared_rule": {
-        "source_id": "continuity-google",
-        "category": "google",
-        "policy": "谷歌服务",
-        "rule_type": "HOST",
-        "value": "googletraveladservices-cn.com",
-        "line_number": 35
-      },
-      "actual_rule": {
-        "source_id": "rulego-direct-plus",
-        "category": "direct-exception",
-        "policy": "direct",
-        "rule_type": "HOST-SUFFIX",
-        "value": "googletraveladservices-cn.com",
-        "line_number": 18
-      },
-      "expected_policy": "reject",
-      "actual_policy": "direct"
-    },
-    {
-      "relation": "host-keyword-overlap",
-      "confidence": "high",
-      "method": "security-contract",
-      "status": "review-required",
-      "disposition_reason": "third-rule-interference",
-      "reason": "Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.",
-      "probe": {
-        "domain": "googletraveladservices.com",
-        "ip": null,
-        "process": null,
-        "destination_port": null,
-        "inbound_port": null
-      },
-      "expected_rule": {
-        "source_id": "rulego-advertising",
-        "category": "reject",
-        "policy": "reject",
-        "rule_type": "HOST-KEYWORD",
-        "value": "adservice",
-        "line_number": 3
-      },
-      "compared_rule": {
-        "source_id": "continuity-google",
-        "category": "google",
-        "policy": "谷歌服务",
-        "rule_type": "HOST",
-        "value": "googletraveladservices.com",
-        "line_number": 47
-      },
-      "actual_rule": {
-        "source_id": "rulego-direct-plus",
-        "category": "direct-exception",
-        "policy": "direct",
-        "rule_type": "HOST-SUFFIX",
-        "value": "googletraveladservices.com",
-        "line_number": 17
-      },
-      "expected_policy": "reject",
       "actual_policy": "direct"
     }
   ]

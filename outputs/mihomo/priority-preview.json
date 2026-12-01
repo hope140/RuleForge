@@ -2,140 +2,24 @@
   "mode": "preview-only",
   "active": false,
   "target": "mihomo",
-  "ordered_overlap_count": 1415,
-  "live_cross_category_count": 624,
+  "ordered_overlap_count": 1414,
+  "live_cross_category_count": 623,
   "discarded_overlap_count": 791,
   "apple_contract_gap_count": 0,
   "actual_policy_mismatch_count": 4,
-  "preview_candidate_decision_count": 2,
-  "preview_candidate_rule_count": 2,
-  "review_required_count": 2,
+  "preview_candidate_decision_count": 0,
+  "preview_candidate_rule_count": 0,
+  "review_required_count": 4,
   "unwitnessed_count": 0,
   "status_counts": {
-    "enforced": 575,
+    "enforced": 574,
     "enforced-by-specific-service-rule": 2,
     "equivalent-policy": 43,
-    "preview-candidate": 2,
-    "review-required": 2
+    "review-required": 4
   },
-  "override_candidates": [
-    {
-      "rule": {
-        "source_id": "continuity-google",
-        "category": "google",
-        "policy": "谷歌服务",
-        "rule_type": "HOST",
-        "value": "googletraveladservices-cn.com",
-        "line_number": 35
-      },
-      "rendered_rule": "DOMAIN,googletraveladservices-cn.com",
-      "confidence": "medium",
-      "evidence_count": 1,
-      "witnesses": [
-        "googletraveladservices-cn.com"
-      ]
-    },
-    {
-      "rule": {
-        "source_id": "continuity-google",
-        "category": "google",
-        "policy": "谷歌服务",
-        "rule_type": "HOST",
-        "value": "googletraveladservices.com",
-        "line_number": 47
-      },
-      "rendered_rule": "DOMAIN,googletraveladservices.com",
-      "confidence": "medium",
-      "evidence_count": 1,
-      "witnesses": [
-        "googletraveladservices.com"
-      ]
-    }
-  ],
+  "override_candidates": [],
   "items": [
     {
-      "relation": "host-inside-host-suffix",
-      "confidence": "medium",
-      "method": "specificity",
-      "status": "preview-candidate",
-      "disposition_reason": "direct-blocker-candidate",
-      "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap.",
-      "probe": {
-        "domain": "googletraveladservices-cn.com",
-        "ip": null,
-        "process": null,
-        "destination_port": null,
-        "inbound_port": null
-      },
-      "expected_rule": {
-        "source_id": "continuity-google",
-        "category": "google",
-        "policy": "谷歌服务",
-        "rule_type": "HOST",
-        "value": "googletraveladservices-cn.com",
-        "line_number": 35
-      },
-      "compared_rule": {
-        "source_id": "rulego-direct-plus",
-        "category": "direct-exception",
-        "policy": "direct",
-        "rule_type": "HOST-SUFFIX",
-        "value": "googletraveladservices-cn.com",
-        "line_number": 18
-      },
-      "actual_rule": {
-        "source_id": "rulego-direct-plus",
-        "category": "direct-exception",
-        "policy": "direct",
-        "rule_type": "HOST-SUFFIX",
-        "value": "googletraveladservices-cn.com",
-        "line_number": 18
-      },
-      "expected_policy": "谷歌服务",
-      "actual_policy": "direct"
-    },
-    {
-      "relation": "host-inside-host-suffix",
-      "confidence": "medium",
-      "method": "specificity",
-      "status": "preview-candidate",
-      "disposition_reason": "direct-blocker-candidate",
-      "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap.",
-      "probe": {
-        "domain": "googletraveladservices.com",
-        "ip": null,
-        "process": null,
-        "destination_port": null,
-        "inbound_port": null
-      },
-      "expected_rule": {
-        "source_id": "continuity-google",
-        "category": "google",
-        "policy": "谷歌服务",
-        "rule_type": "HOST",
-        "value": "googletraveladservices.com",
-        "line_number": 47
-      },
-      "compared_rule": {
-        "source_id": "rulego-direct-plus",
-        "category": "direct-exception",
-        "policy": "direct",
-        "rule_type": "HOST-SUFFIX",
-        "value": "googletraveladservices.com",
-        "line_number": 17
-      },
-      "actual_rule": {
-        "source_id": "rulego-direct-plus",
-        "category": "direct-exception",
-        "policy": "direct",
-        "rule_type": "HOST-SUFFIX",
-        "value": "googletraveladservices.com",
-        "line_number": 17
-      },
-      "expected_policy": "谷歌服务",
-      "actual_policy": "direct"
-    },
-    {
       "relation": "host-keyword-overlap",
       "confidence": "high",
       "method": "security-contract",
@@ -215,6 +99,88 @@
         "line_number": 17
       },
       "expected_policy": "reject",
+      "actual_policy": "direct"
+    },
+    {
+      "relation": "host-inside-host-suffix",
+      "confidence": "medium",
+      "method": "specificity",
+      "status": "review-required",
+      "disposition_reason": "priority-insertion-ineffective",
+      "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap.",
+      "probe": {
+        "domain": "googletraveladservices-cn.com",
+        "ip": null,
+        "process": null,
+        "destination_port": null,
+        "inbound_port": null
+      },
+      "expected_rule": {
+        "source_id": "continuity-google",
+        "category": "google",
+        "policy": "谷歌服务",
+        "rule_type": "HOST",
+        "value": "googletraveladservices-cn.com",
+        "line_number": 35
+      },
+      "compared_rule": {
+        "source_id": "rulego-direct-plus",
+        "category": "direct-exception",
+        "policy": "direct",
+        "rule_type": "HOST-SUFFIX",
+        "value": "googletraveladservices-cn.com",
+        "line_number": 18
+      },
+      "actual_rule": {
+        "source_id": "rulego-direct-plus",
+        "category": "direct-exception",
+        "policy": "direct",
+        "rule_type": "HOST-SUFFIX",
+        "value": "googletraveladservices-cn.com",
+        "line_number": 18
+      },
+      "expected_policy": "谷歌服务",
+      "actual_policy": "direct"
+    },
+    {
+      "relation": "host-inside-host-suffix",
+      "confidence": "medium",
+      "method": "specificity",
+      "status": "review-required",
+      "disposition_reason": "priority-insertion-ineffective",
+      "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap.",
+      "probe": {
+        "domain": "googletraveladservices.com",
+        "ip": null,
+        "process": null,
+        "destination_port": null,
+        "inbound_port": null
+      },
+      "expected_rule": {
+        "source_id": "continuity-google",
+        "category": "google",
+        "policy": "谷歌服务",
+        "rule_type": "HOST",
+        "value": "googletraveladservices.com",
+        "line_number": 47
+      },
+      "compared_rule": {
+        "source_id": "rulego-direct-plus",
+        "category": "direct-exception",
+        "policy": "direct",
+        "rule_type": "HOST-SUFFIX",
+        "value": "googletraveladservices.com",
+        "line_number": 17
+      },
+      "actual_rule": {
+        "source_id": "rulego-direct-plus",
+        "category": "direct-exception",
+        "policy": "direct",
+        "rule_type": "HOST-SUFFIX",
+        "value": "googletraveladservices.com",
+        "line_number": 17
+      },
+      "expected_policy": "谷歌服务",
       "actual_policy": "direct"
     }
   ]

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+import ipaddress
 import re
 
 from .model import QUANTUMULTX_OPTIONS, Rule, Source
@@ -127,6 +128,16 @@ def parse_resource(text: str, source: Source) -> ParseResult:
         if not value:
             issues.append(ParseIssue(source.id, line_number, "empty rule value", stripped))
             continue
+        if rule_type in {"IP-CIDR", "IP6-CIDR"}:
+            family = 4 if rule_type == "IP-CIDR" else 6
+            try:
+                network = ipaddress.ip_network(value, strict=False)
+                if (network.version != family or "%" in value
+                        or value.partition("/")[2] != str(network.prefixlen)):
+                    raise ValueError
+            except ValueError:
+                issues.append(ParseIssue(source.id, line_number, f"invalid IPv{family} CIDR: {value}", stripped))
+                continue
         rules.append(
             Rule(
                 source_id=source.id,

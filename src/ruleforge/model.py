@@ -41,9 +41,9 @@ def _semantic_options(rule_type: str, options: tuple[str, ...]) -> tuple[str, ..
         name = option.split("=", 1)[0].casefold()
         if name in AUDIT_IGNORED_OPTIONS:
             continue
-        # no-resolve does not change matching for a literal IP network.  If it
-        # remains in the identity, the same CIDR can be rendered twice with
-        # different policies and bypass exact-conflict detection.
+        # Both variants match a literal destination IP. Group them for
+        # conflict detection; the target audit preserves DNS restrictions
+        # when merging same-policy Mihomo copies.
         if rule_type in LITERAL_IP_RULE_TYPES and name == "no-resolve":
             continue
         result.append(option)

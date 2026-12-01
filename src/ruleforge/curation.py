@@ -91,6 +91,8 @@ CATEGORY_RULE_EXCLUSIONS = frozenset(
         ("apple", "HOST-SUFFIX", "digicert.com"),
         ("china-direct", "PROCESS-NAME", "qbittorrent*"),
         ("global-media", "HOST", "www.amazon.com"),
+        ("global-media", "HOST", "cdn.optimizely.com"),
+        ("global-media", "HOST-SUFFIX", "cdn.optimizely.com"),
         ("ai", "HOST", "storage.googleapis.com"),
         ("ai", "HOST-SUFFIX", "storage.googleapis.com"),
     }

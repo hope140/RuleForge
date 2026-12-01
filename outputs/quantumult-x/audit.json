@@ -1,9 +1,9 @@
 {
-  "kept_rule_count": 13693,
-  "safe_rule_count": 13493,
-  "conflicted_rule_count": 1627,
+  "kept_rule_count": 13692,
+  "safe_rule_count": 13492,
+  "conflicted_rule_count": 1625,
   "duplicate_count": 1439,
-  "conflict_count": 1723,
+  "conflict_count": 1722,
   "shared_infrastructure_risk_count": 16,
   "duplicates": [
     {
@@ -51344,32 +51344,6 @@
       "kind": "semantic-overlap",
       "relation": "nested-host-suffix",
       "left": {
-        "source_id": "blackmatrix-global-media-disney",
-        "source_format": "quantumult-x",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "rule_type": "HOST-SUFFIX",
-        "value": "cdn.optimizely.com",
-        "options": [],
-        "line_number": 25,
-        "raw": "HOST-SUFFIX,cdn.optimizely.com,Disney"
-      },
-      "right": {
-        "source_id": "blackmatrix-microsoft",
-        "source_format": "quantumult-x",
-        "category": "microsoft",
-        "policy": "全球加速",
-        "rule_type": "HOST-SUFFIX",
-        "value": "optimizely.com",
-        "options": [],
-        "line_number": 558,
-        "raw": "HOST-SUFFIX,optimizely.com,Microsoft"
-      }
-    },
-    {
-      "kind": "semantic-overlap",
-      "relation": "nested-host-suffix",
-      "left": {
         "source_id": "local-windows-search-cn",
         "source_format": "quantumult-x",
         "category": "china-direct",
@@ -79631,12 +79605,12 @@
       "value": "azurefd.net"
     }
   ],
-  "conflict_free_rule_count": 12066,
-  "resolved_rule_count": 13493,
+  "conflict_free_rule_count": 12067,
+  "resolved_rule_count": 13492,
   "resolution": {
-    "resolved_rule_count": 13493,
+    "resolved_rule_count": 13492,
     "rejected_rule_count": 200,
-    "resolved_conflict_count": 1723,
+    "resolved_conflict_count": 1722,
     "blackmatrix_preferred_conflict_count": 0,
     "source_preferred_conflict_count": 0,
     "direct_preferred_conflict_count": 0,
@@ -79645,8 +79619,8 @@
     "value_category_preferred_conflict_count": 69,
     "protective_reject_conflict_count": 14,
     "fallback_conflict_count": 0,
-    "priority_override_rule_count": 96,
-    "ordered_overlap_count": 1518,
+    "priority_override_rule_count": 95,
+    "ordered_overlap_count": 1517,
     "unresolved_conflict_count": 0,
     "decisions": [
       {
@@ -92505,26 +92479,6 @@
           "category": "microsoft",
           "rule_type": "HOST-SUFFIX",
           "value": "microsoft.com",
-          "policy": "全球加速"
-        },
-        "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap."
-      },
-      {
-        "kind": "semantic-overlap",
-        "relation": "nested-host-suffix",
-        "decision": "ordered-overlap",
-        "winner": {
-          "source_id": "blackmatrix-global-media-disney",
-          "category": "global-media",
-          "rule_type": "HOST-SUFFIX",
-          "value": "cdn.optimizely.com",
-          "policy": "国际媒体"
-        },
-        "loser": {
-          "source_id": "blackmatrix-microsoft",
-          "category": "microsoft",
-          "rule_type": "HOST-SUFFIX",
-          "value": "optimizely.com",
           "policy": "全球加速"
         },
         "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap."
@@ -121553,23 +121507,6 @@
           "category": "microsoft",
           "rule_type": "HOST-SUFFIX",
           "value": "microsoft.com",
-          "policy": "全球加速"
-        },
-        "reason": "A more specific rule must be evaluated before its broader overlap."
-      },
-      {
-        "before": {
-          "source_id": "blackmatrix-global-media-disney",
-          "category": "global-media",
-          "rule_type": "HOST-SUFFIX",
-          "value": "cdn.optimizely.com",
-          "policy": "国际媒体"
-        },
-        "after": {
-          "source_id": "blackmatrix-microsoft",
-          "category": "microsoft",
-          "rule_type": "HOST-SUFFIX",
-          "value": "optimizely.com",
           "policy": "全球加速"
         },
         "reason": "A more specific rule must be evaluated before its broader overlap."

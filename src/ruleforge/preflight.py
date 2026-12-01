@@ -10,7 +10,7 @@ from pathlib import Path
 TARGETS = ("quantumult-x", "mihomo")
 EXTRA_FILES = {
     "quantumult-x": ("filter_remote.safe.conf", "priority-overrides.safe.list"),
-    "mihomo": ("rules.safe.yaml",),
+    "mihomo": ("rules.safe.yaml", "rule-providers.safe.yaml"),
 }
 
 

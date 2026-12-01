@@ -5,21 +5,18 @@
 ## 摘要
 
 - 目标：`quantumult-x`
-- 存活的跨分类重叠：702
+- 存活的跨分类重叠：701
 - 实际策略不一致：6
 - Apple 统一策略缺口：0
-- 可自动生成的候选规则：4
-- 仍需审阅：2
+- 可自动生成的候选规则：0
+- 仍需审阅：6
 - 无法构造验证样例：0
 
 ## 候选优先规则
 
 | 规则 | 分类 | 策略 | 可信度 | 证据数 | 验证样例 |
 | --- | --- | --- | --- | ---: | --- |
-| `host,googletraveladservices-cn.com,谷歌服务` | `google` | `谷歌服务` | medium | 1 | `googletraveladservices-cn.com` |
-| `host,googletraveladservices.com,谷歌服务` | `google` | `谷歌服务` | medium | 1 | `googletraveladservices.com` |
-| `host,ctldl.windowsupdate.com,全球加速` | `microsoft` | `全球加速` | medium | 1 | `ctldl.windowsupdate.com` |
-| `host,officecdn.microsoft.com,全球加速` | `microsoft` | `全球加速` | medium | 1 | `officecdn.microsoft.com` |
+| 无 |  |  |  | 0 |  |
 
 ## 未自动处理的差异
 
@@ -27,3 +24,7 @@
 | --- | --- | --- | --- | --- |
 | `googletraveladservices-cn.com` | `reject` | `direct` | `host-keyword-overlap` | third-rule-interference / security-contract / high |
 | `googletraveladservices.com` | `reject` | `direct` | `host-keyword-overlap` | third-rule-interference / security-contract / high |
+| `googletraveladservices-cn.com` | `谷歌服务` | `direct` | `host-inside-host-suffix` | priority-insertion-ineffective / specificity / medium |
+| `googletraveladservices.com` | `谷歌服务` | `direct` | `host-inside-host-suffix` | priority-insertion-ineffective / specificity / medium |
+| `ctldl.windowsupdate.com` | `全球加速` | `direct` | `host-inside-host-suffix` | priority-insertion-ineffective / specificity / medium |
+| `officecdn.microsoft.com` | `全球加速` | `direct` | `host-inside-host-suffix` | priority-insertion-ineffective / specificity / medium |

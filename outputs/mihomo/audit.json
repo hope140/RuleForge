@@ -1,9 +1,9 @@
 {
-  "kept_rule_count": 13429,
-  "safe_rule_count": 13239,
-  "conflicted_rule_count": 1527,
+  "kept_rule_count": 13428,
+  "safe_rule_count": 13238,
+  "conflicted_rule_count": 1525,
   "duplicate_count": 1377,
-  "conflict_count": 1610,
+  "conflict_count": 1609,
   "shared_infrastructure_risk_count": 16,
   "duplicates": [
     {
@@ -7266,7 +7266,9 @@
         "policy": "全球加速",
         "rule_type": "IP-CIDR",
         "value": "125.209.208.0/20",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 22,
         "raw": "IP-CIDR,125.209.208.0/20"
       },
@@ -7292,7 +7294,9 @@
         "policy": "全球加速",
         "rule_type": "IP-CIDR",
         "value": "147.92.128.0/17",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 28,
         "raw": "IP-CIDR,147.92.128.0/17"
       },
@@ -11572,7 +11576,9 @@
         "policy": "AI",
         "rule_type": "IP-CIDR",
         "value": "24.199.123.28/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 44,
         "raw": "IP-CIDR,24.199.123.28/32"
       },
@@ -11598,7 +11604,9 @@
         "policy": "AI",
         "rule_type": "IP-CIDR",
         "value": "64.23.132.171/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 45,
         "raw": "IP-CIDR,64.23.132.171/32"
       },
@@ -29120,7 +29128,9 @@
         "policy": "谷歌服务",
         "rule_type": "IP-CIDR",
         "value": "173.194.0.0/16",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 704,
         "raw": "IP-CIDR,173.194.0.0/16"
       },
@@ -29146,7 +29156,9 @@
         "policy": "谷歌服务",
         "rule_type": "IP-CIDR",
         "value": "74.125.0.0/16",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 706,
         "raw": "IP-CIDR,74.125.0.0/16"
       },
@@ -30156,7 +30168,9 @@
         "policy": "Netflix",
         "rule_type": "IP6-CIDR",
         "value": "2620:10c:7000::/44",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 1166,
         "raw": "IP-CIDR6,2620:10c:7000::/44"
       },
@@ -30182,7 +30196,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "13.113.244.25/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 67,
         "raw": "IP-CIDR,13.113.244.25/32"
       },
@@ -30208,7 +30224,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "18.246.224.18/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 513,
         "raw": "IP-CIDR,18.246.224.18/32"
       },
@@ -30234,7 +30252,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "3.228.182.10/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 672,
         "raw": "IP-CIDR,3.228.182.10/32"
       },
@@ -30260,7 +30280,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "3.228.182.100/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 673,
         "raw": "IP-CIDR,3.228.182.100/32"
       },
@@ -30286,7 +30308,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "3.228.182.5/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 676,
         "raw": "IP-CIDR,3.228.182.5/32"
       },
@@ -30312,7 +30336,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "3.239.157.19/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 708,
         "raw": "IP-CIDR,3.239.157.19/32"
       },
@@ -30338,7 +30364,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "3.251.220.215/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 749,
         "raw": "IP-CIDR,3.251.220.215/32"
       },
@@ -30364,7 +30392,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "34.226.106.180/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 872,
         "raw": "IP-CIDR,34.226.106.180/32"
       },
@@ -30390,7 +30420,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "34.231.114.205/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 875,
         "raw": "IP-CIDR,34.231.114.205/32"
       },
@@ -30416,7 +30448,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "34.231.213.21/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 876,
         "raw": "IP-CIDR,34.231.213.21/32"
       },
@@ -30442,7 +30476,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "70.232.86.126/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 1146,
         "raw": "IP-CIDR,70.232.86.126/32"
       },
@@ -30468,7 +30504,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "99.77.55.253/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 1154,
         "raw": "IP-CIDR,99.77.55.253/32"
       },
@@ -30494,7 +30532,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "99.78.238.251/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 1156,
         "raw": "IP-CIDR,99.78.238.251/32"
       },
@@ -30520,7 +30560,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "99.78.238.253/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 1157,
         "raw": "IP-CIDR,99.78.238.253/32"
       },
@@ -30546,7 +30588,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "99.78.238.255/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 1158,
         "raw": "IP-CIDR,99.78.238.255/32"
       },
@@ -30572,7 +30616,9 @@
         "policy": "Netflix",
         "rule_type": "IP6-CIDR",
         "value": "2607:fb10::/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 1165,
         "raw": "IP-CIDR6,2607:fb10::/32"
       },
@@ -30598,7 +30644,9 @@
         "policy": "Netflix",
         "rule_type": "IP6-CIDR",
         "value": "2a00:86c0::/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 1167,
         "raw": "IP-CIDR6,2a00:86c0::/32"
       },
@@ -30624,7 +30672,9 @@
         "policy": "Netflix",
         "rule_type": "IP6-CIDR",
         "value": "2a03:5640::/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 1168,
         "raw": "IP-CIDR6,2a03:5640::/32"
       },
@@ -30650,7 +30700,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "203.75.84.0/24",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 542,
         "raw": "IP-CIDR,203.75.84.0/24"
       },
@@ -30676,7 +30728,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "210.0.153.0/24",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 548,
         "raw": "IP-CIDR,210.0.153.0/24"
       },
@@ -30702,7 +30756,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "38.72.126.0/24",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 959,
         "raw": "IP-CIDR,38.72.126.0/24"
       },
@@ -30728,7 +30784,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "8.41.4.0/24",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 1150,
         "raw": "IP-CIDR,8.41.4.0/24"
       },
@@ -30754,7 +30812,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "103.87.204.0/22",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 50,
         "raw": "IP-CIDR,103.87.204.0/22"
       },
@@ -30780,7 +30840,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "185.2.220.0/22",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 534,
         "raw": "IP-CIDR,185.2.220.0/22"
       },
@@ -30806,7 +30868,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "185.9.188.0/22",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 535,
         "raw": "IP-CIDR,185.9.188.0/22"
       },
@@ -30832,7 +30896,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "207.45.72.0/22",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 546,
         "raw": "IP-CIDR,207.45.72.0/22"
       },
@@ -30858,7 +30924,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "208.75.76.0/22",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 547,
         "raw": "IP-CIDR,208.75.76.0/22"
       },
@@ -30884,7 +30952,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "203.198.80.0/21",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 541,
         "raw": "IP-CIDR,203.198.80.0/21"
       },
@@ -30910,7 +30980,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "37.77.184.0/21",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 958,
         "raw": "IP-CIDR,37.77.184.0/21"
       },
@@ -30936,7 +31008,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "108.175.32.0/20",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 63,
         "raw": "IP-CIDR,108.175.32.0/20"
       },
@@ -30962,7 +31036,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "198.45.48.0/20",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 538,
         "raw": "IP-CIDR,198.45.48.0/20"
       },
@@ -30988,7 +31064,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "203.198.0.0/20",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 540,
         "raw": "IP-CIDR,203.198.0.0/20"
       },
@@ -31014,7 +31092,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "198.38.96.0/19",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 537,
         "raw": "IP-CIDR,198.38.96.0/19"
       },
@@ -31040,7 +31120,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "218.102.32.0/19",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 549,
         "raw": "IP-CIDR,218.102.32.0/19"
       },
@@ -31066,7 +31148,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "69.53.224.0/19",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 1144,
         "raw": "IP-CIDR,69.53.224.0/19"
       },
@@ -31092,7 +31176,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "192.173.64.0/18",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 536,
         "raw": "IP-CIDR,192.173.64.0/18"
       },
@@ -31118,7 +31204,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "23.246.0.0/18",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 552,
         "raw": "IP-CIDR,23.246.0.0/18"
       },
@@ -31144,7 +31232,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "219.76.0.0/17",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 550,
         "raw": "IP-CIDR,219.76.0.0/17"
       },
@@ -31170,7 +31260,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "45.57.0.0/17",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 1023,
         "raw": "IP-CIDR,45.57.0.0/17"
       },
@@ -31196,7 +31288,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "64.120.128.0/17",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 1131,
         "raw": "IP-CIDR,64.120.128.0/17"
       },
@@ -31222,7 +31316,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "66.197.128.0/17",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 1143,
         "raw": "IP-CIDR,66.197.128.0/17"
       },
@@ -31248,7 +31344,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "203.116.0.0/16",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 539,
         "raw": "IP-CIDR,203.116.0.0/16"
       },
@@ -31274,7 +31372,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "23.78.0.0/16",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 553,
         "raw": "IP-CIDR,23.78.0.0/16"
       },
@@ -31300,7 +31400,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "54.0.0.0/16",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 1079,
         "raw": "IP-CIDR,54.0.0.0/16"
       },
@@ -32022,7 +32124,9 @@
         "policy": "电报代理",
         "rule_type": "IP6-CIDR",
         "value": "2001:67c:4e8::/48",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 45,
         "raw": "IP-CIDR6,2001:67c:4e8::/48"
       },
@@ -32048,7 +32152,9 @@
         "policy": "电报代理",
         "rule_type": "IP6-CIDR",
         "value": "2001:b28:f23f::/48",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 47,
         "raw": "IP-CIDR6,2001:b28:f23f::/48"
       },
@@ -32074,7 +32180,9 @@
         "policy": "电报代理",
         "rule_type": "IP6-CIDR",
         "value": "2001:b28:f23c::/47",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 46,
         "raw": "IP-CIDR6,2001:b28:f23c::/47"
       },
@@ -32100,7 +32208,9 @@
         "policy": "电报代理",
         "rule_type": "IP-CIDR",
         "value": "139.59.210.98/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 40,
         "raw": "IP-CIDR,139.59.210.98/32"
       },
@@ -32126,7 +32236,9 @@
         "policy": "电报代理",
         "rule_type": "IP-CIDR",
         "value": "196.55.216.167/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 42,
         "raw": "IP-CIDR,196.55.216.167/32"
       },
@@ -32152,7 +32264,9 @@
         "policy": "电报代理",
         "rule_type": "IP-CIDR",
         "value": "109.239.140.0/24",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 39,
         "raw": "IP-CIDR,109.239.140.0/24"
       },
@@ -32178,7 +32292,9 @@
         "policy": "电报代理",
         "rule_type": "IP-CIDR",
         "value": "149.154.160.0/20",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 41,
         "raw": "IP-CIDR,149.154.160.0/20"
       },
@@ -32204,7 +32320,9 @@
         "policy": "电报代理",
         "rule_type": "IP-CIDR",
         "value": "91.108.0.0/16",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 44,
         "raw": "IP-CIDR,91.108.0.0/16"
       },
@@ -37078,7 +37196,9 @@
         "policy": "电报代理",
         "rule_type": "IP-CIDR",
         "value": "149.154.160.0/20",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 41,
         "raw": "IP-CIDR,149.154.160.0/20"
       },
@@ -37106,7 +37226,9 @@
         "policy": "电报代理",
         "rule_type": "IP6-CIDR",
         "value": "2001:b28:f23f::/48",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 47,
         "raw": "IP-CIDR6,2001:b28:f23f::/48"
       },
@@ -37134,7 +37256,9 @@
         "policy": "电报代理",
         "rule_type": "IP6-CIDR",
         "value": "2001:67c:4e8::/48",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 45,
         "raw": "IP-CIDR6,2001:67c:4e8::/48"
       },
@@ -48062,32 +48186,6 @@
         "options": [],
         "line_number": 294,
         "raw": "DOMAIN-SUFFIX,microsoft.com"
-      }
-    },
-    {
-      "kind": "semantic-overlap",
-      "relation": "nested-host-suffix",
-      "left": {
-        "source_id": "blackmatrix-global-media-disney",
-        "source_format": "clash",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "rule_type": "HOST-SUFFIX",
-        "value": "cdn.optimizely.com",
-        "options": [],
-        "line_number": 24,
-        "raw": "DOMAIN-SUFFIX,cdn.optimizely.com"
-      },
-      "right": {
-        "source_id": "blackmatrix-microsoft",
-        "source_format": "clash",
-        "category": "microsoft",
-        "policy": "全球加速",
-        "rule_type": "HOST-SUFFIX",
-        "value": "optimizely.com",
-        "options": [],
-        "line_number": 518,
-        "raw": "DOMAIN-SUFFIX,optimizely.com"
       }
     },
     {
@@ -74418,7 +74516,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "34.226.106.180/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 872,
         "raw": "IP-CIDR,34.226.106.180/32"
       },
@@ -74444,7 +74544,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "34.231.114.205/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 875,
         "raw": "IP-CIDR,34.231.114.205/32"
       },
@@ -74470,7 +74572,9 @@
         "policy": "Netflix",
         "rule_type": "IP-CIDR",
         "value": "34.231.213.21/32",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 876,
         "raw": "IP-CIDR,34.231.213.21/32"
       },
@@ -74496,7 +74600,9 @@
         "policy": "电报代理",
         "rule_type": "IP-CIDR",
         "value": "91.108.0.0/16",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 44,
         "raw": "IP-CIDR,91.108.0.0/16"
       },
@@ -74524,7 +74630,9 @@
         "policy": "电报代理",
         "rule_type": "IP-CIDR",
         "value": "91.108.0.0/16",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 44,
         "raw": "IP-CIDR,91.108.0.0/16"
       },
@@ -74552,7 +74660,9 @@
         "policy": "电报代理",
         "rule_type": "IP-CIDR",
         "value": "91.108.0.0/16",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 44,
         "raw": "IP-CIDR,91.108.0.0/16"
       },
@@ -74580,7 +74690,9 @@
         "policy": "电报代理",
         "rule_type": "IP-CIDR",
         "value": "91.108.0.0/16",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 44,
         "raw": "IP-CIDR,91.108.0.0/16"
       },
@@ -74608,7 +74720,9 @@
         "policy": "电报代理",
         "rule_type": "IP-CIDR",
         "value": "91.108.0.0/16",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 44,
         "raw": "IP-CIDR,91.108.0.0/16"
       },
@@ -74636,7 +74750,9 @@
         "policy": "电报代理",
         "rule_type": "IP-CIDR",
         "value": "91.108.0.0/16",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 44,
         "raw": "IP-CIDR,91.108.0.0/16"
       },
@@ -74664,7 +74780,9 @@
         "policy": "电报代理",
         "rule_type": "IP6-CIDR",
         "value": "2001:b28:f23c::/47",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 46,
         "raw": "IP-CIDR6,2001:b28:f23c::/47"
       },
@@ -74692,7 +74810,9 @@
         "policy": "电报代理",
         "rule_type": "IP6-CIDR",
         "value": "2001:b28:f23c::/47",
-        "options": [],
+        "options": [
+          "no-resolve"
+        ],
         "line_number": 46,
         "raw": "IP-CIDR6,2001:b28:f23c::/47"
       },
@@ -75367,12 +75487,12 @@
       "value": "azurefd.net"
     }
   ],
-  "conflict_free_rule_count": 11902,
-  "resolved_rule_count": 13239,
+  "conflict_free_rule_count": 11903,
+  "resolved_rule_count": 13238,
   "resolution": {
-    "resolved_rule_count": 13239,
+    "resolved_rule_count": 13238,
     "rejected_rule_count": 190,
-    "resolved_conflict_count": 1610,
+    "resolved_conflict_count": 1609,
     "blackmatrix_preferred_conflict_count": 0,
     "source_preferred_conflict_count": 0,
     "direct_preferred_conflict_count": 0,
@@ -75381,8 +75501,8 @@
     "value_category_preferred_conflict_count": 63,
     "protective_reject_conflict_count": 13,
     "fallback_conflict_count": 0,
-    "priority_override_rule_count": 90,
-    "ordered_overlap_count": 1415,
+    "priority_override_rule_count": 89,
+    "ordered_overlap_count": 1414,
     "unresolved_conflict_count": 0,
     "decisions": [
       {
@@ -86761,26 +86881,6 @@
           "category": "microsoft",
           "rule_type": "HOST-SUFFIX",
           "value": "microsoft.com",
-          "policy": "全球加速"
-        },
-        "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap."
-      },
-      {
-        "kind": "semantic-overlap",
-        "relation": "nested-host-suffix",
-        "decision": "ordered-overlap",
-        "winner": {
-          "source_id": "blackmatrix-global-media-disney",
-          "category": "global-media",
-          "rule_type": "HOST-SUFFIX",
-          "value": "cdn.optimizely.com",
-          "policy": "国际媒体"
-        },
-        "loser": {
-          "source_id": "blackmatrix-microsoft",
-          "category": "microsoft",
-          "rule_type": "HOST-SUFFIX",
-          "value": "optimizely.com",
           "policy": "全球加速"
         },
         "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap."
@@ -113941,23 +114041,6 @@
           "category": "microsoft",
           "rule_type": "HOST-SUFFIX",
           "value": "microsoft.com",
-          "policy": "全球加速"
-        },
-        "reason": "A more specific rule must be evaluated before its broader overlap."
-      },
-      {
-        "before": {
-          "source_id": "blackmatrix-global-media-disney",
-          "category": "global-media",
-          "rule_type": "HOST-SUFFIX",
-          "value": "cdn.optimizely.com",
-          "policy": "国际媒体"
-        },
-        "after": {
-          "source_id": "blackmatrix-microsoft",
-          "category": "microsoft",
-          "rule_type": "HOST-SUFFIX",
-          "value": "optimizely.com",
           "policy": "全球加速"
         },
         "reason": "A more specific rule must be evaluated before its broader overlap."
