@@ -2,9 +2,9 @@
   "mode": "preview-only",
   "active": false,
   "target": "quantumult-x",
-  "ordered_overlap_count": 1517,
-  "live_cross_category_count": 701,
-  "discarded_overlap_count": 816,
+  "ordered_overlap_count": 1520,
+  "live_cross_category_count": 703,
+  "discarded_overlap_count": 817,
   "apple_contract_gap_count": 0,
   "actual_policy_mismatch_count": 6,
   "preview_candidate_decision_count": 0,
@@ -13,7 +13,7 @@
   "unwitnessed_count": 0,
   "status_counts": {
     "enforced": 626,
-    "equivalent-policy": 69,
+    "equivalent-policy": 71,
     "review-required": 6
   },
   "override_candidates": [],

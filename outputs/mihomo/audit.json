@@ -1,9 +1,9 @@
 {
-  "kept_rule_count": 13428,
-  "safe_rule_count": 13238,
-  "conflicted_rule_count": 1525,
+  "kept_rule_count": 13429,
+  "safe_rule_count": 13239,
+  "conflicted_rule_count": 1526,
   "duplicate_count": 1377,
-  "conflict_count": 1609,
+  "conflict_count": 1612,
   "shared_infrastructure_risk_count": 16,
   "duplicates": [
     {
@@ -458,7 +458,7 @@
         "rule_type": "HOST",
         "value": "copilot.microsoft.com",
         "options": [],
-        "line_number": 97,
+        "line_number": 98,
         "raw": "DOMAIN,copilot.microsoft.com"
       }
     },
@@ -482,7 +482,7 @@
         "rule_type": "HOST",
         "value": "sydney.bing.com",
         "options": [],
-        "line_number": 98,
+        "line_number": 99,
         "raw": "DOMAIN,sydney.bing.com"
       }
     },
@@ -951,7 +951,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "grazie.ai",
         "options": [],
-        "line_number": 86,
+        "line_number": 87,
         "raw": "DOMAIN-SUFFIX,grazie.ai"
       },
       "dropped": {
@@ -975,7 +975,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "grok.com",
         "options": [],
-        "line_number": 109,
+        "line_number": 110,
         "raw": "DOMAIN-SUFFIX,grok.com"
       },
       "dropped": {
@@ -1023,7 +1023,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "meta.ai",
         "options": [],
-        "line_number": 89,
+        "line_number": 90,
         "raw": "DOMAIN-SUFFIX,meta.ai"
       },
       "dropped": {
@@ -1143,7 +1143,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "perplexity.ai",
         "options": [],
-        "line_number": 104,
+        "line_number": 105,
         "raw": "DOMAIN-SUFFIX,perplexity.ai"
       },
       "dropped": {
@@ -1191,7 +1191,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "x.ai",
         "options": [],
-        "line_number": 110,
+        "line_number": 111,
         "raw": "DOMAIN-SUFFIX,x.ai"
       },
       "dropped": {
@@ -9507,7 +9507,7 @@
         "rule_type": "HOST",
         "value": "pplx-res.cloudinary.com",
         "options": [],
-        "line_number": 106,
+        "line_number": 107,
         "raw": "DOMAIN,pplx-res.cloudinary.com"
       },
       "dropped": {
@@ -9843,7 +9843,7 @@
         "rule_type": "HOST",
         "value": "imagine.meta.com",
         "options": [],
-        "line_number": 93,
+        "line_number": 94,
         "raw": "DOMAIN,imagine.meta.com"
       },
       "dropped": {
@@ -10683,7 +10683,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "githubcopilot.com",
         "options": [],
-        "line_number": 101,
+        "line_number": 102,
         "raw": "DOMAIN-SUFFIX,githubcopilot.com"
       },
       "dropped": {
@@ -10947,7 +10947,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "perplexity.ai",
         "options": [],
-        "line_number": 104,
+        "line_number": 105,
         "raw": "DOMAIN-SUFFIX,perplexity.ai"
       },
       "dropped": {
@@ -11069,7 +11069,7 @@
         "options": [
           "extended-matching"
         ],
-        "line_number": 115,
+        "line_number": 116,
         "raw": "DOMAIN-SUFFIX,ciciai.com,extended-matching"
       },
       "dropped": {
@@ -11263,7 +11263,7 @@
         "options": [
           "extended-matching"
         ],
-        "line_number": 114,
+        "line_number": 115,
         "raw": "DOMAIN-SUFFIX,cici.com,extended-matching"
       },
       "dropped": {
@@ -11289,7 +11289,7 @@
         "options": [
           "extended-matching"
         ],
-        "line_number": 116,
+        "line_number": 117,
         "raw": "DOMAIN-SUFFIX,dola.com,extended-matching"
       },
       "dropped": {
@@ -11313,7 +11313,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "grok.com",
         "options": [],
-        "line_number": 109,
+        "line_number": 110,
         "raw": "DOMAIN-SUFFIX,grok.com"
       },
       "dropped": {
@@ -11337,7 +11337,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "groq.com",
         "options": [],
-        "line_number": 83,
+        "line_number": 84,
         "raw": "DOMAIN-SUFFIX,groq.com"
       },
       "dropped": {
@@ -11409,7 +11409,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "meta.ai",
         "options": [],
-        "line_number": 89,
+        "line_number": 90,
         "raw": "DOMAIN-SUFFIX,meta.ai"
       },
       "dropped": {
@@ -11433,7 +11433,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "muse.ai",
         "options": [],
-        "line_number": 90,
+        "line_number": 91,
         "raw": "DOMAIN-SUFFIX,muse.ai"
       },
       "dropped": {
@@ -11457,7 +11457,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "pplx.ai",
         "options": [],
-        "line_number": 105,
+        "line_number": 106,
         "raw": "DOMAIN-SUFFIX,pplx.ai"
       },
       "dropped": {
@@ -11553,7 +11553,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "x.ai",
         "options": [],
-        "line_number": 110,
+        "line_number": 111,
         "raw": "DOMAIN-SUFFIX,x.ai"
       },
       "dropped": {
@@ -11657,7 +11657,7 @@
         "rule_type": "HOST-KEYWORD",
         "value": "notebooklm.google",
         "options": [],
-        "line_number": 78,
+        "line_number": 79,
         "raw": "DOMAIN-KEYWORD,notebooklm.google"
       },
       "dropped": {
@@ -11681,7 +11681,7 @@
         "rule_type": "HOST-KEYWORD",
         "value": "labs.google",
         "options": [],
-        "line_number": 80,
+        "line_number": 81,
         "raw": "DOMAIN-KEYWORD,labs.google"
       },
       "dropped": {
@@ -33341,7 +33341,7 @@
         "options": [
           "extended-matching"
         ],
-        "line_number": 117,
+        "line_number": 118,
         "raw": "DOMAIN-SUFFIX,byteoversea.com,extended-matching"
       },
       "right": {
@@ -33731,7 +33731,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "githubcopilot.com",
         "options": [],
-        "line_number": 101,
+        "line_number": 102,
         "raw": "DOMAIN-SUFFIX,githubcopilot.com"
       },
       "right": {
@@ -33783,7 +33783,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "grok.com",
         "options": [],
-        "line_number": 109,
+        "line_number": 110,
         "raw": "DOMAIN-SUFFIX,grok.com"
       },
       "right": {
@@ -33809,7 +33809,7 @@
         "rule_type": "HOST",
         "value": "graph.facebook.com",
         "options": [],
-        "line_number": 92,
+        "line_number": 93,
         "raw": "DOMAIN,graph.facebook.com"
       },
       "right": {
@@ -33835,7 +33835,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "grazie.ai",
         "options": [],
-        "line_number": 86,
+        "line_number": 87,
         "raw": "DOMAIN-SUFFIX,grazie.ai"
       },
       "right": {
@@ -34357,7 +34357,7 @@
         "options": [
           "extended-matching"
         ],
-        "line_number": 117,
+        "line_number": 118,
         "raw": "DOMAIN-SUFFIX,byteoversea.com,extended-matching"
       },
       "right": {
@@ -36287,7 +36287,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "perplexity.ai",
         "options": [],
-        "line_number": 104,
+        "line_number": 105,
         "raw": "DOMAIN-SUFFIX,perplexity.ai"
       },
       "right": {
@@ -36573,7 +36573,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "meta.ai",
         "options": [],
-        "line_number": 89,
+        "line_number": 90,
         "raw": "DOMAIN-SUFFIX,meta.ai"
       },
       "right": {
@@ -37287,7 +37287,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "x.ai",
         "options": [],
-        "line_number": 110,
+        "line_number": 111,
         "raw": "DOMAIN-SUFFIX,x.ai"
       },
       "right": {
@@ -41593,9 +41593,35 @@
         "category": "ai",
         "policy": "AI",
         "rule_type": "HOST",
+        "value": "robinfrontend-pa.googleapis.com",
+        "options": [],
+        "line_number": 77,
+        "raw": "DOMAIN,robinfrontend-pa.googleapis.com"
+      },
+      "right": {
+        "source_id": "blackmatrix-google",
+        "source_format": "clash",
+        "category": "google",
+        "policy": "谷歌服务",
+        "rule_type": "HOST-SUFFIX",
+        "value": "googleapis.com",
+        "options": [],
+        "line_number": 467,
+        "raw": "DOMAIN-SUFFIX,googleapis.com"
+      }
+    },
+    {
+      "kind": "semantic-overlap",
+      "relation": "host-inside-host-suffix",
+      "left": {
+        "source_id": "rulego-ai-supplement",
+        "source_format": "surge",
+        "category": "ai",
+        "policy": "AI",
+        "rule_type": "HOST",
         "value": "graph.facebook.com",
         "options": [],
-        "line_number": 92,
+        "line_number": 93,
         "raw": "DOMAIN,graph.facebook.com"
       },
       "right": {
@@ -41621,7 +41647,7 @@
         "rule_type": "HOST",
         "value": "imagine.meta.com",
         "options": [],
-        "line_number": 93,
+        "line_number": 94,
         "raw": "DOMAIN,imagine.meta.com"
       },
       "right": {
@@ -51033,7 +51059,7 @@
         "rule_type": "HOST-KEYWORD",
         "value": "notebooklm.google",
         "options": [],
-        "line_number": 78,
+        "line_number": 79,
         "raw": "DOMAIN-KEYWORD,notebooklm.google"
       },
       "right": {
@@ -51059,7 +51085,7 @@
         "rule_type": "HOST-KEYWORD",
         "value": "notebooklm.google",
         "options": [],
-        "line_number": 78,
+        "line_number": 79,
         "raw": "DOMAIN-KEYWORD,notebooklm.google"
       },
       "right": {
@@ -51085,7 +51111,7 @@
         "rule_type": "HOST-KEYWORD",
         "value": "labs.google",
         "options": [],
-        "line_number": 80,
+        "line_number": 81,
         "raw": "DOMAIN-KEYWORD,labs.google"
       },
       "right": {
@@ -51111,7 +51137,7 @@
         "rule_type": "HOST-KEYWORD",
         "value": "labs.google",
         "options": [],
-        "line_number": 80,
+        "line_number": 81,
         "raw": "DOMAIN-KEYWORD,labs.google"
       },
       "right": {
@@ -52398,6 +52424,32 @@
         "options": [],
         "line_number": 76,
         "raw": "DOMAIN,gemini.google.com"
+      }
+    },
+    {
+      "kind": "semantic-overlap",
+      "relation": "host-keyword-overlap",
+      "left": {
+        "source_id": "blackmatrix-google",
+        "source_format": "clash",
+        "category": "google",
+        "policy": "谷歌服务",
+        "rule_type": "HOST-KEYWORD",
+        "value": "google",
+        "options": [],
+        "line_number": 701,
+        "raw": "DOMAIN-KEYWORD,google"
+      },
+      "right": {
+        "source_id": "rulego-ai-supplement",
+        "source_format": "surge",
+        "category": "ai",
+        "policy": "AI",
+        "rule_type": "HOST",
+        "value": "robinfrontend-pa.googleapis.com",
+        "options": [],
+        "line_number": 77,
+        "raw": "DOMAIN,robinfrontend-pa.googleapis.com"
       }
     },
     {
@@ -55334,7 +55386,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "githubcopilot.com",
         "options": [],
-        "line_number": 101,
+        "line_number": 102,
         "raw": "DOMAIN-SUFFIX,githubcopilot.com"
       }
     },
@@ -55672,7 +55724,7 @@
         "rule_type": "HOST",
         "value": "graph.facebook.com",
         "options": [],
-        "line_number": 92,
+        "line_number": 93,
         "raw": "DOMAIN,graph.facebook.com"
       }
     },
@@ -57936,6 +57988,32 @@
         "options": [],
         "line_number": 76,
         "raw": "DOMAIN,gemini.google.com"
+      }
+    },
+    {
+      "kind": "semantic-overlap",
+      "relation": "host-keyword-overlap",
+      "left": {
+        "source_id": "rulego-proxy",
+        "source_format": "surge",
+        "category": "proxy",
+        "policy": "全球加速",
+        "rule_type": "HOST-KEYWORD",
+        "value": "google",
+        "options": [],
+        "line_number": 270,
+        "raw": "DOMAIN-KEYWORD,google"
+      },
+      "right": {
+        "source_id": "rulego-ai-supplement",
+        "source_format": "surge",
+        "category": "ai",
+        "policy": "AI",
+        "rule_type": "HOST",
+        "value": "robinfrontend-pa.googleapis.com",
+        "options": [],
+        "line_number": 77,
+        "raw": "DOMAIN,robinfrontend-pa.googleapis.com"
       }
     },
     {
@@ -74132,7 +74210,7 @@
         "rule_type": "HOST",
         "value": "graph.facebook.com",
         "options": [],
-        "line_number": 92,
+        "line_number": 93,
         "raw": "DOMAIN,graph.facebook.com"
       }
     },
@@ -75488,11 +75566,11 @@
     }
   ],
   "conflict_free_rule_count": 11903,
-  "resolved_rule_count": 13238,
+  "resolved_rule_count": 13239,
   "resolution": {
-    "resolved_rule_count": 13238,
+    "resolved_rule_count": 13239,
     "rejected_rule_count": 190,
-    "resolved_conflict_count": 1609,
+    "resolved_conflict_count": 1612,
     "blackmatrix_preferred_conflict_count": 0,
     "source_preferred_conflict_count": 0,
     "direct_preferred_conflict_count": 0,
@@ -75502,7 +75580,7 @@
     "protective_reject_conflict_count": 13,
     "fallback_conflict_count": 0,
     "priority_override_rule_count": 89,
-    "ordered_overlap_count": 1414,
+    "ordered_overlap_count": 1417,
     "unresolved_conflict_count": 0,
     "decisions": [
       {
@@ -81801,6 +81879,26 @@
           "category": "google",
           "rule_type": "HOST-SUFFIX",
           "value": "google.com",
+          "policy": "谷歌服务"
+        },
+        "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap."
+      },
+      {
+        "kind": "semantic-overlap",
+        "relation": "host-inside-host-suffix",
+        "decision": "ordered-overlap",
+        "winner": {
+          "source_id": "rulego-ai-supplement",
+          "category": "ai",
+          "rule_type": "HOST",
+          "value": "robinfrontend-pa.googleapis.com",
+          "policy": "AI"
+        },
+        "loser": {
+          "source_id": "blackmatrix-google",
+          "category": "google",
+          "rule_type": "HOST-SUFFIX",
+          "value": "googleapis.com",
           "policy": "谷歌服务"
         },
         "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap."
@@ -90130,6 +90228,26 @@
         "relation": "host-keyword-overlap",
         "decision": "ordered-overlap",
         "winner": {
+          "source_id": "rulego-ai-supplement",
+          "category": "ai",
+          "rule_type": "HOST",
+          "value": "robinfrontend-pa.googleapis.com",
+          "policy": "AI"
+        },
+        "loser": {
+          "source_id": "blackmatrix-google",
+          "category": "google",
+          "rule_type": "HOST-KEYWORD",
+          "value": "google",
+          "policy": "谷歌服务"
+        },
+        "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap."
+      },
+      {
+        "kind": "semantic-overlap",
+        "relation": "host-keyword-overlap",
+        "decision": "ordered-overlap",
+        "winner": {
           "source_id": "acl4ssr-ai",
           "category": "ai",
           "rule_type": "HOST",
@@ -94374,6 +94492,26 @@
           "category": "ai",
           "rule_type": "HOST",
           "value": "gemini.google.com",
+          "policy": "AI"
+        },
+        "loser": {
+          "source_id": "rulego-proxy",
+          "category": "proxy",
+          "rule_type": "HOST-KEYWORD",
+          "value": "google",
+          "policy": "全球加速"
+        },
+        "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap."
+      },
+      {
+        "kind": "semantic-overlap",
+        "relation": "host-keyword-overlap",
+        "decision": "ordered-overlap",
+        "winner": {
+          "source_id": "rulego-ai-supplement",
+          "category": "ai",
+          "rule_type": "HOST",
+          "value": "robinfrontend-pa.googleapis.com",
           "policy": "AI"
         },
         "loser": {
@@ -109732,6 +109870,23 @@
           "source_id": "rulego-ai-supplement",
           "category": "ai",
           "rule_type": "HOST",
+          "value": "robinfrontend-pa.googleapis.com",
+          "policy": "AI"
+        },
+        "after": {
+          "source_id": "blackmatrix-google",
+          "category": "google",
+          "rule_type": "HOST-SUFFIX",
+          "value": "googleapis.com",
+          "policy": "谷歌服务"
+        },
+        "reason": "A more specific rule must be evaluated before its broader overlap."
+      },
+      {
+        "before": {
+          "source_id": "rulego-ai-supplement",
+          "category": "ai",
+          "rule_type": "HOST",
           "value": "graph.facebook.com",
           "policy": "AI"
         },
@@ -116801,6 +116956,23 @@
       },
       {
         "before": {
+          "source_id": "rulego-ai-supplement",
+          "category": "ai",
+          "rule_type": "HOST",
+          "value": "robinfrontend-pa.googleapis.com",
+          "policy": "AI"
+        },
+        "after": {
+          "source_id": "blackmatrix-google",
+          "category": "google",
+          "rule_type": "HOST-KEYWORD",
+          "value": "google",
+          "policy": "谷歌服务"
+        },
+        "reason": "A more specific rule must be evaluated before its broader overlap."
+      },
+      {
+        "before": {
           "source_id": "acl4ssr-ai",
           "category": "ai",
           "rule_type": "HOST",
@@ -120409,6 +120581,23 @@
           "category": "ai",
           "rule_type": "HOST",
           "value": "gemini.google.com",
+          "policy": "AI"
+        },
+        "after": {
+          "source_id": "rulego-proxy",
+          "category": "proxy",
+          "rule_type": "HOST-KEYWORD",
+          "value": "google",
+          "policy": "全球加速"
+        },
+        "reason": "A more specific rule must be evaluated before its broader overlap."
+      },
+      {
+        "before": {
+          "source_id": "rulego-ai-supplement",
+          "category": "ai",
+          "rule_type": "HOST",
+          "value": "robinfrontend-pa.googleapis.com",
           "policy": "AI"
         },
         "after": {

@@ -1,5 +1,5 @@
 {
-  "kept_rule_count": 15131,
+  "kept_rule_count": 15132,
   "dropped_rule_count": 1148,
   "moved_rule_count": 20,
   "dropped": [
@@ -569,7 +569,7 @@
       "policy": "AI",
       "rule_type": "HOST-WILDCARD",
       "value": "scontent-*.xx.fbcdn.net",
-      "line_number": 91,
+      "line_number": 92,
       "raw": "DOMAIN-WILDCARD,scontent-*.xx.fbcdn.net",
       "reason": "business-category-correction"
     },
@@ -579,7 +579,7 @@
       "policy": "AI",
       "rule_type": "HOST",
       "value": "www.bing.com",
-      "line_number": 99,
+      "line_number": 100,
       "raw": "DOMAIN,www.bing.com",
       "reason": "shared-microsoft-infrastructure-host"
     },
