@@ -1,6 +1,6 @@
 {
-  "kept_rule_count": 13693,
-  "safe_rule_count": 13493,
+  "kept_rule_count": 13694,
+  "safe_rule_count": 13494,
   "conflicted_rule_count": 1626,
   "duplicate_count": 1439,
   "conflict_count": 1725,
@@ -434,7 +434,7 @@
         "rule_type": "HOST",
         "value": "ai.google.dev",
         "options": [],
-        "line_number": 74,
+        "line_number": 75,
         "raw": "DOMAIN,ai.google.dev"
       }
     },
@@ -458,7 +458,7 @@
         "rule_type": "HOST",
         "value": "copilot.microsoft.com",
         "options": [],
-        "line_number": 98,
+        "line_number": 99,
         "raw": "DOMAIN,copilot.microsoft.com"
       }
     },
@@ -482,7 +482,7 @@
         "rule_type": "HOST",
         "value": "sydney.bing.com",
         "options": [],
-        "line_number": 99,
+        "line_number": 100,
         "raw": "DOMAIN,sydney.bing.com"
       }
     },
@@ -567,7 +567,7 @@
         "rule_type": "HOST",
         "value": "bard.google.com",
         "options": [],
-        "line_number": 75,
+        "line_number": 76,
         "raw": "DOMAIN,bard.google.com"
       },
       "dropped": {
@@ -591,7 +591,7 @@
         "rule_type": "HOST",
         "value": "gemini.google.com",
         "options": [],
-        "line_number": 76,
+        "line_number": 77,
         "raw": "DOMAIN,gemini.google.com"
       },
       "dropped": {
@@ -951,7 +951,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "grazie.ai",
         "options": [],
-        "line_number": 87,
+        "line_number": 88,
         "raw": "DOMAIN-SUFFIX,grazie.ai"
       },
       "dropped": {
@@ -975,7 +975,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "grok.com",
         "options": [],
-        "line_number": 110,
+        "line_number": 111,
         "raw": "DOMAIN-SUFFIX,grok.com"
       },
       "dropped": {
@@ -1023,7 +1023,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "meta.ai",
         "options": [],
-        "line_number": 90,
+        "line_number": 91,
         "raw": "DOMAIN-SUFFIX,meta.ai"
       },
       "dropped": {
@@ -1143,7 +1143,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "perplexity.ai",
         "options": [],
-        "line_number": 105,
+        "line_number": 106,
         "raw": "DOMAIN-SUFFIX,perplexity.ai"
       },
       "dropped": {
@@ -1191,7 +1191,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "x.ai",
         "options": [],
-        "line_number": 111,
+        "line_number": 112,
         "raw": "DOMAIN-SUFFIX,x.ai"
       },
       "dropped": {
@@ -10823,7 +10823,7 @@
         "rule_type": "HOST",
         "value": "pplx-res.cloudinary.com",
         "options": [],
-        "line_number": 107,
+        "line_number": 108,
         "raw": "DOMAIN,pplx-res.cloudinary.com"
       },
       "dropped": {
@@ -11087,7 +11087,7 @@
         "rule_type": "HOST",
         "value": "gemini.google.com",
         "options": [],
-        "line_number": 76,
+        "line_number": 77,
         "raw": "DOMAIN,gemini.google.com"
       },
       "dropped": {
@@ -11159,7 +11159,7 @@
         "rule_type": "HOST",
         "value": "imagine.meta.com",
         "options": [],
-        "line_number": 94,
+        "line_number": 95,
         "raw": "DOMAIN,imagine.meta.com"
       },
       "dropped": {
@@ -11207,7 +11207,7 @@
         "rule_type": "HOST",
         "value": "bard.google.com",
         "options": [],
-        "line_number": 75,
+        "line_number": 76,
         "raw": "DOMAIN,bard.google.com"
       },
       "dropped": {
@@ -11999,7 +11999,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "githubcopilot.com",
         "options": [],
-        "line_number": 102,
+        "line_number": 103,
         "raw": "DOMAIN-SUFFIX,githubcopilot.com"
       },
       "dropped": {
@@ -12287,7 +12287,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "perplexity.ai",
         "options": [],
-        "line_number": 105,
+        "line_number": 106,
         "raw": "DOMAIN-SUFFIX,perplexity.ai"
       },
       "dropped": {
@@ -12409,7 +12409,7 @@
         "options": [
           "extended-matching"
         ],
-        "line_number": 116,
+        "line_number": 117,
         "raw": "DOMAIN-SUFFIX,ciciai.com,extended-matching"
       },
       "dropped": {
@@ -12603,7 +12603,7 @@
         "options": [
           "extended-matching"
         ],
-        "line_number": 115,
+        "line_number": 116,
         "raw": "DOMAIN-SUFFIX,cici.com,extended-matching"
       },
       "dropped": {
@@ -12629,7 +12629,7 @@
         "options": [
           "extended-matching"
         ],
-        "line_number": 117,
+        "line_number": 118,
         "raw": "DOMAIN-SUFFIX,dola.com,extended-matching"
       },
       "dropped": {
@@ -12653,7 +12653,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "grok.com",
         "options": [],
-        "line_number": 110,
+        "line_number": 111,
         "raw": "DOMAIN-SUFFIX,grok.com"
       },
       "dropped": {
@@ -12677,7 +12677,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "groq.com",
         "options": [],
-        "line_number": 84,
+        "line_number": 85,
         "raw": "DOMAIN-SUFFIX,groq.com"
       },
       "dropped": {
@@ -12749,7 +12749,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "meta.ai",
         "options": [],
-        "line_number": 90,
+        "line_number": 91,
         "raw": "DOMAIN-SUFFIX,meta.ai"
       },
       "dropped": {
@@ -12773,7 +12773,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "muse.ai",
         "options": [],
-        "line_number": 91,
+        "line_number": 92,
         "raw": "DOMAIN-SUFFIX,muse.ai"
       },
       "dropped": {
@@ -12797,7 +12797,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "pplx.ai",
         "options": [],
-        "line_number": 106,
+        "line_number": 107,
         "raw": "DOMAIN-SUFFIX,pplx.ai"
       },
       "dropped": {
@@ -12893,7 +12893,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "x.ai",
         "options": [],
-        "line_number": 111,
+        "line_number": 112,
         "raw": "DOMAIN-SUFFIX,x.ai"
       },
       "dropped": {
@@ -12989,7 +12989,7 @@
         "rule_type": "HOST-KEYWORD",
         "value": "notebooklm.google",
         "options": [],
-        "line_number": 79,
+        "line_number": 80,
         "raw": "DOMAIN-KEYWORD,notebooklm.google"
       },
       "dropped": {
@@ -13013,7 +13013,7 @@
         "rule_type": "HOST-KEYWORD",
         "value": "labs.google",
         "options": [],
-        "line_number": 81,
+        "line_number": 82,
         "raw": "DOMAIN-KEYWORD,labs.google"
       },
       "dropped": {
@@ -34623,7 +34623,7 @@
         "options": [
           "extended-matching"
         ],
-        "line_number": 118,
+        "line_number": 119,
         "raw": "DOMAIN-SUFFIX,byteoversea.com,extended-matching"
       },
       "right": {
@@ -35065,7 +35065,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "githubcopilot.com",
         "options": [],
-        "line_number": 102,
+        "line_number": 103,
         "raw": "DOMAIN-SUFFIX,githubcopilot.com"
       },
       "right": {
@@ -35117,7 +35117,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "grok.com",
         "options": [],
-        "line_number": 110,
+        "line_number": 111,
         "raw": "DOMAIN-SUFFIX,grok.com"
       },
       "right": {
@@ -35143,7 +35143,7 @@
         "rule_type": "HOST",
         "value": "graph.facebook.com",
         "options": [],
-        "line_number": 93,
+        "line_number": 94,
         "raw": "DOMAIN,graph.facebook.com"
       },
       "right": {
@@ -35169,7 +35169,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "grazie.ai",
         "options": [],
-        "line_number": 87,
+        "line_number": 88,
         "raw": "DOMAIN-SUFFIX,grazie.ai"
       },
       "right": {
@@ -35691,7 +35691,7 @@
         "options": [
           "extended-matching"
         ],
-        "line_number": 118,
+        "line_number": 119,
         "raw": "DOMAIN-SUFFIX,byteoversea.com,extended-matching"
       },
       "right": {
@@ -37777,7 +37777,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "perplexity.ai",
         "options": [],
-        "line_number": 105,
+        "line_number": 106,
         "raw": "DOMAIN-SUFFIX,perplexity.ai"
       },
       "right": {
@@ -38063,7 +38063,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "meta.ai",
         "options": [],
-        "line_number": 90,
+        "line_number": 91,
         "raw": "DOMAIN-SUFFIX,meta.ai"
       },
       "right": {
@@ -38771,7 +38771,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "x.ai",
         "options": [],
-        "line_number": 111,
+        "line_number": 112,
         "raw": "DOMAIN-SUFFIX,x.ai"
       },
       "right": {
@@ -43031,7 +43031,7 @@
         "rule_type": "HOST",
         "value": "bard.google.com",
         "options": [],
-        "line_number": 75,
+        "line_number": 76,
         "raw": "DOMAIN,bard.google.com"
       },
       "right": {
@@ -43057,7 +43057,7 @@
         "rule_type": "HOST",
         "value": "gemini.google.com",
         "options": [],
-        "line_number": 76,
+        "line_number": 77,
         "raw": "DOMAIN,gemini.google.com"
       },
       "right": {
@@ -43083,7 +43083,7 @@
         "rule_type": "HOST",
         "value": "robinfrontend-pa.googleapis.com",
         "options": [],
-        "line_number": 77,
+        "line_number": 78,
         "raw": "DOMAIN,robinfrontend-pa.googleapis.com"
       },
       "right": {
@@ -43109,7 +43109,7 @@
         "rule_type": "HOST",
         "value": "graph.facebook.com",
         "options": [],
-        "line_number": 93,
+        "line_number": 94,
         "raw": "DOMAIN,graph.facebook.com"
       },
       "right": {
@@ -43135,7 +43135,7 @@
         "rule_type": "HOST",
         "value": "imagine.meta.com",
         "options": [],
-        "line_number": 94,
+        "line_number": 95,
         "raw": "DOMAIN,imagine.meta.com"
       },
       "right": {
@@ -54211,7 +54211,7 @@
         "rule_type": "HOST-KEYWORD",
         "value": "notebooklm.google",
         "options": [],
-        "line_number": 79,
+        "line_number": 80,
         "raw": "DOMAIN-KEYWORD,notebooklm.google"
       },
       "right": {
@@ -54237,7 +54237,7 @@
         "rule_type": "HOST-KEYWORD",
         "value": "notebooklm.google",
         "options": [],
-        "line_number": 79,
+        "line_number": 80,
         "raw": "DOMAIN-KEYWORD,notebooklm.google"
       },
       "right": {
@@ -54263,7 +54263,7 @@
         "rule_type": "HOST-KEYWORD",
         "value": "labs.google",
         "options": [],
-        "line_number": 81,
+        "line_number": 82,
         "raw": "DOMAIN-KEYWORD,labs.google"
       },
       "right": {
@@ -54289,7 +54289,7 @@
         "rule_type": "HOST-KEYWORD",
         "value": "labs.google",
         "options": [],
-        "line_number": 81,
+        "line_number": 82,
         "raw": "DOMAIN-KEYWORD,labs.google"
       },
       "right": {
@@ -55548,7 +55548,7 @@
         "rule_type": "HOST",
         "value": "bard.google.com",
         "options": [],
-        "line_number": 75,
+        "line_number": 76,
         "raw": "DOMAIN,bard.google.com"
       }
     },
@@ -55574,7 +55574,7 @@
         "rule_type": "HOST",
         "value": "gemini.google.com",
         "options": [],
-        "line_number": 76,
+        "line_number": 77,
         "raw": "DOMAIN,gemini.google.com"
       }
     },
@@ -55600,7 +55600,7 @@
         "rule_type": "HOST",
         "value": "robinfrontend-pa.googleapis.com",
         "options": [],
-        "line_number": 77,
+        "line_number": 78,
         "raw": "DOMAIN,robinfrontend-pa.googleapis.com"
       }
     },
@@ -58564,7 +58564,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "githubcopilot.com",
         "options": [],
-        "line_number": 102,
+        "line_number": 103,
         "raw": "DOMAIN-SUFFIX,githubcopilot.com"
       }
     },
@@ -58902,7 +58902,7 @@
         "rule_type": "HOST",
         "value": "graph.facebook.com",
         "options": [],
-        "line_number": 93,
+        "line_number": 94,
         "raw": "DOMAIN,graph.facebook.com"
       }
     },
@@ -61918,7 +61918,7 @@
         "rule_type": "HOST",
         "value": "bard.google.com",
         "options": [],
-        "line_number": 75,
+        "line_number": 76,
         "raw": "DOMAIN,bard.google.com"
       }
     },
@@ -61944,7 +61944,7 @@
         "rule_type": "HOST",
         "value": "gemini.google.com",
         "options": [],
-        "line_number": 76,
+        "line_number": 77,
         "raw": "DOMAIN,gemini.google.com"
       }
     },
@@ -61970,7 +61970,7 @@
         "rule_type": "HOST",
         "value": "robinfrontend-pa.googleapis.com",
         "options": [],
-        "line_number": 77,
+        "line_number": 78,
         "raw": "DOMAIN,robinfrontend-pa.googleapis.com"
       }
     },
@@ -78298,7 +78298,7 @@
         "rule_type": "HOST",
         "value": "graph.facebook.com",
         "options": [],
-        "line_number": 93,
+        "line_number": 94,
         "raw": "DOMAIN,graph.facebook.com"
       }
     },
@@ -79683,10 +79683,10 @@
       "value": "azurefd.net"
     }
   ],
-  "conflict_free_rule_count": 12067,
-  "resolved_rule_count": 13493,
+  "conflict_free_rule_count": 12068,
+  "resolved_rule_count": 13494,
   "resolution": {
-    "resolved_rule_count": 13493,
+    "resolved_rule_count": 13494,
     "rejected_rule_count": 200,
     "resolved_conflict_count": 1725,
     "blackmatrix_preferred_conflict_count": 0,

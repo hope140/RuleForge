@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-03T00:39:04.860841+00:00",
+  "generated_at_utc": "2026-12-04T03:17:43.191225+00:00",
   "generator_version": "0.1.1",
   "manifest": {
     "schema_version": 1,
@@ -2012,14 +2012,14 @@
   },
   "source_count": 195,
   "enabled_source_count": 195,
-  "parsed_rule_count": 16280,
-  "curated_rule_count": 15132,
+  "parsed_rule_count": 16281,
+  "curated_rule_count": 15133,
   "curation_drop_count": 1148,
   "curation_move_count": 20,
-  "candidate_kept_rule_count": 14811,
-  "kept_rule_count": 13693,
-  "safe_rule_count": 13493,
-  "resolved_rule_count": 13493,
+  "candidate_kept_rule_count": 14812,
+  "kept_rule_count": 13694,
+  "safe_rule_count": 13494,
+  "resolved_rule_count": 13494,
   "conflicted_rule_count": 1626,
   "duplicate_count": 1439,
   "conflict_count": 1725,
@@ -2038,7 +2038,7 @@
   "unresolved_conflict_count": 0,
   "shared_infrastructure_risk_count": 16,
   "resolution": {
-    "resolved_rule_count": 13493,
+    "resolved_rule_count": 13494,
     "rejected_rule_count": 200,
     "resolved_conflict_count": 1725,
     "blackmatrix_preferred_conflict_count": 0,
@@ -2114,7 +2114,7 @@
       "policies": [
         "AI"
       ],
-      "rule_count": 231,
+      "rule_count": 232,
       "source_count": 10
     },
     {
@@ -2424,7 +2424,7 @@
       "policies": [
         "AI"
       ],
-      "rule_count": 195,
+      "rule_count": 196,
       "source_count": 11
     },
     {
@@ -2753,9 +2753,9 @@
       "id": "rulego-ai-supplement",
       "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/AI.list",
       "resolved_url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/AI.list",
-      "sha256": "1fafc6203aed049127781dcb10d7ac193f88f26539a7e8002726a7f48487f004",
+      "sha256": "ad467bbd9aeab7dbc200376ddf789bfc9c00054d831d4f20869291eaecdd42f9",
       "from_cache": false,
-      "rule_count": 78,
+      "rule_count": 79,
       "issue_count": 0
     },
     {
