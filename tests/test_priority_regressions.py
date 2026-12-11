@@ -141,6 +141,21 @@ class PriorityRegressionTests(unittest.TestCase):
             "client-update.akamai.steamstatic.com": "游戏下载",
             "download2.epicgames.com": "游戏下载",
             "epicgames-download1.akamaized.net": "游戏下载",
+            "assets1.xboxlive.com": "游戏下载",
+            "assets1.xboxlive.cn": "游戏下载",
+            "assets2.xboxlive.com": "游戏下载",
+            "download.xbox.com": "游戏下载",
+            "xvcf1.xboxlive.com": "游戏下载",
+            "xvcf2.xboxlive.com": "游戏下载",
+            "tlu.dl.delivery.mp.microsoft.com": "微软下载",
+            "dl.delivery.mp.microsoft.com": "微软下载",
+            "fe3.delivery.mp.microsoft.com": "微软服务",
+            "displaycatalog.mp.microsoft.com": "微软服务",
+            "xsts.auth.xboxlive.com": "微软服务",
+            "account.xbox.com": "微软服务",
+            "open.spotify.com": "国际媒体",
+            "trae.ai": "AI",
+            "marscode.com": "AI",
             "api-glb-sea.smoot.apple.com": "苹果服务",
             "tvbtracking.azurewebsites.net": "国际媒体",
             "beacons.gvt2.com": "谷歌服务",
@@ -175,6 +190,23 @@ class PriorityRegressionTests(unittest.TestCase):
                     mtalk = simulate_route(rules, RouteProbe(domain="mtalk.google.com"))
                     self.assertIsNotNone(mtalk)
                     self.assertEqual(mtalk.policy, "谷歌服务" if target == "quantumult-x" else "direct")
+
+
+    def test_client_templates_keep_downloads_direct_and_service_groups_selectable(self) -> None:
+        mihomo = (ROOT / "profiles/mihomo/config.example.yaml").read_text(encoding="utf-8")
+        qx = (ROOT / "profiles/quantumult-x/config.example.conf").read_text(encoding="utf-8")
+        for name, mihomo_default, qx_default in (
+            ("微软服务", "全球加速", "全球加速"),
+            ("微软下载", "DIRECT", "direct"),
+            ("游戏下载", "DIRECT", "direct"),
+        ):
+            with self.subTest(group=name):
+                block = mihomo.split(f"  - name: {name}\n", 1)[1].split("  - name: ", 1)[0]
+                self.assertIn(f"    proxies: [{mihomo_default}, ", block)
+                self.assertIn(f"static={name}, {qx_default}, ", qx)
+        for removed in ("Spotify", "海外抖音"):
+            self.assertNotIn(f"  - name: {removed}\n", mihomo)
+            self.assertNotIn(f"static={removed}, ", qx)
 
 
 if __name__ == "__main__":

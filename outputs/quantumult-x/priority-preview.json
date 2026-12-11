@@ -3,8 +3,8 @@
   "active": false,
   "target": "quantumult-x",
   "ordered_overlap_count": 1520,
-  "live_cross_category_count": 703,
-  "discarded_overlap_count": 817,
+  "live_cross_category_count": 694,
+  "discarded_overlap_count": 826,
   "apple_contract_gap_count": 0,
   "actual_policy_mismatch_count": 6,
   "preview_candidate_decision_count": 0,
@@ -12,8 +12,8 @@
   "review_required_count": 6,
   "unwitnessed_count": 0,
   "status_counts": {
-    "enforced": 626,
-    "equivalent-policy": 71,
+    "enforced": 618,
+    "equivalent-policy": 70,
     "review-required": 6
   },
   "override_candidates": [],
@@ -199,7 +199,7 @@
       "expected_rule": {
         "source_id": "blackmatrix-microsoft",
         "category": "microsoft",
-        "policy": "全球加速",
+        "policy": "微软服务",
         "rule_type": "HOST",
         "value": "ctldl.windowsupdate.com",
         "line_number": 16
@@ -220,7 +220,7 @@
         "value": "ctldl.windowsupdate.com",
         "line_number": 1
       },
-      "expected_policy": "全球加速",
+      "expected_policy": "微软服务",
       "actual_policy": "direct"
     },
     {
@@ -240,7 +240,7 @@
       "expected_rule": {
         "source_id": "blackmatrix-microsoft",
         "category": "microsoft",
-        "policy": "全球加速",
+        "policy": "微软服务",
         "rule_type": "HOST",
         "value": "officecdn.microsoft.com",
         "line_number": 30
@@ -261,7 +261,7 @@
         "value": "officecdn.microsoft.com",
         "line_number": 1
       },
-      "expected_policy": "全球加速",
+      "expected_policy": "微软服务",
       "actual_policy": "direct"
     }
   ]

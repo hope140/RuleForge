@@ -74,7 +74,7 @@ class DiagnosticsTests(unittest.TestCase):
             with self.subTest(client=name):
                 _, sources = load_manifest(ROOT / 'sources' / (name + '.yaml'))
                 available = {s.id: s for s in sources if s.id.startswith('blackmatrix-')}
-                self.assertEqual(len(available), 77)
+                self.assertEqual(len(available), 76)
                 self.assertFalse(any(s.resolver == 'magicrule' for s in sources))
                 self.assertFalse(any('magicrule.pages.dev' in s.url for s in sources))
                 base = f'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/{directory}'
@@ -92,7 +92,7 @@ class DiagnosticsTests(unittest.TestCase):
                 self.assertEqual(available['blackmatrix-developer-npmjs'].url,
                                  f'{base}/Npmjs/Npmjs.{ext}')
                 pinned = {s.category: s for s in sources if s.id.startswith('continuity-')}
-                self.assertEqual(set(pinned), {'ai', 'github', 'google', 'netflix', 'telegram', 'tiktok'})
+                self.assertEqual(set(pinned), {'ai', 'github', 'google', 'netflix', 'telegram'})
                 for category, source in pinned.items():
                     self.assertTrue(source.enabled)
                     self.assertEqual(source.category, category)

@@ -126,8 +126,8 @@ BUSINESS_RULE_EXCLUSIONS = frozenset(
 # Keep the source manifests stable while correcting a few high-confidence
 # business ownership exceptions from upstream classifications.
 CATEGORY_RECLASSIFICATIONS = {
-    # Reclassify before exact deduplication: Microsoft and NPM use the same
-    # policy, so deduplication would otherwise discard the developer owner.
+    # Registry endpoints belong to the developer category even when
+    # a broad platform source lists them.
     **{
         (category, kind, value): ("developer", "全球加速", "package-registry-service")
         for category in ("microsoft", "github")
@@ -135,13 +135,17 @@ CATEGORY_RECLASSIFICATIONS = {
         for value in ("npm.community", "npmjs.com", "npmjs.org")
     },
     ("ai", "HOST", "copilotprodattachments.blob.core.windows.net"): (
-        "microsoft", "全球加速", "microsoft-attachment-service",
+        "microsoft", "微软服务", "microsoft-attachment-service",
     ),
     ("github", "HOST", "copilotprodattachments.blob.core.windows.net"): (
-        "microsoft", "全球加速", "microsoft-attachment-service",
+        "microsoft", "微软服务", "microsoft-attachment-service",
     ),
-    ("tiktok", "HOST-SUFFIX", "trae.ai"): ("ai", "AI", "ai-tool"),
-    ("tiktok", "HOST-SUFFIX", "marscode.com"): ("ai", "AI", "ai-tool"),
+    # Tenor used the general route before Microsoft was split out.
+    **{
+        (category, kind, "tenor.com"): ("proxy", "全球加速", "tenor-general-proxy")
+        for category in ("google", "microsoft")
+        for kind in ("HOST", "HOST-SUFFIX")
+    },
     ("proxy", "HOST", "amp-api.podcasts.apple.com"): (
         "apple",
         "苹果服务",

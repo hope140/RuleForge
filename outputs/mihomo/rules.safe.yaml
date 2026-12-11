@@ -16,6 +16,8 @@ rules:
   - DOMAIN,redirector.gcpcdn.gvt1.com,谷歌服务
   - DOMAIN,dg-meta.video.google.com,谷歌服务
   - DOMAIN,redirector.snap.gvt1.com,谷歌服务
+  - DOMAIN,az416426.vo.msecnd.net,全球加速
+  - DOMAIN,az668014.vo.msecnd.net,全球加速
   - DOMAIN,alt1-mtalk.google.com,DIRECT
   - DOMAIN,alt2-mtalk.google.com,DIRECT
   - DOMAIN,alt3-mtalk.google.com,DIRECT
@@ -24,16 +26,23 @@ rules:
   - DOMAIN,alt6-mtalk.google.com,DIRECT
   - DOMAIN,alt7-mtalk.google.com,DIRECT
   - DOMAIN,alt8-mtalk.google.com,DIRECT
+  - DOMAIN,assets1.xboxlive.com,游戏下载
+  - DOMAIN,assets2.xboxlive.com,游戏下载
   - DOMAIN,beacons.gcp.gvt2.com,谷歌服务
   - DOMAIN,res-1.cdn.office.net,DIRECT
   - DOMAIN,res-2.cdn.office.net,DIRECT
+  - DOMAIN,assets1.xboxlive.cn,游戏下载
   - DOMAIN,redirector.gvt1.com,谷歌服务
   - DOMAIN,res.cdn.office.net,DIRECT
+  - DOMAIN,xvcf1.xboxlive.com,游戏下载
+  - DOMAIN,xvcf2.xboxlive.com,游戏下载
   - DOMAIN,beacons2.gvt2.com,谷歌服务
   - DOMAIN,beacons3.gvt2.com,谷歌服务
+  - DOMAIN,download.xbox.com,游戏下载
   - DOMAIN,login.alibaba.com,全球加速
   - DOMAIN,beacons.gvt2.com,谷歌服务
   - DOMAIN,mtalk.google.com,DIRECT
+  - DOMAIN,wego.here.com,全球加速
   - DOMAIN,new.c.mi.com,全球加速
   - DOMAIN,c.mi.com,全球加速
   - DOMAIN-SUFFIX,b.c2r.ts.cdn.office.net,DIRECT
@@ -74,6 +83,7 @@ rules:
   - DOMAIN-SUFFIX,mbs.download.prss.microsoft.com,DIRECT
   - DOMAIN-SUFFIX,rsm.download.prss.microsoft.com,DIRECT
   - DOMAIN-SUFFIX,vz.download.prss.microsoft.com,DIRECT
+  - DOMAIN-SUFFIX,streaming.mediaservices.windows.net,全球加速
   - DOMAIN-SUFFIX,redirector.offline-maps.gvt1.com,谷歌服务
   - DOMAIN-SUFFIX,redirector.gcpcdn.gvt1.com,谷歌服务
   - DOMAIN-SUFFIX,dg-meta.video.google.com,谷歌服务
@@ -97,15 +107,15 @@ rules:
   - RULE-SET,google-voice,美国节点
   - RULE-SET,youtube,YouTube
   - RULE-SET,netflix,Netflix
-  - RULE-SET,tiktok,海外抖音
   - RULE-SET,telegram,电报代理
-  - RULE-SET,spotify,Spotify
+  - RULE-SET,spotify,国际媒体
   - RULE-SET,developer,全球加速
   - RULE-SET,github,GitHub
   - RULE-SET,apple,苹果服务
   - RULE-SET,social,全球加速
   - RULE-SET,google,谷歌服务
-  - RULE-SET,microsoft,全球加速
+  - RULE-SET,microsoft-download,微软下载
+  - RULE-SET,microsoft,微软服务
   - RULE-SET,cloud,全球加速
   - RULE-SET,china-media,港台番剧
   - RULE-SET,global-media,国际媒体

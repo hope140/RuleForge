@@ -18,6 +18,7 @@ DOMAIN-SUFFIX,segment.io
 DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,statsigapi.net
+DOMAIN-SUFFIX,byteoversea.com
 
 # Exact hosts in the Copilot list that are ordinary Bing/Microsoft/MSN,
 # Office, telemetry or App Center infrastructure.  These DOMAIN entries are

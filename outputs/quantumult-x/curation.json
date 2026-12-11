@@ -1,7 +1,7 @@
 {
-  "kept_rule_count": 15133,
-  "dropped_rule_count": 1148,
-  "moved_rule_count": 20,
+  "kept_rule_count": 15042,
+  "dropped_rule_count": 1149,
+  "moved_rule_count": 19,
   "dropped": [
     {
       "source_id": "blackmatrix-openai",
@@ -582,6 +582,16 @@
       "line_number": 101,
       "raw": "DOMAIN,www.bing.com",
       "reason": "shared-microsoft-infrastructure-host"
+    },
+    {
+      "source_id": "rulego-ai-supplement",
+      "category": "ai",
+      "policy": "AI",
+      "rule_type": "HOST-SUFFIX",
+      "value": "byteoversea.com",
+      "line_number": 119,
+      "raw": "DOMAIN-SUFFIX,byteoversea.com,extended-matching",
+      "reason": "shared-infrastructure-root-suffix"
     },
     {
       "source_id": "acl4ssr-ai",
@@ -11496,24 +11506,14 @@
       "reason": "apple-service"
     },
     {
-      "source_id": "blackmatrix-tiktok",
+      "source_id": "blackmatrix-microsoft",
       "rule_type": "HOST-SUFFIX",
-      "value": "marscode.com",
-      "from_category": "tiktok",
-      "from_policy": "海外抖音",
-      "to_category": "ai",
-      "to_policy": "AI",
-      "reason": "ai-tool"
-    },
-    {
-      "source_id": "blackmatrix-tiktok",
-      "rule_type": "HOST-SUFFIX",
-      "value": "trae.ai",
-      "from_category": "tiktok",
-      "from_policy": "海外抖音",
-      "to_category": "ai",
-      "to_policy": "AI",
-      "reason": "ai-tool"
+      "value": "tenor.com",
+      "from_category": "microsoft",
+      "from_policy": "微软服务",
+      "to_category": "proxy",
+      "to_policy": "全球加速",
+      "reason": "tenor-general-proxy"
     },
     {
       "source_id": "blackmatrix-github",

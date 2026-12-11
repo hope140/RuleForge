@@ -157,15 +157,6 @@ sources:
     parser: clash-classical
     enabled: true
 
-  - id: blackmatrix-tiktok
-    kind: filter
-    format: clash
-    category: tiktok
-    policy: 海外抖音
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TikTok/TikTok.yaml
-    parser: clash-classical
-    enabled: true
-
   - id: blackmatrix-google-voice
     kind: filter
     format: clash
@@ -197,7 +188,7 @@ sources:
     kind: filter
     format: clash
     category: microsoft
-    policy: 全球加速
+    policy: 微软服务
     url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.yaml
     parser: clash-classical
     enabled: true
@@ -205,8 +196,8 @@ sources:
   - id: blackmatrix-onedrive
     kind: filter
     format: clash
-    category: cloud
-    policy: 全球加速
+    category: microsoft
+    policy: 微软服务
     url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OneDrive/OneDrive.yaml
     parser: clash-classical
     enabled: true
@@ -233,7 +224,7 @@ sources:
     kind: filter
     format: clash
     category: microsoft
-    policy: 全球加速
+    policy: 微软服务
     url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Bing/Bing.yaml
     parser: clash-classical
     enabled: true
@@ -251,7 +242,7 @@ sources:
     kind: filter
     format: clash
     category: spotify
-    policy: Spotify
+    policy: 国际媒体
     url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.yaml
     parser: clash-classical
     enabled: true
@@ -1477,6 +1468,33 @@ sources:
     enabled: true
 
   # Steam and Epic content downloads. Use only dedicated CDN names.
+  - id: local-microsoft-download-delivery
+    kind: inline
+    format: clash
+    category: microsoft-download
+    policy: 微软下载
+    url: "inline:HOST-SUFFIX,dl.delivery.mp.microsoft.com"
+    parser: inline
+    enabled: true
+
+  - id: local-game-download-xbox-cdn
+    kind: inline
+    format: clash
+    category: game-download
+    policy: 游戏下载
+    url: local:game-download-xbox.list
+    parser: inline
+    enabled: true
+
+  - id: local-ai-trae-marscode
+    kind: inline
+    format: clash
+    category: ai
+    policy: AI
+    url: local:ai-trae-marscode.list
+    parser: inline
+    enabled: true
+
   - id: local-game-download-steamcontent-com
     kind: inline
     format: clash
@@ -1686,15 +1704,6 @@ sources:
     parser: clash-classical
     enabled: true
 
-  - id: continuity-tiktok
-    kind: filter
-    format: clash
-    category: tiktok
-    policy: 海外抖音
-    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/tiktok.list
-    parser: clash-classical
-    enabled: true
-
   - id: local-officecdn-direct
     kind: inline
     format: clash
@@ -1780,7 +1789,7 @@ sources:
     kind: inline
     format: clash
     category: microsoft
-    policy: 全球加速
+    policy: 微软服务
     url: local:mihomo-microsoft-continuity.list
     parser: inline
     enabled: true

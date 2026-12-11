@@ -167,15 +167,6 @@ sources:
     parser: quantumult-x
     enabled: true
 
-  - id: blackmatrix-tiktok
-    kind: filter
-    format: quantumult-x
-    category: tiktok
-    policy: 海外抖音
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/TikTok/TikTok.list
-    parser: quantumult-x
-    enabled: true
-
   - id: blackmatrix-google-voice
     kind: filter
     format: quantumult-x
@@ -207,7 +198,7 @@ sources:
     kind: filter
     format: quantumult-x
     category: microsoft
-    policy: 全球加速
+    policy: 微软服务
     url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Microsoft/Microsoft.list
     parser: quantumult-x
     enabled: true
@@ -215,8 +206,8 @@ sources:
   - id: blackmatrix-onedrive
     kind: filter
     format: quantumult-x
-    category: cloud
-    policy: 全球加速
+    category: microsoft
+    policy: 微软服务
     url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/OneDrive/OneDrive.list
     parser: quantumult-x
     enabled: true
@@ -243,7 +234,7 @@ sources:
     kind: filter
     format: quantumult-x
     category: microsoft
-    policy: 全球加速
+    policy: 微软服务
     url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Bing/Bing.list
     parser: quantumult-x
     enabled: true
@@ -261,7 +252,7 @@ sources:
     kind: filter
     format: quantumult-x
     category: spotify
-    policy: Spotify
+    policy: 国际媒体
     url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Spotify/Spotify.list
     parser: quantumult-x
     enabled: true
@@ -1516,6 +1507,33 @@ sources:
     enabled: true
 
   # Steam and Epic content downloads. Use only dedicated CDN names.
+  - id: local-microsoft-download-delivery
+    kind: inline
+    format: quantumult-x
+    category: microsoft-download
+    policy: 微软下载
+    url: "inline:HOST-SUFFIX,dl.delivery.mp.microsoft.com"
+    parser: quantumult-x
+    enabled: true
+
+  - id: local-game-download-xbox-cdn
+    kind: inline
+    format: quantumult-x
+    category: game-download
+    policy: 游戏下载
+    url: local:game-download-xbox.list
+    parser: quantumult-x
+    enabled: true
+
+  - id: local-ai-trae-marscode
+    kind: inline
+    format: quantumult-x
+    category: ai
+    policy: AI
+    url: local:ai-trae-marscode.list
+    parser: quantumult-x
+    enabled: true
+
   - id: local-game-download-steamcontent-com
     kind: inline
     format: quantumult-x
@@ -1687,15 +1705,6 @@ sources:
     parser: quantumult-x
     enabled: true
 
-  - id: continuity-tiktok
-    kind: filter
-    format: quantumult-x
-    category: tiktok
-    policy: 海外抖音
-    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/tiktok.list
-    parser: quantumult-x
-    enabled: true
-
   - id: local-officecdn-direct
     kind: inline
     format: quantumult-x
@@ -1781,7 +1790,7 @@ sources:
     kind: inline
     format: quantumult-x
     category: microsoft
-    policy: 全球加速
+    policy: 微软服务
     url: local:quantumult-x-microsoft-continuity.list
     parser: quantumult-x
     enabled: true

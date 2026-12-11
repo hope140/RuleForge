@@ -19,7 +19,7 @@
 - 提升优先规则必须保留其业务前驱及裁决顺序；循环业务约束不能发布。安全分类缺失或为空时，预览仍须与渲染器的实际顺序一致。
 - Microsoft 已审阅的下载/CDN 直连端点在优先排序后仍保持直连，该契约不得扩展成 Microsoft 根域直连；同 selector 已存在直接击败全部候选的唯一赢家时，低优先级候选之间的冲突不再阻止严格构建。
 - QX 模板的远程过滤器段必须与生成片段逐项同序，修复顺序时保留段外配置和换行。
-- 两端应分别匹配 Steam、Epic 的商店与下载域名；Mihomo 应将 Windows 的 qBittorrent 和 aria2 进程导向直连。
+- 两端应区分微软服务、微软下载和已知 Xbox 下载主机。Steam、Epic 商店与下载边界及已有微软直连例外保持；Mihomo 的 qBittorrent 和 aria2 进程仍直连。
 - Mihomo 模板的生成区块必须与 `rules.safe.yaml` 一致；同步需保留区块外配置和换行，拒绝缺失、重复或反向标记。CI 构建、同步后再运行回归和内核检查。
 - 优先规则预览应过滤已淘汰规则，为存活重叠生成域名或 CIDR 样例，并把第三条规则干扰留在待审阅状态。
 - Apple 服务统一契约应把 Apple Intelligence、iCloud 和 Apple 内容端点归入苹果服务，同时保留 reject 与 direct-exception 的安全优先级。

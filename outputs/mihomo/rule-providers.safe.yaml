@@ -49,13 +49,6 @@ rule-providers:
     url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/netflix.list"
     path: ./rule_providers/netflix.list
     interval: 86400
-  tiktok:
-    type: http
-    behavior: classical
-    format: text
-    url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/tiktok.list"
-    path: ./rule_providers/tiktok.list
-    interval: 86400
   telegram:
     type: http
     behavior: classical
@@ -104,6 +97,13 @@ rule-providers:
     format: text
     url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/google.list"
     path: ./rule_providers/google.list
+    interval: 86400
+  microsoft-download:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/microsoft-download.list"
+    path: ./rule_providers/microsoft-download.list
     interval: 86400
   microsoft:
     type: http
