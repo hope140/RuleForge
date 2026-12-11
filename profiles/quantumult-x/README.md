@@ -13,9 +13,9 @@
 
 ## 更新已有配置
 
-1. 从示例配置的 `[policy]` 复制「游戏商店」和「游戏下载」两条完整策略行。已经有这两组时，用带图标的新策略行替换旧定义。
-2. 在 `[filter_remote]` 合入片段中的 game-download、game-store 两条引用，按这个顺序放在 global-media 后、alipay 前。已经有这两条引用时，保留现有引用即可。
-3. 更新远程规则，在连接日志里分别确认商店页面和游戏下载命中的策略。商店默认跟随全球加速，下载默认直连。
+1. 从示例配置的 `[policy]` 同步「微软服务」「微软下载」「游戏商店」「游戏下载」策略。删除旧「海外抖音」「Spotify」策略。
+2. 按新版 `[filter_remote]` 同步分类引用和顺序，删除旧 TikTok 引用；Spotify 过滤器仍保留，但策略改为「国际媒体」。
+3. 更新远程规则，用连接日志分别确认商店页面、微软应用下载和游戏下载命中相应策略。共用微软下载域名的 Windows 更新也会命中「微软下载」。
 
 两个游戏组使用与 Mihomo 相同的 Koolson Qure 彩色图标。地区测速组按字母边界识别 HK01、US-01 等短码，含多个地区标签的节点可在「特殊节点」手选。该组包含全部节点。
 
@@ -27,10 +27,10 @@
 - AI
 - 谷歌服务
 - GitHub
-- Spotify
+- 微软服务（默认跟随全球加速）
+- 微软下载（默认直连）
 - YouTube
 - Netflix
-- 海外抖音
 - 游戏商店（默认跟随全球加速）
 - 游戏下载（默认直连）
 - 电报代理
@@ -48,8 +48,8 @@
 1. 明确的 `direct-exception`
 2. `reject`、`privacy`
 3. 跨分类优先规则
-4. AI 与 Google Voice、YouTube、Netflix、TikTok、Telegram、Spotify 等地区敏感专项服务
-5. 开发者、GitHub、Apple、社交、Google、Microsoft、云服务、港台番剧和国际媒体
+4. AI 与 Google Voice、YouTube、Netflix、Telegram 等专项服务
+5. 开发者、GitHub、Apple、社交、Google、微软下载、微软服务、云服务、港台番剧和国际媒体（含 Spotify）
 6. 游戏下载和游戏商店
 7. 支付宝、微信、国内服务和国内影音直连规则
 8. 代理例外和全球代理兜底

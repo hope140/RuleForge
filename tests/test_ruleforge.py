@@ -169,7 +169,7 @@ class RuleForgeTests(unittest.TestCase):
             self.assertEqual(list(root.glob(".ruleforge-backup-*")), [])
 
     def test_manifest_has_unique_seed_sources(self) -> None:
-        expected_counts = {"quantumultx.yaml": 195, "mihomo.yaml": 195}
+        expected_counts = {"quantumultx.yaml": 196, "mihomo.yaml": 196}
         for filename, target in (("quantumultx.yaml", "quantumult-x"), ("mihomo.yaml", "mihomo")):
             manifest, sources = load_manifest(ROOT / "sources" / filename)
             self.assertEqual(manifest["target"], target)
@@ -296,7 +296,7 @@ sources:
     def test_mihomo_manifest_uses_native_clash_sources(self) -> None:
         _, sources = load_manifest(ROOT / "sources" / "mihomo.yaml")
         blackmatrix = [source for source in sources if source.id.startswith("blackmatrix-") and source.enabled]
-        self.assertEqual(len(blackmatrix), 77)
+        self.assertEqual(len(blackmatrix), 76)
         self.assertTrue(all(source.format == "clash" for source in blackmatrix))
         self.assertTrue(all(source.parser == "clash-classical" for source in blackmatrix))
         self.assertTrue(all("/master/rule/Clash/" in source.url for source in blackmatrix))
@@ -722,7 +722,7 @@ sources:
         netflix = Source("blackmatrix-netflix", "filter", "surge", "netflix", "Netflix", "https://netflix.test", "surge")
         apple = Source("blackmatrix-apple", "filter", "surge", "apple", "苹果服务", "https://apple.test", "surge")
         media = Source("blackmatrix-prime", "filter", "surge", "global-media", "国际媒体", "https://media.test", "surge")
-        tiktok = Source("blackmatrix-tiktok", "filter", "surge", "tiktok", "海外抖音", "https://tiktok.test", "surge")
+        microsoft = Source("blackmatrix-microsoft", "filter", "surge", "microsoft", "微软服务", "https://microsoft.test", "surge")
         rules = tuple(
             rule
             for source, text in (
@@ -730,7 +730,8 @@ sources:
                 (netflix, "DOMAIN-SUFFIX,us-west-2.amazonaws.com\n"),
                 (apple, "DOMAIN-SUFFIX,digicert.com\n"),
                 (media, "DOMAIN,www.amazon.com\n"),
-                (tiktok, "DOMAIN-SUFFIX,trae.ai\nDOMAIN-SUFFIX,marscode.com\n"),
+                (microsoft, "DOMAIN-SUFFIX,tenor.com\n"),
+                (ai, "DOMAIN,copilotprodattachments.blob.core.windows.net\n"),
             )
             for rule in parse_resource(text, source).rules
         )
@@ -739,7 +740,11 @@ sources:
 
         self.assertEqual(
             {(rule.category, rule.policy, rule.value) for rule in result.rules},
-            {("ai", "AI", "sydney.bing.com"), ("ai", "AI", "trae.ai"), ("ai", "AI", "marscode.com")},
+            {
+                ("ai", "AI", "sydney.bing.com"),
+                ("proxy", "全球加速", "tenor.com"),
+                ("microsoft", "微软服务", "copilotprodattachments.blob.core.windows.net"),
+            },
         )
         self.assertEqual(len(result.moved), 2)
         self.assertEqual(
@@ -749,25 +754,25 @@ sources:
 
     def test_target_ignored_options_do_not_hide_policy_conflicts(self) -> None:
         ai = Source("rulego-ai", "filter", "surge", "ai", "AI", "https://ai.test", "surge")
-        tiktok = Source(
-            "blackmatrix-tiktok",
+        proxy = Source(
+            "blackmatrix-proxy",
             "filter",
             "clash",
-            "tiktok",
-            "海外抖音",
-            "https://tiktok.test",
+            "proxy",
+            "全球加速",
+            "https://proxy.test",
             "clash-classical",
         )
         ai_rule = parse_resource(
-            "DOMAIN-SUFFIX,byteoversea.com,extended-matching\n", ai
+            "DOMAIN-SUFFIX,perplexity.ai,extended-matching\n", ai
         ).rules[0]
-        tiktok_rule = parse_resource("DOMAIN-SUFFIX,byteoversea.com\n", tiktok).rules[0]
+        proxy_rule = parse_resource("DOMAIN-SUFFIX,perplexity.ai\n", proxy).rules[0]
 
-        audit = audit_rules((ai_rule, tiktok_rule))
+        audit = audit_rules((ai_rule, proxy_rule))
         resolution = resolve_conflicts(audit)
 
         self.assertEqual(len(audit.conflicts), 1)
-        self.assertEqual(resolution.rules, (tiktok_rule,))
+        self.assertEqual(resolution.rules, (ai_rule,))
 
     def test_keyword_overlap_uses_business_category_precedence(self) -> None:
         google = Source(
@@ -1312,15 +1317,15 @@ sources:
             "copilot-proxy.githubusercontent.com": "AI",
             "grok.com": "AI",
             "x.ai": "AI",
-            "www.bing.com": "全球加速",
-            "r.bing.com": "全球加速",
-            "services.bingapis.com": "全球加速",
-            "api.msn.com": "全球加速",
-            "assets.msn.com": "全球加速",
-            "location.microsoft.com": "全球加速",
-            "self.events.data.microsoft.com": "全球加速",
-            "odc.officeapps.live.com": "全球加速",
-            "in.appcenter.ms": "全球加速",
+            "www.bing.com": "微软服务",
+            "r.bing.com": "微软服务",
+            "services.bingapis.com": "微软服务",
+            "api.msn.com": "微软服务",
+            "assets.msn.com": "微软服务",
+            "location.microsoft.com": "微软服务",
+            "self.events.data.microsoft.com": "微软服务",
+            "odc.officeapps.live.com": "微软服务",
+            "in.appcenter.ms": "微软服务",
             "sydney.bing.com": "AI",
             "redirector.gvt1.com": "谷歌服务",
             "redirector.gcpcdn.gvt1.com": "谷歌服务",
@@ -1594,7 +1599,7 @@ sources:
         content = (ROOT / "profiles" / "mihomo" / "config.example.yaml").read_text(encoding="utf-8")
         self.assertLess(content.index("  - name: 全球加速"), content.index("  - name: 香港节点"))
         self.assertLess(content.index("  - name: 兜底策略"), content.index("  - name: 香港节点"))
-        self.assertEqual(content.count("raw.githubusercontent.com/Orz-3/mini/master/Color/"), 20)
+        self.assertEqual(content.count("raw.githubusercontent.com/Orz-3/mini/master/Color/"), 19)
 
     def test_mihomo_profile_keeps_provider_nodes_unique_and_proxy_groups_closed(self) -> None:
         content = (ROOT / "profiles" / "mihomo" / "config.example.yaml").read_text(encoding="utf-8")

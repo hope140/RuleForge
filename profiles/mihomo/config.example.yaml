@@ -100,6 +100,14 @@ proxy-groups:
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png"
     type: select
     proxies: [香港节点, 台湾节点, 日本节点, 韩国节点, 狮城节点, 美国节点, 特殊节点, DIRECT]
+  - name: 微软服务
+    icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/Microsoft.png"
+    type: select
+    proxies: [全球加速, 香港节点, 台湾节点, 日本节点, 韩国节点, 狮城节点, 美国节点, 特殊节点, DIRECT]
+  - name: 微软下载
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Download.png"
+    type: select
+    proxies: [DIRECT, 微软服务, 全球加速]
   - name: 苹果服务
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/Apple.png"
     type: select
@@ -128,10 +136,6 @@ proxy-groups:
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/github.png"
     type: select
     proxies: [全球加速, 香港节点, 台湾节点, 日本节点, 韩国节点, 狮城节点, 美国节点]
-  - name: Spotify
-    icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/Spotify.png"
-    type: select
-    proxies: [全球加速, 香港节点, 台湾节点, 日本节点, 韩国节点, 狮城节点, 美国节点]
   - name: YouTube
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/YouTube.png"
     type: select
@@ -140,10 +144,6 @@ proxy-groups:
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/Netflix.png"
     type: select
     proxies: [香港节点, 台湾节点, 日本节点, 韩国节点, 狮城节点, 美国节点, 全球加速]
-  - name: 海外抖音
-    icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/TikTok.png"
-    type: select
-    proxies: [全球加速, 台湾节点, 日本节点, 韩国节点, 狮城节点, 美国节点]
   - name: 游戏商店
     icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Game.png"
     type: select
@@ -251,13 +251,13 @@ rule-providers:
   google-voice: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/google-voice.list", path: ./rule_providers/google-voice.list, interval: 86400 }
   google: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/google.list", path: ./rule_providers/google.list, interval: 86400 }
   microsoft: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/microsoft.list", path: ./rule_providers/microsoft.list, interval: 86400 }
+  microsoft-download: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/microsoft-download.list", path: ./rule_providers/microsoft-download.list, interval: 86400 }
   cloud: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/cloud.list", path: ./rule_providers/cloud.list, interval: 86400 }
   social: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/social.list", path: ./rule_providers/social.list, interval: 86400 }
   developer: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/developer.list", path: ./rule_providers/developer.list, interval: 86400 }
   github: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/github.list", path: ./rule_providers/github.list, interval: 86400 }
   spotify: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/spotify.list", path: ./rule_providers/spotify.list, interval: 86400 }
   telegram: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/telegram.list", path: ./rule_providers/telegram.list, interval: 86400 }
-  tiktok: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/tiktok.list", path: ./rule_providers/tiktok.list, interval: 86400 }
   youtube: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/youtube.list", path: ./rule_providers/youtube.list, interval: 86400 }
   netflix: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/netflix.list", path: ./rule_providers/netflix.list, interval: 86400 }
   game-store: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/game-store.list", path: ./rule_providers/game-store.list, interval: 86400 }
@@ -292,6 +292,8 @@ rules:
   - DOMAIN,redirector.gcpcdn.gvt1.com,谷歌服务
   - DOMAIN,dg-meta.video.google.com,谷歌服务
   - DOMAIN,redirector.snap.gvt1.com,谷歌服务
+  - DOMAIN,az416426.vo.msecnd.net,全球加速
+  - DOMAIN,az668014.vo.msecnd.net,全球加速
   - DOMAIN,alt1-mtalk.google.com,DIRECT
   - DOMAIN,alt2-mtalk.google.com,DIRECT
   - DOMAIN,alt3-mtalk.google.com,DIRECT
@@ -300,16 +302,23 @@ rules:
   - DOMAIN,alt6-mtalk.google.com,DIRECT
   - DOMAIN,alt7-mtalk.google.com,DIRECT
   - DOMAIN,alt8-mtalk.google.com,DIRECT
+  - DOMAIN,assets1.xboxlive.com,游戏下载
+  - DOMAIN,assets2.xboxlive.com,游戏下载
   - DOMAIN,beacons.gcp.gvt2.com,谷歌服务
   - DOMAIN,res-1.cdn.office.net,DIRECT
   - DOMAIN,res-2.cdn.office.net,DIRECT
+  - DOMAIN,assets1.xboxlive.cn,游戏下载
   - DOMAIN,redirector.gvt1.com,谷歌服务
   - DOMAIN,res.cdn.office.net,DIRECT
+  - DOMAIN,xvcf1.xboxlive.com,游戏下载
+  - DOMAIN,xvcf2.xboxlive.com,游戏下载
   - DOMAIN,beacons2.gvt2.com,谷歌服务
   - DOMAIN,beacons3.gvt2.com,谷歌服务
+  - DOMAIN,download.xbox.com,游戏下载
   - DOMAIN,login.alibaba.com,全球加速
   - DOMAIN,beacons.gvt2.com,谷歌服务
   - DOMAIN,mtalk.google.com,DIRECT
+  - DOMAIN,wego.here.com,全球加速
   - DOMAIN,new.c.mi.com,全球加速
   - DOMAIN,c.mi.com,全球加速
   - DOMAIN-SUFFIX,b.c2r.ts.cdn.office.net,DIRECT
@@ -350,6 +359,7 @@ rules:
   - DOMAIN-SUFFIX,mbs.download.prss.microsoft.com,DIRECT
   - DOMAIN-SUFFIX,rsm.download.prss.microsoft.com,DIRECT
   - DOMAIN-SUFFIX,vz.download.prss.microsoft.com,DIRECT
+  - DOMAIN-SUFFIX,streaming.mediaservices.windows.net,全球加速
   - DOMAIN-SUFFIX,redirector.offline-maps.gvt1.com,谷歌服务
   - DOMAIN-SUFFIX,redirector.gcpcdn.gvt1.com,谷歌服务
   - DOMAIN-SUFFIX,dg-meta.video.google.com,谷歌服务
@@ -373,15 +383,15 @@ rules:
   - RULE-SET,google-voice,美国节点
   - RULE-SET,youtube,YouTube
   - RULE-SET,netflix,Netflix
-  - RULE-SET,tiktok,海外抖音
   - RULE-SET,telegram,电报代理
-  - RULE-SET,spotify,Spotify
+  - RULE-SET,spotify,国际媒体
   - RULE-SET,developer,全球加速
   - RULE-SET,github,GitHub
   - RULE-SET,apple,苹果服务
   - RULE-SET,social,全球加速
   - RULE-SET,google,谷歌服务
-  - RULE-SET,microsoft,全球加速
+  - RULE-SET,microsoft-download,微软下载
+  - RULE-SET,microsoft,微软服务
   - RULE-SET,cloud,全球加速
   - RULE-SET,china-media,港台番剧
   - RULE-SET,global-media,国际媒体

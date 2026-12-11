@@ -37,7 +37,7 @@ RuleForge 收集多个公开项目的代理分流规则，经过统一解析、�
 
 下载 [完整 Quantumult X 配置模板](profiles/quantumult-x/config.example.conf) 后，在 `[server_remote]` 或客户端的节点管理中加入自己的订阅。模板的策略组、DNS、远程重写、本地规则、定时任务和 MITM 分区沿用既有实际模板；公共文件不包含节点订阅、账号信息或本地证书材料。
 
-模板每天刷新 28 个分类规则文件及跨分类优先规则。使用旧配置时，先从模板复制「游戏商店」和「游戏下载」两条策略定义，再合入[远程过滤器片段](outputs/quantumult-x/filter_remote.safe.conf)。已配置这两个策略组的用户，只需更新对应策略行即可获得新图标。具体合入位置见 [QX 模板说明](profiles/quantumult-x/README.md)。
+模板每天刷新 28 个分类规则文件及跨分类优先规则。使用旧配置时，先按新版模板同步「微软服务」「微软下载」「游戏商店」和「游戏下载」策略，再合入[远程过滤器片段](outputs/quantumult-x/filter_remote.safe.conf)，删除旧「海外抖音」「Spotify」策略及旧 TikTok 过滤器引用。具体合入位置见 [QX 模板说明](profiles/quantumult-x/README.md)。
 
 ## Mihomo 配置示例
 
@@ -65,23 +65,26 @@ https://example.invalid/REPLACE_WITH_SUBSCRIPTION_2
 | `apple` | `苹果服务` | Apple 相关服务 |
 | `google-voice` | `美国节点` | Google Voice |
 | `google` | `谷歌服务` | Google 相关服务 |
-| `microsoft`、`cloud` | `全球加速` | Microsoft、OneDrive、Dropbox、MEGA 等服务 |
+| `microsoft-download` | 微软下载 | 微软商店及复用同一内容域名的 Windows 下载，默认直连 |
+| `microsoft` | 微软服务 | Microsoft、OneDrive、微软商店和 Xbox 的非下载服务，默认跟随全球加速 |
+| `cloud` | `全球加速` | Dropbox、MEGA 等云服务 |
 | `social` | `全球加速` | Twitter、Facebook、Instagram、Discord 等社交服务 |
 | `developer` | `全球加速` | GitLab、Docker、Figma、Notion、npm 等开发者服务 |
 | `github` | `GitHub` | GitHub 相关服务 |
-| `spotify` | `Spotify` | Spotify |
+| `spotify` | 国际媒体 | Spotify 保留规则来源，不再单列策略组 |
 | `telegram` | `电报代理` | Telegram |
-| `tiktok` | `海外抖音` | TikTok |
 | `youtube` | `YouTube` | YouTube |
 | `netflix` | `Netflix` | Netflix |
 | `game-store` | 游戏商店 | Steam 商店、社区和客户端连接，以及 Epic 商店、账户、启动器和游戏库服务，默认跟随全球加速 |
-| `game-download` | 游戏下载 | Steam、Epic 专用内容下载域名及 Steam 客户端更新主机，默认直连 |
+| `game-download` | 游戏下载 | Steam、Epic、Xbox 专用内容下载域名及 Steam 客户端更新主机，默认直连 |
 | `china-media` | `港台番剧` | 国内及港台媒体补充规则 |
 | `global-media` | `国际媒体` | 国际流媒体 |
 | `proxy-exception` | QX 内置 `proxy`，Mihomo 为「全球加速」 | 明确的代理例外 |
 | `proxy` | `全球加速` | 全球代理兜底 |
 
 Mihomo 模板在 AI 规则后使用 `GEOSITE,openai,AI` 覆盖官方 OpenAI 域名，再处理其他业务和代理规则；最后使用 `GEOSITE,cn,DIRECT` 作为中国域名兜底，再使用 `GEOIP,CN,DIRECT` 处理已经拿到真实目标 IP 的连接。
+
+微软下载只新增 `dl.delivery.mp.microsoft.com` 及其子域。微软商店与 Windows 更新共用此 [下载域名](https://learn.microsoft.com/windows/privacy/windows-11-endpoints-non-enterprise-editions)，用到该域名的 Windows 更新也走「微软下载」。Xbox 走这个域名时同样适用；[已明确用途的 Xbox 下载主机](sources/local/game-download-xbox.list)归入「游戏下载」，不把整个 Xbox 域名或登录、联机划入直连。TikTok 不再有独立策略，按其他适用规则和兜底处理。
 
 ## 生成过程
 
@@ -109,7 +112,7 @@ Mihomo 模板在 AI 规则后使用 `GEOSITE,openai,AI` 覆盖官方 OpenAI 域�
 
 ## 规则来源
 
-当前主要来源为 [Blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)，并使用 [ConnersHua/RuleGo](https://github.com/ConnersHua/RuleGo) 与 [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR) 补充。两端分别读取 77 个对应客户端的列表，不再依赖 MagicRule 索引。
+当前主要来源为 [Blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)，并使用 [ConnersHua/RuleGo](https://github.com/ConnersHua/RuleGo) 与 [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR) 补充。两端分别读取 76 个对应客户端的列表，不再依赖 MagicRule 索引。
 
 保留已审阅的本地补充和既有策略。NPM 使用上游的 Npmjs 分类；Copilot 仅纳入明确的服务端点。换源不改订阅地址。详细说明见[来源迁移与验证](docs/source-recovery-2026-11-30.md)。
 

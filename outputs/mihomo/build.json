@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T03:17:52.900030+00:00",
+  "generated_at_utc": "2026-12-11T23:45:44.229711+00:00",
   "generator_version": "0.1.1",
   "manifest": {
     "schema_version": 1,
@@ -179,16 +179,6 @@
         "enabled": true
       },
       {
-        "id": "blackmatrix-tiktok",
-        "kind": "filter",
-        "format": "clash",
-        "category": "tiktok",
-        "policy": "海外抖音",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TikTok/TikTok.yaml",
-        "parser": "clash-classical",
-        "enabled": true
-      },
-      {
         "id": "blackmatrix-google-voice",
         "kind": "filter",
         "format": "clash",
@@ -223,7 +213,7 @@
         "kind": "filter",
         "format": "clash",
         "category": "microsoft",
-        "policy": "全球加速",
+        "policy": "微软服务",
         "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.yaml",
         "parser": "clash-classical",
         "enabled": true
@@ -232,8 +222,8 @@
         "id": "blackmatrix-onedrive",
         "kind": "filter",
         "format": "clash",
-        "category": "cloud",
-        "policy": "全球加速",
+        "category": "microsoft",
+        "policy": "微软服务",
         "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OneDrive/OneDrive.yaml",
         "parser": "clash-classical",
         "enabled": true
@@ -263,7 +253,7 @@
         "kind": "filter",
         "format": "clash",
         "category": "microsoft",
-        "policy": "全球加速",
+        "policy": "微软服务",
         "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Bing/Bing.yaml",
         "parser": "clash-classical",
         "enabled": true
@@ -283,7 +273,7 @@
         "kind": "filter",
         "format": "clash",
         "category": "spotify",
-        "policy": "Spotify",
+        "policy": "国际媒体",
         "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.yaml",
         "parser": "clash-classical",
         "enabled": true
@@ -1635,6 +1625,36 @@
         "enabled": true
       },
       {
+        "id": "local-microsoft-download-delivery",
+        "kind": "inline",
+        "format": "clash",
+        "category": "microsoft-download",
+        "policy": "微软下载",
+        "url": "inline:HOST-SUFFIX,dl.delivery.mp.microsoft.com",
+        "parser": "inline",
+        "enabled": true
+      },
+      {
+        "id": "local-game-download-xbox-cdn",
+        "kind": "inline",
+        "format": "clash",
+        "category": "game-download",
+        "policy": "游戏下载",
+        "url": "local:game-download-xbox.list",
+        "parser": "inline",
+        "enabled": true
+      },
+      {
+        "id": "local-ai-trae-marscode",
+        "kind": "inline",
+        "format": "clash",
+        "category": "ai",
+        "policy": "AI",
+        "url": "local:ai-trae-marscode.list",
+        "parser": "inline",
+        "enabled": true
+      },
+      {
         "id": "local-game-download-steamcontent-com",
         "kind": "inline",
         "format": "clash",
@@ -1865,16 +1885,6 @@
         "enabled": true
       },
       {
-        "id": "continuity-tiktok",
-        "kind": "filter",
-        "format": "clash",
-        "category": "tiktok",
-        "policy": "海外抖音",
-        "url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/tiktok.list",
-        "parser": "clash-classical",
-        "enabled": true
-      },
-      {
         "id": "local-officecdn-direct",
         "kind": "inline",
         "format": "clash",
@@ -1969,7 +1979,7 @@
         "kind": "inline",
         "format": "clash",
         "category": "microsoft",
-        "policy": "全球加速",
+        "policy": "微软服务",
         "url": "local:mihomo-microsoft-continuity.list",
         "parser": "inline",
         "enabled": true
@@ -2006,56 +2016,56 @@
       }
     ]
   },
-  "source_count": 195,
-  "enabled_source_count": 195,
-  "parsed_rule_count": 15956,
-  "curated_rule_count": 14807,
-  "curation_drop_count": 1149,
-  "curation_move_count": 20,
-  "candidate_kept_rule_count": 14549,
-  "kept_rule_count": 13430,
-  "safe_rule_count": 13240,
-  "resolved_rule_count": 13240,
-  "conflicted_rule_count": 1526,
-  "duplicate_count": 1377,
-  "conflict_count": 1612,
-  "resolved_conflict_count": 1612,
+  "source_count": 196,
+  "enabled_source_count": 196,
+  "parsed_rule_count": 15866,
+  "curated_rule_count": 14716,
+  "curation_drop_count": 1150,
+  "curation_move_count": 19,
+  "candidate_kept_rule_count": 14491,
+  "kept_rule_count": 13372,
+  "safe_rule_count": 13191,
+  "resolved_rule_count": 13191,
+  "conflicted_rule_count": 1502,
+  "duplicate_count": 1344,
+  "conflict_count": 1599,
+  "resolved_conflict_count": 1599,
   "blackmatrix_preferred_conflict_count": 0,
   "source_preferred_conflict_count": 0,
   "direct_preferred_conflict_count": 0,
   "specific_preferred_conflict_count": 0,
-  "category_preferred_conflict_count": 119,
-  "value_category_preferred_conflict_count": 63,
+  "category_preferred_conflict_count": 114,
+  "value_category_preferred_conflict_count": 58,
   "protective_reject_conflict_count": 13,
   "fallback_conflict_count": 0,
-  "ordered_overlap_count": 1417,
-  "routing_constraint_count": 1417,
-  "priority_override_rule_count": 89,
+  "ordered_overlap_count": 1414,
+  "routing_constraint_count": 1414,
+  "priority_override_rule_count": 99,
   "unresolved_conflict_count": 0,
   "shared_infrastructure_risk_count": 16,
   "resolution": {
-    "resolved_rule_count": 13240,
-    "rejected_rule_count": 190,
-    "resolved_conflict_count": 1612,
+    "resolved_rule_count": 13191,
+    "rejected_rule_count": 181,
+    "resolved_conflict_count": 1599,
     "blackmatrix_preferred_conflict_count": 0,
     "source_preferred_conflict_count": 0,
     "direct_preferred_conflict_count": 0,
     "specific_preferred_conflict_count": 0,
-    "category_preferred_conflict_count": 119,
-    "value_category_preferred_conflict_count": 63,
+    "category_preferred_conflict_count": 114,
+    "value_category_preferred_conflict_count": 58,
     "protective_reject_conflict_count": 13,
     "fallback_conflict_count": 0,
-    "priority_override_rule_count": 89,
-    "ordered_overlap_count": 1417,
+    "priority_override_rule_count": 99,
+    "ordered_overlap_count": 1414,
     "unresolved_conflict_count": 0
   },
   "priority_preview": {
     "mode": "preview-only",
     "active": false,
     "target": "mihomo",
-    "ordered_overlap_count": 1417,
-    "live_cross_category_count": 625,
-    "discarded_overlap_count": 792,
+    "ordered_overlap_count": 1414,
+    "live_cross_category_count": 616,
+    "discarded_overlap_count": 798,
     "apple_contract_gap_count": 0,
     "actual_policy_mismatch_count": 4,
     "preview_candidate_decision_count": 0,
@@ -2063,9 +2073,9 @@
     "review_required_count": 4,
     "unwitnessed_count": 0,
     "status_counts": {
-      "enforced": 574,
+      "enforced": 566,
       "enforced-by-specific-service-rule": 2,
-      "equivalent-policy": 45,
+      "equivalent-policy": 44,
       "review-required": 4
     }
   },
@@ -2112,7 +2122,7 @@
         "AI"
       ],
       "rule_count": 244,
-      "source_count": 9
+      "source_count": 10
     },
     {
       "category": "google-voice",
@@ -2148,17 +2158,6 @@
       "source_count": 2
     },
     {
-      "category": "tiktok",
-      "file": "outputs/mihomo/categories/candidates/tiktok.list",
-      "filename": "tiktok.list",
-      "policy": "海外抖音",
-      "policies": [
-        "海外抖音"
-      ],
-      "rule_count": 66,
-      "source_count": 2
-    },
-    {
       "category": "telegram",
       "file": "outputs/mihomo/categories/candidates/telegram.list",
       "filename": "telegram.list",
@@ -2173,9 +2172,9 @@
       "category": "spotify",
       "file": "outputs/mihomo/categories/candidates/spotify.list",
       "filename": "spotify.list",
-      "policy": "Spotify",
+      "policy": "国际媒体",
       "policies": [
-        "Spotify"
+        "国际媒体"
       ],
       "rule_count": 30,
       "source_count": 1
@@ -2236,15 +2235,26 @@
       "source_count": 6
     },
     {
+      "category": "microsoft-download",
+      "file": "outputs/mihomo/categories/candidates/microsoft-download.list",
+      "filename": "microsoft-download.list",
+      "policy": "微软下载",
+      "policies": [
+        "微软下载"
+      ],
+      "rule_count": 1,
+      "source_count": 1
+    },
+    {
       "category": "microsoft",
       "file": "outputs/mihomo/categories/candidates/microsoft.list",
       "filename": "microsoft.list",
-      "policy": "全球加速",
+      "policy": "微软服务",
       "policies": [
-        "全球加速"
+        "微软服务"
       ],
-      "rule_count": 728,
-      "source_count": 2
+      "rule_count": 734,
+      "source_count": 3
     },
     {
       "category": "cloud",
@@ -2254,8 +2264,8 @@
       "policies": [
         "全球加速"
       ],
-      "rule_count": 49,
-      "source_count": 4
+      "rule_count": 43,
+      "source_count": 3
     },
     {
       "category": "china-media",
@@ -2276,7 +2286,7 @@
       "policies": [
         "国际媒体"
       ],
-      "rule_count": 706,
+      "rule_count": 702,
       "source_count": 16
     },
     {
@@ -2287,8 +2297,8 @@
       "policies": [
         "游戏下载"
       ],
-      "rule_count": 13,
-      "source_count": 13
+      "rule_count": 19,
+      "source_count": 14
     },
     {
       "category": "game-store",
@@ -2375,7 +2385,7 @@
       "policies": [
         "全球加速"
       ],
-      "rule_count": 449,
+      "rule_count": 454,
       "source_count": 1
     }
   ],
@@ -2458,17 +2468,6 @@
       "source_count": 2
     },
     {
-      "category": "tiktok",
-      "file": "outputs/mihomo/categories/safe/tiktok.list",
-      "filename": "tiktok.list",
-      "policy": "海外抖音",
-      "policies": [
-        "海外抖音"
-      ],
-      "rule_count": 64,
-      "source_count": 2
-    },
-    {
       "category": "telegram",
       "file": "outputs/mihomo/categories/safe/telegram.list",
       "filename": "telegram.list",
@@ -2483,9 +2482,9 @@
       "category": "spotify",
       "file": "outputs/mihomo/categories/safe/spotify.list",
       "filename": "spotify.list",
-      "policy": "Spotify",
+      "policy": "国际媒体",
       "policies": [
-        "Spotify"
+        "国际媒体"
       ],
       "rule_count": 30,
       "source_count": 1
@@ -2546,15 +2545,26 @@
       "source_count": 6
     },
     {
+      "category": "microsoft-download",
+      "file": "outputs/mihomo/categories/safe/microsoft-download.list",
+      "filename": "microsoft-download.list",
+      "policy": "微软下载",
+      "policies": [
+        "微软下载"
+      ],
+      "rule_count": 1,
+      "source_count": 1
+    },
+    {
       "category": "microsoft",
       "file": "outputs/mihomo/categories/safe/microsoft.list",
       "filename": "microsoft.list",
-      "policy": "全球加速",
+      "policy": "微软服务",
       "policies": [
-        "全球加速"
+        "微软服务"
       ],
-      "rule_count": 726,
-      "source_count": 2
+      "rule_count": 731,
+      "source_count": 3
     },
     {
       "category": "cloud",
@@ -2564,8 +2574,8 @@
       "policies": [
         "全球加速"
       ],
-      "rule_count": 49,
-      "source_count": 4
+      "rule_count": 43,
+      "source_count": 3
     },
     {
       "category": "china-media",
@@ -2586,7 +2596,7 @@
       "policies": [
         "国际媒体"
       ],
-      "rule_count": 649,
+      "rule_count": 659,
       "source_count": 15
     },
     {
@@ -2597,8 +2607,8 @@
       "policies": [
         "游戏下载"
       ],
-      "rule_count": 13,
-      "source_count": 13
+      "rule_count": 19,
+      "source_count": 14
     },
     {
       "category": "game-store",
@@ -2685,8 +2695,8 @@
       "policies": [
         "全球加速"
       ],
-      "rule_count": 372,
-      "source_count": 1
+      "rule_count": 371,
+      "source_count": 2
     }
   ],
   "parse_issue_count": 0,
@@ -2697,7 +2707,7 @@
       "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Advertising.list",
       "resolved_url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Advertising.list",
       "sha256": "2536aacb61b0d40b205d459df7f9beac4e3c0e23744a963e111a6147fabc8cc9",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 976,
       "issue_count": 0
     },
@@ -2706,7 +2716,7 @@
       "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Tracking.list",
       "resolved_url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Tracking.list",
       "sha256": "b27f44faaf04388f5cf6effb82c9d4cdcf931a153f1d33c056f84855d20678f2",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 90,
       "issue_count": 0
     },
@@ -2715,7 +2725,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI.yaml",
       "sha256": "cf66c50e7cfbe0aa0e9e249bfa8897d152ae35b38ab6db2936ef62860b7b61b4",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 35,
       "issue_count": 0
     },
@@ -2724,7 +2734,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Gemini/Gemini.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Gemini/Gemini.yaml",
       "sha256": "d76e9822f72a69860b7d3086db61bbbef53014c57e3dc12472150c62a4f6434b",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 13,
       "issue_count": 0
     },
@@ -2733,7 +2743,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Copilot/Copilot.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Copilot/Copilot.yaml",
       "sha256": "6be526fd6a4a2c4d374fd8cadcdae87309865fb79b8f57634823dbcb7d780a5e",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 51,
       "issue_count": 0
     },
@@ -2742,7 +2752,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Anthropic/Anthropic.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Anthropic/Anthropic.yaml",
       "sha256": "af16ff9b3d5d587f93fa1761292401c8cc716fd52e7263f8ced577b90d7507c5",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 3,
       "issue_count": 0
     },
@@ -2751,7 +2761,7 @@
       "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/AI.list",
       "resolved_url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/AI.list",
       "sha256": "ad467bbd9aeab7dbc200376ddf789bfc9c00054d831d4f20869291eaecdd42f9",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 79,
       "issue_count": 0
     },
@@ -2760,7 +2770,7 @@
       "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AI.list",
       "resolved_url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AI.list",
       "sha256": "82a8806f260c92b605f7a6abd2a0f20b79239cba4b578773b2f93151ac3e971b",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 55,
       "issue_count": 0
     },
@@ -2769,7 +2779,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple_Classical.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple_Classical.yaml",
       "sha256": "635fa6c279ba3616e82a0334818fdeac99ac46c8d1a309490aefcce438cb6ea6",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 1592,
       "issue_count": 0
     },
@@ -2778,7 +2788,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleMedia/AppleMedia.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleMedia/AppleMedia.yaml",
       "sha256": "991459ec6d4672f45251b8d488b6c2798ecb4803616a28be80b23b2cd23183bc",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 52,
       "issue_count": 0
     },
@@ -2787,7 +2797,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleMusic/AppleMusic.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleMusic/AppleMusic.yaml",
       "sha256": "ba4bf225975f9e3aae88fa8b53275b3be9356b61cf0f52149a9864c0c53791e3",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 10,
       "issue_count": 0
     },
@@ -2796,7 +2806,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleNews/AppleNews.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleNews/AppleNews.yaml",
       "sha256": "f45b1892d69cac07cbf55d3d498fbaebb22eb686e55f5485e4f697c2ed0eeb54",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 2,
       "issue_count": 0
     },
@@ -2805,7 +2815,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleProxy/AppleProxy.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleProxy/AppleProxy.yaml",
       "sha256": "683103c41509c1f660c71d39ce5290e1a13a4176ec061822f4e8e83934afba4b",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 40,
       "issue_count": 0
     },
@@ -2814,7 +2824,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleTV/AppleTV.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleTV/AppleTV.yaml",
       "sha256": "8c82bfeb31a2ce0abd508d07b4fe5f24a54274b53717de0120b46f55ba5fb70a",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 8,
       "issue_count": 0
     },
@@ -2823,7 +2833,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppStore/AppStore.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppStore/AppStore.yaml",
       "sha256": "96b8bdfd20cd3937ab08b2eaba286eac7e83e3e580c1e967861f7622ad9d43bf",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 2,
       "issue_count": 0
     },
@@ -2832,7 +2842,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.yaml",
       "sha256": "2f84cc9d35c8559ebea4c43aa9b30bb43b36313d70684f23a359f1acabb879bb",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 183,
       "issue_count": 0
     },
@@ -2841,17 +2851,8 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Netflix/Netflix_Classical.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Netflix/Netflix_Classical.yaml",
       "sha256": "82962baecece6de61b21e7eb51cb4c4f14f33d5023611ad63e885b24740bb721",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 1157,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-tiktok",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TikTok/TikTok.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TikTok/TikTok.yaml",
-      "sha256": "71c372b476ff9b641bb619b74c1192dd1b831c374bcd8cd0ae8fa34374c9fff2",
-      "from_cache": false,
-      "rule_count": 35,
       "issue_count": 0
     },
     {
@@ -2859,7 +2860,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleVoice/GoogleVoice.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleVoice/GoogleVoice.yaml",
       "sha256": "6c569656f01fa0acfc0966e644c2bf514dc53d6950d3e45448c233954588439d",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 1,
       "issue_count": 0
     },
@@ -2868,7 +2869,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.yaml",
       "sha256": "dfb4bf0a0095e48f024fbb7c31564a928e6c7d450b662aca9803119489a9237c",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 701,
       "issue_count": 0
     },
@@ -2877,7 +2878,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleEarth/GoogleEarth.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleEarth/GoogleEarth.yaml",
       "sha256": "afed267cf0c6a423761509a8555fcae07d8ee0a6b07131fd3fc3955d8856e3d8",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 16,
       "issue_count": 0
     },
@@ -2886,7 +2887,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.yaml",
       "sha256": "a289a1d52394e92ceee26a5c83953cd292609717d39fb2970d189dc7877b2a4d",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 670,
       "issue_count": 0
     },
@@ -2895,7 +2896,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OneDrive/OneDrive.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OneDrive/OneDrive.yaml",
       "sha256": "6f5902a52d1a0f48b69f7ebe021c4f14361e2c3f5426388923f2034740e60991",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 18,
       "issue_count": 0
     },
@@ -2904,7 +2905,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Dropbox/Dropbox.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Dropbox/Dropbox.yaml",
       "sha256": "8dc09c2d1173000d9544cc7d0b1be5392d9d12887328b5c57e37804fdd8cbc2a",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 17,
       "issue_count": 0
     },
@@ -2913,7 +2914,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/MEGA/MEGA.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/MEGA/MEGA.yaml",
       "sha256": "dd3ccf10d0ec9ce2c74387c02bacd50a726c2bc79c543a51727d850f07e313ed",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 14,
       "issue_count": 0
     },
@@ -2922,7 +2923,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Bing/Bing.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Bing/Bing.yaml",
       "sha256": "b8e907098fd67486dbaa32878addbc29cbb284331363d1e8a806320cbcbfe9f1",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 9,
       "issue_count": 0
     },
@@ -2931,7 +2932,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitHub/GitHub.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitHub/GitHub.yaml",
       "sha256": "a2641ce2f10857831b600623f97d354e6f8db7b20dff175c5313c2c46e0b6867",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 31,
       "issue_count": 0
     },
@@ -2940,7 +2941,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.yaml",
       "sha256": "e74599390a87e5ed6da929f80be9c173cf3017e41b8f69362c2028d248875a79",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 30,
       "issue_count": 0
     },
@@ -2949,7 +2950,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram.yaml",
       "sha256": "e78efc3f18069f1f1e3f88c15cd55f85424367b58ce8474af08c2fdf054704e0",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 46,
       "issue_count": 0
     },
@@ -2958,7 +2959,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitter/Twitter.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitter/Twitter.yaml",
       "sha256": "67c46c3988da5cdc387eacee945c2950464691af0e2746929455cd9295c3ff2b",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 33,
       "issue_count": 0
     },
@@ -2967,7 +2968,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Facebook/Facebook.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Facebook/Facebook.yaml",
       "sha256": "c82828bf136de47a26458f2303d3acf2a06aaca2a18c19e67f315387ef977ed0",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 570,
       "issue_count": 0
     },
@@ -2976,7 +2977,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Instagram/Instagram.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Instagram/Instagram.yaml",
       "sha256": "3ea6152876ff1c998b9434761898af1242bcc6bcaeaed74023910d9d08c64e39",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 4,
       "issue_count": 0
     },
@@ -2985,7 +2986,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Whatsapp/Whatsapp.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Whatsapp/Whatsapp.yaml",
       "sha256": "fce89bfff5101fee701336bb28934c7af7c570d1594fd5244e6db1743f0bb254",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 17,
       "issue_count": 0
     },
@@ -2994,7 +2995,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Line/Line.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Line/Line.yaml",
       "sha256": "23af95c3f877d0754cd663ba3d4179aae821dc693be3b37cf7e98a02d0cb46b4",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 24,
       "issue_count": 0
     },
@@ -3003,7 +3004,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/KakaoTalk/KakaoTalk.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/KakaoTalk/KakaoTalk.yaml",
       "sha256": "4623ea42c2d45b1b8067d09cc856470741bafd9e9840eca36035e9e3615bb2f0",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 15,
       "issue_count": 0
     },
@@ -3012,7 +3013,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Discord/Discord.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Discord/Discord.yaml",
       "sha256": "ce5e3cf18e7353fea35edce91f66e1dfa2a38331203b7fb245c535620d02bf8b",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 29,
       "issue_count": 0
     },
@@ -3021,7 +3022,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Reddit/Reddit.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Reddit/Reddit.yaml",
       "sha256": "bf20bcd7b2f841eb9cb2170f7e52ba4437f897eb697ac9e3f4041e674eb4cf2e",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 8,
       "issue_count": 0
     },
@@ -3030,7 +3031,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Threads/Threads.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Threads/Threads.yaml",
       "sha256": "25bbce496dfbd2c86b4614281e07a24a791d0baf30068241aeeffe9441c8aebd",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 1,
       "issue_count": 0
     },
@@ -3039,7 +3040,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitLab/GitLab.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitLab/GitLab.yaml",
       "sha256": "73e06133716dd197115133bd350d3ef7214257fa366d60e3c6e9b8d300a0fcf8",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 6,
       "issue_count": 0
     },
@@ -3048,7 +3049,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Docker/Docker.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Docker/Docker.yaml",
       "sha256": "df274e8a4058cc25e82f8ecc0ae912875425e01a1dd424bb7ae263d576fcd3e3",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 7,
       "issue_count": 0
     },
@@ -3057,7 +3058,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Figma/Figma.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Figma/Figma.yaml",
       "sha256": "2d9cdc42a6ed097e24c1c955bdf409bf0616d3cfc67192ecfee37b4ef28cb5f9",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 1,
       "issue_count": 0
     },
@@ -3066,7 +3067,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Notion/Notion.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Notion/Notion.yaml",
       "sha256": "b92f5bdc0ac6a51ac3f5a7e53fd308aaecac4bfd4ad78605feb3db62aeb0e250",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 6,
       "issue_count": 0
     },
@@ -3075,7 +3076,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Npmjs/Npmjs.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Npmjs/Npmjs.yaml",
       "sha256": "54b382876517ec81f0598232809a943cf601cd3766e57520f955835c6593b788",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 3,
       "issue_count": 0
     },
@@ -3084,7 +3085,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Jetbrains/Jetbrains.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Jetbrains/Jetbrains.yaml",
       "sha256": "6c7697252813345c651357427fabbfb4bcd2c480067f356314566e38c0bdeb20",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 14,
       "issue_count": 0
     },
@@ -3093,7 +3094,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/SourceForge/SourceForge.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/SourceForge/SourceForge.yaml",
       "sha256": "44f498ae168cd8bc69d759bb162d9c37f52dd317a23b60d2a7f7a94be6b375e9",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 4,
       "issue_count": 0
     },
@@ -3102,7 +3103,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Vercel/Vercel.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Vercel/Vercel.yaml",
       "sha256": "2707c9916860125e2d136505faa2759dc47050811958fc34091e141cd13bec04",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 27,
       "issue_count": 0
     },
@@ -3111,7 +3112,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Slack/Slack.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Slack/Slack.yaml",
       "sha256": "afce83215850f474ba424af8522fc40f1af42a05ae8048c7536283762a72674c",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 11,
       "issue_count": 0
     },
@@ -3120,7 +3121,7 @@
       "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Streaming/CN.list",
       "resolved_url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Streaming/CN.list",
       "sha256": "8a79fd534b92d7ac33e9290bd141b423822dc50525a525938486a340b6b5bcda",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 16,
       "issue_count": 0
     },
@@ -3129,7 +3130,7 @@
       "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Streaming/!CN.list",
       "resolved_url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Streaming/!CN.list",
       "sha256": "8e3a7945de96310575837ad55fd724aecaf3b3894a7eac2a979311d6d5fa88ce",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 242,
       "issue_count": 0
     },
@@ -3138,7 +3139,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Disney/Disney.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Disney/Disney.yaml",
       "sha256": "5788df2a9935ecdbacc06c87c3f9c7cc4ec39fe3d61aea1f33be66d79e6b5a3a",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 174,
       "issue_count": 0
     },
@@ -3147,7 +3148,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/HBO/HBO.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/HBO/HBO.yaml",
       "sha256": "0fbca42b02a6ae923258118dddf5bd9894e788f1d18679340d6a05b051abf703",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 48,
       "issue_count": 0
     },
@@ -3156,7 +3157,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Hulu/Hulu.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Hulu/Hulu.yaml",
       "sha256": "1dc853a5cfcaacc6cc738179466c5518342efc4683e267becd78b480dde7025e",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 59,
       "issue_count": 0
     },
@@ -3165,7 +3166,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AmazonPrimeVideo/AmazonPrimeVideo.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AmazonPrimeVideo/AmazonPrimeVideo.yaml",
       "sha256": "393c6113b32767d9d5f3b62b65d1bec3d9a8d10aee41b225652350b73db5b256",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 26,
       "issue_count": 0
     },
@@ -3174,7 +3175,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/PrimeVideo/PrimeVideo.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/PrimeVideo/PrimeVideo.yaml",
       "sha256": "472c6ef0b6066a6cecb718a3638a353a952e2331ae843078cae26f0faab08a00",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 16,
       "issue_count": 0
     },
@@ -3183,7 +3184,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitch/Twitch.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitch/Twitch.yaml",
       "sha256": "397c2f2e0c5d5a7bb868525f644ff34d3452325e90d978ae6bcae973630ee282",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 22,
       "issue_count": 0
     },
@@ -3192,7 +3193,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AbemaTV/AbemaTV.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AbemaTV/AbemaTV.yaml",
       "sha256": "36947b96f2b247258e3c89d414a08a60f3f8860bc80fc7b34f763c0c6bfbfc94",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 23,
       "issue_count": 0
     },
@@ -3201,7 +3202,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/iQIYIIntl/iQIYIIntl.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/iQIYIIntl/iQIYIIntl.yaml",
       "sha256": "003893e269adf30bd9cccf647a196d49789d47ab4bd780c6a7e5b7f6bf7297f3",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 21,
       "issue_count": 0
     },
@@ -3210,7 +3211,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/NaverTV/NaverTV.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/NaverTV/NaverTV.yaml",
       "sha256": "d2bee63adca660c585b5b7a36e97d232d6b2b0f9470f638ad4c386b48dbb6dcf",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 2,
       "issue_count": 0
     },
@@ -3219,7 +3220,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TVB/TVB.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TVB/TVB.yaml",
       "sha256": "7f08f5c6af4edee2253d365f0b211f1e378df1c2872f87159700882b99405622",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 21,
       "issue_count": 0
     },
@@ -3228,7 +3229,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AsianMedia/AsianMedia.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AsianMedia/AsianMedia.yaml",
       "sha256": "3e4c6e0a085ef11b673ffa3502b1ea2ca60606fe2157d417d66a88227a02cffe",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 31,
       "issue_count": 0
     },
@@ -3237,7 +3238,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/JOOX/JOOX.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/JOOX/JOOX.yaml",
       "sha256": "bbfe81ab160edaa50dabfa1ddc03970f18b902cd3d1e323c1bec62331d58e923",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 7,
       "issue_count": 0
     },
@@ -3246,7 +3247,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/KKBOX/KKBOX.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/KKBOX/KKBOX.yaml",
       "sha256": "33add1b34f550eafec77185a575a44d9f2c6fc6bed87c91d56bdc55a970103c3",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 9,
       "issue_count": 0
     },
@@ -3255,7 +3256,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTubeMusic/YouTubeMusic.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTubeMusic/YouTubeMusic.yaml",
       "sha256": "226e55117e8363b1ee23e1777b5254d5767503dc0ec9ae94c283c04ead784786",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 1,
       "issue_count": 0
     },
@@ -3264,7 +3265,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBili/BiliBili.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBili/BiliBili.yaml",
       "sha256": "fba635689995726aebbb522699f157f5dd910783950daa4bb475f167fe7b40de",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 129,
       "issue_count": 0
     },
@@ -3273,7 +3274,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Youku/Youku.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Youku/Youku.yaml",
       "sha256": "ae16b5c263e8e916086871c2b6c28687707bff3963a069804561b0a5f594b0c9",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 35,
       "issue_count": 0
     },
@@ -3282,7 +3283,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/iQIYI/iQIYI.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/iQIYI/iQIYI.yaml",
       "sha256": "46dae845399159d1145a65fc11ce94cbef73cf3d65ac5cd32be8bd71928ea496",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 57,
       "issue_count": 0
     },
@@ -3291,7 +3292,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AcFun/AcFun.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AcFun/AcFun.yaml",
       "sha256": "8ebab71305e051894f603826be6144788c1452e48fe5a4e8782360f0a1e51f7f",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 4,
       "issue_count": 0
     },
@@ -3300,7 +3301,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Alibaba/Alibaba_Classical.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Alibaba/Alibaba_Classical.yaml",
       "sha256": "4355584dd493f784ab6a010bd1cdfc4713994cc1c992237d2663a7b04b088198",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 1321,
       "issue_count": 0
     },
@@ -3309,7 +3310,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Baidu/Baidu.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Baidu/Baidu.yaml",
       "sha256": "178ccb2d030efb23039388ad62de8d20a7579620a1ce69389fd27eef97bda9db",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 251,
       "issue_count": 0
     },
@@ -3318,7 +3319,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Tencent/Tencent_Classical.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Tencent/Tencent_Classical.yaml",
       "sha256": "5677b8499e76c76275aafa3932b8ccdd0dab82bb13a7eee86a748cf6a8a771a4",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 2518,
       "issue_count": 0
     },
@@ -3327,7 +3328,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/XiaoMi/XiaoMi.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/XiaoMi/XiaoMi.yaml",
       "sha256": "eb8b3acd06fcc3fbc1b1cf5b8606f78aadc34a7e0ffea00d6091ef7328358e42",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 159,
       "issue_count": 0
     },
@@ -3336,7 +3337,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/JingDong/JingDong.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/JingDong/JingDong.yaml",
       "sha256": "20a052bb10e0601f25afca13df5cae1448c022ed148f9d523870fd075f9c9c5e",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 249,
       "issue_count": 0
     },
@@ -3345,7 +3346,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Pinduoduo/Pinduoduo.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Pinduoduo/Pinduoduo.yaml",
       "sha256": "9c022acf368bd6bcdfadf9f7445e84c2d13c586209b192e25643a9ffc8720473",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 3,
       "issue_count": 0
     },
@@ -3354,7 +3355,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/MeiTuan/MeiTuan.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/MeiTuan/MeiTuan.yaml",
       "sha256": "a7238babc4f9385cfe0d02002ab98d834744843b8ade2684728fcfb02acd1990",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 7,
       "issue_count": 0
     },
@@ -3363,7 +3364,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/DiDi/DiDi.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/DiDi/DiDi.yaml",
       "sha256": "ba6dc39684ec5a5df8e065a59d031f1ea2a3292e6f58cb28a2d6742e9a0ac73a",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 25,
       "issue_count": 0
     },
@@ -3372,7 +3373,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/12306/12306.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/12306/12306.yaml",
       "sha256": "b8c7201b36e7ddb8913562912ae812a4cbd76e8d4d3998c1377222b74e0a0acd",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 15,
       "issue_count": 0
     },
@@ -3381,7 +3382,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Sina/Sina.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Sina/Sina.yaml",
       "sha256": "033124117b8a8d380c731fa5c62a741f91643fc6a2ad7e9f52828a9d037e6163",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 108,
       "issue_count": 0
     },
@@ -3390,7 +3391,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Weibo/Weibo.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Weibo/Weibo.yaml",
       "sha256": "5cf5800ad6e4deebf0f10a8a095df9ecd9bb305a023db879ae526fd959993cb8",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 4,
       "issue_count": 0
     },
@@ -3399,7 +3400,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Zhihu/Zhihu.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Zhihu/Zhihu.yaml",
       "sha256": "e7ec2f8854196964b2da78ebddb00edd7ef6cc81ccaa73b6c04ce17677498a40",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 7,
       "issue_count": 0
     },
@@ -3408,7 +3409,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/DouBan/DouBan.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/DouBan/DouBan.yaml",
       "sha256": "ad834d7b8ad1504c683c80fac93a5b4ab7b2d727029d743ebc0c133b40b0ff23",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 3,
       "issue_count": 0
     },
@@ -3417,7 +3418,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AliPay/AliPay.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AliPay/AliPay.yaml",
       "sha256": "0bad2e7ba4a5f12d4e2e3956805512517e47fe611c7927633fd4f18265db40e4",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 21,
       "issue_count": 0
     },
@@ -3426,7 +3427,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/WeChat/WeChat.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/WeChat/WeChat.yaml",
       "sha256": "10a541b6a4a2d13b47c61bc67fca72c78ba9c0a024bc439e3d83f8e398abb60a",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 31,
       "issue_count": 0
     },
@@ -3435,7 +3436,7 @@
       "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Direct+.list",
       "resolved_url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Direct+.list",
       "sha256": "467d7173ed8d0541ed2436c0f686aee63b8850c0f1452469a7c8439f542cfd32",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 21,
       "issue_count": 0
     },
@@ -3444,7 +3445,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Direct/Direct.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Direct/Direct.yaml",
       "sha256": "059ab2909b5c55fde7d7cb7b0c171dea2566c6e8d0d9e0bed5947db5452dfbdc",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 267,
       "issue_count": 0
     },
@@ -3453,7 +3454,7 @@
       "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Proxy+.list",
       "resolved_url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Proxy+.list",
       "sha256": "2d4f4e156663de6b5d1e4d49be23799f8a0a08ef7c061cb0d133e194be07bf7c",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 1,
       "issue_count": 0
     },
@@ -3462,7 +3463,7 @@
       "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Proxy.list",
       "resolved_url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Proxy.list",
       "sha256": "2292abb55f20caf031ffbb7011c84b85c2246f54ae050fe416323da1fd2b8ead",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 513,
       "issue_count": 0
     },
@@ -4115,6 +4116,33 @@
       "issue_count": 0
     },
     {
+      "id": "local-microsoft-download-delivery",
+      "url": "inline:HOST-SUFFIX,dl.delivery.mp.microsoft.com",
+      "resolved_url": "inline:HOST-SUFFIX,dl.delivery.mp.microsoft.com",
+      "sha256": "b58c4a8c30dc44ecf3da3059b9b4cfdcddfcb4615cbc7fe485d8e6e6cb2a8ef8",
+      "from_cache": true,
+      "rule_count": 1,
+      "issue_count": 0
+    },
+    {
+      "id": "local-game-download-xbox-cdn",
+      "url": "local:game-download-xbox.list",
+      "resolved_url": "local:game-download-xbox.list",
+      "sha256": "4fbfae14b3b99997f6aaca4938991fbca7bacb940ced9c68fd30e322852e01ab",
+      "from_cache": false,
+      "rule_count": 6,
+      "issue_count": 0
+    },
+    {
+      "id": "local-ai-trae-marscode",
+      "url": "local:ai-trae-marscode.list",
+      "resolved_url": "local:ai-trae-marscode.list",
+      "sha256": "b9ad52d44f6cbbb737c4655ba9a8dff68177f9b1d2da28969e3c8ebace3958c1",
+      "from_cache": false,
+      "rule_count": 2,
+      "issue_count": 0
+    },
+    {
       "id": "local-game-download-steamcontent-com",
       "url": "inline:HOST-SUFFIX,steamcontent.com",
       "resolved_url": "inline:HOST-SUFFIX,steamcontent.com",
@@ -4281,7 +4309,7 @@
       "url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/ai.list",
       "resolved_url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/ai.list",
       "sha256": "159ceecd1e5791c7f4493d18006965e3099aa6618b9c62886333bd2a6151ee04",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 203,
       "issue_count": 0
     },
@@ -4290,7 +4318,7 @@
       "url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/github.list",
       "resolved_url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/github.list",
       "sha256": "ce6852fceaa6b9d7601ad4bcdd57508d50536ab2bced231ca9e43a0453f09c7b",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 68,
       "issue_count": 0
     },
@@ -4299,7 +4327,7 @@
       "url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/google.list",
       "resolved_url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/google.list",
       "sha256": "c605b15993dc09cd7f431de0e1ce13aa964dbd23cdb7618a28b980825873028c",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 1092,
       "issue_count": 0
     },
@@ -4308,7 +4336,7 @@
       "url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/netflix.list",
       "resolved_url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/netflix.list",
       "sha256": "beb912c08da5c6fcad4b12c17ad632a8cdec607f15a4238a65d7d9d30074ba9d",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 489,
       "issue_count": 0
     },
@@ -4317,17 +4345,8 @@
       "url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/telegram.list",
       "resolved_url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/telegram.list",
       "sha256": "290d2b7660cc1edfe56adc2e230d90d9735d09b11cf835388f7c6e162dbe337e",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 71,
-      "issue_count": 0
-    },
-    {
-      "id": "continuity-tiktok",
-      "url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/tiktok.list",
-      "resolved_url": "https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/tiktok.list",
-      "sha256": "925b5f347fc1cd16ae3e1aeea76616811db65854a5af36b09910f9f95db18a0b",
-      "from_cache": false,
-      "rule_count": 64,
       "issue_count": 0
     },
     {
