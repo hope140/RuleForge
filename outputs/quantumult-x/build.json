@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T23:45:41.218813+00:00",
+  "generated_at_utc": "2026-12-15T11:34:48.274260+00:00",
   "generator_version": "0.1.1",
   "manifest": {
     "schema_version": 1,
@@ -2022,18 +2022,18 @@
   },
   "source_count": 196,
   "enabled_source_count": 196,
-  "parsed_rule_count": 16191,
-  "curated_rule_count": 15042,
+  "parsed_rule_count": 16194,
+  "curated_rule_count": 15045,
   "curation_drop_count": 1149,
   "curation_move_count": 19,
-  "candidate_kept_rule_count": 14754,
-  "kept_rule_count": 13636,
-  "safe_rule_count": 13445,
-  "resolved_rule_count": 13445,
-  "conflicted_rule_count": 1605,
+  "candidate_kept_rule_count": 14757,
+  "kept_rule_count": 13639,
+  "safe_rule_count": 13448,
+  "resolved_rule_count": 13448,
+  "conflicted_rule_count": 1608,
   "duplicate_count": 1406,
-  "conflict_count": 1715,
-  "resolved_conflict_count": 1715,
+  "conflict_count": 1718,
+  "resolved_conflict_count": 1718,
   "blackmatrix_preferred_conflict_count": 0,
   "source_preferred_conflict_count": 0,
   "direct_preferred_conflict_count": 0,
@@ -2042,15 +2042,15 @@
   "value_category_preferred_conflict_count": 64,
   "protective_reject_conflict_count": 14,
   "fallback_conflict_count": 0,
-  "ordered_overlap_count": 1520,
-  "routing_constraint_count": 1520,
-  "priority_override_rule_count": 105,
+  "ordered_overlap_count": 1523,
+  "routing_constraint_count": 1523,
+  "priority_override_rule_count": 108,
   "unresolved_conflict_count": 0,
   "shared_infrastructure_risk_count": 16,
   "resolution": {
-    "resolved_rule_count": 13445,
+    "resolved_rule_count": 13448,
     "rejected_rule_count": 191,
-    "resolved_conflict_count": 1715,
+    "resolved_conflict_count": 1718,
     "blackmatrix_preferred_conflict_count": 0,
     "source_preferred_conflict_count": 0,
     "direct_preferred_conflict_count": 0,
@@ -2059,16 +2059,16 @@
     "value_category_preferred_conflict_count": 64,
     "protective_reject_conflict_count": 14,
     "fallback_conflict_count": 0,
-    "priority_override_rule_count": 105,
-    "ordered_overlap_count": 1520,
+    "priority_override_rule_count": 108,
+    "ordered_overlap_count": 1523,
     "unresolved_conflict_count": 0
   },
   "priority_preview": {
     "mode": "preview-only",
     "active": false,
     "target": "quantumult-x",
-    "ordered_overlap_count": 1520,
-    "live_cross_category_count": 694,
+    "ordered_overlap_count": 1523,
+    "live_cross_category_count": 697,
     "discarded_overlap_count": 826,
     "apple_contract_gap_count": 0,
     "actual_policy_mismatch_count": 6,
@@ -2077,7 +2077,7 @@
     "review_required_count": 6,
     "unwitnessed_count": 0,
     "status_counts": {
-      "enforced": 618,
+      "enforced": 621,
       "equivalent-policy": 70,
       "review-required": 6
     }
@@ -2300,7 +2300,7 @@
       "policies": [
         "游戏下载"
       ],
-      "rule_count": 17,
+      "rule_count": 20,
       "source_count": 12
     },
     {
@@ -2610,7 +2610,7 @@
       "policies": [
         "游戏下载"
       ],
-      "rule_count": 17,
+      "rule_count": 20,
       "source_count": 12
     },
     {
@@ -4167,9 +4167,9 @@
       "id": "local-game-download-xbox-cdn",
       "url": "local:game-download-xbox.list",
       "resolved_url": "local:game-download-xbox.list",
-      "sha256": "4fbfae14b3b99997f6aaca4938991fbca7bacb940ced9c68fd30e322852e01ab",
+      "sha256": "41d4d2c514f1dfd8455c0a4ca8bb1a9960c5cb3e2000d81f9e947ee96ffe868f",
       "from_cache": false,
-      "rule_count": 6,
+      "rule_count": 9,
       "issue_count": 0
     },
     {

@@ -1,7 +1,11 @@
 # Xbox package delivery; Microsoft GDK and UK LANs cache-domains xboxlive.txt.
-# Regional assets1.xboxlive.cn is documented by the XboxDownload project.
+# Regional CN download hosts are documented by the XboxDownload project.
+# https://github.com/skydevil88/XboxDownload#readme
 HOST,assets1.xboxlive.com
 HOST,assets1.xboxlive.cn
+HOST,assets2.xboxlive.cn
+HOST,d1.xboxlive.cn
+HOST,d2.xboxlive.cn
 HOST,assets2.xboxlive.com
 HOST,download.xbox.com
 HOST,xvcf1.xboxlive.com

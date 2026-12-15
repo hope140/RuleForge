@@ -2,8 +2,8 @@
   "mode": "preview-only",
   "active": false,
   "target": "mihomo",
-  "ordered_overlap_count": 1414,
-  "live_cross_category_count": 616,
+  "ordered_overlap_count": 1417,
+  "live_cross_category_count": 619,
   "discarded_overlap_count": 798,
   "apple_contract_gap_count": 0,
   "actual_policy_mismatch_count": 4,
@@ -12,7 +12,7 @@
   "review_required_count": 4,
   "unwitnessed_count": 0,
   "status_counts": {
-    "enforced": 566,
+    "enforced": 569,
     "enforced-by-specific-service-rule": 2,
     "equivalent-policy": 44,
     "review-required": 4

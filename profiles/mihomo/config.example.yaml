@@ -308,6 +308,7 @@ rules:
   - DOMAIN,res-1.cdn.office.net,DIRECT
   - DOMAIN,res-2.cdn.office.net,DIRECT
   - DOMAIN,assets1.xboxlive.cn,游戏下载
+  - DOMAIN,assets2.xboxlive.cn,游戏下载
   - DOMAIN,redirector.gvt1.com,谷歌服务
   - DOMAIN,res.cdn.office.net,DIRECT
   - DOMAIN,xvcf1.xboxlive.com,游戏下载
@@ -318,6 +319,8 @@ rules:
   - DOMAIN,login.alibaba.com,全球加速
   - DOMAIN,beacons.gvt2.com,谷歌服务
   - DOMAIN,mtalk.google.com,DIRECT
+  - DOMAIN,d1.xboxlive.cn,游戏下载
+  - DOMAIN,d2.xboxlive.cn,游戏下载
   - DOMAIN,wego.here.com,全球加速
   - DOMAIN,new.c.mi.com,全球加速
   - DOMAIN,c.mi.com,全球加速

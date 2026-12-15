@@ -2,8 +2,8 @@
   "mode": "preview-only",
   "active": false,
   "target": "quantumult-x",
-  "ordered_overlap_count": 1520,
-  "live_cross_category_count": 694,
+  "ordered_overlap_count": 1523,
+  "live_cross_category_count": 697,
   "discarded_overlap_count": 826,
   "apple_contract_gap_count": 0,
   "actual_policy_mismatch_count": 6,
@@ -12,7 +12,7 @@
   "review_required_count": 6,
   "unwitnessed_count": 0,
   "status_counts": {
-    "enforced": 618,
+    "enforced": 621,
     "equivalent-policy": 70,
     "review-required": 6
   },

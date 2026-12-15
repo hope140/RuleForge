@@ -192,6 +192,35 @@ class PriorityRegressionTests(unittest.TestCase):
                     self.assertEqual(mtalk.policy, "谷歌服务" if target == "quantumult-x" else "direct")
 
 
+    def test_xbox_china_download_hosts_precede_microsoft_without_claiming_other_services(self) -> None:
+        downloads = ("assets1.xboxlive.cn", "assets2.xboxlive.cn", "d1.xboxlive.cn", "d2.xboxlive.cn")
+        unchanged = {
+            "login.live.com": "微软服务",
+            "login.microsoftonline.com": "微软服务",
+            "user.auth.xboxlive.com": "微软服务",
+            "xsts.auth.xboxlive.com": "微软服务",
+            "account.xbox.com": "微软服务",
+            "xboxlive.cn": "微软服务",
+            "login.xboxlive.cn": "微软服务",
+            "other.xboxlive.cn": "微软服务",
+            "sub.assets2.xboxlive.cn": "微软服务",
+            "dl.delivery.mp.microsoft.com": "微软下载",
+            "tlu.dl.delivery.mp.microsoft.com": "微软下载",
+        }
+        for target in ("quantumult-x", "mihomo"):
+            for profile in (False, True):
+                with self.subTest(target=target, profile=profile):
+                    rules = active_routes(ROOT, target, profile=profile)
+                    for host in downloads:
+                        hit = simulate_route(rules, RouteProbe(domain=host))
+                        self.assertIsNotNone(hit, host)
+                        self.assertEqual(hit.policy, "游戏下载", host)
+                        self.assertEqual((hit.rule.rule_type, hit.rule.value), ("HOST", host))
+                    for host, policy in unchanged.items():
+                        hit = simulate_route(rules, RouteProbe(domain=host))
+                        self.assertIsNotNone(hit, host)
+                        self.assertEqual(hit.policy, policy, host)
+
     def test_client_templates_keep_downloads_direct_and_service_groups_selectable(self) -> None:
         mihomo = (ROOT / "profiles/mihomo/config.example.yaml").read_text(encoding="utf-8")
         qx = (ROOT / "profiles/quantumult-x/config.example.conf").read_text(encoding="utf-8")
