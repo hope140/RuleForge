@@ -75,7 +75,7 @@ https://example.invalid/REPLACE_WITH_SUBSCRIPTION_2
 | `telegram` | `电报代理` | Telegram |
 | `youtube` | `YouTube` | YouTube |
 | `netflix` | `Netflix` | Netflix |
-| `game-store` | 游戏商店 | Steam 商店、社区和客户端连接，以及 Epic 商店、账户、启动器和游戏库服务，默认跟随全球加速 |
+| `game-store` | 游戏商店 | Steam 商店、社区网页及 Epic 商店、账户、启动器和游戏库服务，默认跟随全球加速 |
 | `game-download` | 游戏下载 | Steam、Epic、Xbox 专用内容下载域名及 Steam 客户端更新主机，默认直连 |
 | `china-media` | `港台番剧` | 国内及港台媒体补充规则 |
 | `global-media` | `国际媒体` | 国际流媒体 |
@@ -83,6 +83,8 @@ https://example.invalid/REPLACE_WITH_SUBSCRIPTION_2
 | `proxy` | `全球加速` | 全球代理兜底 |
 
 Mihomo 模板在 AI 规则后使用 `GEOSITE,openai,AI` 覆盖官方 OpenAI 域名，再处理其他业务和代理规则；最后使用 `GEOSITE,cn,DIRECT` 作为中国域名兜底，再使用 `GEOIP,CN,DIRECT` 处理已经拿到真实目标 IP 的连接。
+
+Steam 客户端登录和维持会话使用的 `cmp*.steamserver.net` 和 `ext*.steamserver.net` 通过 `direct-exception` 直连。网页登录与社区随「游戏商店」，内容下载与客户端更新随「游戏下载」。
 
 微软下载只新增 `dl.delivery.mp.microsoft.com` 及其子域。微软商店与 Windows 更新共用此 [下载域名](https://learn.microsoft.com/windows/privacy/windows-11-endpoints-non-enterprise-editions)，用到该域名的 Windows 更新也走「微软下载」。Xbox 走这个域名时同样适用；[已明确用途的 Xbox 下载主机](sources/local/game-download-xbox.list)归入「游戏下载」，不把整个 Xbox 域名或登录、联机划入直连。TikTok 不再有独立策略，按其他适用规则和兜底处理。
 

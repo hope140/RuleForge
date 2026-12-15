@@ -9,6 +9,24 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 
 
+class ProfileDNSTests(unittest.TestCase):
+    def test_dns_resolvers_in_both_profiles(self) -> None:
+        mihomo = (ROOT / "profiles/mihomo/config.example.yaml").read_text(encoding="utf-8")
+        qx = (ROOT / "profiles/quantumult-x/config.example.conf").read_text(encoding="utf-8")
+        mihomo_dns = mihomo.split("\ndns:\n", 1)[1].split("\nproxy-providers:", 1)[0]
+        qx_dns = qx.split("[dns]\n", 1)[1].split("\n[policy]", 1)[0]
+        for target, section in (("mihomo", mihomo_dns), ("quantumult-x", qx_dns)):
+            with self.subTest(target=target):
+                self.assertNotRegex(
+                    section, r"(?i)\b(?:223\.5\.5\.5|223\.6\.6\.6|2400:3200:|alidns\.(?:com|cn|net)\b)",
+                )
+        self.assertIn("  default-nameserver:\n    - 119.29.29.29\n", mihomo_dns)
+        for key in ("nameserver", "proxy-server-nameserver"):
+            self.assertIn(f'  {key}:\n    - "https://doh.pub/dns-query"\n', mihomo_dns)
+        self.assertIn("server=119.29.29.29\n", qx_dns)
+        self.assertIn("server=180.184.1.1\n", qx_dns)
+
+
 class MihomoRegionFilterTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:

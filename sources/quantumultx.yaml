@@ -1278,6 +1278,26 @@ sources:
     enabled: true
 
 
+  # Steam client sessions use direct connections independently of the web store.
+  - id: local-direct-exception-steam-connection-managers
+    kind: inline
+    format: quantumult-x
+    category: direct-exception
+    policy: direct
+    url: "inline:HOST-WILDCARD,cmp*.steamserver.net"
+    parser: quantumult-x
+    enabled: true
+    notes: Steam Connection Manager hosts listed by the Steam server directory.
+
+  - id: local-direct-exception-steam-external-connection-managers
+    kind: inline
+    format: quantumult-x
+    category: direct-exception
+    policy: direct
+    url: "inline:HOST-WILDCARD,ext*.steamserver.net"
+    parser: quantumult-x
+    enabled: true
+
   # Steam and Epic web store, accounts and launcher services.
   - id: local-game-store-steampowered-com
     kind: inline
@@ -1285,25 +1305,6 @@ sources:
     category: game-store
     policy: 游戏商店
     url: "inline:HOST-SUFFIX,steampowered.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-steam-connection-managers
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST-WILDCARD,cmp*.steamserver.net"
-    parser: quantumult-x
-    enabled: true
-    notes: Steam Connection Manager hosts listed by the Steam server directory.
-
-  - id: local-game-store-steam-external-connection-managers
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST-WILDCARD,ext*.steamserver.net"
     parser: quantumult-x
     enabled: true
 

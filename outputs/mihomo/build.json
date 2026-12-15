@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-15T11:34:47.975650+00:00",
+  "generated_at_utc": "2026-12-15T16:24:28.553393+00:00",
   "generator_version": "0.1.1",
   "manifest": {
     "schema_version": 1,
@@ -1374,33 +1374,33 @@
         "enabled": true
       },
       {
-        "id": "local-game-store-steampowered-com",
+        "id": "local-direct-exception-steam-connection-managers",
         "kind": "inline",
         "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST-SUFFIX,steampowered.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-steam-connection-managers",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
+        "category": "direct-exception",
+        "policy": "direct",
         "url": "inline:HOST-WILDCARD,cmp*.steamserver.net",
         "parser": "inline",
         "enabled": true,
         "notes": "Steam Connection Manager hosts listed by the Steam server directory."
       },
       {
-        "id": "local-game-store-steam-external-connection-managers",
+        "id": "local-direct-exception-steam-external-connection-managers",
+        "kind": "inline",
+        "format": "clash",
+        "category": "direct-exception",
+        "policy": "direct",
+        "url": "inline:HOST-WILDCARD,ext*.steamserver.net",
+        "parser": "inline",
+        "enabled": true
+      },
+      {
+        "id": "local-game-store-steampowered-com",
         "kind": "inline",
         "format": "clash",
         "category": "game-store",
         "policy": "游戏商店",
-        "url": "inline:HOST-WILDCARD,ext*.steamserver.net",
+        "url": "inline:HOST-SUFFIX,steampowered.com",
         "parser": "inline",
         "enabled": true
       },
@@ -2088,8 +2088,8 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 23,
-      "source_count": 3
+      "rule_count": 25,
+      "source_count": 5
     },
     {
       "category": "reject",
@@ -2308,8 +2308,8 @@
       "policies": [
         "游戏商店"
       ],
-      "rule_count": 25,
-      "source_count": 25
+      "rule_count": 23,
+      "source_count": 23
     },
     {
       "category": "alipay",
@@ -2398,8 +2398,8 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 22,
-      "source_count": 3
+      "rule_count": 24,
+      "source_count": 5
     },
     {
       "category": "reject",
@@ -2618,8 +2618,8 @@
       "policies": [
         "游戏商店"
       ],
-      "rule_count": 25,
-      "source_count": 25
+      "rule_count": 23,
+      "source_count": 23
     },
     {
       "category": "alipay",
@@ -3891,16 +3891,7 @@
       "issue_count": 0
     },
     {
-      "id": "local-game-store-steampowered-com",
-      "url": "inline:HOST-SUFFIX,steampowered.com",
-      "resolved_url": "inline:HOST-SUFFIX,steampowered.com",
-      "sha256": "e5f14eb1cc0b9e8d8ce46cc7bad28cbcc2a852460ef13a96f00697717f7ba605",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-steam-connection-managers",
+      "id": "local-direct-exception-steam-connection-managers",
       "url": "inline:HOST-WILDCARD,cmp*.steamserver.net",
       "resolved_url": "inline:HOST-WILDCARD,cmp*.steamserver.net",
       "sha256": "ec5d8d0fca3ee30e6db437ee56365940dcb27c7f1ac25b91e8516b5c136cb892",
@@ -3909,10 +3900,19 @@
       "issue_count": 0
     },
     {
-      "id": "local-game-store-steam-external-connection-managers",
+      "id": "local-direct-exception-steam-external-connection-managers",
       "url": "inline:HOST-WILDCARD,ext*.steamserver.net",
       "resolved_url": "inline:HOST-WILDCARD,ext*.steamserver.net",
       "sha256": "e0c0e84af62fd3692f43fb2d1212d4b4fa7d90bbce7614ce8c5ca31aec59c6f5",
+      "from_cache": true,
+      "rule_count": 1,
+      "issue_count": 0
+    },
+    {
+      "id": "local-game-store-steampowered-com",
+      "url": "inline:HOST-SUFFIX,steampowered.com",
+      "resolved_url": "inline:HOST-SUFFIX,steampowered.com",
+      "sha256": "e5f14eb1cc0b9e8d8ce46cc7bad28cbcc2a852460ef13a96f00697717f7ba605",
       "from_cache": true,
       "rule_count": 1,
       "issue_count": 0

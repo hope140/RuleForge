@@ -117,11 +117,13 @@ class PriorityRegressionTests(unittest.TestCase):
             "apple-relay.cloudflare.com": "苹果服务",
             "cp4.cloudflare.com": "苹果服务",
             "store.steampowered.com": "游戏商店",
+            "login.steampowered.com": "游戏商店",
+            "api.steampowered.com": "游戏商店",
             "steamcommunity.com": "游戏商店",
-            "cmp1-hkg1.steamserver.net": "游戏商店",
-            "cmp2-dfw2.steamserver.net": "游戏商店",
-            "ext1-maa2.steamserver.net": "游戏商店",
-            "ext2-maa2.steamserver.net": "游戏商店",
+            "cmp1-hkg1.steamserver.net": "direct",
+            "cmp2-dfw2.steamserver.net": "direct",
+            "ext1-maa2.steamserver.net": "direct",
+            "ext2-maa2.steamserver.net": "direct",
             "cdn.steamusercontent.com": "游戏商店",
             "store.epicgames.com": "游戏商店",
             "account-public-service-prod03.ol.epicgames.com": "游戏商店",
@@ -179,6 +181,10 @@ class PriorityRegressionTests(unittest.TestCase):
                         result = simulate_route(rules, RouteProbe(domain=domain))
                         if result is not None:
                             self.assertNotIn(result.policy, {"游戏商店", "游戏下载"}, domain)
+                    for host in ("ipv6check-http.steamserver.net", "other.steamserver.net"):
+                        result = simulate_route(rules, RouteProbe(domain=host, process="steam.exe"))
+                        if result is not None:
+                            self.assertNotEqual(result.policy, "direct", host)
                     if target == "mihomo":
                         for executable in ("qbittorrent.exe", "aria2c.exe"):
                             result = simulate_route(rules, RouteProbe(process=executable))
@@ -227,6 +233,7 @@ class PriorityRegressionTests(unittest.TestCase):
         for name, mihomo_default, qx_default in (
             ("微软服务", "全球加速", "全球加速"),
             ("微软下载", "DIRECT", "direct"),
+            ("游戏商店", "全球加速", "全球加速"),
             ("游戏下载", "DIRECT", "direct"),
         ):
             with self.subTest(group=name):
