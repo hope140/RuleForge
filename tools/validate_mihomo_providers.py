@@ -105,6 +105,12 @@ def check_loaded(kernel: subprocess.Popen, port: int, token: str, expected: dict
         try:
             with opener.open(request, timeout=2) as response:
                 entries = json.load(response)["providers"]
+            if entries is None:
+                # The controller can answer before its rule providers are registered.
+                time.sleep(0.2)
+                continue
+            if not isinstance(entries, dict):
+                raise ValueError("Mihomo returned an invalid rule provider map")
             observed = {name: item["ruleCount"] for name, item in entries.items()}
             if observed == expected and all((home / "rule_providers" / (n + ".list")).is_file() for n in expected):
                 for name in expected:
