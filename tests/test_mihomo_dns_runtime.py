@@ -46,8 +46,11 @@ def probe(provider: str) -> list[str]:
         home = Path(temp)
         (home / "ai.list").write_text(provider, encoding="utf-8")
         geodata = os.environ.get("RULEFORGE_GEODATA_DIR")
-        if geodata and (Path(geodata) / "ASN.mmdb").is_file():
-            shutil.copyfile(Path(geodata) / "ASN.mmdb", home / "ASN.mmdb")
+        asn = Path(geodata) / "ASN.mmdb" if geodata else None
+        if asn is not None and asn.is_file() and asn.stat().st_size:
+            shutil.copyfile(asn, home / "ASN.mmdb")
+        elif any(line.startswith("IP-ASN,") for line in provider.splitlines()):
+            raise RuntimeError("AI provider needs ASN.mmdb; set RULEFORGE_GEODATA_DIR to its directory")
         backend.bind((LOCAL, 0))
         backend.listen()
         backend.settimeout(5)

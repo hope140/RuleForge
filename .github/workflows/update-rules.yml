@@ -124,6 +124,10 @@ jobs:
 
           home="$RUNNER_TEMP/mihomo-home"
           mkdir -p "$home/rule_providers" "$home/proxy_providers"
+          # Supply ASN data up front; the isolated DNS test disables geodata downloads.
+          curl --fail --location --retry 3 --max-time 60 --output "$home/ASN.mmdb" \
+            https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/GeoLite2-ASN.mmdb
+          test -s "$home/ASN.mmdb"
           cp outputs/mihomo/categories/safe/*.list "$home/rule_providers/"
           printf '%s\n' 'proxies:' '  - { name: "Validation Node 1", type: http, server: 127.0.0.1, port: 8080 }' \
             > "$home/proxy_providers/provider-1.yaml"
