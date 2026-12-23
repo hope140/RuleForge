@@ -139,3 +139,48 @@ NETFLIX_SHARED_AWS_CIDRS = (
     '99.79.0.0/16',
     '99.80.0.0/15',
 )
+
+# Non-dedicated /16 blocks previously pulled into Netflix rules:
+# 54.0.0.0/16 (ARIN/Merck, not Netflix ASN), 23.78.0.0/16 (shared Akamai CDN),
+# 203.116.0.0/16 (StarHub Singapore ISP).
+NETFLIX_NON_DEDICATED_CIDRS = (
+    '23.78.0.0/16',
+    '54.0.0.0/16',
+    '203.116.0.0/16',
+)
+
+# Broad Alibaba Cloud global/overseas multi-tenant IP pools from upstream
+# Alibaba rules. Force-DIRECTing whole /10-/16 public cloud ranges breaks
+# overseas third-party services hosted on Alibaba Cloud International; China
+# mainland IPs remain covered by explicit domains and GEOIP,CN.
+ALIBABA_SHARED_CLOUD_CIDRS = (
+    '8.128.0.0/10',
+    '8.208.0.0/12',
+    '42.120.0.0/16',
+    '47.52.0.0/16',
+    '47.56.0.0/15',
+    '47.74.0.0/15',
+    '47.76.0.0/14',
+    '47.80.0.0/12',
+    '47.235.0.0/16',
+    '47.236.0.0/14',
+    '47.240.0.0/14',
+    '47.244.0.0/15',
+    '47.246.0.0/16',
+    '47.250.0.0/15',
+    '47.252.0.0/15',
+    '47.254.0.0/16',
+    '72.254.0.0/16',
+    '110.75.0.0/16',
+    '139.95.0.0/16',
+    '140.205.0.0/16',
+    '147.139.0.0/16',
+    '149.129.0.0/16',
+    '155.102.0.0/16',
+    '161.117.0.0/16',
+    '163.181.0.0/16',
+    '170.33.0.0/16',
+    '198.11.128.0/18',
+    '205.204.96.0/19',
+    '2400:b200::/32',
+)

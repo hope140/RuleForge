@@ -205,7 +205,7 @@ class MagicRuleTests(unittest.TestCase):
             self.assertEqual(result.rules[0].policy, "direct")
             self.assertEqual(result.rules[1].policy, "谷歌服务")
             main = dataclasses.replace(push, value="mtalk.google.com")
-            self.assertEqual(curate_rules([main]).rules[0].policy, "direct" if kind == "clash" else "谷歌服务")
+            self.assertEqual(curate_rules([main]).rules[0].policy, "direct")
 
     def test_service_lists_cannot_claim_country_tlds(self):
         rules = [Rule("magicrule-google", "clash", "google", "谷歌服务", "HOST-SUFFIX", value)

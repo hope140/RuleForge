@@ -20,11 +20,23 @@ class ProfileDNSTests(unittest.TestCase):
                 self.assertNotRegex(
                     section, r"(?i)\b(?:223\.5\.5\.5|223\.6\.6\.6|2400:3200:|alidns\.(?:com|cn|net)\b)",
                 )
-        self.assertIn("  default-nameserver:\n    - 119.29.29.29\n", mihomo_dns)
+        self.assertIn("  default-nameserver:\n    - 119.29.29.29\n    - 180.184.1.1\n", mihomo_dns)
         for key in ("nameserver", "proxy-server-nameserver"):
-            self.assertIn(f'  {key}:\n    - "https://doh.pub/dns-query"\n', mihomo_dns)
+            self.assertIn(f'  {key}:\n    - "https://doh.pub/dns-query"\n    - 180.184.1.1\n', mihomo_dns)
+        self.assertIn("no-system\n", qx_dns)
         self.assertIn("server=119.29.29.29\n", qx_dns)
         self.assertIn("server=180.184.1.1\n", qx_dns)
+
+    def test_profile_hardening_and_policy_alignment(self) -> None:
+        mihomo = (ROOT / "profiles/mihomo/config.example.yaml").read_text(encoding="utf-8")
+        qx = (ROOT / "profiles/quantumult-x/config.example.conf").read_text(encoding="utf-8")
+        self.assertIn("\nsniffer:\n  enable: true\n", mihomo)
+        for domain in ("+.msftconnecttest.com", "+.msftncsi.com", "+.stun.*.*", "+.cmpassport.com", "+.cmbchina.com"):
+            self.assertIn(f'    - "{domain}"', mihomo)
+        self.assertIn("static=国际媒体, 香港节点, 台湾节点, 日本节点, 韩国节点, 狮城节点, 美国节点,", qx)
+        self.assertIn("static=谷歌服务, 全球加速, ", qx)
+        self.assertIn("static=GitHub, 全球加速, ", qx)
+        self.assertIn("tag=BoxJS重写@chavyleung, update-interval=86400, opt-parser=false, enabled=false", qx)
 
 
 class MihomoRegionFilterTests(unittest.TestCase):

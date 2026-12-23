@@ -5,11 +5,11 @@
 ## 摘要
 
 - 目标：`mihomo`
-- 存活的跨分类重叠：619
-- 实际策略不一致：4
+- 存活的跨分类重叠：612
+- 实际策略不一致：0
 - Apple 统一策略缺口：0
 - 可自动生成的候选规则：0
-- 仍需审阅：4
+- 仍需审阅：0
 - 无法构造验证样例：0
 
 ## 候选优先规则
@@ -22,7 +22,4 @@
 
 | 验证样例 | 预期策略 | 当前策略 | 关系 | 原因 |
 | --- | --- | --- | --- | --- |
-| `googletraveladservices-cn.com` | `reject` | `direct` | `host-keyword-overlap` | third-rule-interference / security-contract / high |
-| `googletraveladservices.com` | `reject` | `direct` | `host-keyword-overlap` | third-rule-interference / security-contract / high |
-| `googletraveladservices-cn.com` | `谷歌服务` | `direct` | `host-inside-host-suffix` | priority-insertion-ineffective / specificity / medium |
-| `googletraveladservices.com` | `谷歌服务` | `direct` | `host-inside-host-suffix` | priority-insertion-ineffective / specificity / medium |
+| 无 |  |  |  |  |

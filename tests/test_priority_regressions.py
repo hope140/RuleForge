@@ -195,7 +195,7 @@ class PriorityRegressionTests(unittest.TestCase):
                     self.assertEqual(result.policy, "国际媒体")
                     mtalk = simulate_route(rules, RouteProbe(domain="mtalk.google.com"))
                     self.assertIsNotNone(mtalk)
-                    self.assertEqual(mtalk.policy, "谷歌服务" if target == "quantumult-x" else "direct")
+                    self.assertEqual(mtalk.policy, "direct")
 
 
     def test_xbox_china_download_hosts_precede_microsoft_without_claiming_other_services(self) -> None:

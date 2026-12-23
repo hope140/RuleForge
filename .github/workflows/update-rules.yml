@@ -141,25 +141,39 @@ jobs:
           test -f outputs/mihomo/curation.json
           test -f outputs/quantumult-x/curation.json
           grep -q '^host-suffix,oaistatsig.com,AI$' outputs/quantumult-x/categories/safe/ai.list
-          if grep -RniE '^(DOMAIN-SUFFIX|IP-ASN),(auth0\.com|algolia\.net|identrust\.com|intercom\.io|intercomcdn\.com|launchdarkly\.com|segment\.io|sentry\.io|stripe\.com|14061|20473)' outputs/mihomo/categories/safe/ai.list; then
-            echo "Shared infrastructure curation leaked into Mihomo AI output" >&2
-            exit 1
-          fi
-          if grep -RniE '^(host-suffix|ip-asn),(auth0\.com|algolia\.net|identrust\.com|intercom\.io|intercomcdn\.com|launchdarkly\.com|segment\.io|sentry\.io|stripe\.com|14061|20473)' outputs/quantumult-x/categories/safe/ai.list; then
-            echo "Shared infrastructure curation leaked into Quantumult X AI output" >&2
-            exit 1
-          fi
-          # Cloud-provider ASNs must never appear in any safe category:
-          # pinning a whole ASN to one service force-routes every tenant
-          # (IP-ASN,132203 in wechat broke api.assrt.net for this reason).
-          if grep -RniE '^IP-ASN,(14061|20473|132203)' outputs/mihomo/categories/safe; then
-            echo "Shared cloud ASN leaked into a Mihomo safe category" >&2
-            exit 1
-          fi
-          if grep -RniE '^ip-asn,(14061|20473|132203)' outputs/quantumult-x/categories/safe; then
-            echo "Shared cloud ASN leaked into a Quantumult X safe category" >&2
-            exit 1
-          fi
+          python - << 'PY'
+          import sys
+          from pathlib import Path
+          sys.path.insert(0, "src")
+          from ruleforge.curation import load_curation_policy
+
+          policy = load_curation_policy()
+          for target, suffix_type, host_type, asn_type in (
+              ("mihomo", "DOMAIN-SUFFIX", "DOMAIN", "IP-ASN"),
+              ("quantumult-x", "host-suffix", "host", "ip-asn"),
+          ):
+              safe_dir = Path("outputs") / target / "categories" / "safe"
+              ai_lines = [
+                  line.strip()
+                  for line in (safe_dir / "ai.list").read_text(encoding="utf-8").splitlines()
+                  if line.strip() and not line.startswith("#")
+              ]
+              for line in ai_lines:
+                  kind, value, *_ = line.split(",")
+                  v = value.casefold()
+                  if kind == suffix_type and v in policy.shared_infra_suffixes:
+                      raise SystemExit(f"Shared infrastructure suffix leaked into {target} AI output: {line}")
+                  if kind == host_type and v in policy.ai_excluded_hosts:
+                      raise SystemExit(f"Excluded AI host leaked into {target} AI output: {line}")
+              for path in sorted(safe_dir.glob("*.list")):
+                  for line in path.read_text(encoding="utf-8").splitlines():
+                      line = line.strip()
+                      if not line or line.startswith("#"):
+                          continue
+                      kind, value, *_ = line.split(",")
+                      if kind == asn_type and value.casefold() in policy.shared_infra_asns:
+                          raise SystemExit(f"Shared cloud ASN leaked into {target}/{path.name}: {line}")
+          PY
 
       - name: Detect meaningful generated changes
         id: changes

@@ -46,9 +46,9 @@
 
 ## DNS 与 TUN 边界
 
-模板默认是普通系统代理模式，不会因为 `dns.enable` 就自动接管 Windows 的全部 DNS 请求。Fake-IP 在请求经 Mihomo DNS 解析时生效。模板中的 DNS 劫持配置随 TUN 启用，未使用系统代理的应用需要由 TUN 或其他入站接管。开启 TUN 后，如果某些应用只连接 IP 或使用 QUIC，建议按实际流量再启用域名嗅探，并检查防火墙和 DNS 泄漏。
+模板默认是普通系统代理模式，不会因为 `dns.enable` 就自动接管 Windows 的全部 DNS 请求。Fake-IP 在请求经 Mihomo DNS 解析时生效，`fake-ip-filter` 已排除局域网、NTP、STUN、Windows 联网检测以及运营商/网银认证域名；模板同时内置 `sniffer` 域名嗅探，便于在开启 TUN 或直连 IP 场景下按 TLS SNI / HTTP Host 还原域名分流。
 
-模板用 `119.29.29.29` 引导解析，常规查询和代理节点域名解析均使用 `https://doh.pub/dns-query`。遇到海外 CDN 解析不佳、DoH 不可达或地区服务异常时，应按网络环境补充 `nameserver-policy`、`fallback` 或专用 DNS，不能只更换节点。
+模板用 `119.29.29.29` 与 `180.184.1.1` 引导解析，常规查询和代理节点域名解析均使用 `https://doh.pub/dns-query` 并以 `180.184.1.1` 作为冗余备选（不使用 AliDNS）。遇到海外 CDN 解析不佳、DoH 不可达或地区服务异常时，应按网络环境补充 `nameserver-policy`、`fallback` 或专用 DNS，不能只更换节点。
 
 ## 迁移范围
 

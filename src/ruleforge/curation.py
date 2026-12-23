@@ -6,7 +6,11 @@ from pathlib import Path
 from typing import Iterable
 
 from .model import Rule
-from .shared_cloud import NETFLIX_SHARED_AWS_CIDRS
+from .shared_cloud import (
+    ALIBABA_SHARED_CLOUD_CIDRS,
+    NETFLIX_NON_DEDICATED_CIDRS,
+    NETFLIX_SHARED_AWS_CIDRS,
+)
 
 
 # These are shared SaaS/cloud surfaces found in third-party AI lists.  A root
@@ -16,6 +20,8 @@ SHARED_INFRA_SUFFIXES = frozenset(
     {
         "auth0.com",
         "algolia.net",
+        "byteoversea.com",
+        "challenges.cloudflare.com",
         "identrust.com",
         "intercom.io",
         "intercomcdn.com",
@@ -88,11 +94,19 @@ CATEGORY_RULE_EXCLUSIONS = frozenset(
         ("netflix", "HOST-SUFFIX", "cookielaw.org"),
         ("netflix", "HOST-SUFFIX", "onetrust.com"),
         ("netflix", "HOST-SUFFIX", "us-west-2.amazonaws.com"),
+        ("netflix", "USER-AGENT", "Argo*"),
         ("apple", "HOST-SUFFIX", "digicert.com"),
         ("china-direct", "PROCESS-NAME", "qbittorrent*"),
         ("global-media", "HOST", "www.amazon.com"),
         ("global-media", "HOST", "cdn.optimizely.com"),
         ("global-media", "HOST-SUFFIX", "cdn.optimizely.com"),
+        ("microsoft", "HOST", "mshome.net"),
+        ("microsoft", "HOST-SUFFIX", "mshome.net"),
+        ("microsoft", "HOST", "msftncsi.com"),
+        ("microsoft", "HOST-SUFFIX", "msftncsi.com"),
+        ("microsoft", "HOST", "msftconnecttest.com"),
+        ("microsoft", "HOST-SUFFIX", "msftconnecttest.com"),
+        ("microsoft", "USER-AGENT", "Microsoft*"),
         ("ai", "HOST", "storage.googleapis.com"),
         ("ai", "HOST-SUFFIX", "storage.googleapis.com"),
     }
@@ -156,6 +170,11 @@ CATEGORY_RECLASSIFICATIONS = {
         "苹果服务",
         "apple-service",
     ),
+    ("global-media", "GEOIP", "NETFLIX"): (
+        "netflix",
+        "Netflix",
+        "netflix-service",
+    ),
 }
 
 _AUDIT_EXEMPT_CATEGORIES = frozenset({"reject", "privacy"})
@@ -202,6 +221,14 @@ def _netflix_shared_cloud_networks() -> tuple[ipaddress.IPv4Network | ipaddress.
     return tuple(ipaddress.ip_network(value) for value in NETFLIX_SHARED_AWS_CIDRS)
 
 
+def _netflix_non_dedicated_networks() -> tuple[ipaddress.IPv4Network | ipaddress.IPv6Network, ...]:
+    return tuple(ipaddress.ip_network(value) for value in NETFLIX_NON_DEDICATED_CIDRS)
+
+
+def _alibaba_shared_cloud_networks() -> tuple[ipaddress.IPv4Network | ipaddress.IPv6Network, ...]:
+    return tuple(ipaddress.ip_network(value) for value in ALIBABA_SHARED_CLOUD_CIDRS)
+
+
 @dataclass(frozen=True)
 class CurationPolicy:
     shared_infra_suffixes: frozenset[str] = SHARED_INFRA_SUFFIXES
@@ -215,6 +242,12 @@ class CurationPolicy:
     )
     netflix_shared_cloud_networks: tuple[ipaddress.IPv4Network | ipaddress.IPv6Network, ...] = field(
         default_factory=_netflix_shared_cloud_networks,
+    )
+    netflix_non_dedicated_networks: tuple[ipaddress.IPv4Network | ipaddress.IPv6Network, ...] = field(
+        default_factory=_netflix_non_dedicated_networks,
+    )
+    alibaba_shared_cloud_networks: tuple[ipaddress.IPv4Network | ipaddress.IPv6Network, ...] = field(
+        default_factory=_alibaba_shared_cloud_networks,
     )
 
 
@@ -331,13 +364,29 @@ class CurationResult:
 
 
 def _drop_reason(rule: Rule, policy: CurationPolicy) -> str | None:
-    # A shared EC2/CloudFront pool cannot identify Netflix by destination IP.
-    # Preserve explicit host endpoints, while domains still select Netflix.
-    if rule.category == "netflix" and rule.rule_type in {"IP-CIDR", "IP6-CIDR"}:
+    # A shared EC2/CloudFront pool cannot identify Netflix or social apps by
+    # destination IP. Preserve explicit /32 host endpoints, while domains still
+    # select the dedicated category.
+    if rule.category in {"netflix", "social"} and rule.rule_type in {"IP-CIDR", "IP6-CIDR"}:
         network = ipaddress.ip_network(rule.value, strict=False)
         if network.prefixlen < network.max_prefixlen and any(
             network.version == shared.version and network.overlaps(shared)
             for shared in policy.netflix_shared_cloud_networks
+        ):
+            return "shared-cloud-network"
+        if rule.category == "netflix" and network.prefixlen < network.max_prefixlen and any(
+            network.version == shared.version and network.overlaps(shared)
+            for shared in policy.netflix_non_dedicated_networks
+        ):
+            return "shared-cloud-network"
+    # Broad Alibaba Cloud global/overseas ranges host unrelated overseas
+    # tenants; pinning them to DIRECT breaks blocked sites on Alibaba Cloud
+    # International while China mainland IPs remain covered by GEOIP,CN.
+    if rule.category == "china-services" and rule.rule_type in {"IP-CIDR", "IP6-CIDR"}:
+        network = ipaddress.ip_network(rule.value, strict=False)
+        if network.prefixlen < network.max_prefixlen and any(
+            network.version == shared.version and network == shared
+            for shared in policy.alibaba_shared_cloud_networks
         ):
             return "shared-cloud-network"
     # A brand may own its own gTLD (.google), but not every site in .hk/.tw.
@@ -443,10 +492,9 @@ def curate_rules(
                 and any(rule.value == suffix or rule.value.endswith("." + suffix)
                         for suffix in INTERNATIONAL_MEDIA_SUFFIXES)):
             move = ("global-media", "国际媒体", "international-media-service")
-        # Preserve the deployed FCM split: all nine hosts are direct in
-        # Mihomo, while QX has eight direct alternate hosts and a Google main.
-        if (rule.category == "google" and rule.rule_type == "HOST" and rule.value in GOOGLE_FCM_HOSTS
-                and (rule.source_format == "clash" or rule.value != "mtalk.google.com")):
+        # Route all nine Google FCM push hosts directly on both clients so
+        # Quantumult X and Mihomo share identical FCM behavior.
+        if rule.category == "google" and rule.rule_type == "HOST" and rule.value in GOOGLE_FCM_HOSTS:
             move = ("china-direct", "direct", "fcm-direct-compatibility")
         if move is None:
             kept.append(rule)

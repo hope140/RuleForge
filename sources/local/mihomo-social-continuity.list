@@ -72,8 +72,6 @@ DOMAIN-SUFFIX,zigzag.kr
 DOMAIN-SUFFIX,zipcine.com
 IP-CIDR,103.4.96.0/22,no-resolve
 IP-CIDR,104.244.42.0/21,no-resolve
-IP-CIDR,108.168.174.0/16,no-resolve
-IP-CIDR,174.37.243.0/16,no-resolve
 IP-CIDR,179.60.192.0/22,no-resolve
 IP-CIDR,185.60.216.0/22,no-resolve
 IP-CIDR,199.16.156.0/22,no-resolve
@@ -82,7 +80,5 @@ IP-CIDR,31.13.24.0/21,no-resolve
 IP-CIDR,45.64.40.0/22,no-resolve
 IP-CIDR,66.220.144.0/20,no-resolve
 IP-CIDR,69.171.224.0/19,no-resolve
-IP-CIDR,69.171.235.0/16,no-resolve
 IP-CIDR,69.63.176.0/20,no-resolve
 IP-CIDR,74.119.76.0/22,no-resolve
-IP-CIDR,75.126.150.0/16,no-resolve

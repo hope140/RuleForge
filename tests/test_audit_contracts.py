@@ -65,3 +65,56 @@ class AuditContractTests(unittest.TestCase):
                     if a.endswith("." + b) or b.endswith("." + a)]
         result = audit_rules(reversed(rules))
         self.assertEqual([(c.left.value, c.right.value) for c in result.conflicts], expected)
+
+    def test_ip_asn_and_geoip_deduplicate_no_resolve_and_emit_no_resolve(self) -> None:
+        for kind, value, mihomo_line, qx_line in (
+            ("IP-ASN", "211157", "IP-ASN,211157,no-resolve", "ip-asn,211157,电报代理,no-resolve"),
+            ("GEOIP", "GOOGLE", "GEOIP,GOOGLE,no-resolve", "geoip,GOOGLE,电报代理,no-resolve"),
+        ):
+            plain = Rule("first", "clash", "telegram", "电报代理", kind, value)
+            restricted = replace(plain, source_id="other", options=("no-resolve",))
+            result = audit_rules((plain, restricted), target="mihomo")
+            self.assertEqual(len(result.kept_rules), 1)
+            self.assertEqual(result.kept_rules[0].to_mihomo(), mihomo_line)
+            self.assertEqual(plain.to_mihomo(), mihomo_line)
+            self.assertEqual(plain.to_quantumultx(), qx_line)
+        src_rule = Rule("first", "clash", "proxy", "全球加速", "IP-CIDR", "192.0.2.0/24", ("src",))
+        self.assertEqual(src_rule.to_mihomo(), "IP-CIDR,192.0.2.0/24,src")
+
+    def test_cidr_parser_canonicalizes_non_zero_host_bits(self) -> None:
+        from ruleforge.model import Source
+        from ruleforge.parsers import parse_resource
+
+        source = Source("test", "filter", "clash", "social", "全球加速", "https://example.test", "clash-classical")
+        parsed = parse_resource("IP-CIDR,203.74.95.130/28\nIP-CIDR,104.244.42.0/21\n", source)
+        self.assertEqual(parsed.issues, ())
+        self.assertEqual([r.value for r in parsed.rules], ["203.74.95.128/28", "104.244.40.0/21"])
+
+    def test_curation_blocks_broad_cloud_cidrs_local_ms_domains_wide_uas_and_moves_geoip_netflix(self) -> None:
+        from ruleforge.curation import curate_rules
+
+        rules = (
+            Rule("ali", "clash", "china-services", "direct", "IP-CIDR", "8.128.0.0/10"),
+            Rule("ali", "clash", "china-services", "direct", "IP-CIDR", "47.80.0.0/12"),
+            Rule("wa", "clash", "social", "全球加速", "IP-CIDR", "34.224.0.0/12"),
+            Rule("nf", "clash", "netflix", "Netflix", "IP-CIDR", "54.0.0.0/16"),
+            Rule("ms", "clash", "microsoft", "微软服务", "HOST-SUFFIX", "mshome.net"),
+            Rule("ms", "clash", "microsoft", "微软服务", "HOST-SUFFIX", "msftncsi.com"),
+            Rule("ms", "quantumult-x", "microsoft", "微软服务", "USER-AGENT", "Microsoft*"),
+            Rule("nf", "quantumult-x", "netflix", "Netflix", "USER-AGENT", "Argo*"),
+            Rule("gm", "surge", "global-media", "国际媒体", "GEOIP", "NETFLIX"),
+            Rule("gg", "quantumult-x", "google", "谷歌服务", "HOST", "mtalk.google.com"),
+        )
+        curated = curate_rules(rules)
+        self.assertEqual(len(curated.dropped), 8)
+        moved = {(r.rule_type, r.value): (r.category, r.policy) for r in curated.rules}
+        self.assertEqual(moved[("GEOIP", "NETFLIX")], ("netflix", "Netflix"))
+        self.assertEqual(moved[("HOST", "mtalk.google.com")], ("china-direct", "direct"))
+
+    def test_priority_overrides_omit_dead_rules_against_fixed_security_prefix(self) -> None:
+        from ruleforge.audit import resolve_conflicts
+
+        direct_exc = Rule("direct", "clash", "direct-exception", "direct", "HOST-SUFFIX", "example.test")
+        biz_host = Rule("google", "clash", "google", "谷歌服务", "HOST", "example.test")
+        resolution = resolve_conflicts(audit_rules((direct_exc, biz_host)))
+        self.assertEqual(resolution.priority_override_rules, ())

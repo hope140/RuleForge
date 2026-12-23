@@ -39,6 +39,22 @@ tun:
   dns-hijack:
     - "any:53"
 
+sniffer:
+  enable: true
+  parse-pure-ip: true
+  override-destination: false
+  sniff:
+    HTTP:
+      ports: [80, 8080-8880]
+      override-destination: true
+    TLS:
+      ports: [443, 8443]
+    QUIC:
+      ports: [443, 8443]
+  skip-domain:
+    - "Mijia Cloud"
+    - "+.push.apple.com"
+
 dns:
   enable: true
   ipv6: false
@@ -54,12 +70,25 @@ dns:
     - "+.ip6.arpa"
     - "time.*.com"
     - "ntp.*.com"
+    - "+.msftconnecttest.com"
+    - "+.msftncsi.com"
+    - "+.stun.*.*"
+    - "+.stun.*.*.*"
+    - "+.cmpassport.com"
+    - "+.jegotrip.com.cn"
+    - "+.icitymobile.mobi"
+    - "id6.me"
+    - "+.pingan.com.cn"
+    - "+.cmbchina.com"
   default-nameserver:
     - 119.29.29.29
+    - 180.184.1.1
   nameserver:
     - "https://doh.pub/dns-query"
+    - 180.184.1.1
   proxy-server-nameserver:
     - "https://doh.pub/dns-query"
+    - 180.184.1.1
 
 proxy-providers:
   provider-1:
@@ -281,11 +310,9 @@ rules:
   - DOMAIN-SUFFIX,apple.com,苹果服务
   - DOMAIN,redirector.offline-maps.gvt1.com,谷歌服务
   - DOMAIN,s3-ap-southeast-1.amazonaws.com,全球加速
-  - DOMAIN,googletraveladservices-cn.com,谷歌服务
   - DOMAIN,tvbtracking.azurewebsites.net,国际媒体
   - DOMAIN,res-h3.public.cdn.office.net,DIRECT
   - DOMAIN,merchant-rating.alibaba.com,全球加速
-  - DOMAIN,googletraveladservices.com,谷歌服务
   - DOMAIN,redirector.gcpcdn.gvt1.com,谷歌服务
   - DOMAIN,dg-meta.video.google.com,谷歌服务
   - DOMAIN,redirector.snap.gvt1.com,谷歌服务

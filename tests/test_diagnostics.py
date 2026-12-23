@@ -91,12 +91,17 @@ class DiagnosticsTests(unittest.TestCase):
                         self.assertEqual(filename, expected)
                 self.assertEqual(available['blackmatrix-developer-npmjs'].url,
                                  f'{base}/Npmjs/Npmjs.{ext}')
-                pinned = {s.category: s for s in sources if s.id.startswith('continuity-')}
+                pinned = {s.category: s for s in sources if s.id in {
+                    'restore-published-ai', 'restore-published-github', 'restore-published-google',
+                    'restore-published-netflix', 'restore-published-telegram',
+                }}
                 self.assertEqual(set(pinned), {'ai', 'github', 'google', 'netflix', 'telegram'})
                 for category, source in pinned.items():
                     self.assertTrue(source.enabled)
                     self.assertEqual(source.category, category)
-                    self.assertRegex(source.url, rf'/RuleForge/[0-9a-f]{{40}}/outputs/[^/]+/categories/safe/{category}\.list$')
+                    self.assertTrue(source.url.startswith('local:'))
+                    self.assertTrue(source.url.endswith(f'-{category}-continuity.list'))
+                self.assertFalse(any('/RuleForge/' in s.url for s in sources))
                 expected_direct = {'officecdn.microsoft.com', 'ctldl.windowsupdate.com'}
                 direct = {source.url.rsplit(',', 1)[-1] for source in sources
                           if source.enabled and source.category == 'direct-exception'
