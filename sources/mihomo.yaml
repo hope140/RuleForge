@@ -1660,49 +1660,49 @@ sources:
     parser: inline
     enabled: true
 
-  - id: continuity-ai
-    kind: filter
+  - id: restore-published-ai
+    kind: inline
     format: clash
     category: ai
     policy: AI
-    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/ai.list
-    parser: clash-classical
+    url: local:mihomo-ai-continuity.list
+    parser: inline
     enabled: true
 
-  - id: continuity-github
-    kind: filter
+  - id: restore-published-github
+    kind: inline
     format: clash
     category: github
     policy: GitHub
-    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/github.list
-    parser: clash-classical
+    url: local:mihomo-github-continuity.list
+    parser: inline
     enabled: true
 
-  - id: continuity-google
-    kind: filter
+  - id: restore-published-google
+    kind: inline
     format: clash
     category: google
     policy: 谷歌服务
-    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/google.list
-    parser: clash-classical
+    url: local:mihomo-google-continuity.list
+    parser: inline
     enabled: true
 
-  - id: continuity-netflix
-    kind: filter
+  - id: restore-published-netflix
+    kind: inline
     format: clash
     category: netflix
     policy: Netflix
-    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/netflix.list
-    parser: clash-classical
+    url: local:mihomo-netflix-continuity.list
+    parser: inline
     enabled: true
 
-  - id: continuity-telegram
-    kind: filter
+  - id: restore-published-telegram
+    kind: inline
     format: clash
     category: telegram
     policy: 电报代理
-    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/mihomo/categories/safe/telegram.list
-    parser: clash-classical
+    url: local:mihomo-telegram-continuity.list
+    parser: inline
     enabled: true
 
   - id: local-officecdn-direct

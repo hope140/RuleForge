@@ -46,22 +46,32 @@ def probe(provider: str) -> list[str]:
         home = Path(temp)
         (home / "ai.list").write_text(provider, encoding="utf-8")
         geodata = os.environ.get("RULEFORGE_GEODATA_DIR")
-        asn = Path(geodata) / "ASN.mmdb" if geodata else None
-        if asn is not None and asn.is_file() and asn.stat().st_size:
-            shutil.copyfile(asn, home / "ASN.mmdb")
-        elif any(line.startswith("IP-ASN,") for line in provider.splitlines()):
-            raise RuntimeError("AI provider needs ASN.mmdb; set RULEFORGE_GEODATA_DIR to its directory")
+        if geodata:
+            geodata_dir = Path(geodata)
+            for filename in ("ASN.mmdb", "geoip.metadb", "Country.mmdb", "country.mmdb"):
+                source_file = geodata_dir / filename
+                if source_file.is_file() and source_file.stat().st_size:
+                    target_name = "Country.mmdb" if filename == "country.mmdb" else filename
+                    shutil.copyfile(source_file, home / target_name)
+        if not (home / "ASN.mmdb").is_file() and any(line.startswith("IP-ASN,") for line in provider.splitlines()):
+            raise RuntimeError("Provider needs ASN.mmdb; set RULEFORGE_GEODATA_DIR to its directory")
+        has_geoip = (home / "geoip.metadb").is_file() or (home / "Country.mmdb").is_file()
+        if not has_geoip and any(line.startswith("GEOIP,") for line in provider.splitlines()):
+            raise RuntimeError("Provider needs geoip.metadb or Country.mmdb; set RULEFORGE_GEODATA_DIR to its directory")
         backend.bind((LOCAL, 0))
         backend.listen()
         backend.settimeout(5)
-        with socket.socket() as reservation:
+        with socket.socket() as reservation, socket.socket() as ctrl_reservation:
             reservation.bind((LOCAL, 0))
             port = reservation.getsockname()[1]
+            ctrl_reservation.bind((LOCAL, 0))
+            ctrl_port = ctrl_reservation.getsockname()[1]
         backend_port = backend.getsockname()[1]
         dns_url = f"udp://{LOCAL}:{dns.server_address[1]}"
         # Even unexpected geodata downloads can only reach our mock backend.
         config = {
             "port": port, "allow-lan": False, "mode": "rule", "ipv6": False,
+            "external-controller": f"{LOCAL}:{ctrl_port}",
             "find-process-mode": "off", "geo-auto-update": False,
             "geox-url": {key: f"http://{LOCAL}:{backend_port}/disabled"
                          for key in ("asn", "mmdb", "geoip", "geosite")},
@@ -80,15 +90,21 @@ def probe(provider: str) -> list[str]:
                                        stderr=subprocess.STDOUT, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
             responder.start()
             try:
-                deadline = time.monotonic() + 8
+                from urllib.request import ProxyHandler, build_opener
+                opener = build_opener(ProxyHandler({}))
+                deadline = time.monotonic() + 10
                 while process.poll() is None and time.monotonic() < deadline:
                     try:
-                        client = socket.create_connection((LOCAL, port), timeout=0.2)
-                        break
+                        with opener.open(f"http://{LOCAL}:{ctrl_port}/providers/rules", timeout=0.5) as resp:
+                            providers = json.load(resp).get("providers") or {}
+                        if providers.get("ai", {}).get("ruleCount", 0) > 0:
+                            client = socket.create_connection((LOCAL, port), timeout=0.5)
+                            break
                     except OSError:
-                        time.sleep(0.05)
+                        pass
+                    time.sleep(0.05)
                 else:
-                    raise RuntimeError("Mihomo did not open its HTTP proxy")
+                    raise RuntimeError("Mihomo did not finish initializing its rule provider and HTTP proxy")
                 with client:
                     client.sendall(f"CONNECT {HOST}:443 HTTP/1.1\r\nHost: {HOST}:443\r\n\r\nx".encode())
                     connection, _ = backend.accept()
@@ -122,3 +138,17 @@ class MihomoDNSRuntimeTests(unittest.TestCase):
         self.assertIn(restricted, provider.splitlines())
         control = provider.replace(restricted + "\n", restricted.removesuffix(",no-resolve") + "\n", 1)
         self.assertIn(HOST, probe(control), "control did not observe the destination DNS lookup")
+
+    def test_all_safe_providers_skip_dns_before_later_domain_match(self) -> None:
+        safe_dir = ROOT / "outputs/mihomo/categories/safe"
+        combined = "\n".join(
+            line
+            for path in sorted(safe_dir.glob("*.list"))
+            for line in path.read_text(encoding="utf-8").splitlines()
+            if line.strip() and not line.startswith("#")
+        ) + "\n"
+        self.assertNotIn(
+            HOST,
+            probe(combined),
+            "one or more published Mihomo safe providers triggered destination DNS",
+        )

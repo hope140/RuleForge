@@ -138,6 +138,7 @@ def parse_resource(text: str, source: Source) -> ParseResult:
             except ValueError:
                 issues.append(ParseIssue(source.id, line_number, f"invalid IPv{family} CIDR: {value}", stripped))
                 continue
+            value = str(network)
         rules.append(
             Rule(
                 source_id=source.id,

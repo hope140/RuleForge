@@ -1661,48 +1661,48 @@ sources:
     parser: quantumult-x
     enabled: true
 
-  - id: continuity-ai
-    kind: filter
+  - id: restore-published-ai
+    kind: inline
     format: quantumult-x
     category: ai
     policy: AI
-    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/ai.list
+    url: local:quantumult-x-ai-continuity.list
     parser: quantumult-x
     enabled: true
 
-  - id: continuity-github
-    kind: filter
+  - id: restore-published-github
+    kind: inline
     format: quantumult-x
     category: github
     policy: GitHub
-    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/github.list
+    url: local:quantumult-x-github-continuity.list
     parser: quantumult-x
     enabled: true
 
-  - id: continuity-google
-    kind: filter
+  - id: restore-published-google
+    kind: inline
     format: quantumult-x
     category: google
     policy: 谷歌服务
-    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/google.list
+    url: local:quantumult-x-google-continuity.list
     parser: quantumult-x
     enabled: true
 
-  - id: continuity-netflix
-    kind: filter
+  - id: restore-published-netflix
+    kind: inline
     format: quantumult-x
     category: netflix
     policy: Netflix
-    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/netflix.list
+    url: local:quantumult-x-netflix-continuity.list
     parser: quantumult-x
     enabled: true
 
-  - id: continuity-telegram
-    kind: filter
+  - id: restore-published-telegram
+    kind: inline
     format: quantumult-x
     category: telegram
     policy: 电报代理
-    url: https://raw.githubusercontent.com/hope140/RuleForge/4af5fcf9084ed158a77f4b2abc69cdf3b43c6c6a/outputs/quantumult-x/categories/safe/telegram.list
+    url: local:quantumult-x-telegram-continuity.list
     parser: quantumult-x
     enabled: true
 

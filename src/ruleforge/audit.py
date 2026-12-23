@@ -153,21 +153,24 @@ class ResolutionResult:
             constraint for constraint in self.constraints
             if constraint.before in live_rules and constraint.after in live_rules
         )
+        security_categories = {"direct-exception", "reject", "privacy"}
+        business_constraints = tuple(
+            constraint for constraint in constraints
+            if constraint.before.category not in security_categories
+            and constraint.after.category not in security_categories
+        )
+        # Security providers are a fixed prefix in both clients. Business
+        # overrides cannot cross that boundary: promoting a rule only to beat
+        # a fixed security provider emits dead rules in Mihomo and can invert
+        # security precedence under Quantumult X matching optimization.
         candidates = {
             constraint.before
-            for constraint in constraints
+            for constraint in business_constraints
             if category_sort_key(constraint.before.category)
             >= category_sort_key(constraint.after.category)
         }
         predecessors: dict[Rule, set[Rule]] = {}
-        security_categories = {"direct-exception", "reject", "privacy"}
-        for constraint in constraints:
-            # These providers are a fixed prefix in both clients. Business
-            # overrides cannot move across that boundary; modeling those
-            # edges here would create false cycles through the fixed prefix.
-            if (constraint.before.category in security_categories
-                    or constraint.after.category in security_categories):
-                continue
+        for constraint in business_constraints:
             predecessors.setdefault(constraint.after, set()).add(constraint.before)
 
         # Promoting a rule also moves it ahead of earlier category providers.
@@ -298,6 +301,7 @@ def _parent_domains(value: str) -> Iterable[str]:
 
 
 _NETWORK_RULE_TYPES = {"IP-CIDR", "IP6-CIDR"}
+_NO_RESOLVE_RULE_TYPES = {"IP-CIDR", "IP6-CIDR", "IP-ASN", "GEOIP"}
 
 
 def _network(rule: Rule) -> ipaddress.IPv4Network | ipaddress.IPv6Network | None:
@@ -320,7 +324,7 @@ def _wildcard_matches_value(pattern: str, value: str) -> bool:
 
 
 def audit_rules(rules: Iterable[Rule], *, target: str | None = None) -> AuditResult:
-    # Conflict identity ignores no-resolve for overlapping literal IPs. In
+    # Conflict identity ignores no-resolve for overlapping IP-based rules. In
     # Mihomo it still controls DNS lookups. Retain that restriction if any
     # copy for the same selector and policy supplies it, keeping the original
     # category owner and the upstream raw lines for the duplicate report.
@@ -330,7 +334,7 @@ def audit_rules(rules: Iterable[Rule], *, target: str | None = None) -> AuditRes
         restricted_cidrs = {
             (rule.identity_key, rule.policy)
             for rule in rules
-            if rule.rule_type in _NETWORK_RULE_TYPES
+            if rule.rule_type in _NO_RESOLVE_RULE_TYPES
             and any(option.casefold() == "no-resolve" for option in rule.options)
         }
     kept: list[Rule] = []

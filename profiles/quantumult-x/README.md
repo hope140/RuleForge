@@ -58,8 +58,8 @@
 
 分类文件使用 Quantumult X 原生的小写规则类型，并为每条规则保留完整的策略列。生成时会清理上游行尾注释，并过滤 Surge/Clash 专属选项，只保留当前配置使用的 QuanX 兼容选项。远程过滤器片段另外使用 `force-policy` 绑定分类策略；这样即使关闭资源解析器（`opt-parser=false`），规则也能直接导入。
 
-单独的 `filter_remote.safe.conf` 输出只是 `[filter_remote]` 片段，不包含 `[policy]`、节点订阅、最终规则、DNS、重写或 MITM。导入前必须确认本地存在上面列出的策略名；`force-policy` 只对实际命中的远程资源生效，未命中的域名仍由本地其他规则和最终策略处理。QX 没有 Mihomo 的 `GEOSITE,openai` 兜底，也没有 Mihomo 的 `GEOSITE,cn` 域名兜底，因此 `oaistatsig.com` 已作为 QX 专用补充规则登记。QX 规则文件也不能声明订阅节点的 UDP 能力；完整模板设置 `fallback_udp_policy = reject`，分流选中的代理节点不支持 UDP 转发时，该 UDP 连接会被拒绝。
+单独的 `filter_remote.safe.conf` 输出只是 `[filter_remote]` 片段，不包含 `[policy]`、节点订阅、最终规则、DNS、重写或 MITM。导入前必须确认本地存在上面列出的策略名；`force-policy` 只对实际命中的远程资源生效，未命中的域名仍由本地其他规则和最终策略处理。所有 IP / ASN / GeoIP 分类规则均统一输出 `no-resolve`，避免命中前序业务 IP 规则时提前触发本地 DNS 解析。QX 没有 Mihomo 的 `GEOSITE,openai` 兜底，也没有 Mihomo 的 `GEOSITE,cn` 域名兜底，因此 `oaistatsig.com` 已作为 QX 专用补充规则登记；`geoip,GOOGLE` 与 `geoip,NETFLIX` 依赖增强版 GeoIP 库（如 Loyalsoldier `Country.mmdb`），使用默认 MaxMind 官方库时不会命中但也不影响其他规则。QX 规则文件也不能声明订阅节点的 UDP 能力；完整模板设置 `fallback_udp_policy = reject`，分流选中的代理节点不支持 UDP 转发时，该 UDP 连接会被拒绝。
 
-节点订阅、服务器标签、mitm 配置和本地证书不进入公共生成模板。
+完整模板在 `[dns]` 中启用了 `no-system`（使用 `119.29.29.29` 与 `180.184.1.1`），避免运营商本地 DNS 抢答污染。「谷歌服务」和「GitHub」默认首选「全球加速」，「国际媒体」已包含「韩国节点」。节点订阅、服务器标签、mitm 配置和本地证书不进入公共生成模板。
 
-微博重写使用本目录的 `weibo.snippet`，基于 fmz200/wool_scripts 的快照修改三条远程 `echo-response` 为 `reject-dict`，保留原匹配条件。该快照不会自动跟随上游更新；引用的外部脚本仍按原地址加载。来源、作者与许可见文件头及 `LICENSE.weibo`。现有配置需将 `[rewrite_remote]` 中的微博地址替换为模板中的地址，更新远程重写后生效。
+微博重写使用本目录的 `weibo.snippet`，基于 fmz200/wool_scripts 的快照修改三条远程 `echo-response` 为 `reject-dict`，保留原匹配条件。该快照不会自动跟随上游更新；引用的外部脚本仍按原地址加载。来源、作者与许可见文件头及 `LICENSE.weibo`。现有配置需将 `[rewrite_remote]` 中的微博地址替换为模板中的地址，更新远程重写后生效。工具类的 BoxJS 重写因涉及本地持久化存储，公共模板默认关闭（`enabled=false`），请仅在确认信任来源脚本且确有需要时手动开启。

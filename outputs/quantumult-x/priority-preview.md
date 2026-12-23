@@ -5,11 +5,11 @@
 ## 摘要
 
 - 目标：`quantumult-x`
-- 存活的跨分类重叠：697
-- 实际策略不一致：6
+- 存活的跨分类重叠：692
+- 实际策略不一致：2
 - Apple 统一策略缺口：0
 - 可自动生成的候选规则：0
-- 仍需审阅：6
+- 仍需审阅：2
 - 无法构造验证样例：0
 
 ## 候选优先规则
@@ -22,9 +22,5 @@
 
 | 验证样例 | 预期策略 | 当前策略 | 关系 | 原因 |
 | --- | --- | --- | --- | --- |
-| `googletraveladservices-cn.com` | `reject` | `direct` | `host-keyword-overlap` | third-rule-interference / security-contract / high |
-| `googletraveladservices.com` | `reject` | `direct` | `host-keyword-overlap` | third-rule-interference / security-contract / high |
-| `googletraveladservices-cn.com` | `谷歌服务` | `direct` | `host-inside-host-suffix` | priority-insertion-ineffective / specificity / medium |
-| `googletraveladservices.com` | `谷歌服务` | `direct` | `host-inside-host-suffix` | priority-insertion-ineffective / specificity / medium |
 | `ctldl.windowsupdate.com` | `微软服务` | `direct` | `host-inside-host-suffix` | priority-insertion-ineffective / specificity / medium |
 | `officecdn.microsoft.com` | `微软服务` | `direct` | `host-inside-host-suffix` | priority-insertion-ineffective / specificity / medium |

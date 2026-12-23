@@ -1,7 +1,7 @@
 {
-  "kept_rule_count": 15045,
-  "dropped_rule_count": 1149,
-  "moved_rule_count": 19,
+  "kept_rule_count": 14023,
+  "dropped_rule_count": 1187,
+  "moved_rule_count": 21,
   "dropped": [
     {
       "source_id": "blackmatrix-openai",
@@ -701,6 +701,16 @@
       "value": "us-west-2.amazonaws.com",
       "line_number": 45,
       "raw": "HOST-SUFFIX,us-west-2.amazonaws.com,Netflix",
+      "reason": "shared-infrastructure-root"
+    },
+    {
+      "source_id": "blackmatrix-netflix",
+      "category": "netflix",
+      "policy": "Netflix",
+      "rule_type": "USER-AGENT",
+      "value": "Argo*",
+      "line_number": 51,
+      "raw": "USER-AGENT,Argo*,Netflix",
       "reason": "shared-infrastructure-root"
     },
     {
@@ -5508,6 +5518,16 @@
       "category": "netflix",
       "policy": "Netflix",
       "rule_type": "IP-CIDR",
+      "value": "203.116.0.0/16",
+      "line_number": 541,
+      "raw": "IP-CIDR,203.116.0.0/16,Netflix",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-netflix",
+      "category": "netflix",
+      "policy": "Netflix",
+      "rule_type": "IP-CIDR",
       "value": "203.83.220.0/22",
       "line_number": 545,
       "raw": "IP-CIDR,203.83.220.0/22,Netflix",
@@ -5541,6 +5561,16 @@
       "value": "23.23.189.144/28",
       "line_number": 553,
       "raw": "IP-CIDR,23.23.189.144/28,Netflix",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-netflix",
+      "category": "netflix",
+      "policy": "Netflix",
+      "rule_type": "IP-CIDR",
+      "value": "23.78.0.0/16",
+      "line_number": 555,
+      "raw": "IP-CIDR,23.78.0.0/16,Netflix",
       "reason": "shared-cloud-network"
     },
     {
@@ -10688,6 +10718,16 @@
       "category": "netflix",
       "policy": "Netflix",
       "rule_type": "IP-CIDR",
+      "value": "54.0.0.0/16",
+      "line_number": 1081,
+      "raw": "IP-CIDR,54.0.0.0/16,Netflix",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-netflix",
+      "category": "netflix",
+      "policy": "Netflix",
+      "rule_type": "IP-CIDR",
       "value": "54.148.0.0/15",
       "line_number": 1082,
       "raw": "IP-CIDR,54.148.0.0/15,Netflix",
@@ -11434,6 +11474,56 @@
       "reason": "shared-cloud-network"
     },
     {
+      "source_id": "blackmatrix-microsoft",
+      "category": "microsoft",
+      "policy": "微软服务",
+      "rule_type": "HOST-SUFFIX",
+      "value": "msftconnecttest.com",
+      "line_number": 479,
+      "raw": "HOST-SUFFIX,msftconnecttest.com,Microsoft",
+      "reason": "shared-infrastructure-root"
+    },
+    {
+      "source_id": "blackmatrix-microsoft",
+      "category": "microsoft",
+      "policy": "微软服务",
+      "rule_type": "USER-AGENT",
+      "value": "Microsoft*",
+      "line_number": 720,
+      "raw": "USER-AGENT,Microsoft*,Microsoft",
+      "reason": "shared-infrastructure-root"
+    },
+    {
+      "source_id": "blackmatrix-social-whatsapp",
+      "category": "social",
+      "policy": "全球加速",
+      "rule_type": "IP-CIDR",
+      "value": "18.194.0.0/15",
+      "line_number": 21,
+      "raw": "IP-CIDR,18.194.0.0/15,Whatsapp",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-social-whatsapp",
+      "category": "social",
+      "policy": "全球加速",
+      "rule_type": "IP-CIDR",
+      "value": "34.224.0.0/12",
+      "line_number": 24,
+      "raw": "IP-CIDR,34.224.0.0/12,Whatsapp",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-social-whatsapp",
+      "category": "social",
+      "policy": "全球加速",
+      "rule_type": "IP-CIDR",
+      "value": "54.242.0.0/15",
+      "line_number": 26,
+      "raw": "IP-CIDR,54.242.0.0/15,Whatsapp",
+      "reason": "shared-cloud-network"
+    },
+    {
       "source_id": "blackmatrix-global-media-disney",
       "category": "global-media",
       "policy": "国际媒体",
@@ -11452,6 +11542,296 @@
       "line_number": 18,
       "raw": "HOST,www.amazon.com,PrimeVideo",
       "reason": "shared-infrastructure-root"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "110.75.0.0/16",
+      "line_number": 1281,
+      "raw": "IP-CIDR,110.75.0.0/16,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "139.95.0.0/16",
+      "line_number": 1290,
+      "raw": "IP-CIDR,139.95.0.0/16,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "140.205.0.0/16",
+      "line_number": 1292,
+      "raw": "IP-CIDR,140.205.0.0/16,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "147.139.0.0/16",
+      "line_number": 1293,
+      "raw": "IP-CIDR,147.139.0.0/16,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "149.129.0.0/16",
+      "line_number": 1294,
+      "raw": "IP-CIDR,149.129.0.0/16,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "155.102.0.0/16",
+      "line_number": 1295,
+      "raw": "IP-CIDR,155.102.0.0/16,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "161.117.0.0/16",
+      "line_number": 1296,
+      "raw": "IP-CIDR,161.117.0.0/16,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "163.181.0.0/16",
+      "line_number": 1297,
+      "raw": "IP-CIDR,163.181.0.0/16,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "170.33.0.0/16",
+      "line_number": 1298,
+      "raw": "IP-CIDR,170.33.0.0/16,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "198.11.128.0/18",
+      "line_number": 1299,
+      "raw": "IP-CIDR,198.11.128.0/18,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "205.204.96.0/19",
+      "line_number": 1301,
+      "raw": "IP-CIDR,205.204.96.0/19,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "42.120.0.0/16",
+      "line_number": 1304,
+      "raw": "IP-CIDR,42.120.0.0/16,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "47.235.0.0/16",
+      "line_number": 1309,
+      "raw": "IP-CIDR,47.235.0.0/16,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "47.236.0.0/14",
+      "line_number": 1310,
+      "raw": "IP-CIDR,47.236.0.0/14,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "47.240.0.0/14",
+      "line_number": 1311,
+      "raw": "IP-CIDR,47.240.0.0/14,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "47.244.0.0/15",
+      "line_number": 1312,
+      "raw": "IP-CIDR,47.244.0.0/15,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "47.246.0.0/16",
+      "line_number": 1313,
+      "raw": "IP-CIDR,47.246.0.0/16,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "47.250.0.0/15",
+      "line_number": 1314,
+      "raw": "IP-CIDR,47.250.0.0/15,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "47.252.0.0/15",
+      "line_number": 1315,
+      "raw": "IP-CIDR,47.252.0.0/15,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "47.254.0.0/16",
+      "line_number": 1316,
+      "raw": "IP-CIDR,47.254.0.0/16,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "47.52.0.0/16",
+      "line_number": 1317,
+      "raw": "IP-CIDR,47.52.0.0/16,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "47.56.0.0/15",
+      "line_number": 1318,
+      "raw": "IP-CIDR,47.56.0.0/15,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "47.74.0.0/15",
+      "line_number": 1319,
+      "raw": "IP-CIDR,47.74.0.0/15,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "47.76.0.0/14",
+      "line_number": 1320,
+      "raw": "IP-CIDR,47.76.0.0/14,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "47.80.0.0/12",
+      "line_number": 1321,
+      "raw": "IP-CIDR,47.80.0.0/12,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "72.254.0.0/16",
+      "line_number": 1325,
+      "raw": "IP-CIDR,72.254.0.0/16,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "8.128.0.0/10",
+      "line_number": 1326,
+      "raw": "IP-CIDR,8.128.0.0/10,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP-CIDR",
+      "value": "8.208.0.0/12",
+      "line_number": 1327,
+      "raw": "IP-CIDR,8.208.0.0/12,Alibaba",
+      "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "blackmatrix-china-services-alibaba",
+      "category": "china-services",
+      "policy": "direct",
+      "rule_type": "IP6-CIDR",
+      "value": "2400:b200::/32",
+      "line_number": 1328,
+      "raw": "IP6-CIDR,2400:b200::/32,Alibaba",
+      "reason": "shared-cloud-network"
     },
     {
       "source_id": "blackmatrix-wechat",
@@ -11506,6 +11886,16 @@
       "reason": "apple-service"
     },
     {
+      "source_id": "blackmatrix-google",
+      "rule_type": "HOST",
+      "value": "mtalk.google.com",
+      "from_category": "google",
+      "from_policy": "谷歌服务",
+      "to_category": "china-direct",
+      "to_policy": "direct",
+      "reason": "fcm-direct-compatibility"
+    },
+    {
       "source_id": "blackmatrix-microsoft",
       "rule_type": "HOST-SUFFIX",
       "value": "tenor.com",
@@ -11554,6 +11944,16 @@
       "to_category": "global-media",
       "to_policy": "国际媒体",
       "reason": "international-media-service"
+    },
+    {
+      "source_id": "rulego-global-media",
+      "rule_type": "GEOIP",
+      "value": "NETFLIX",
+      "from_category": "global-media",
+      "from_policy": "国际媒体",
+      "to_category": "netflix",
+      "to_policy": "Netflix",
+      "reason": "netflix-service"
     },
     {
       "source_id": "rulego-global-media",
