@@ -82,7 +82,7 @@ https://example.invalid/REPLACE_WITH_SUBSCRIPTION_2
 | `proxy-exception` | QX 内置 `proxy`，Mihomo 为「全球加速」 | 明确的代理例外 |
 | `proxy` | `全球加速` | 全球代理兜底 |
 
-Mihomo 模板在 AI 规则后使用 `GEOSITE,openai,AI` 覆盖官方 OpenAI 域名，再处理其他业务和代理规则；最后使用 `GEOSITE,cn,DIRECT` 作为中国域名兜底，再使用 `GEOIP,CN,DIRECT` 处理已经拿到真实目标 IP 的连接。
+Mihomo 模板在 AI 规则后使用 `GEOSITE,openai,AI` 覆盖官方 OpenAI 域名，再处理其他业务和代理规则；最后使用 `GEOSITE,cn,DIRECT` 作为中国域名兜底，再使用不带 `no-resolve` 的 `GEOIP,CN,DIRECT` 兜底识别未收录在 `GEOSITE,cn` 中的中国大陆 IP 站点（前面 28 个分类规则集中的 IP/ASN/GeoIP 规则均保持 `no-resolve`）。
 
 Steam 客户端登录和维持会话使用的 `cmp*.steamserver.net` 和 `ext*.steamserver.net` 通过 `direct-exception` 直连。网页登录与社区随「游戏商店」，内容下载与客户端更新随「游戏下载」。
 

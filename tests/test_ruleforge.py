@@ -1687,7 +1687,8 @@ sources:
         self.assertLess(content.index("RULE-SET,ai,AI"), content.index("GEOSITE,openai,AI"))
         self.assertLess(content.index("GEOSITE,openai,AI"), content.index("RULE-SET,alipay,DIRECT"))
         self.assertLess(content.index("RULE-SET,proxy,全球加速"), content.index("GEOSITE,cn,DIRECT"))
-        self.assertLess(content.index("GEOSITE,cn,DIRECT"), content.index("GEOIP,CN,DIRECT,no-resolve"))
+        self.assertNotIn("GEOIP,CN,DIRECT,no-resolve", content)
+        self.assertLess(content.index("GEOSITE,cn,DIRECT"), content.index("- GEOIP,CN,DIRECT\n"))
 
 
 if __name__ == "__main__":
