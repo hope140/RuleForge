@@ -77,7 +77,8 @@ class PriorityRegressionTests(unittest.TestCase):
     def test_committed_profile_matches_generated_routing_block(self) -> None:
         profile = (ROOT / "profiles/mihomo/config.example.yaml").read_text(encoding="utf-8")
         generated = (ROOT / "outputs/mihomo/rules.safe.yaml").read_text(encoding="utf-8")
-        self.assertEqual(profile, sync_mihomo_profile(profile, generated))
+        providers = (ROOT / "outputs/mihomo/rule-providers.safe.yaml").read_text(encoding="utf-8")
+        self.assertEqual(profile, sync_mihomo_profile(profile, generated, providers=providers))
 
     def test_emitted_priorities_only_contain_surviving_rules(self) -> None:
         for target in ("quantumult-x", "mihomo"):
@@ -90,15 +91,34 @@ class PriorityRegressionTests(unittest.TestCase):
                         if row and not row.startswith("#"):
                             kind, value, *_ = row.split(",")
                             safe.add((kind, value, policy_name(entry["policy"])))
-                name = "priority-overrides.safe.list" if target == "quantumult-x" else "rules.safe.yaml"
                 count = 0
-                for row in (root / name).read_text(encoding="utf-8").splitlines():
-                    row = row.strip().removeprefix("- ")
-                    if not row or row.startswith(("#", "rules:", "RULE-SET,", "GEOSITE,")):
-                        continue
-                    kind, value, policy, *_ = row.split(",")
-                    self.assertIn((kind, value, policy_name(policy)), safe, row)
-                    count += 1
+                if target == "quantumult-x":
+                    for row in (root / "priority-overrides.safe.list").read_text(encoding="utf-8").splitlines():
+                        row = row.strip()
+                        if not row or row.startswith("#"):
+                            continue
+                        kind, value, policy, *_ = row.split(",")
+                        self.assertIn((kind, value, policy_name(policy)), safe, row)
+                        count += 1
+                else:
+                    for entry in build.get("priority_providers", ()):
+                        for row in (ROOT / entry["file"]).read_text(encoding="utf-8").splitlines():
+                            row = row.strip()
+                            if not row or row.startswith("#"):
+                                continue
+                            kind, value, *_ = row.split(",")
+                            self.assertIn((kind, value, policy_name(entry["policy"])), safe, row)
+                            count += 1
+                    inline_count = 0
+                    for row in (root / "rules.safe.yaml").read_text(encoding="utf-8").splitlines():
+                        row = row.strip().removeprefix("- ")
+                        if not row or row.startswith(("#", "rules:", "RULE-SET,", "GEOSITE,")):
+                            continue
+                        kind, value, policy, *_ = row.split(",")
+                        self.assertIn((kind, value, policy_name(policy)), safe, row)
+                        count += 1
+                        inline_count += 1
+                    self.assertEqual(inline_count, 0)
                 self.assertEqual(count, build["priority_override_rule_count"])
 
     def test_qx_sync_repairs_order_and_preserves_other_sections(self) -> None:

@@ -118,3 +118,56 @@ class AuditContractTests(unittest.TestCase):
         biz_host = Rule("google", "clash", "google", "谷歌服务", "HOST", "example.test")
         resolution = resolve_conflicts(audit_rules((direct_exc, biz_host)))
         self.assertEqual(resolution.priority_override_rules, ())
+
+    def test_curation_cleans_shared_cdn_roots_and_reclassifies_apple_ai_hosts(self) -> None:
+        from ruleforge.curation import curate_rules
+
+        rules = (
+            Rule("ms", "clash", "microsoft", "微软服务", "HOST-SUFFIX", "edgesuite.net"),
+            Rule("ms", "clash", "microsoft", "微软服务", "HOST-SUFFIX", "here.com"),
+            Rule("gm", "clash", "global-media", "国际媒体", "HOST-SUFFIX", "s3-ap-southeast-1.amazonaws.com"),
+            Rule("ai", "clash", "ai", "AI", "HOST", "apple-relay.apple.com"),
+            Rule("ai", "clash", "ai", "AI", "HOST", "guzzoni.apple.com"),
+            Rule("ai", "clash", "ai", "AI", "HOST-SUFFIX", "apps.mzstatic.com"),
+            Rule("ai", "clash", "ai", "AI", "HOST-SUFFIX", "smoot.apple.com"),
+        )
+        curated = curate_rules(rules)
+        self.assertEqual(len(curated.dropped), 3)
+        self.assertEqual(len(curated.rules), 4)
+        self.assertTrue(all(r.category == "apple" and r.policy == "苹果服务" for r in curated.rules))
+
+    def test_same_category_host_subsumed_by_host_suffix_is_deduplicated(self) -> None:
+        from ruleforge.audit import resolve_conflicts
+
+        host = Rule("gg", "clash", "google", "谷歌服务", "HOST", "redirector.gvt1.com")
+        suffix = Rule("gg", "clash", "google", "谷歌服务", "HOST-SUFFIX", "redirector.gvt1.com")
+        broad = Rule("yt", "clash", "youtube", "YouTube", "HOST-SUFFIX", "gvt1.com")
+        resolution = resolve_conflicts(audit_rules((host, suffix, broad)))
+        self.assertNotIn(host, resolution.rules)
+        self.assertIn(suffix, resolution.rules)
+        self.assertEqual(resolution.priority_override_rules, (suffix,))
+
+    def test_plan_mihomo_priority_providers_groups_acyclic_and_falls_back_on_cycle(self) -> None:
+        from ruleforge.audit import RoutingConstraint
+        from ruleforge.render import plan_mihomo_priority_providers
+
+        r_direct = Rule("d", "clash", "china-direct", "direct", "HOST", "a.example.test")
+        r_google = Rule("g", "clash", "google", "谷歌服务", "HOST-SUFFIX", "b.example.test")
+        providers, inline = plan_mihomo_priority_providers((r_direct, r_google))
+        self.assertEqual(inline, ())
+        self.assertEqual([(slug, pol) for slug, pol, _ in providers], [
+            ("priority-direct", "DIRECT"),
+            ("priority-google", "谷歌服务"),
+        ])
+
+        r_direct_2 = Rule("d", "clash", "china-direct", "direct", "HOST-SUFFIX", "c.example.test")
+        cycle = (
+            RoutingConstraint(r_direct, r_google, "a before b"),
+            RoutingConstraint(r_google, r_direct_2, "b before c"),
+        )
+        providers_cycle, inline_cycle = plan_mihomo_priority_providers(
+            (r_direct, r_google, r_direct_2),
+            constraints=cycle,
+        )
+        self.assertEqual(providers_cycle, [])
+        self.assertEqual(inline_cycle, (r_direct, r_google, r_direct_2))

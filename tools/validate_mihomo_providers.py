@@ -18,7 +18,7 @@ from urllib.error import URLError
 from urllib.request import ProxyHandler, Request, build_opener
 
 
-PUBLIC_BASE = "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/"
+PUBLIC_BASE = "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/"
 
 
 class QuietHandler(SimpleHTTPRequestHandler):
@@ -32,9 +32,17 @@ class ProviderServer(ThreadingHTTPServer):
 
 
 def validate(binary: Path, geodata: Path, output: Path) -> None:
-    categories = json.loads((output / "build.json").read_text(encoding="utf-8"))["safe_categories"]
-    expected = {item["category"]: item["rule_count"] for item in categories}
-    safe = output / "categories/safe"
+    build_data = json.loads((output / "build.json").read_text(encoding="utf-8"))
+    categories = build_data["safe_categories"]
+    priority_providers = build_data.get("priority_providers", [])
+    all_entries = [*priority_providers, *categories]
+    expected = {item["category"]: item["rule_count"] for item in all_entries}
+    expected_relpaths = {}
+    for item in priority_providers:
+        expected_relpaths[item["category"]] = f"priority/{item['filename']}"
+    for item in categories:
+        expected_relpaths[item["category"]] = f"categories/safe/{item['filename']}"
+
     providers = (output / "rule-providers.safe.yaml").read_text(encoding="utf-8")
     routes = (output / "rules.safe.yaml").read_text(encoding="utf-8")
     # Read the renderer's named provider blocks before substituting the local server.
@@ -43,10 +51,10 @@ def validate(binary: Path, geodata: Path, output: Path) -> None:
         raise ValueError("generated provider names differ from the build summary")
     for name, block in blocks:
         urls = re.findall(r'^    url: "([^"]+)"$', block, re.MULTILINE)
-        if urls != [PUBLIC_BASE + name + ".list"]:
-            raise ValueError(f"{name}: provider URL differs from its published category file")
+        if urls != [PUBLIC_BASE + expected_relpaths[name]]:
+            raise ValueError(f"{name}: provider URL differs from its published file")
 
-    groups = {item["policy"] for item in categories} - {"direct", "reject"}
+    groups = {item["policy"] for item in all_entries} - {"direct", "reject", "DIRECT", "REJECT"}
     if "proxy" in groups:
         groups.remove("proxy")
         groups.add("全球加速")
@@ -54,10 +62,10 @@ def validate(binary: Path, geodata: Path, output: Path) -> None:
     with tempfile.TemporaryDirectory(prefix="ruleforge-kernel-") as temp:
         home = Path(temp)
         # A fresh provider cache forces the kernel to read the candidate files.
-        for name in ("geosite.dat", "geoip.dat", "Country.mmdb", "ASN.mmdb"):
+        for name in ("geosite.dat", "geoip.dat", "Country.mmdb", "geoip.metadb", "ASN.mmdb"):
             if (geodata / name).is_file():
                 shutil.copyfile(geodata / name, home / name)
-        handler = partial(QuietHandler, directory=str(safe))
+        handler = partial(QuietHandler, directory=str(output))
         with ProviderServer(("127.0.0.1", 0), handler) as server:
             thread = threading.Thread(target=server.serve_forever, daemon=True)
             thread.start()
@@ -78,7 +86,7 @@ def validate(binary: Path, geodata: Path, output: Path) -> None:
                 subprocess.run([*cmd, "-t"], check=True)
                 with subprocess.Popen(cmd) as kernel:
                     try:
-                        check_loaded(kernel, port, token, expected, home, safe)
+                        check_loaded(kernel, port, token, expected, home, output, expected_relpaths=expected_relpaths)
                     finally:
                         if kernel.poll() is None:
                             kernel.terminate()
@@ -93,7 +101,7 @@ def validate(binary: Path, geodata: Path, output: Path) -> None:
 
 
 def check_loaded(kernel: subprocess.Popen, port: int, token: str, expected: dict[str, int],
-                 home: Path, safe: Path) -> None:
+                 home: Path, safe: Path, *, expected_relpaths: dict[str, str] | None = None) -> None:
     opener = build_opener(ProxyHandler({}))
     request = Request(f"http://127.0.0.1:{port}/providers/rules",
                       headers={"Authorization": f"Bearer {token}"})
@@ -114,8 +122,9 @@ def check_loaded(kernel: subprocess.Popen, port: int, token: str, expected: dict
             observed = {name: item["ruleCount"] for name, item in entries.items()}
             if observed == expected and all((home / "rule_providers" / (n + ".list")).is_file() for n in expected):
                 for name in expected:
-                    path = name + ".list"
-                    if (home / "rule_providers" / path).read_bytes() != (safe / path).read_bytes():
+                    cached = home / "rule_providers" / (name + ".list")
+                    source_file = safe / (expected_relpaths[name] if expected_relpaths else f"{name}.list")
+                    if cached.read_bytes() != source_file.read_bytes():
                         raise ValueError(f"{name}: cached bytes differ from the candidate provider")
                 return
         except (URLError, TimeoutError):

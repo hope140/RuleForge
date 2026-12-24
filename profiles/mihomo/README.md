@@ -24,7 +24,7 @@
 - GeoSite 使用 MetaCubeX 的 `geosite.dat`，每 24 小时自动更新。
 - Proxy Provider 的节点 UDP 默认显式关闭（`override.udp: false`）。只有确认机场服务端和具体节点支持 UDP 后，才应改为 `true`；该设置会影响 provider 下的节点，不等于策略组本身的 UDP 标记。
 - `GEOSITE,cn,DIRECT` 位于明确代理规则之后，用于优先按域名覆盖常见中国站点；其后的末尾兜底 `GEOIP,CN,DIRECT` 刻意不带 `no-resolve`（与 QX 模板一致），以便未被 `GEOSITE,cn` 收录的国内业务域名仍可按中国 IP 直连，同时前面 28 个分类规则集仍保持全量 `no-resolve`。
-- 跨分类 specificity 规则会在生成的 `outputs/mihomo/rules.safe.yaml` 中以带策略的显式规则置于业务分类 Rule Provider 之前；示例配置的生成路由区块同步使用该片段，安全分类仍然优先。
+- 跨分类优先覆盖规则会按策略拆分为远程 `outputs/mihomo/priority/priority-*.list` Rule Provider，置于安全分类之后、业务分类 Rule Provider 之前，与全部 28 个分类一同自动每日刷新，避免在配置模板中展开大量内联规则。
 
 控制器目前只允许本机访问。若要改成局域网或公网监听，应先设置随机密钥，并同时限制防火墙和访问来源。
 
@@ -38,11 +38,11 @@
 
 ## 规则更新
 
-模板引用 28 个 Classical 文本 Rule Provider，并额外加载 GeoSite 数据库。规则文件不带策略列，`rules` 中的 `RULE-SET` 负责把分类交给对应策略组；跨分类 priority 规则在安全分类之后、业务 Rule Provider 之前显式命中，`RULE-SET,ai,AI` 后紧跟 `GEOSITE,openai,AI`，用于覆盖 curated AI 清单之外的 OpenAI 域名；`GEOSITE,cn,DIRECT` 负责中国域名兜底。构建时会将共享云厂商 ASN 和通用 SaaS 根域从 AI 分类中排除，并把宽泛共享根域写入 `outputs/mihomo/audit.json` 的风险清单，专用分类为 high、宽泛策略分类为 medium。
+模板引用 28 个业务分类 Classical 文本 Rule Provider 及按策略拆分的远程 `priority-*` 优先覆盖 Rule Provider，并额外加载 GeoSite 数据库。规则文件不带策略列，`rules` 中的 `RULE-SET` 负责把分类交给对应策略组；`priority-*` 优先规则集在安全分类之后、业务 Rule Provider 之前命中，`RULE-SET,ai,AI` 后紧跟 `GEOSITE,openai,AI`，用于覆盖 curated AI 清单之外的 OpenAI 域名；`GEOSITE,cn,DIRECT` 与末尾 `GEOIP,CN,DIRECT` 负责中国站点兜底。构建时会将共享云厂商 ASN 和通用 SaaS 根域从 AI 分类中排除，并把宽泛共享根域写入 `outputs/mihomo/audit.json` 的风险清单，专用分类为 high、宽泛策略分类为 medium。
 
 每个 Rule Provider 的刷新间隔为 86400 秒，也就是 24 小时。GitHub Actions 每天更新一次仓库中的规则文件，客户端按自己的刷新间隔重新下载。若订阅节点本身经过实测支持 UDP，再把对应 Proxy Provider 的 `override.udp` 从 `false` 改为 `true`，不能仅修改策略组的 UDP 标记。若不支持 UDP，应保持关闭，或对地区敏感的 UDP/443 流量明确阻止并使用 TCP fallback。
 
-维护仓库时，构建后执行 `python tools/ruleforge.py sync-mihomo-profile`，再执行同命令加 `--check` 检查一致性。同步只替换 `BEGIN RULEFORGE GENERATED RULES` 与 `END RULEFORGE GENERATED RULES` 之间的区块，保留本地网络规则、末尾兜底、订阅、DNS 和策略组。标记缺失、重复或反向时命令会失败。`--output` 可将组装结果写入另一文件供内核验证。
+维护仓库时，构建后执行 `python tools/ruleforge.py sync-mihomo-profile`，再执行同命令加 `--check` 检查一致性。同步会更新 `BEGIN/END RULEFORGE GENERATED PROVIDERS` 与 `BEGIN/END RULEFORGE GENERATED RULES` 两个托管区块，保留本地网络规则、末尾兜底、订阅、DNS 和策略组。标记缺失、重复或反向时命令会失败。`--output` 可将组装结果写入另一文件供内核验证。
 
 ## DNS 与 TUN 边界
 

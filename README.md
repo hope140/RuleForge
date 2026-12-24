@@ -24,8 +24,8 @@ RuleForge 收集多个公开项目的代理分流规则，经过统一解析、�
 
 - [已裁决 Classical 规则](outputs/mihomo/categories/safe/)不包含策略列，具体策略由配置中的 `RULE-SET` 指定。
 - [候选分类规则](outputs/mihomo/categories/candidates/)用于审阅合并和裁决前的候选项。
-- [Rule Provider 片段](outputs/mihomo/rule-providers.safe.yaml)包含 28 个远程规则提供者。
-- [路由规则片段](outputs/mihomo/rules.safe.yaml)按业务优先级引用 28 个 Rule Provider。
+- [Rule Provider 片段](outputs/mihomo/rule-providers.safe.yaml)包含 28 个业务分类及按策略拆分的远程 `priority-*` 优先覆盖规则提供者。
+- [路由规则片段](outputs/mihomo/rules.safe.yaml)按业务优先级引用 `priority-*` 与 28 个业务 Rule Provider（零内联细碎规则）。
 - [通用配置示例](profiles/mihomo/config.example.yaml)提供双订阅、地区测速组和业务策略组。
 - [构建摘要](outputs/mihomo/build.json)与[冲突报告](outputs/mihomo/conflicts.md)记录 Mihomo 来源的构建结果。
 - [Curation 报告](outputs/mihomo/curation.json)记录共享基础设施排除项和业务分类纠正。

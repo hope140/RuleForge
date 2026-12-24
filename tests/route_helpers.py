@@ -63,7 +63,8 @@ def mihomo_routes(root: Path, config: Path) -> list[Rule]:
         if policy.casefold() in MIHOMO_OPTIONS:
             raise AssertionError(f"option in policy column: {row}")
         if kind == "RULE-SET":
-            text = (root / "outputs/mihomo/categories/safe" / f"{value}.list").read_text(encoding="utf-8")
+            folder = "outputs/mihomo/priority" if value.startswith("priority-") else "outputs/mihomo/categories/safe"
+            text = (root / folder / f"{value}.list").read_text(encoding="utf-8")
             rules.extend(_parse(text, value, policy, "clash"))
         else:
             rules.extend(_parse(row, "inline", policy, "clash"))

@@ -1371,10 +1371,12 @@ sources:
                     generated_rules = (root / "rules.safe.yaml").read_text(
                         encoding="utf-8"
                     )
+                    priority_google = (root / "priority" / "priority-google.list").read_text(
+                        encoding="utf-8"
+                    )
+                    self.assertIn("DOMAIN-SUFFIX,redirector.offline-maps.gvt1.com", priority_google)
                     self.assertLess(
-                        generated_rules.index(
-                            "DOMAIN-SUFFIX,redirector.offline-maps.gvt1.com,谷歌服务"
-                        ),
+                        generated_rules.index("RULE-SET,priority-google,谷歌服务"),
                         generated_rules.index("RULE-SET,youtube,YouTube"),
                     )
 
@@ -1608,7 +1610,10 @@ sources:
         self.assertEqual(content.count("expected-status: 204"), 8)
         self.assertNotIn("empty-fallback: DIRECT", content)
         self.assertIn("tolerance: 10", content)
-        self.assertEqual(content.count("interval: 86400"), 30)
+        import json
+        build = json.loads((ROOT / "outputs" / "mihomo" / "build.json").read_text(encoding="utf-8"))
+        expected_intervals = 2 + len(build["safe_categories"]) + len(build.get("priority_providers", []))
+        self.assertEqual(content.count("interval: 86400"), expected_intervals)
         self.assertNotIn("interval: 172800", content)
 
     def test_mihomo_japan_group_does_not_use_ambiguous_single_character_match(self) -> None:
