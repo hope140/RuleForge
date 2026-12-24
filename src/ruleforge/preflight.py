@@ -55,6 +55,14 @@ def load_snapshot(directory: Path, target: str) -> Snapshot:
                 expected.add(f"{root}/{filename}")
         except (TypeError, KeyError) as exc:
             raise ValueError(f"{path}: invalid category metadata") from exc
+    priority_dir = directory / "priority"
+    if priority_dir.is_dir():
+        paths.update(p.relative_to(directory).as_posix() for p in priority_dir.glob("*.list"))
+    for entry in data.get("priority_providers", ()):
+        filename = entry.get("filename") if isinstance(entry, dict) else None
+        if not isinstance(filename, str) or Path(filename).name != filename or not filename.endswith(".list"):
+            raise ValueError(f"{path}: invalid priority provider metadata")
+        expected.add(f"priority/{filename}")
 
     files = {}
     for relative in sorted(paths | expected):

@@ -49,6 +49,7 @@ SHARED_INFRASTRUCTURE_ROOTS = frozenset(
         "fastly.net",
         "akamaized.net",
         "akamaihd.net",
+        "edgesuite.net",
         "digicert.com",
         "onetrust.com",
         "sentry.io",
@@ -100,12 +101,18 @@ CATEGORY_RULE_EXCLUSIONS = frozenset(
         ("global-media", "HOST", "www.amazon.com"),
         ("global-media", "HOST", "cdn.optimizely.com"),
         ("global-media", "HOST-SUFFIX", "cdn.optimizely.com"),
+        ("global-media", "HOST", "s3-ap-southeast-1.amazonaws.com"),
+        ("global-media", "HOST-SUFFIX", "s3-ap-southeast-1.amazonaws.com"),
         ("microsoft", "HOST", "mshome.net"),
         ("microsoft", "HOST-SUFFIX", "mshome.net"),
         ("microsoft", "HOST", "msftncsi.com"),
         ("microsoft", "HOST-SUFFIX", "msftncsi.com"),
         ("microsoft", "HOST", "msftconnecttest.com"),
         ("microsoft", "HOST-SUFFIX", "msftconnecttest.com"),
+        ("microsoft", "HOST", "edgesuite.net"),
+        ("microsoft", "HOST-SUFFIX", "edgesuite.net"),
+        ("microsoft", "HOST", "here.com"),
+        ("microsoft", "HOST-SUFFIX", "here.com"),
         ("microsoft", "USER-AGENT", "Microsoft*"),
         ("ai", "HOST", "storage.googleapis.com"),
         ("ai", "HOST-SUFFIX", "storage.googleapis.com"),
@@ -170,6 +177,16 @@ CATEGORY_RECLASSIFICATIONS = {
         "苹果服务",
         "apple-service",
     ),
+    **{
+        ("ai", kind, value): ("apple", "苹果服务", "apple-service")
+        for kind in ("HOST", "HOST-SUFFIX")
+        for value in (
+            "apple-relay.apple.com",
+            "guzzoni.apple.com",
+            "apps.mzstatic.com",
+            "smoot.apple.com",
+        )
+    },
     ("global-media", "GEOIP", "NETFLIX"): (
         "netflix",
         "Netflix",

@@ -1,10 +1,10 @@
 {
-  "kept_rule_count": 13326,
-  "safe_rule_count": 13145,
-  "conflicted_rule_count": 1499,
+  "kept_rule_count": 13322,
+  "safe_rule_count": 12920,
+  "conflicted_rule_count": 1484,
   "duplicate_count": 375,
-  "conflict_count": 1593,
-  "shared_infrastructure_risk_count": 16,
+  "conflict_count": 1578,
+  "shared_infrastructure_risk_count": 17,
   "duplicates": [
     {
       "kept": {
@@ -11656,32 +11656,6 @@
       "kind": "exact-policy",
       "relation": "same-rule-different-policy",
       "left": {
-        "source_id": "rulego-global-media",
-        "source_format": "surge",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "rule_type": "HOST",
-        "value": "s3-ap-southeast-1.amazonaws.com",
-        "options": [],
-        "line_number": 156,
-        "raw": "DOMAIN,s3-ap-southeast-1.amazonaws.com"
-      },
-      "right": {
-        "source_id": "rulego-proxy",
-        "source_format": "surge",
-        "category": "proxy",
-        "policy": "全球加速",
-        "rule_type": "HOST",
-        "value": "s3-ap-southeast-1.amazonaws.com",
-        "options": [],
-        "line_number": 258,
-        "raw": "DOMAIN,s3-ap-southeast-1.amazonaws.com"
-      }
-    },
-    {
-      "kind": "exact-policy",
-      "relation": "same-rule-different-policy",
-      "left": {
         "source_id": "blackmatrix-google",
         "source_format": "clash",
         "category": "google",
@@ -12782,8 +12756,8 @@
       "left": {
         "source_id": "rulego-ai-supplement",
         "source_format": "surge",
-        "category": "ai",
-        "policy": "AI",
+        "category": "apple",
+        "policy": "苹果服务",
         "rule_type": "HOST-SUFFIX",
         "value": "smoot.apple.com",
         "options": [],
@@ -12860,8 +12834,8 @@
       "left": {
         "source_id": "rulego-ai-supplement",
         "source_format": "surge",
-        "category": "ai",
-        "policy": "AI",
+        "category": "apple",
+        "policy": "苹果服务",
         "rule_type": "HOST",
         "value": "apple-relay.apple.com",
         "options": [],
@@ -16880,32 +16854,6 @@
       "kind": "semantic-overlap",
       "relation": "host-inside-host-suffix",
       "left": {
-        "source_id": "rulego-ai-supplement",
-        "source_format": "surge",
-        "category": "ai",
-        "policy": "AI",
-        "rule_type": "HOST",
-        "value": "apple-relay.apple.com",
-        "options": [],
-        "line_number": 3,
-        "raw": "DOMAIN,apple-relay.apple.com"
-      },
-      "right": {
-        "source_id": "blackmatrix-apple",
-        "source_format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "rule_type": "HOST-SUFFIX",
-        "value": "apple.com",
-        "options": [],
-        "line_number": 106,
-        "raw": "DOMAIN-SUFFIX,apple.com"
-      }
-    },
-    {
-      "kind": "semantic-overlap",
-      "relation": "host-inside-host-suffix",
-      "left": {
         "source_id": "rulego-proxy",
         "source_format": "surge",
         "category": "proxy",
@@ -16915,32 +16863,6 @@
         "options": [],
         "line_number": 538,
         "raw": "DOMAIN,apple-relay.apple.com // Apple Intelligence"
-      },
-      "right": {
-        "source_id": "blackmatrix-apple",
-        "source_format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "rule_type": "HOST-SUFFIX",
-        "value": "apple.com",
-        "options": [],
-        "line_number": 106,
-        "raw": "DOMAIN-SUFFIX,apple.com"
-      }
-    },
-    {
-      "kind": "semantic-overlap",
-      "relation": "host-inside-host-suffix",
-      "left": {
-        "source_id": "rulego-ai-supplement",
-        "source_format": "surge",
-        "category": "ai",
-        "policy": "AI",
-        "rule_type": "HOST",
-        "value": "guzzoni.apple.com",
-        "options": [],
-        "line_number": 8,
-        "raw": "DOMAIN,guzzoni.apple.com"
       },
       "right": {
         "source_id": "blackmatrix-apple",
@@ -17446,32 +17368,6 @@
         "options": [],
         "line_number": 106,
         "raw": "DOMAIN-SUFFIX,apple.com"
-      }
-    },
-    {
-      "kind": "semantic-overlap",
-      "relation": "host-inside-host-suffix",
-      "left": {
-        "source_id": "blackmatrix-apple-proxy",
-        "source_format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "rule_type": "HOST",
-        "value": "api-glb-sea.smoot.apple.com",
-        "options": [],
-        "line_number": 10,
-        "raw": "DOMAIN,api-glb-sea.smoot.apple.com"
-      },
-      "right": {
-        "source_id": "rulego-ai-supplement",
-        "source_format": "surge",
-        "category": "ai",
-        "policy": "AI",
-        "rule_type": "HOST-SUFFIX",
-        "value": "smoot.apple.com",
-        "options": [],
-        "line_number": 2,
-        "raw": "DOMAIN-SUFFIX,smoot.apple.com"
       }
     },
     {
@@ -18024,32 +17920,6 @@
       "kind": "semantic-overlap",
       "relation": "host-inside-host-suffix",
       "left": {
-        "source_id": "blackmatrix-netflix",
-        "source_format": "clash",
-        "category": "netflix",
-        "policy": "Netflix",
-        "rule_type": "HOST",
-        "value": "netflix.com.edgesuite.net",
-        "options": [],
-        "line_number": 15,
-        "raw": "DOMAIN,netflix.com.edgesuite.net"
-      },
-      "right": {
-        "source_id": "blackmatrix-microsoft",
-        "source_format": "clash",
-        "category": "microsoft",
-        "policy": "微软服务",
-        "rule_type": "HOST-SUFFIX",
-        "value": "edgesuite.net",
-        "options": [],
-        "line_number": 186,
-        "raw": "DOMAIN-SUFFIX,edgesuite.net"
-      }
-    },
-    {
-      "kind": "semantic-overlap",
-      "relation": "host-inside-host-suffix",
-      "left": {
         "source_id": "blackmatrix-google-voice",
         "source_format": "clash",
         "category": "google-voice",
@@ -18070,32 +17940,6 @@
         "options": [],
         "line_number": 316,
         "raw": "DOMAIN-SUFFIX,google.com"
-      }
-    },
-    {
-      "kind": "semantic-overlap",
-      "relation": "host-inside-host-suffix",
-      "left": {
-        "source_id": "blackmatrix-spotify",
-        "source_format": "clash",
-        "category": "spotify",
-        "policy": "国际媒体",
-        "rule_type": "HOST",
-        "value": "spotify.com.edgesuite.net",
-        "options": [],
-        "line_number": 15,
-        "raw": "DOMAIN,spotify.com.edgesuite.net"
-      },
-      "right": {
-        "source_id": "blackmatrix-microsoft",
-        "source_format": "clash",
-        "category": "microsoft",
-        "policy": "微软服务",
-        "rule_type": "HOST-SUFFIX",
-        "value": "edgesuite.net",
-        "options": [],
-        "line_number": 186,
-        "raw": "DOMAIN-SUFFIX,edgesuite.net"
       }
     },
     {
@@ -18772,32 +18616,6 @@
         "options": [],
         "line_number": 79,
         "raw": "DOMAIN-SUFFIX,biliapi.net"
-      }
-    },
-    {
-      "kind": "semantic-overlap",
-      "relation": "host-inside-host-suffix",
-      "left": {
-        "source_id": "rulego-proxy",
-        "source_format": "surge",
-        "category": "proxy",
-        "policy": "全球加速",
-        "rule_type": "HOST",
-        "value": "s3-ap-southeast-1.amazonaws.com",
-        "options": [],
-        "line_number": 258,
-        "raw": "DOMAIN,s3-ap-southeast-1.amazonaws.com"
-      },
-      "right": {
-        "source_id": "restore-published-global-media",
-        "source_format": "clash",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "rule_type": "HOST-SUFFIX",
-        "value": "s3-ap-southeast-1.amazonaws.com",
-        "options": [],
-        "line_number": 88,
-        "raw": "DOMAIN-SUFFIX,s3-ap-southeast-1.amazonaws.com"
       }
     },
     {
@@ -20046,32 +19864,6 @@
         "options": [],
         "line_number": 429,
         "raw": "DOMAIN-SUFFIX,msecnd.net"
-      }
-    },
-    {
-      "kind": "semantic-overlap",
-      "relation": "host-inside-host-suffix",
-      "left": {
-        "source_id": "rulego-proxy",
-        "source_format": "surge",
-        "category": "proxy",
-        "policy": "全球加速",
-        "rule_type": "HOST",
-        "value": "wego.here.com",
-        "options": [],
-        "line_number": 521,
-        "raw": "DOMAIN,wego.here.com"
-      },
-      "right": {
-        "source_id": "blackmatrix-microsoft",
-        "source_format": "clash",
-        "category": "microsoft",
-        "policy": "微软服务",
-        "rule_type": "HOST-SUFFIX",
-        "value": "here.com",
-        "options": [],
-        "line_number": 217,
-        "raw": "DOMAIN-SUFFIX,here.com"
       }
     },
     {
@@ -22444,32 +22236,6 @@
       "kind": "semantic-overlap",
       "relation": "nested-host-suffix",
       "left": {
-        "source_id": "blackmatrix-global-media-disney",
-        "source_format": "clash",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "rule_type": "HOST-SUFFIX",
-        "value": "abcnews.edgesuite.net",
-        "options": [],
-        "line_number": 15,
-        "raw": "DOMAIN-SUFFIX,abcnews.edgesuite.net"
-      },
-      "right": {
-        "source_id": "blackmatrix-microsoft",
-        "source_format": "clash",
-        "category": "microsoft",
-        "policy": "微软服务",
-        "rule_type": "HOST-SUFFIX",
-        "value": "edgesuite.net",
-        "options": [],
-        "line_number": 186,
-        "raw": "DOMAIN-SUFFIX,edgesuite.net"
-      }
-    },
-    {
-      "kind": "semantic-overlap",
-      "relation": "nested-host-suffix",
-      "left": {
         "source_id": "rulego-advertising",
         "source_format": "surge",
         "category": "reject",
@@ -23177,32 +22943,6 @@
         "category": "apple",
         "policy": "苹果服务",
         "rule_type": "HOST-SUFFIX",
-        "value": "appldnld.apple.com.edgesuite.net",
-        "options": [],
-        "line_number": 70,
-        "raw": "DOMAIN-SUFFIX,appldnld.apple.com.edgesuite.net"
-      },
-      "right": {
-        "source_id": "blackmatrix-microsoft",
-        "source_format": "clash",
-        "category": "microsoft",
-        "policy": "微软服务",
-        "rule_type": "HOST-SUFFIX",
-        "value": "edgesuite.net",
-        "options": [],
-        "line_number": 186,
-        "raw": "DOMAIN-SUFFIX,edgesuite.net"
-      }
-    },
-    {
-      "kind": "semantic-overlap",
-      "relation": "nested-host-suffix",
-      "left": {
-        "source_id": "blackmatrix-apple",
-        "source_format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "rule_type": "HOST-SUFFIX",
         "value": "apple.com",
         "options": [],
         "line_number": 106,
@@ -23218,32 +22958,6 @@
         "options": [],
         "line_number": 729,
         "raw": "DOMAIN-SUFFIX,iadsdk.apple.com"
-      }
-    },
-    {
-      "kind": "semantic-overlap",
-      "relation": "nested-host-suffix",
-      "left": {
-        "source_id": "blackmatrix-apple",
-        "source_format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "rule_type": "HOST-SUFFIX",
-        "value": "apple.com",
-        "options": [],
-        "line_number": 106,
-        "raw": "DOMAIN-SUFFIX,apple.com"
-      },
-      "right": {
-        "source_id": "rulego-ai-supplement",
-        "source_format": "surge",
-        "category": "ai",
-        "policy": "AI",
-        "rule_type": "HOST-SUFFIX",
-        "value": "smoot.apple.com",
-        "options": [],
-        "line_number": 2,
-        "raw": "DOMAIN-SUFFIX,smoot.apple.com"
       }
     },
     {
@@ -23348,32 +23062,6 @@
         "options": [],
         "line_number": 203,
         "raw": "DOMAIN-SUFFIX,weather-map.apple.com"
-      }
-    },
-    {
-      "kind": "semantic-overlap",
-      "relation": "nested-host-suffix",
-      "left": {
-        "source_id": "rulego-ai-supplement",
-        "source_format": "surge",
-        "category": "ai",
-        "policy": "AI",
-        "rule_type": "HOST-SUFFIX",
-        "value": "apps.mzstatic.com",
-        "options": [],
-        "line_number": 10,
-        "raw": "DOMAIN-SUFFIX,apps.mzstatic.com"
-      },
-      "right": {
-        "source_id": "blackmatrix-apple",
-        "source_format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "rule_type": "HOST-SUFFIX",
-        "value": "mzstatic.com",
-        "options": [],
-        "line_number": 963,
-        "raw": "DOMAIN-SUFFIX,mzstatic.com"
       }
     },
     {
@@ -24544,84 +24232,6 @@
         "options": [],
         "line_number": 1053,
         "raw": "DOMAIN-SUFFIX,qq.com"
-      }
-    },
-    {
-      "kind": "semantic-overlap",
-      "relation": "nested-host-suffix",
-      "left": {
-        "source_id": "blackmatrix-microsoft",
-        "source_format": "clash",
-        "category": "microsoft",
-        "policy": "微软服务",
-        "rule_type": "HOST-SUFFIX",
-        "value": "edgesuite.net",
-        "options": [],
-        "line_number": 186,
-        "raw": "DOMAIN-SUFFIX,edgesuite.net"
-      },
-      "right": {
-        "source_id": "blackmatrix-global-media-hbo",
-        "source_format": "clash",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "rule_type": "HOST-SUFFIX",
-        "value": "hbo.com.edgesuite.net",
-        "options": [],
-        "line_number": 18,
-        "raw": "DOMAIN-SUFFIX,hbo.com.edgesuite.net"
-      }
-    },
-    {
-      "kind": "semantic-overlap",
-      "relation": "nested-host-suffix",
-      "left": {
-        "source_id": "blackmatrix-microsoft",
-        "source_format": "clash",
-        "category": "microsoft",
-        "policy": "微软服务",
-        "rule_type": "HOST-SUFFIX",
-        "value": "edgesuite.net",
-        "options": [],
-        "line_number": 186,
-        "raw": "DOMAIN-SUFFIX,edgesuite.net"
-      },
-      "right": {
-        "source_id": "blackmatrix-apple",
-        "source_format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "rule_type": "HOST-SUFFIX",
-        "value": "ls.apple.com.edgesuite.net",
-        "options": [],
-        "line_number": 859,
-        "raw": "DOMAIN-SUFFIX,ls.apple.com.edgesuite.net"
-      }
-    },
-    {
-      "kind": "semantic-overlap",
-      "relation": "nested-host-suffix",
-      "left": {
-        "source_id": "blackmatrix-microsoft",
-        "source_format": "clash",
-        "category": "microsoft",
-        "policy": "微软服务",
-        "rule_type": "HOST-SUFFIX",
-        "value": "edgesuite.net",
-        "options": [],
-        "line_number": 186,
-        "raw": "DOMAIN-SUFFIX,edgesuite.net"
-      },
-      "right": {
-        "source_id": "blackmatrix-netflix",
-        "source_format": "clash",
-        "category": "netflix",
-        "policy": "Netflix",
-        "rule_type": "HOST-SUFFIX",
-        "value": "netflix.com.edgesuite.net",
-        "options": [],
-        "line_number": 22,
-        "raw": "DOMAIN-SUFFIX,netflix.com.edgesuite.net"
       }
     },
     {
@@ -50755,24 +50365,34 @@
       "policy": "微软服务",
       "rule_type": "HOST-SUFFIX",
       "value": "azurefd.net"
+    },
+    {
+      "category": "microsoft",
+      "rule": "HOST-SUFFIX,edgesuite.net",
+      "risk": "medium",
+      "reason": "shared-infrastructure-root",
+      "source_id": "blackmatrix-microsoft",
+      "policy": "微软服务",
+      "rule_type": "HOST-SUFFIX",
+      "value": "edgesuite.net"
     }
   ],
-  "conflict_free_rule_count": 11827,
-  "resolved_rule_count": 13145,
+  "conflict_free_rule_count": 11838,
+  "resolved_rule_count": 12920,
   "resolution": {
-    "resolved_rule_count": 13145,
-    "rejected_rule_count": 181,
-    "resolved_conflict_count": 1593,
+    "resolved_rule_count": 12920,
+    "rejected_rule_count": 180,
+    "resolved_conflict_count": 1578,
     "blackmatrix_preferred_conflict_count": 0,
     "source_preferred_conflict_count": 0,
     "direct_preferred_conflict_count": 0,
     "specific_preferred_conflict_count": 0,
     "category_preferred_conflict_count": 114,
-    "value_category_preferred_conflict_count": 58,
+    "value_category_preferred_conflict_count": 57,
     "protective_reject_conflict_count": 13,
     "fallback_conflict_count": 0,
-    "priority_override_rule_count": 100,
-    "ordered_overlap_count": 1408,
+    "priority_override_rule_count": 75,
+    "ordered_overlap_count": 1394,
     "unresolved_conflict_count": 0,
     "decisions": [
       {
@@ -52778,26 +52398,6 @@
       {
         "kind": "exact-policy",
         "relation": "same-rule-different-policy",
-        "decision": "prefer-value-category",
-        "winner": {
-          "source_id": "rulego-proxy",
-          "category": "proxy",
-          "rule_type": "HOST",
-          "value": "s3-ap-southeast-1.amazonaws.com",
-          "policy": "全球加速"
-        },
-        "loser": {
-          "source_id": "rulego-global-media",
-          "category": "global-media",
-          "rule_type": "HOST",
-          "value": "s3-ap-southeast-1.amazonaws.com",
-          "policy": "国际媒体"
-        },
-        "reason": "An explicit value-category override applies to this exact conflict."
-      },
-      {
-        "kind": "exact-policy",
-        "relation": "same-rule-different-policy",
         "decision": "prefer-category",
         "winner": {
           "source_id": "blackmatrix-google",
@@ -53641,10 +53241,10 @@
         "decision": "prefer-value-category",
         "winner": {
           "source_id": "rulego-ai-supplement",
-          "category": "ai",
+          "category": "apple",
           "rule_type": "HOST-SUFFIX",
           "value": "smoot.apple.com",
-          "policy": "AI"
+          "policy": "苹果服务"
         },
         "loser": {
           "source_id": "rulego-proxy",
@@ -53701,10 +53301,10 @@
         "decision": "prefer-value-category",
         "winner": {
           "source_id": "rulego-ai-supplement",
-          "category": "ai",
+          "category": "apple",
           "rule_type": "HOST",
           "value": "apple-relay.apple.com",
-          "policy": "AI"
+          "policy": "苹果服务"
         },
         "loser": {
           "source_id": "rulego-proxy",
@@ -56767,51 +56367,11 @@
           "policy": "苹果服务"
         },
         "loser": {
-          "source_id": "rulego-ai-supplement",
-          "category": "ai",
-          "rule_type": "HOST",
-          "value": "apple-relay.apple.com",
-          "policy": "AI"
-        },
-        "reason": "Both rules are retained. An explicit value-category override provides the first-match order."
-      },
-      {
-        "kind": "semantic-overlap",
-        "relation": "host-inside-host-suffix",
-        "decision": "ordered-overlap",
-        "winner": {
-          "source_id": "blackmatrix-apple",
-          "category": "apple",
-          "rule_type": "HOST-SUFFIX",
-          "value": "apple.com",
-          "policy": "苹果服务"
-        },
-        "loser": {
           "source_id": "rulego-proxy",
           "category": "proxy",
           "rule_type": "HOST",
           "value": "apple-relay.apple.com",
           "policy": "全球加速"
-        },
-        "reason": "Both rules are retained. An explicit value-category override provides the first-match order."
-      },
-      {
-        "kind": "semantic-overlap",
-        "relation": "host-inside-host-suffix",
-        "decision": "ordered-overlap",
-        "winner": {
-          "source_id": "blackmatrix-apple",
-          "category": "apple",
-          "rule_type": "HOST-SUFFIX",
-          "value": "apple.com",
-          "policy": "苹果服务"
-        },
-        "loser": {
-          "source_id": "rulego-ai-supplement",
-          "category": "ai",
-          "rule_type": "HOST",
-          "value": "guzzoni.apple.com",
-          "policy": "AI"
         },
         "reason": "Both rules are retained. An explicit value-category override provides the first-match order."
       },
@@ -57192,26 +56752,6 @@
           "rule_type": "HOST",
           "value": "news-client-search.apple.com",
           "policy": "全球加速"
-        },
-        "reason": "Both rules are retained. An explicit value-category override provides the first-match order."
-      },
-      {
-        "kind": "semantic-overlap",
-        "relation": "host-inside-host-suffix",
-        "decision": "ordered-overlap",
-        "winner": {
-          "source_id": "blackmatrix-apple-proxy",
-          "category": "apple",
-          "rule_type": "HOST",
-          "value": "api-glb-sea.smoot.apple.com",
-          "policy": "苹果服务"
-        },
-        "loser": {
-          "source_id": "rulego-ai-supplement",
-          "category": "ai",
-          "rule_type": "HOST-SUFFIX",
-          "value": "smoot.apple.com",
-          "policy": "AI"
         },
         "reason": "Both rules are retained. An explicit value-category override provides the first-match order."
       },
@@ -57640,26 +57180,6 @@
         "relation": "host-inside-host-suffix",
         "decision": "ordered-overlap",
         "winner": {
-          "source_id": "blackmatrix-netflix",
-          "category": "netflix",
-          "rule_type": "HOST",
-          "value": "netflix.com.edgesuite.net",
-          "policy": "Netflix"
-        },
-        "loser": {
-          "source_id": "blackmatrix-microsoft",
-          "category": "microsoft",
-          "rule_type": "HOST-SUFFIX",
-          "value": "edgesuite.net",
-          "policy": "微软服务"
-        },
-        "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap."
-      },
-      {
-        "kind": "semantic-overlap",
-        "relation": "host-inside-host-suffix",
-        "decision": "ordered-overlap",
-        "winner": {
           "source_id": "blackmatrix-google-voice",
           "category": "google-voice",
           "rule_type": "HOST",
@@ -57672,26 +57192,6 @@
           "rule_type": "HOST-SUFFIX",
           "value": "google.com",
           "policy": "谷歌服务"
-        },
-        "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap."
-      },
-      {
-        "kind": "semantic-overlap",
-        "relation": "host-inside-host-suffix",
-        "decision": "ordered-overlap",
-        "winner": {
-          "source_id": "blackmatrix-spotify",
-          "category": "spotify",
-          "rule_type": "HOST",
-          "value": "spotify.com.edgesuite.net",
-          "policy": "国际媒体"
-        },
-        "loser": {
-          "source_id": "blackmatrix-microsoft",
-          "category": "microsoft",
-          "rule_type": "HOST-SUFFIX",
-          "value": "edgesuite.net",
-          "policy": "微软服务"
         },
         "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap."
       },
@@ -58214,26 +57714,6 @@
           "policy": "direct"
         },
         "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap."
-      },
-      {
-        "kind": "semantic-overlap",
-        "relation": "host-inside-host-suffix",
-        "decision": "ordered-overlap",
-        "winner": {
-          "source_id": "rulego-proxy",
-          "category": "proxy",
-          "rule_type": "HOST",
-          "value": "s3-ap-southeast-1.amazonaws.com",
-          "policy": "全球加速"
-        },
-        "loser": {
-          "source_id": "restore-published-global-media",
-          "category": "global-media",
-          "rule_type": "HOST-SUFFIX",
-          "value": "s3-ap-southeast-1.amazonaws.com",
-          "policy": "国际媒体"
-        },
-        "reason": "Both rules are retained. An explicit value-category override provides the first-match order."
       },
       {
         "kind": "semantic-overlap",
@@ -59191,26 +58671,6 @@
           "category": "microsoft",
           "rule_type": "HOST-SUFFIX",
           "value": "msecnd.net",
-          "policy": "微软服务"
-        },
-        "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap."
-      },
-      {
-        "kind": "semantic-overlap",
-        "relation": "host-inside-host-suffix",
-        "decision": "ordered-overlap",
-        "winner": {
-          "source_id": "rulego-proxy",
-          "category": "proxy",
-          "rule_type": "HOST",
-          "value": "wego.here.com",
-          "policy": "全球加速"
-        },
-        "loser": {
-          "source_id": "blackmatrix-microsoft",
-          "category": "microsoft",
-          "rule_type": "HOST-SUFFIX",
-          "value": "here.com",
           "policy": "微软服务"
         },
         "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap."
@@ -61040,26 +60500,6 @@
         "relation": "nested-host-suffix",
         "decision": "ordered-overlap",
         "winner": {
-          "source_id": "blackmatrix-global-media-disney",
-          "category": "global-media",
-          "rule_type": "HOST-SUFFIX",
-          "value": "abcnews.edgesuite.net",
-          "policy": "国际媒体"
-        },
-        "loser": {
-          "source_id": "blackmatrix-microsoft",
-          "category": "microsoft",
-          "rule_type": "HOST-SUFFIX",
-          "value": "edgesuite.net",
-          "policy": "微软服务"
-        },
-        "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap."
-      },
-      {
-        "kind": "semantic-overlap",
-        "relation": "nested-host-suffix",
-        "decision": "ordered-overlap",
-        "winner": {
           "source_id": "rulego-advertising",
           "category": "reject",
           "rule_type": "HOST-SUFFIX",
@@ -61600,26 +61040,6 @@
         "relation": "nested-host-suffix",
         "decision": "ordered-overlap",
         "winner": {
-          "source_id": "blackmatrix-apple",
-          "category": "apple",
-          "rule_type": "HOST-SUFFIX",
-          "value": "appldnld.apple.com.edgesuite.net",
-          "policy": "苹果服务"
-        },
-        "loser": {
-          "source_id": "blackmatrix-microsoft",
-          "category": "microsoft",
-          "rule_type": "HOST-SUFFIX",
-          "value": "edgesuite.net",
-          "policy": "微软服务"
-        },
-        "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap."
-      },
-      {
-        "kind": "semantic-overlap",
-        "relation": "nested-host-suffix",
-        "decision": "ordered-overlap",
-        "winner": {
           "source_id": "rulego-advertising",
           "category": "reject",
           "rule_type": "HOST-SUFFIX",
@@ -61634,26 +61054,6 @@
           "policy": "苹果服务"
         },
         "reason": "Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules."
-      },
-      {
-        "kind": "semantic-overlap",
-        "relation": "nested-host-suffix",
-        "decision": "ordered-overlap",
-        "winner": {
-          "source_id": "blackmatrix-apple",
-          "category": "apple",
-          "rule_type": "HOST-SUFFIX",
-          "value": "apple.com",
-          "policy": "苹果服务"
-        },
-        "loser": {
-          "source_id": "rulego-ai-supplement",
-          "category": "ai",
-          "rule_type": "HOST-SUFFIX",
-          "value": "smoot.apple.com",
-          "policy": "AI"
-        },
-        "reason": "Both rules are retained. An explicit value-category override provides the first-match order."
       },
       {
         "kind": "semantic-overlap",
@@ -61732,26 +61132,6 @@
           "rule_type": "HOST-SUFFIX",
           "value": "weather-map.apple.com",
           "policy": "direct"
-        },
-        "reason": "Both rules are retained. An explicit value-category override provides the first-match order."
-      },
-      {
-        "kind": "semantic-overlap",
-        "relation": "nested-host-suffix",
-        "decision": "ordered-overlap",
-        "winner": {
-          "source_id": "blackmatrix-apple",
-          "category": "apple",
-          "rule_type": "HOST-SUFFIX",
-          "value": "mzstatic.com",
-          "policy": "苹果服务"
-        },
-        "loser": {
-          "source_id": "rulego-ai-supplement",
-          "category": "ai",
-          "rule_type": "HOST-SUFFIX",
-          "value": "apps.mzstatic.com",
-          "policy": "AI"
         },
         "reason": "Both rules are retained. An explicit value-category override provides the first-match order."
       },
@@ -62654,66 +62034,6 @@
           "policy": "direct"
         },
         "reason": "Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules."
-      },
-      {
-        "kind": "semantic-overlap",
-        "relation": "nested-host-suffix",
-        "decision": "ordered-overlap",
-        "winner": {
-          "source_id": "blackmatrix-global-media-hbo",
-          "category": "global-media",
-          "rule_type": "HOST-SUFFIX",
-          "value": "hbo.com.edgesuite.net",
-          "policy": "国际媒体"
-        },
-        "loser": {
-          "source_id": "blackmatrix-microsoft",
-          "category": "microsoft",
-          "rule_type": "HOST-SUFFIX",
-          "value": "edgesuite.net",
-          "policy": "微软服务"
-        },
-        "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap."
-      },
-      {
-        "kind": "semantic-overlap",
-        "relation": "nested-host-suffix",
-        "decision": "ordered-overlap",
-        "winner": {
-          "source_id": "blackmatrix-apple",
-          "category": "apple",
-          "rule_type": "HOST-SUFFIX",
-          "value": "ls.apple.com.edgesuite.net",
-          "policy": "苹果服务"
-        },
-        "loser": {
-          "source_id": "blackmatrix-microsoft",
-          "category": "microsoft",
-          "rule_type": "HOST-SUFFIX",
-          "value": "edgesuite.net",
-          "policy": "微软服务"
-        },
-        "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap."
-      },
-      {
-        "kind": "semantic-overlap",
-        "relation": "nested-host-suffix",
-        "decision": "ordered-overlap",
-        "winner": {
-          "source_id": "blackmatrix-netflix",
-          "category": "netflix",
-          "rule_type": "HOST-SUFFIX",
-          "value": "netflix.com.edgesuite.net",
-          "policy": "Netflix"
-        },
-        "loser": {
-          "source_id": "blackmatrix-microsoft",
-          "category": "microsoft",
-          "rule_type": "HOST-SUFFIX",
-          "value": "edgesuite.net",
-          "policy": "微软服务"
-        },
-        "reason": "Both rules are retained. A more specific rule must be evaluated before its broader overlap."
       },
       {
         "kind": "semantic-overlap",
@@ -84584,45 +83904,11 @@
           "policy": "苹果服务"
         },
         "after": {
-          "source_id": "rulego-ai-supplement",
-          "category": "ai",
-          "rule_type": "HOST",
-          "value": "apple-relay.apple.com",
-          "policy": "AI"
-        },
-        "reason": "An explicit value-category override provides the first-match order."
-      },
-      {
-        "before": {
-          "source_id": "blackmatrix-apple",
-          "category": "apple",
-          "rule_type": "HOST-SUFFIX",
-          "value": "apple.com",
-          "policy": "苹果服务"
-        },
-        "after": {
           "source_id": "rulego-proxy",
           "category": "proxy",
           "rule_type": "HOST",
           "value": "apple-relay.apple.com",
           "policy": "全球加速"
-        },
-        "reason": "An explicit value-category override provides the first-match order."
-      },
-      {
-        "before": {
-          "source_id": "blackmatrix-apple",
-          "category": "apple",
-          "rule_type": "HOST-SUFFIX",
-          "value": "apple.com",
-          "policy": "苹果服务"
-        },
-        "after": {
-          "source_id": "rulego-ai-supplement",
-          "category": "ai",
-          "rule_type": "HOST",
-          "value": "guzzoni.apple.com",
-          "policy": "AI"
         },
         "reason": "An explicit value-category override provides the first-match order."
       },
@@ -84946,23 +84232,6 @@
           "rule_type": "HOST",
           "value": "news-client-search.apple.com",
           "policy": "全球加速"
-        },
-        "reason": "An explicit value-category override provides the first-match order."
-      },
-      {
-        "before": {
-          "source_id": "blackmatrix-apple-proxy",
-          "category": "apple",
-          "rule_type": "HOST",
-          "value": "api-glb-sea.smoot.apple.com",
-          "policy": "苹果服务"
-        },
-        "after": {
-          "source_id": "rulego-ai-supplement",
-          "category": "ai",
-          "rule_type": "HOST-SUFFIX",
-          "value": "smoot.apple.com",
-          "policy": "AI"
         },
         "reason": "An explicit value-category override provides the first-match order."
       },
@@ -85325,23 +84594,6 @@
       },
       {
         "before": {
-          "source_id": "blackmatrix-netflix",
-          "category": "netflix",
-          "rule_type": "HOST",
-          "value": "netflix.com.edgesuite.net",
-          "policy": "Netflix"
-        },
-        "after": {
-          "source_id": "blackmatrix-microsoft",
-          "category": "microsoft",
-          "rule_type": "HOST-SUFFIX",
-          "value": "edgesuite.net",
-          "policy": "微软服务"
-        },
-        "reason": "A more specific rule must be evaluated before its broader overlap."
-      },
-      {
-        "before": {
           "source_id": "blackmatrix-google-voice",
           "category": "google-voice",
           "rule_type": "HOST",
@@ -85354,23 +84606,6 @@
           "rule_type": "HOST-SUFFIX",
           "value": "google.com",
           "policy": "谷歌服务"
-        },
-        "reason": "A more specific rule must be evaluated before its broader overlap."
-      },
-      {
-        "before": {
-          "source_id": "blackmatrix-spotify",
-          "category": "spotify",
-          "rule_type": "HOST",
-          "value": "spotify.com.edgesuite.net",
-          "policy": "国际媒体"
-        },
-        "after": {
-          "source_id": "blackmatrix-microsoft",
-          "category": "microsoft",
-          "rule_type": "HOST-SUFFIX",
-          "value": "edgesuite.net",
-          "policy": "微软服务"
         },
         "reason": "A more specific rule must be evaluated before its broader overlap."
       },
@@ -85815,23 +85050,6 @@
           "policy": "direct"
         },
         "reason": "A more specific rule must be evaluated before its broader overlap."
-      },
-      {
-        "before": {
-          "source_id": "rulego-proxy",
-          "category": "proxy",
-          "rule_type": "HOST",
-          "value": "s3-ap-southeast-1.amazonaws.com",
-          "policy": "全球加速"
-        },
-        "after": {
-          "source_id": "restore-published-global-media",
-          "category": "global-media",
-          "rule_type": "HOST-SUFFIX",
-          "value": "s3-ap-southeast-1.amazonaws.com",
-          "policy": "国际媒体"
-        },
-        "reason": "An explicit value-category override provides the first-match order."
       },
       {
         "before": {
@@ -86645,23 +85863,6 @@
           "category": "microsoft",
           "rule_type": "HOST-SUFFIX",
           "value": "msecnd.net",
-          "policy": "微软服务"
-        },
-        "reason": "A more specific rule must be evaluated before its broader overlap."
-      },
-      {
-        "before": {
-          "source_id": "rulego-proxy",
-          "category": "proxy",
-          "rule_type": "HOST",
-          "value": "wego.here.com",
-          "policy": "全球加速"
-        },
-        "after": {
-          "source_id": "blackmatrix-microsoft",
-          "category": "microsoft",
-          "rule_type": "HOST-SUFFIX",
-          "value": "here.com",
           "policy": "微软服务"
         },
         "reason": "A more specific rule must be evaluated before its broader overlap."
@@ -88215,23 +87416,6 @@
       },
       {
         "before": {
-          "source_id": "blackmatrix-global-media-disney",
-          "category": "global-media",
-          "rule_type": "HOST-SUFFIX",
-          "value": "abcnews.edgesuite.net",
-          "policy": "国际媒体"
-        },
-        "after": {
-          "source_id": "blackmatrix-microsoft",
-          "category": "microsoft",
-          "rule_type": "HOST-SUFFIX",
-          "value": "edgesuite.net",
-          "policy": "微软服务"
-        },
-        "reason": "A more specific rule must be evaluated before its broader overlap."
-      },
-      {
-        "before": {
           "source_id": "rulego-advertising",
           "category": "reject",
           "rule_type": "HOST-SUFFIX",
@@ -88691,23 +87875,6 @@
       },
       {
         "before": {
-          "source_id": "blackmatrix-apple",
-          "category": "apple",
-          "rule_type": "HOST-SUFFIX",
-          "value": "appldnld.apple.com.edgesuite.net",
-          "policy": "苹果服务"
-        },
-        "after": {
-          "source_id": "blackmatrix-microsoft",
-          "category": "microsoft",
-          "rule_type": "HOST-SUFFIX",
-          "value": "edgesuite.net",
-          "policy": "微软服务"
-        },
-        "reason": "A more specific rule must be evaluated before its broader overlap."
-      },
-      {
-        "before": {
           "source_id": "rulego-advertising",
           "category": "reject",
           "rule_type": "HOST-SUFFIX",
@@ -88722,23 +87889,6 @@
           "policy": "苹果服务"
         },
         "reason": "Reject rules take precedence over ordinary direct or proxy rules."
-      },
-      {
-        "before": {
-          "source_id": "blackmatrix-apple",
-          "category": "apple",
-          "rule_type": "HOST-SUFFIX",
-          "value": "apple.com",
-          "policy": "苹果服务"
-        },
-        "after": {
-          "source_id": "rulego-ai-supplement",
-          "category": "ai",
-          "rule_type": "HOST-SUFFIX",
-          "value": "smoot.apple.com",
-          "policy": "AI"
-        },
-        "reason": "An explicit value-category override provides the first-match order."
       },
       {
         "before": {
@@ -88805,23 +87955,6 @@
           "rule_type": "HOST-SUFFIX",
           "value": "weather-map.apple.com",
           "policy": "direct"
-        },
-        "reason": "An explicit value-category override provides the first-match order."
-      },
-      {
-        "before": {
-          "source_id": "blackmatrix-apple",
-          "category": "apple",
-          "rule_type": "HOST-SUFFIX",
-          "value": "mzstatic.com",
-          "policy": "苹果服务"
-        },
-        "after": {
-          "source_id": "rulego-ai-supplement",
-          "category": "ai",
-          "rule_type": "HOST-SUFFIX",
-          "value": "apps.mzstatic.com",
-          "policy": "AI"
         },
         "reason": "An explicit value-category override provides the first-match order."
       },
@@ -89589,57 +88722,6 @@
           "policy": "direct"
         },
         "reason": "Reject rules take precedence over ordinary direct or proxy rules."
-      },
-      {
-        "before": {
-          "source_id": "blackmatrix-global-media-hbo",
-          "category": "global-media",
-          "rule_type": "HOST-SUFFIX",
-          "value": "hbo.com.edgesuite.net",
-          "policy": "国际媒体"
-        },
-        "after": {
-          "source_id": "blackmatrix-microsoft",
-          "category": "microsoft",
-          "rule_type": "HOST-SUFFIX",
-          "value": "edgesuite.net",
-          "policy": "微软服务"
-        },
-        "reason": "A more specific rule must be evaluated before its broader overlap."
-      },
-      {
-        "before": {
-          "source_id": "blackmatrix-apple",
-          "category": "apple",
-          "rule_type": "HOST-SUFFIX",
-          "value": "ls.apple.com.edgesuite.net",
-          "policy": "苹果服务"
-        },
-        "after": {
-          "source_id": "blackmatrix-microsoft",
-          "category": "microsoft",
-          "rule_type": "HOST-SUFFIX",
-          "value": "edgesuite.net",
-          "policy": "微软服务"
-        },
-        "reason": "A more specific rule must be evaluated before its broader overlap."
-      },
-      {
-        "before": {
-          "source_id": "blackmatrix-netflix",
-          "category": "netflix",
-          "rule_type": "HOST-SUFFIX",
-          "value": "netflix.com.edgesuite.net",
-          "policy": "Netflix"
-        },
-        "after": {
-          "source_id": "blackmatrix-microsoft",
-          "category": "microsoft",
-          "rule_type": "HOST-SUFFIX",
-          "value": "edgesuite.net",
-          "policy": "微软服务"
-        },
-        "reason": "A more specific rule must be evaluated before its broader overlap."
       },
       {
         "before": {

@@ -264,34 +264,40 @@ proxy-groups:
     filter: ".+"
 
 rule-providers:
+  # BEGIN RULEFORGE GENERATED PROVIDERS
+  priority-global-media: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/priority/priority-global-media.list", path: ./rule_providers/priority-global-media.list, interval: 86400 }
+  priority-direct: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/priority/priority-direct.list", path: ./rule_providers/priority-direct.list, interval: 86400 }
+  priority-proxy: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/priority/priority-proxy.list", path: ./rule_providers/priority-proxy.list, interval: 86400 }
+  priority-google: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/priority/priority-google.list", path: ./rule_providers/priority-google.list, interval: 86400 }
+  direct-exception: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/direct-exception.list", path: ./rule_providers/direct-exception.list, interval: 86400 }
   reject: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/reject.list", path: ./rule_providers/reject.list, interval: 86400 }
   privacy: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/privacy.list", path: ./rule_providers/privacy.list, interval: 86400 }
+  ai: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/ai.list", path: ./rule_providers/ai.list, interval: 86400 }
+  google-voice: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/google-voice.list", path: ./rule_providers/google-voice.list, interval: 86400 }
+  youtube: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/youtube.list", path: ./rule_providers/youtube.list, interval: 86400 }
+  netflix: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/netflix.list", path: ./rule_providers/netflix.list, interval: 86400 }
+  telegram: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/telegram.list", path: ./rule_providers/telegram.list, interval: 86400 }
+  spotify: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/spotify.list", path: ./rule_providers/spotify.list, interval: 86400 }
+  developer: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/developer.list", path: ./rule_providers/developer.list, interval: 86400 }
+  github: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/github.list", path: ./rule_providers/github.list, interval: 86400 }
+  apple: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/apple.list", path: ./rule_providers/apple.list, interval: 86400 }
+  social: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/social.list", path: ./rule_providers/social.list, interval: 86400 }
+  google: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/google.list", path: ./rule_providers/google.list, interval: 86400 }
+  game-download: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/game-download.list", path: ./rule_providers/game-download.list, interval: 86400 }
+  microsoft-download: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/microsoft-download.list", path: ./rule_providers/microsoft-download.list, interval: 86400 }
+  microsoft: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/microsoft.list", path: ./rule_providers/microsoft.list, interval: 86400 }
+  cloud: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/cloud.list", path: ./rule_providers/cloud.list, interval: 86400 }
+  china-media: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/china-media.list", path: ./rule_providers/china-media.list, interval: 86400 }
+  global-media: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/global-media.list", path: ./rule_providers/global-media.list, interval: 86400 }
+  game-store: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/game-store.list", path: ./rule_providers/game-store.list, interval: 86400 }
   alipay: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/alipay.list", path: ./rule_providers/alipay.list, interval: 86400 }
   wechat: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/wechat.list", path: ./rule_providers/wechat.list, interval: 86400 }
   china-services: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/china-services.list", path: ./rule_providers/china-services.list, interval: 86400 }
   china-streaming: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/china-streaming.list", path: ./rule_providers/china-streaming.list, interval: 86400 }
   china-direct: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/china-direct.list", path: ./rule_providers/china-direct.list, interval: 86400 }
-  direct-exception: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/direct-exception.list", path: ./rule_providers/direct-exception.list, interval: 86400 }
-  ai: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/ai.list", path: ./rule_providers/ai.list, interval: 86400 }
-  apple: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/apple.list", path: ./rule_providers/apple.list, interval: 86400 }
-  google-voice: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/google-voice.list", path: ./rule_providers/google-voice.list, interval: 86400 }
-  google: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/google.list", path: ./rule_providers/google.list, interval: 86400 }
-  microsoft: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/microsoft.list", path: ./rule_providers/microsoft.list, interval: 86400 }
-  microsoft-download: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/microsoft-download.list", path: ./rule_providers/microsoft-download.list, interval: 86400 }
-  cloud: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/cloud.list", path: ./rule_providers/cloud.list, interval: 86400 }
-  social: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/social.list", path: ./rule_providers/social.list, interval: 86400 }
-  developer: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/developer.list", path: ./rule_providers/developer.list, interval: 86400 }
-  github: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/github.list", path: ./rule_providers/github.list, interval: 86400 }
-  spotify: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/spotify.list", path: ./rule_providers/spotify.list, interval: 86400 }
-  telegram: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/telegram.list", path: ./rule_providers/telegram.list, interval: 86400 }
-  youtube: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/youtube.list", path: ./rule_providers/youtube.list, interval: 86400 }
-  netflix: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/netflix.list", path: ./rule_providers/netflix.list, interval: 86400 }
-  game-store: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/game-store.list", path: ./rule_providers/game-store.list, interval: 86400 }
-  game-download: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/game-download.list", path: ./rule_providers/game-download.list, interval: 86400 }
-  china-media: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/china-media.list", path: ./rule_providers/china-media.list, interval: 86400 }
-  global-media: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/global-media.list", path: ./rule_providers/global-media.list, interval: 86400 }
   proxy-exception: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/proxy-exception.list", path: ./rule_providers/proxy-exception.list, interval: 86400 }
   proxy: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/proxy.list", path: ./rule_providers/proxy.list, interval: 86400 }
+  # END RULEFORGE GENERATED PROVIDERS
 
 rules:
   - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
@@ -305,106 +311,10 @@ rules:
   - RULE-SET,direct-exception,DIRECT
   - RULE-SET,reject,REJECT
   - RULE-SET,privacy,REJECT
-  - DOMAIN,api-glb-sea.smoot.apple.com,苹果服务
-  - DOMAIN-SUFFIX,mzstatic.com,苹果服务
-  - DOMAIN-SUFFIX,apple.com,苹果服务
-  - DOMAIN,redirector.offline-maps.gvt1.com,谷歌服务
-  - DOMAIN,s3-ap-southeast-1.amazonaws.com,全球加速
-  - DOMAIN,tvbtracking.azurewebsites.net,国际媒体
-  - DOMAIN,res-h3.public.cdn.office.net,DIRECT
-  - DOMAIN,merchant-rating.alibaba.com,全球加速
-  - DOMAIN,redirector.gcpcdn.gvt1.com,谷歌服务
-  - DOMAIN,dg-meta.video.google.com,谷歌服务
-  - DOMAIN,redirector.snap.gvt1.com,谷歌服务
-  - DOMAIN,az416426.vo.msecnd.net,全球加速
-  - DOMAIN,az668014.vo.msecnd.net,全球加速
-  - DOMAIN,alt1-mtalk.google.com,DIRECT
-  - DOMAIN,alt2-mtalk.google.com,DIRECT
-  - DOMAIN,alt3-mtalk.google.com,DIRECT
-  - DOMAIN,alt4-mtalk.google.com,DIRECT
-  - DOMAIN,alt5-mtalk.google.com,DIRECT
-  - DOMAIN,alt6-mtalk.google.com,DIRECT
-  - DOMAIN,alt7-mtalk.google.com,DIRECT
-  - DOMAIN,alt8-mtalk.google.com,DIRECT
-  - DOMAIN,assets1.xboxlive.com,游戏下载
-  - DOMAIN,assets2.xboxlive.com,游戏下载
-  - DOMAIN,beacons.gcp.gvt2.com,谷歌服务
-  - DOMAIN,res-1.cdn.office.net,DIRECT
-  - DOMAIN,res-2.cdn.office.net,DIRECT
-  - DOMAIN,assets1.xboxlive.cn,游戏下载
-  - DOMAIN,assets2.xboxlive.cn,游戏下载
-  - DOMAIN,redirector.gvt1.com,谷歌服务
-  - DOMAIN,res.cdn.office.net,DIRECT
-  - DOMAIN,xvcf1.xboxlive.com,游戏下载
-  - DOMAIN,xvcf2.xboxlive.com,游戏下载
-  - DOMAIN,beacons2.gvt2.com,谷歌服务
-  - DOMAIN,beacons3.gvt2.com,谷歌服务
-  - DOMAIN,download.xbox.com,游戏下载
-  - DOMAIN,login.alibaba.com,全球加速
-  - DOMAIN,beacons.gvt2.com,谷歌服务
-  - DOMAIN,mtalk.google.com,DIRECT
-  - DOMAIN,d1.xboxlive.cn,游戏下载
-  - DOMAIN,d2.xboxlive.cn,游戏下载
-  - DOMAIN,wego.here.com,全球加速
-  - DOMAIN,new.c.mi.com,全球加速
-  - DOMAIN,c.mi.com,全球加速
-  - DOMAIN-SUFFIX,b.c2r.ts.cdn.office.net,DIRECT
-  - DOMAIN-SUFFIX,f.c2r.ts.cdn.office.net,DIRECT
-  - DOMAIN-SUFFIX,storecorefulfillment.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,mpnbenefitsrtluat.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,azuremigratetest.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,azurestackhubuat.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,collaborateppe.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,mpnbenefitsrtl.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,azurestackhub.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,dreamsparkuat.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,azuremigrate.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,itacademyuat.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,officemktuat.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,collaborate.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,mpnbenefits.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,dreamspark.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,msdprod-ad.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,itacademy.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,msproduct.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,oemsocuat.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,officemkt.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,osrelease.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,cbdstest.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,software.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,surface.downloads.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,vlportal.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,surface.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,lexuat.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,oemsoc.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,vscode.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,windbg.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,volic.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,msdn.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,myvs.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,lex.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,mbs.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,rsm.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,vz.download.prss.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,streaming.mediaservices.windows.net,全球加速
-  - DOMAIN-SUFFIX,redirector.offline-maps.gvt1.com,谷歌服务
-  - DOMAIN-SUFFIX,redirector.gcpcdn.gvt1.com,谷歌服务
-  - DOMAIN-SUFFIX,dg-meta.video.google.com,谷歌服务
-  - DOMAIN-SUFFIX,redirector.snap.gvt1.com,谷歌服务
-  - DOMAIN-SUFFIX,hbo.com.edgesuite.net,国际媒体
-  - DOMAIN-SUFFIX,beacons.gcp.gvt2.com,谷歌服务
-  - DOMAIN-SUFFIX,storeedge.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,abcnews.edgesuite.net,国际媒体
-  - DOMAIN-SUFFIX,cn.windowssearch.com,DIRECT
-  - DOMAIN-SUFFIX,redirector.gvt1.com,谷歌服务
-  - DOMAIN-SUFFIX,beacons2.gvt2.com,谷歌服务
-  - DOMAIN-SUFFIX,beacons3.gvt2.com,谷歌服务
-  - DOMAIN-SUFFIX,sdx.microsoft.com,DIRECT
-  - DOMAIN-SUFFIX,beacons.gvt2.com,谷歌服务
-  - DOMAIN-SUFFIX,gcp.gvt2.com,谷歌服务
-  - DOMAIN-SUFFIX,instanttelegram.com,全球加速
-  - DOMAIN-SUFFIX,qingmail.com,DIRECT
-  - DOMAIN-SUFFIX,qingmail.cn,DIRECT
+  - RULE-SET,priority-global-media,国际媒体
+  - RULE-SET,priority-direct,DIRECT
+  - RULE-SET,priority-proxy,全球加速
+  - RULE-SET,priority-google,谷歌服务
   - RULE-SET,ai,AI
   - GEOSITE,openai,AI
   - RULE-SET,google-voice,美国节点
@@ -417,12 +327,12 @@ rules:
   - RULE-SET,apple,苹果服务
   - RULE-SET,social,全球加速
   - RULE-SET,google,谷歌服务
+  - RULE-SET,game-download,游戏下载
   - RULE-SET,microsoft-download,微软下载
   - RULE-SET,microsoft,微软服务
   - RULE-SET,cloud,全球加速
   - RULE-SET,china-media,港台番剧
   - RULE-SET,global-media,国际媒体
-  - RULE-SET,game-download,游戏下载
   - RULE-SET,game-store,游戏商店
   - RULE-SET,alipay,DIRECT
   - RULE-SET,wechat,DIRECT

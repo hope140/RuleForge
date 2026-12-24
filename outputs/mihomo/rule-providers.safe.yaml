@@ -1,5 +1,33 @@
 # GENERATED FILE - DO NOT EDIT
 rule-providers:
+  priority-global-media:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/priority/priority-global-media.list"
+    path: ./rule_providers/priority-global-media.list
+    interval: 86400
+  priority-direct:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/priority/priority-direct.list"
+    path: ./rule_providers/priority-direct.list
+    interval: 86400
+  priority-proxy:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/priority/priority-proxy.list"
+    path: ./rule_providers/priority-proxy.list
+    interval: 86400
+  priority-google:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/priority/priority-google.list"
+    path: ./rule_providers/priority-google.list
+    interval: 86400
   direct-exception:
     type: http
     behavior: classical
@@ -98,6 +126,13 @@ rule-providers:
     url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/google.list"
     path: ./rule_providers/google.list
     interval: 86400
+  game-download:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/game-download.list"
+    path: ./rule_providers/game-download.list
+    interval: 86400
   microsoft-download:
     type: http
     behavior: classical
@@ -132,13 +167,6 @@ rule-providers:
     format: text
     url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/global-media.list"
     path: ./rule_providers/global-media.list
-    interval: 86400
-  game-download:
-    type: http
-    behavior: classical
-    format: text
-    url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/game-download.list"
-    path: ./rule_providers/game-download.list
     interval: 86400
   game-store:
     type: http

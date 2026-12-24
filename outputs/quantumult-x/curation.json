@@ -1,7 +1,7 @@
 {
-  "kept_rule_count": 14023,
-  "dropped_rule_count": 1187,
-  "moved_rule_count": 21,
+  "kept_rule_count": 14019,
+  "dropped_rule_count": 1191,
+  "moved_rule_count": 25,
   "dropped": [
     {
       "source_id": "blackmatrix-openai",
@@ -11478,6 +11478,26 @@
       "category": "microsoft",
       "policy": "微软服务",
       "rule_type": "HOST-SUFFIX",
+      "value": "edgesuite.net",
+      "line_number": 226,
+      "raw": "HOST-SUFFIX,edgesuite.net,Microsoft",
+      "reason": "shared-infrastructure-root"
+    },
+    {
+      "source_id": "blackmatrix-microsoft",
+      "category": "microsoft",
+      "policy": "微软服务",
+      "rule_type": "HOST-SUFFIX",
+      "value": "here.com",
+      "line_number": 257,
+      "raw": "HOST-SUFFIX,here.com,Microsoft",
+      "reason": "shared-infrastructure-root"
+    },
+    {
+      "source_id": "blackmatrix-microsoft",
+      "category": "microsoft",
+      "policy": "微软服务",
+      "rule_type": "HOST-SUFFIX",
       "value": "msftconnecttest.com",
       "line_number": 479,
       "raw": "HOST-SUFFIX,msftconnecttest.com,Microsoft",
@@ -11522,6 +11542,16 @@
       "line_number": 26,
       "raw": "IP-CIDR,54.242.0.0/15,Whatsapp",
       "reason": "shared-cloud-network"
+    },
+    {
+      "source_id": "rulego-global-media",
+      "category": "global-media",
+      "policy": "国际媒体",
+      "rule_type": "HOST",
+      "value": "s3-ap-southeast-1.amazonaws.com",
+      "line_number": 156,
+      "raw": "DOMAIN,s3-ap-southeast-1.amazonaws.com",
+      "reason": "shared-infrastructure-root"
     },
     {
       "source_id": "blackmatrix-global-media-disney",
@@ -11872,13 +11902,63 @@
       "line_number": 551,
       "raw": "DOMAIN,gateway.icloud.com",
       "reason": "business-category-correction"
+    },
+    {
+      "source_id": "restore-published-global-media",
+      "category": "global-media",
+      "policy": "国际媒体",
+      "rule_type": "HOST-SUFFIX",
+      "value": "s3-ap-southeast-1.amazonaws.com",
+      "line_number": 88,
+      "raw": "host-suffix,s3-ap-southeast-1.amazonaws.com,国际媒体",
+      "reason": "shared-infrastructure-root"
     }
   ],
   "moved": [
     {
       "source_id": "rulego-ai-supplement",
       "rule_type": "HOST-SUFFIX",
+      "value": "smoot.apple.com",
+      "from_category": "ai",
+      "from_policy": "AI",
+      "to_category": "apple",
+      "to_policy": "苹果服务",
+      "reason": "apple-service"
+    },
+    {
+      "source_id": "rulego-ai-supplement",
+      "rule_type": "HOST",
+      "value": "apple-relay.apple.com",
+      "from_category": "ai",
+      "from_policy": "AI",
+      "to_category": "apple",
+      "to_policy": "苹果服务",
+      "reason": "apple-service"
+    },
+    {
+      "source_id": "rulego-ai-supplement",
+      "rule_type": "HOST-SUFFIX",
       "value": "gateway.icloud.com",
+      "from_category": "ai",
+      "from_policy": "AI",
+      "to_category": "apple",
+      "to_policy": "苹果服务",
+      "reason": "apple-service"
+    },
+    {
+      "source_id": "rulego-ai-supplement",
+      "rule_type": "HOST",
+      "value": "guzzoni.apple.com",
+      "from_category": "ai",
+      "from_policy": "AI",
+      "to_category": "apple",
+      "to_policy": "苹果服务",
+      "reason": "apple-service"
+    },
+    {
+      "source_id": "rulego-ai-supplement",
+      "rule_type": "HOST-SUFFIX",
+      "value": "apps.mzstatic.com",
       "from_category": "ai",
       "from_policy": "AI",
       "to_category": "apple",

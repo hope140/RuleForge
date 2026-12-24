@@ -910,6 +910,19 @@ def resolve_conflicts(audit: AuditResult) -> ResolutionResult:
 
     rejected.update(unresolved_rules)
     resolved = tuple(rule for rule in audit.kept_rules if rule not in rejected)
+    same_cat_suffixes = {
+        (rule.category, rule.policy, rule.value, rule.identity_key[2])
+        for rule in resolved
+        if rule.rule_type == "HOST-SUFFIX"
+    }
+    subsumed_hosts = {
+        rule
+        for rule in resolved
+        if rule.rule_type == "HOST"
+        and (rule.category, rule.policy, rule.value, rule.identity_key[2]) in same_cat_suffixes
+    }
+    if subsumed_hosts:
+        resolved = tuple(rule for rule in resolved if rule not in subsumed_hosts)
     return ResolutionResult(
         tuple(resolved),
         tuple(decisions),
