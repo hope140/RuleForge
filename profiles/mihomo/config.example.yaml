@@ -433,5 +433,5 @@ rules:
   - RULE-SET,proxy,全球加速
   - GEOSITE,cn,DIRECT
   # END RULEFORGE GENERATED RULES
-  - GEOIP,CN,DIRECT,no-resolve
+  - GEOIP,CN,DIRECT
   - MATCH,兜底策略

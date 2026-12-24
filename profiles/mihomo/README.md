@@ -23,7 +23,7 @@
 - 策略选择和 Fake-IP 状态会保存。
 - GeoSite 使用 MetaCubeX 的 `geosite.dat`，每 24 小时自动更新。
 - Proxy Provider 的节点 UDP 默认显式关闭（`override.udp: false`）。只有确认机场服务端和具体节点支持 UDP 后，才应改为 `true`；该设置会影响 provider 下的节点，不等于策略组本身的 UDP 标记。
-- `GEOSITE,cn,DIRECT` 位于明确代理规则之后，用于覆盖 Fake-IP 下无法通过 `GEOIP,CN` 判断的中国域名。
+- `GEOSITE,cn,DIRECT` 位于明确代理规则之后，用于优先按域名覆盖常见中国站点；其后的末尾兜底 `GEOIP,CN,DIRECT` 刻意不带 `no-resolve`（与 QX 模板一致），以便未被 `GEOSITE,cn` 收录的国内业务域名仍可按中国 IP 直连，同时前面 28 个分类规则集仍保持全量 `no-resolve`。
 - 跨分类 specificity 规则会在生成的 `outputs/mihomo/rules.safe.yaml` 中以带策略的显式规则置于业务分类 Rule Provider 之前；示例配置的生成路由区块同步使用该片段，安全分类仍然优先。
 
 控制器目前只允许本机访问。若要改成局域网或公网监听，应先设置随机密钥，并同时限制防火墙和访问来源。
