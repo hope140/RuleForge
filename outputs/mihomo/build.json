@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T02:08:35.833274+00:00",
+  "generated_at_utc": "2026-12-25T17:21:55.881724+00:00",
   "generator_version": "0.1.1",
   "manifest": {
     "schema_version": 1,
@@ -1805,6 +1805,16 @@
         "enabled": true
       },
       {
+        "id": "local-china-direct-windows-processes",
+        "kind": "inline",
+        "format": "clash",
+        "category": "china-direct",
+        "policy": "direct",
+        "url": "local:mihomo-china-direct-windows-processes.list",
+        "parser": "inline",
+        "enabled": true
+      },
+      {
         "id": "local-icloud-cn",
         "kind": "inline",
         "format": "clash",
@@ -2016,16 +2026,16 @@
       }
     ]
   },
-  "source_count": 196,
-  "enabled_source_count": 196,
-  "parsed_rule_count": 14887,
-  "curated_rule_count": 13697,
+  "source_count": 197,
+  "enabled_source_count": 197,
+  "parsed_rule_count": 14905,
+  "curated_rule_count": 13715,
   "curation_drop_count": 1190,
   "curation_move_count": 24,
-  "candidate_kept_rule_count": 14481,
-  "kept_rule_count": 13322,
-  "safe_rule_count": 12920,
-  "resolved_rule_count": 12920,
+  "candidate_kept_rule_count": 14499,
+  "kept_rule_count": 13340,
+  "safe_rule_count": 12938,
+  "resolved_rule_count": 12938,
   "conflicted_rule_count": 1484,
   "duplicate_count": 375,
   "conflict_count": 1578,
@@ -2044,7 +2054,7 @@
   "unresolved_conflict_count": 0,
   "shared_infrastructure_risk_count": 17,
   "resolution": {
-    "resolved_rule_count": 12920,
+    "resolved_rule_count": 12938,
     "rejected_rule_count": 180,
     "resolved_conflict_count": 1578,
     "blackmatrix_preferred_conflict_count": 0,
@@ -2362,8 +2372,8 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 345,
-      "source_count": 6
+      "rule_count": 363,
+      "source_count": 7
     },
     {
       "category": "proxy-exception",
@@ -2672,8 +2682,8 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 340,
-      "source_count": 6
+      "rule_count": 358,
+      "source_count": 7
     },
     {
       "category": "proxy-exception",
@@ -4304,6 +4314,15 @@
       "sha256": "686dd4dd31501ee7a267f646a5e39a9420b0f4dadf8215286f3050342c828658",
       "from_cache": true,
       "rule_count": 1,
+      "issue_count": 0
+    },
+    {
+      "id": "local-china-direct-windows-processes",
+      "url": "local:mihomo-china-direct-windows-processes.list",
+      "resolved_url": "local:mihomo-china-direct-windows-processes.list",
+      "sha256": "70f6a172695aa03e060c96e70d8a569ae72876504f7288d659df8ac4c94742fd",
+      "from_cache": false,
+      "rule_count": 18,
       "issue_count": 0
     },
     {

@@ -37,6 +37,8 @@ class ProfileDNSTests(unittest.TestCase):
         self.assertIn("static=谷歌服务, 全球加速, ", qx)
         self.assertIn("static=GitHub, 全球加速, ", qx)
         self.assertIn("tag=BoxJS重写@chavyleung, update-interval=86400, opt-parser=false, enabled=false", qx)
+        self.assertLess(qx.index("geoip, cn, direct\n"), qx.index("geoip, cn-without-bgp, direct\n"))
+        self.assertLess(qx.index("geoip, cn-without-bgp, direct\n"), qx.index("final, 兜底策略"))
 
 
 class MihomoRegionFilterTests(unittest.TestCase):

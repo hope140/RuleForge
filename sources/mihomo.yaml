@@ -1633,6 +1633,15 @@ sources:
     parser: inline
     enabled: true
 
+  - id: local-china-direct-windows-processes
+    kind: inline
+    format: clash
+    category: china-direct
+    policy: direct
+    url: local:mihomo-china-direct-windows-processes.list
+    parser: inline
+    enabled: true
+
   - id: local-icloud-cn
     kind: inline
     format: clash

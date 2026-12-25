@@ -206,7 +206,22 @@ class PriorityRegressionTests(unittest.TestCase):
                         if result is not None:
                             self.assertNotEqual(result.policy, "direct", host)
                     if target == "mihomo":
-                        for executable in ("qbittorrent.exe", "aria2c.exe"):
+                        for executable in (
+                            "qbittorrent.exe",
+                            "aria2c.exe",
+                            "TinyDL64.exe",
+                            "TinyDL.exe",
+                            "TenioDL.exe",
+                            "DownloadSDKServer.exe",
+                            "Thunder.exe",
+                            "BitComet_x64.exe",
+                            "BaiduNetdisk.exe",
+                            "aDrive.exe",
+                            "QuarkCloudDrive.exe",
+                            "SunloginClient.exe",
+                            "ToDesk_Service.exe",
+                            "localsend_app.exe",
+                        ):
                             result = simulate_route(rules, RouteProbe(process=executable))
                             self.assertIsNotNone(result, executable)
                             self.assertEqual(result.policy, "direct")

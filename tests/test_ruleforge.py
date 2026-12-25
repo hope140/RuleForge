@@ -169,7 +169,7 @@ class RuleForgeTests(unittest.TestCase):
             self.assertEqual(list(root.glob(".ruleforge-backup-*")), [])
 
     def test_manifest_has_unique_seed_sources(self) -> None:
-        expected_counts = {"quantumultx.yaml": 196, "mihomo.yaml": 196}
+        expected_counts = {"quantumultx.yaml": 196, "mihomo.yaml": 197}
         for filename, target in (("quantumultx.yaml", "quantumult-x"), ("mihomo.yaml", "mihomo")):
             manifest, sources = load_manifest(ROOT / "sources" / filename)
             self.assertEqual(manifest["target"], target)
@@ -1693,7 +1693,10 @@ sources:
         self.assertLess(content.index("GEOSITE,openai,AI"), content.index("RULE-SET,alipay,DIRECT"))
         self.assertLess(content.index("RULE-SET,proxy,全球加速"), content.index("GEOSITE,cn,DIRECT"))
         self.assertNotIn("GEOIP,CN,DIRECT,no-resolve", content)
+        self.assertNotIn("GEOIP,CN-WITHOUT-BGP,DIRECT,no-resolve", content)
         self.assertLess(content.index("GEOSITE,cn,DIRECT"), content.index("- GEOIP,CN,DIRECT\n"))
+        self.assertLess(content.index("- GEOIP,CN,DIRECT\n"), content.index("- GEOIP,CN-WITHOUT-BGP,DIRECT\n"))
+        self.assertLess(content.index("- GEOIP,CN-WITHOUT-BGP,DIRECT\n"), content.index("- MATCH,兜底策略"))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,24 @@
+# Windows executable names for domestic downloaders, P2P clients, cloud drives,
+# remote desktop tools, and LAN file transfer utilities.
+# Tencent / WeGame download engines
+PROCESS-NAME,TinyDL64.exe
+PROCESS-NAME,TinyDL.exe
+PROCESS-NAME,TenioDL.exe
+PROCESS-NAME,DownloadSDKServer.exe
+# Domestic downloaders & BT/P2P clients (Windows counterparts of existing china-direct entries)
+PROCESS-NAME,Thunder.exe
+PROCESS-NAME,BitComet.exe
+PROCESS-NAME,BitComet_x64.exe
+PROCESS-NAME,uTorrent.exe
+PROCESS-NAME,transmission-qt.exe
+PROCESS-NAME,Motrix.exe
+# Domestic cloud drives
+PROCESS-NAME,BaiduNetdisk.exe
+PROCESS-NAME,BaiduNetdiskHost.exe
+PROCESS-NAME,aDrive.exe
+PROCESS-NAME,QuarkCloudDrive.exe
+# Domestic remote desktop & LAN transfer tools
+PROCESS-NAME,SunloginClient.exe
+PROCESS-NAME,ToDesk.exe
+PROCESS-NAME,ToDesk_Service.exe
+PROCESS-NAME,localsend_app.exe
