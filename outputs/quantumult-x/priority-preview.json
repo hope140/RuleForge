@@ -2,22 +2,145 @@
   "mode": "preview-only",
   "active": false,
   "target": "quantumult-x",
-  "ordered_overlap_count": 1493,
-  "live_cross_category_count": 633,
-  "discarded_overlap_count": 860,
+  "ordered_overlap_count": 2231,
+  "live_cross_category_count": 1196,
+  "discarded_overlap_count": 1035,
   "apple_contract_gap_count": 0,
-  "actual_policy_mismatch_count": 2,
+  "actual_policy_mismatch_count": 5,
   "preview_candidate_decision_count": 0,
   "preview_candidate_rule_count": 0,
-  "review_required_count": 2,
+  "review_required_count": 5,
   "unwitnessed_count": 0,
   "status_counts": {
-    "enforced": 624,
-    "equivalent-policy": 7,
-    "review-required": 2
+    "enforced": 1181,
+    "equivalent-policy": 10,
+    "review-required": 5
   },
   "override_candidates": [],
   "items": [
+    {
+      "relation": "nested-host-suffix",
+      "confidence": "high",
+      "method": "value-category-contract",
+      "status": "review-required",
+      "disposition_reason": "third-rule-interference",
+      "reason": "Both rules are retained. An explicit value-category override provides the first-match order.",
+      "probe": {
+        "domain": "weather-analytics-events.apple.com",
+        "ip": null,
+        "process": null,
+        "destination_port": null,
+        "inbound_port": null
+      },
+      "expected_rule": {
+        "source_id": "blackmatrix-apple",
+        "category": "apple",
+        "policy": "苹果服务",
+        "rule_type": "HOST-SUFFIX",
+        "value": "apple.com",
+        "line_number": 369
+      },
+      "compared_rule": {
+        "source_id": "blackmatrix-direct",
+        "category": "china-direct",
+        "policy": "direct",
+        "rule_type": "HOST-SUFFIX",
+        "value": "weather-analytics-events.apple.com",
+        "line_number": 200
+      },
+      "actual_rule": {
+        "source_id": "awavenue-ads",
+        "category": "reject",
+        "policy": "reject",
+        "rule_type": "HOST",
+        "value": "weather-analytics-events.apple.com",
+        "line_number": 952
+      },
+      "expected_policy": "苹果服务",
+      "actual_policy": "reject"
+    },
+    {
+      "relation": "host-keyword-overlap",
+      "confidence": "high",
+      "method": "value-category-contract",
+      "status": "review-required",
+      "disposition_reason": "third-rule-interference",
+      "reason": "Both rules are retained. An explicit value-category override provides the first-match order.",
+      "probe": {
+        "domain": "gsp4-cn.ls.apple.com.edgekey.net",
+        "ip": null,
+        "process": null,
+        "destination_port": null,
+        "inbound_port": null
+      },
+      "expected_rule": {
+        "source_id": "blackmatrix-apple",
+        "category": "apple",
+        "policy": "苹果服务",
+        "rule_type": "HOST-SUFFIX",
+        "value": "gsp4-cn.ls.apple.com.edgekey.net",
+        "line_number": 1051
+      },
+      "compared_rule": {
+        "source_id": "blackmatrix-direct",
+        "category": "china-direct",
+        "policy": "direct",
+        "rule_type": "HOST-KEYWORD",
+        "value": "ls.apple.com",
+        "line_number": 223
+      },
+      "actual_rule": {
+        "source_id": "custom-apple-cn",
+        "category": "apple-cn",
+        "policy": "苹果直连",
+        "rule_type": "HOST",
+        "value": "gsp4-cn.ls.apple.com.edgekey.net",
+        "line_number": 9
+      },
+      "expected_policy": "苹果服务",
+      "actual_policy": "苹果直连"
+    },
+    {
+      "relation": "host-keyword-overlap",
+      "confidence": "high",
+      "method": "value-category-contract",
+      "status": "review-required",
+      "disposition_reason": "third-rule-interference",
+      "reason": "Both rules are retained. An explicit value-category override provides the first-match order.",
+      "probe": {
+        "domain": "probe-content.icloud.com.cn",
+        "ip": null,
+        "process": null,
+        "destination_port": null,
+        "inbound_port": null
+      },
+      "expected_rule": {
+        "source_id": "blackmatrix-apple",
+        "category": "apple",
+        "policy": "苹果服务",
+        "rule_type": "HOST-WILDCARD",
+        "value": "*-content.icloud.com.cn",
+        "line_number": 1835
+      },
+      "compared_rule": {
+        "source_id": "blackmatrix-direct",
+        "category": "china-direct",
+        "policy": "direct",
+        "rule_type": "HOST-KEYWORD",
+        "value": "icloud.com",
+        "line_number": 222
+      },
+      "actual_rule": {
+        "source_id": "custom-apple-cn",
+        "category": "apple-cn",
+        "policy": "苹果直连",
+        "rule_type": "HOST-SUFFIX",
+        "value": "icloud.com.cn",
+        "line_number": 4
+      },
+      "expected_policy": "苹果服务",
+      "actual_policy": "苹果直连"
+    },
     {
       "relation": "host-inside-host-suffix",
       "confidence": "medium",
@@ -41,20 +164,20 @@
         "line_number": 16
       },
       "compared_rule": {
-        "source_id": "local-windowsupdate-ctldl-direct",
+        "source_id": "custom-direct-exception",
         "category": "direct-exception",
         "policy": "direct",
         "rule_type": "HOST-SUFFIX",
         "value": "ctldl.windowsupdate.com",
-        "line_number": 1
+        "line_number": 7
       },
       "actual_rule": {
-        "source_id": "local-windowsupdate-ctldl-direct",
+        "source_id": "custom-direct-exception",
         "category": "direct-exception",
         "policy": "direct",
         "rule_type": "HOST-SUFFIX",
         "value": "ctldl.windowsupdate.com",
-        "line_number": 1
+        "line_number": 7
       },
       "expected_policy": "微软服务",
       "actual_policy": "direct"
@@ -82,20 +205,20 @@
         "line_number": 30
       },
       "compared_rule": {
-        "source_id": "local-officecdn-direct",
+        "source_id": "custom-direct-exception",
         "category": "direct-exception",
         "policy": "direct",
         "rule_type": "HOST-SUFFIX",
         "value": "officecdn.microsoft.com",
-        "line_number": 1
+        "line_number": 6
       },
       "actual_rule": {
-        "source_id": "local-officecdn-direct",
+        "source_id": "custom-direct-exception",
         "category": "direct-exception",
         "policy": "direct",
         "rule_type": "HOST-SUFFIX",
         "value": "officecdn.microsoft.com",
-        "line_number": 1
+        "line_number": 6
       },
       "expected_policy": "微软服务",
       "actual_policy": "direct"

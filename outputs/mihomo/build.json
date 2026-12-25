@@ -1,11 +1,32 @@
 {
-  "generated_at_utc": "2026-12-25T17:21:55.881724+00:00",
+  "generated_at_utc": "2026-12-25T17:56:38.847139+00:00",
   "generator_version": "0.1.1",
   "manifest": {
     "schema_version": 1,
     "target": "mihomo",
     "description": "基于 QuanX 业务分类建立的 Mihomo 原生公开分流来源",
     "sources": [
+      {
+        "id": "rulego-direct-plus",
+        "kind": "filter",
+        "format": "surge",
+        "category": "direct-exception",
+        "policy": "direct",
+        "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Direct+.list",
+        "parser": "surge",
+        "enabled": true
+      },
+      {
+        "id": "custom-direct-exception",
+        "kind": "inline",
+        "format": "clash",
+        "category": "direct-exception",
+        "policy": "direct",
+        "url": "local:custom/direct-exception.list",
+        "parser": "inline",
+        "enabled": true,
+        "notes": "Explicit direct exceptions (Steam session hosts, Office CDN, Windows CTL)."
+      },
       {
         "id": "rulego-advertising",
         "kind": "filter",
@@ -15,6 +36,17 @@
         "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Advertising.list",
         "parser": "surge",
         "enabled": true
+      },
+      {
+        "id": "awavenue-ads",
+        "kind": "filter",
+        "format": "clash",
+        "category": "reject",
+        "policy": "reject",
+        "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash-Classical.yaml",
+        "parser": "clash-classical",
+        "enabled": true,
+        "notes": "Active AWAvenue Ads Rule targeting Chinese app splash/SDK/HTTPDNS ads."
       },
       {
         "id": "rulego-tracking",
@@ -89,6 +121,347 @@
         "notes": "作为 AI 交叉来源，按 Mihomo Classical 规则参与统一去重和冲突审计。"
       },
       {
+        "id": "metacubex-ai",
+        "kind": "filter",
+        "format": "domain-set",
+        "category": "ai",
+        "policy": "AI",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list",
+        "parser": "domain-set",
+        "enabled": true,
+        "notes": "Active MetaCubeX/meta-rules-dat non-CN AI domain set."
+      },
+      {
+        "id": "custom-ai",
+        "kind": "inline",
+        "format": "clash",
+        "category": "ai",
+        "policy": "AI",
+        "url": "local:custom/ai.list",
+        "parser": "inline",
+        "enabled": true,
+        "notes": "Custom AI service supplements (Claude, Civitai, Trae, Windsurf, Augment, Poe, HF, etc.)."
+      },
+      {
+        "id": "restore-published-ai",
+        "kind": "inline",
+        "format": "clash",
+        "category": "ai",
+        "policy": "AI",
+        "url": "local:continuity/mihomo-ai-continuity.list",
+        "parser": "inline",
+        "enabled": true
+      },
+      {
+        "id": "blackmatrix-google-voice",
+        "kind": "filter",
+        "format": "clash",
+        "category": "google-voice",
+        "policy": "美国节点",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleVoice/GoogleVoice.yaml",
+        "parser": "clash-classical",
+        "enabled": true
+      },
+      {
+        "id": "blackmatrix-youtube",
+        "kind": "filter",
+        "format": "clash",
+        "category": "youtube",
+        "policy": "YouTube",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.yaml",
+        "parser": "clash-classical",
+        "enabled": true
+      },
+      {
+        "id": "blackmatrix-youtube-music",
+        "kind": "filter",
+        "format": "clash",
+        "category": "youtube",
+        "policy": "YouTube",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTubeMusic/YouTubeMusic.yaml",
+        "parser": "clash-classical",
+        "enabled": true
+      },
+      {
+        "id": "metacubex-youtube",
+        "kind": "filter",
+        "format": "domain-set",
+        "category": "youtube",
+        "policy": "YouTube",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.list",
+        "parser": "domain-set",
+        "enabled": true,
+        "notes": "Active MetaCubeX/meta-rules-dat YouTube domain set."
+      },
+      {
+        "id": "restore-published-youtube",
+        "kind": "inline",
+        "format": "clash",
+        "category": "youtube",
+        "policy": "YouTube",
+        "url": "local:continuity/mihomo-youtube-continuity.list",
+        "parser": "inline",
+        "enabled": true
+      },
+      {
+        "id": "blackmatrix-netflix",
+        "kind": "filter",
+        "format": "clash",
+        "category": "netflix",
+        "policy": "Netflix",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Netflix/Netflix_Classical.yaml",
+        "parser": "clash-classical",
+        "enabled": true
+      },
+      {
+        "id": "metacubex-netflix",
+        "kind": "filter",
+        "format": "domain-set",
+        "category": "netflix",
+        "policy": "Netflix",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.list",
+        "parser": "domain-set",
+        "enabled": true,
+        "notes": "Active MetaCubeX/meta-rules-dat Netflix domain set."
+      },
+      {
+        "id": "custom-netflix",
+        "kind": "inline",
+        "format": "clash",
+        "category": "netflix",
+        "policy": "Netflix",
+        "url": "local:custom/netflix.list",
+        "parser": "inline",
+        "enabled": true,
+        "notes": "Netflix endpoint supplements."
+      },
+      {
+        "id": "restore-published-netflix",
+        "kind": "inline",
+        "format": "clash",
+        "category": "netflix",
+        "policy": "Netflix",
+        "url": "local:continuity/mihomo-netflix-continuity.list",
+        "parser": "inline",
+        "enabled": true
+      },
+      {
+        "id": "blackmatrix-telegram",
+        "kind": "filter",
+        "format": "clash",
+        "category": "telegram",
+        "policy": "电报代理",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram.yaml",
+        "parser": "clash-classical",
+        "enabled": true
+      },
+      {
+        "id": "metacubex-telegram",
+        "kind": "filter",
+        "format": "domain-set",
+        "category": "telegram",
+        "policy": "电报代理",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.list",
+        "parser": "domain-set",
+        "enabled": true,
+        "notes": "Active MetaCubeX/meta-rules-dat Telegram domain set."
+      },
+      {
+        "id": "custom-telegram",
+        "kind": "inline",
+        "format": "clash",
+        "category": "telegram",
+        "policy": "电报代理",
+        "url": "local:custom/telegram.list",
+        "parser": "inline",
+        "enabled": true,
+        "notes": "Third-party Telegram client endpoint supplements."
+      },
+      {
+        "id": "restore-published-telegram",
+        "kind": "inline",
+        "format": "clash",
+        "category": "telegram",
+        "policy": "电报代理",
+        "url": "local:continuity/mihomo-telegram-continuity.list",
+        "parser": "inline",
+        "enabled": true
+      },
+      {
+        "id": "blackmatrix-spotify",
+        "kind": "filter",
+        "format": "clash",
+        "category": "spotify",
+        "policy": "国际媒体",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.yaml",
+        "parser": "clash-classical",
+        "enabled": true
+      },
+      {
+        "id": "metacubex-spotify",
+        "kind": "filter",
+        "format": "domain-set",
+        "category": "spotify",
+        "policy": "国际媒体",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.list",
+        "parser": "domain-set",
+        "enabled": true,
+        "notes": "Active MetaCubeX/meta-rules-dat Spotify domain set."
+      },
+      {
+        "id": "blackmatrix-developer-gitlab",
+        "kind": "filter",
+        "format": "clash",
+        "category": "developer",
+        "policy": "全球加速",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitLab/GitLab.yaml",
+        "parser": "clash-classical",
+        "enabled": true
+      },
+      {
+        "id": "blackmatrix-developer-docker",
+        "kind": "filter",
+        "format": "clash",
+        "category": "developer",
+        "policy": "全球加速",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Docker/Docker.yaml",
+        "parser": "clash-classical",
+        "enabled": true
+      },
+      {
+        "id": "blackmatrix-developer-figma",
+        "kind": "filter",
+        "format": "clash",
+        "category": "developer",
+        "policy": "全球加速",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Figma/Figma.yaml",
+        "parser": "clash-classical",
+        "enabled": true
+      },
+      {
+        "id": "blackmatrix-developer-notion",
+        "kind": "filter",
+        "format": "clash",
+        "category": "developer",
+        "policy": "全球加速",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Notion/Notion.yaml",
+        "parser": "clash-classical",
+        "enabled": true
+      },
+      {
+        "id": "blackmatrix-developer-npmjs",
+        "kind": "filter",
+        "format": "clash",
+        "category": "developer",
+        "policy": "全球加速",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Npmjs/Npmjs.yaml",
+        "parser": "clash-classical",
+        "enabled": true
+      },
+      {
+        "id": "blackmatrix-developer-jetbrains",
+        "kind": "filter",
+        "format": "clash",
+        "category": "developer",
+        "policy": "全球加速",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Jetbrains/Jetbrains.yaml",
+        "parser": "clash-classical",
+        "enabled": true
+      },
+      {
+        "id": "blackmatrix-developer-sourceforge",
+        "kind": "filter",
+        "format": "clash",
+        "category": "developer",
+        "policy": "全球加速",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/SourceForge/SourceForge.yaml",
+        "parser": "clash-classical",
+        "enabled": true
+      },
+      {
+        "id": "blackmatrix-developer-vercel",
+        "kind": "filter",
+        "format": "clash",
+        "category": "developer",
+        "policy": "全球加速",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Vercel/Vercel.yaml",
+        "parser": "clash-classical",
+        "enabled": true
+      },
+      {
+        "id": "blackmatrix-developer-slack",
+        "kind": "filter",
+        "format": "clash",
+        "category": "developer",
+        "policy": "全球加速",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Slack/Slack.yaml",
+        "parser": "clash-classical",
+        "enabled": true
+      },
+      {
+        "id": "restore-published-developer",
+        "kind": "inline",
+        "format": "clash",
+        "category": "developer",
+        "policy": "全球加速",
+        "url": "local:continuity/mihomo-developer-continuity.list",
+        "parser": "inline",
+        "enabled": true
+      },
+      {
+        "id": "blackmatrix-github",
+        "kind": "filter",
+        "format": "clash",
+        "category": "github",
+        "policy": "GitHub",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitHub/GitHub.yaml",
+        "parser": "clash-classical",
+        "enabled": true
+      },
+      {
+        "id": "metacubex-github",
+        "kind": "filter",
+        "format": "domain-set",
+        "category": "github",
+        "policy": "GitHub",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.list",
+        "parser": "domain-set",
+        "enabled": true,
+        "notes": "Active MetaCubeX/meta-rules-dat GitHub domain set."
+      },
+      {
+        "id": "restore-published-github",
+        "kind": "inline",
+        "format": "clash",
+        "category": "github",
+        "policy": "GitHub",
+        "url": "local:continuity/mihomo-github-continuity.list",
+        "parser": "inline",
+        "enabled": true
+      },
+      {
+        "id": "metacubex-apple-cn",
+        "kind": "filter",
+        "format": "domain-set",
+        "category": "apple-cn",
+        "policy": "苹果直连",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-cn.list",
+        "parser": "domain-set",
+        "enabled": true,
+        "notes": "Active MetaCubeX/meta-rules-dat Apple China CDN and domestic update endpoints."
+      },
+      {
+        "id": "custom-apple-cn",
+        "kind": "inline",
+        "format": "clash",
+        "category": "apple-cn",
+        "policy": "苹果直连",
+        "url": "local:custom/apple-cn.list",
+        "parser": "inline",
+        "enabled": true,
+        "notes": "Apple China iCloud CN and domestic CDN supplements."
+      },
+      {
         "id": "blackmatrix-apple",
         "kind": "filter",
         "format": "clash",
@@ -159,133 +532,24 @@
         "enabled": true
       },
       {
-        "id": "blackmatrix-youtube",
-        "kind": "filter",
+        "id": "custom-apple",
+        "kind": "inline",
         "format": "clash",
-        "category": "youtube",
-        "policy": "YouTube",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.yaml",
-        "parser": "clash-classical",
-        "enabled": true
+        "category": "apple",
+        "policy": "苹果服务",
+        "url": "local:custom/apple.list",
+        "parser": "inline",
+        "enabled": true,
+        "notes": "Apple global service, Apple ID, and Private Relay supplements."
       },
       {
-        "id": "blackmatrix-netflix",
-        "kind": "filter",
+        "id": "restore-published-apple",
+        "kind": "inline",
         "format": "clash",
-        "category": "netflix",
-        "policy": "Netflix",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Netflix/Netflix_Classical.yaml",
-        "parser": "clash-classical",
-        "enabled": true
-      },
-      {
-        "id": "blackmatrix-google-voice",
-        "kind": "filter",
-        "format": "clash",
-        "category": "google-voice",
-        "policy": "美国节点",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleVoice/GoogleVoice.yaml",
-        "parser": "clash-classical",
-        "enabled": true
-      },
-      {
-        "id": "blackmatrix-google",
-        "kind": "filter",
-        "format": "clash",
-        "category": "google",
-        "policy": "谷歌服务",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.yaml",
-        "parser": "clash-classical",
-        "enabled": true
-      },
-      {
-        "id": "blackmatrix-google-earth",
-        "kind": "filter",
-        "format": "clash",
-        "category": "google",
-        "policy": "谷歌服务",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleEarth/GoogleEarth.yaml",
-        "parser": "clash-classical",
-        "enabled": true
-      },
-      {
-        "id": "blackmatrix-microsoft",
-        "kind": "filter",
-        "format": "clash",
-        "category": "microsoft",
-        "policy": "微软服务",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.yaml",
-        "parser": "clash-classical",
-        "enabled": true
-      },
-      {
-        "id": "blackmatrix-onedrive",
-        "kind": "filter",
-        "format": "clash",
-        "category": "microsoft",
-        "policy": "微软服务",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OneDrive/OneDrive.yaml",
-        "parser": "clash-classical",
-        "enabled": true
-      },
-      {
-        "id": "blackmatrix-dropbox",
-        "kind": "filter",
-        "format": "clash",
-        "category": "cloud",
-        "policy": "全球加速",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Dropbox/Dropbox.yaml",
-        "parser": "clash-classical",
-        "enabled": true
-      },
-      {
-        "id": "blackmatrix-mega",
-        "kind": "filter",
-        "format": "clash",
-        "category": "cloud",
-        "policy": "全球加速",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/MEGA/MEGA.yaml",
-        "parser": "clash-classical",
-        "enabled": true
-      },
-      {
-        "id": "blackmatrix-bing",
-        "kind": "filter",
-        "format": "clash",
-        "category": "microsoft",
-        "policy": "微软服务",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Bing/Bing.yaml",
-        "parser": "clash-classical",
-        "enabled": true
-      },
-      {
-        "id": "blackmatrix-github",
-        "kind": "filter",
-        "format": "clash",
-        "category": "github",
-        "policy": "GitHub",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitHub/GitHub.yaml",
-        "parser": "clash-classical",
-        "enabled": true
-      },
-      {
-        "id": "blackmatrix-spotify",
-        "kind": "filter",
-        "format": "clash",
-        "category": "spotify",
-        "policy": "国际媒体",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.yaml",
-        "parser": "clash-classical",
-        "enabled": true
-      },
-      {
-        "id": "blackmatrix-telegram",
-        "kind": "filter",
-        "format": "clash",
-        "category": "telegram",
-        "policy": "电报代理",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram.yaml",
-        "parser": "clash-classical",
+        "category": "apple",
+        "policy": "苹果服务",
+        "url": "local:continuity/mihomo-apple-continuity.list",
+        "parser": "inline",
         "enabled": true
       },
       {
@@ -379,93 +643,157 @@
         "enabled": true
       },
       {
-        "id": "blackmatrix-developer-gitlab",
+        "id": "restore-published-social",
+        "kind": "inline",
+        "format": "clash",
+        "category": "social",
+        "policy": "全球加速",
+        "url": "local:continuity/mihomo-social-continuity.list",
+        "parser": "inline",
+        "enabled": true
+      },
+      {
+        "id": "blackmatrix-google",
         "kind": "filter",
         "format": "clash",
-        "category": "developer",
-        "policy": "全球加速",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitLab/GitLab.yaml",
+        "category": "google",
+        "policy": "谷歌服务",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.yaml",
         "parser": "clash-classical",
         "enabled": true
       },
       {
-        "id": "blackmatrix-developer-docker",
+        "id": "blackmatrix-google-earth",
         "kind": "filter",
         "format": "clash",
-        "category": "developer",
-        "policy": "全球加速",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Docker/Docker.yaml",
+        "category": "google",
+        "policy": "谷歌服务",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleEarth/GoogleEarth.yaml",
         "parser": "clash-classical",
         "enabled": true
       },
       {
-        "id": "blackmatrix-developer-figma",
+        "id": "custom-google",
+        "kind": "inline",
+        "format": "clash",
+        "category": "google",
+        "policy": "谷歌服务",
+        "url": "local:custom/google.list",
+        "parser": "inline",
+        "enabled": true,
+        "notes": "Google Drive domain supplements."
+      },
+      {
+        "id": "custom-google-mihomo",
+        "kind": "inline",
+        "format": "clash",
+        "category": "google",
+        "policy": "谷歌服务",
+        "url": "local:custom/google-mihomo.list",
+        "parser": "inline",
+        "enabled": true,
+        "notes": "Mihomo-only Google Drive process rule."
+      },
+      {
+        "id": "restore-published-google",
+        "kind": "inline",
+        "format": "clash",
+        "category": "google",
+        "policy": "谷歌服务",
+        "url": "local:continuity/mihomo-google-continuity.list",
+        "parser": "inline",
+        "enabled": true
+      },
+      {
+        "id": "custom-game-download",
+        "kind": "inline",
+        "format": "clash",
+        "category": "game-download",
+        "policy": "游戏下载",
+        "url": "local:custom/game-download.list",
+        "parser": "inline",
+        "enabled": true,
+        "notes": "Game content CDN and client update hosts (Steam, Epic, Xbox, PSN, Nintendo, Blizzard, EA)."
+      },
+      {
+        "id": "custom-microsoft-download",
+        "kind": "inline",
+        "format": "clash",
+        "category": "microsoft-download",
+        "policy": "微软下载",
+        "url": "local:custom/microsoft-download.list",
+        "parser": "inline",
+        "enabled": true,
+        "notes": "Microsoft Store and shared Windows delivery download host."
+      },
+      {
+        "id": "blackmatrix-microsoft",
         "kind": "filter",
         "format": "clash",
-        "category": "developer",
-        "policy": "全球加速",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Figma/Figma.yaml",
+        "category": "microsoft",
+        "policy": "微软服务",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.yaml",
         "parser": "clash-classical",
         "enabled": true
       },
       {
-        "id": "blackmatrix-developer-notion",
+        "id": "blackmatrix-onedrive",
         "kind": "filter",
         "format": "clash",
-        "category": "developer",
-        "policy": "全球加速",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Notion/Notion.yaml",
+        "category": "microsoft",
+        "policy": "微软服务",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OneDrive/OneDrive.yaml",
         "parser": "clash-classical",
         "enabled": true
       },
       {
-        "id": "blackmatrix-developer-npmjs",
+        "id": "blackmatrix-bing",
         "kind": "filter",
         "format": "clash",
-        "category": "developer",
-        "policy": "全球加速",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Npmjs/Npmjs.yaml",
+        "category": "microsoft",
+        "policy": "微软服务",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Bing/Bing.yaml",
         "parser": "clash-classical",
         "enabled": true
       },
       {
-        "id": "blackmatrix-developer-jetbrains",
+        "id": "restore-published-microsoft",
+        "kind": "inline",
+        "format": "clash",
+        "category": "microsoft",
+        "policy": "微软服务",
+        "url": "local:continuity/mihomo-microsoft-continuity.list",
+        "parser": "inline",
+        "enabled": true
+      },
+      {
+        "id": "blackmatrix-dropbox",
         "kind": "filter",
         "format": "clash",
-        "category": "developer",
+        "category": "cloud",
         "policy": "全球加速",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Jetbrains/Jetbrains.yaml",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Dropbox/Dropbox.yaml",
         "parser": "clash-classical",
         "enabled": true
       },
       {
-        "id": "blackmatrix-developer-sourceforge",
+        "id": "blackmatrix-mega",
         "kind": "filter",
         "format": "clash",
-        "category": "developer",
+        "category": "cloud",
         "policy": "全球加速",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/SourceForge/SourceForge.yaml",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/MEGA/MEGA.yaml",
         "parser": "clash-classical",
         "enabled": true
       },
       {
-        "id": "blackmatrix-developer-vercel",
-        "kind": "filter",
+        "id": "restore-published-cloud",
+        "kind": "inline",
         "format": "clash",
-        "category": "developer",
+        "category": "cloud",
         "policy": "全球加速",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Vercel/Vercel.yaml",
-        "parser": "clash-classical",
-        "enabled": true
-      },
-      {
-        "id": "blackmatrix-developer-slack",
-        "kind": "filter",
-        "format": "clash",
-        "category": "developer",
-        "policy": "全球加速",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Slack/Slack.yaml",
-        "parser": "clash-classical",
+        "url": "local:continuity/mihomo-cloud-continuity.list",
+        "parser": "inline",
         "enabled": true
       },
       {
@@ -619,52 +947,65 @@
         "enabled": true
       },
       {
-        "id": "blackmatrix-youtube-music",
+        "id": "custom-global-media",
+        "kind": "inline",
+        "format": "clash",
+        "category": "global-media",
+        "policy": "国际媒体",
+        "url": "local:custom/global-media.list",
+        "parser": "inline",
+        "enabled": true,
+        "notes": "International media domain supplements."
+      },
+      {
+        "id": "custom-global-media-mihomo",
+        "kind": "inline",
+        "format": "clash",
+        "category": "global-media",
+        "policy": "国际媒体",
+        "url": "local:custom/global-media-mihomo.list",
+        "parser": "inline",
+        "enabled": true,
+        "notes": "Mihomo-only international media process rules."
+      },
+      {
+        "id": "restore-published-global-media",
+        "kind": "inline",
+        "format": "clash",
+        "category": "global-media",
+        "policy": "国际媒体",
+        "url": "local:continuity/mihomo-global-media-continuity.list",
+        "parser": "inline",
+        "enabled": true
+      },
+      {
+        "id": "custom-game-store",
+        "kind": "inline",
+        "format": "clash",
+        "category": "game-store",
+        "policy": "游戏商店",
+        "url": "local:custom/game-store.list",
+        "parser": "inline",
+        "enabled": true,
+        "notes": "Game store, community, and launcher endpoints (Steam, Epic)."
+      },
+      {
+        "id": "blackmatrix-alipay",
         "kind": "filter",
         "format": "clash",
-        "category": "youtube",
-        "policy": "YouTube",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTubeMusic/YouTubeMusic.yaml",
+        "category": "alipay",
+        "policy": "direct",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AliPay/AliPay.yaml",
         "parser": "clash-classical",
         "enabled": true
       },
       {
-        "id": "blackmatrix-china-streaming-bilibili",
+        "id": "blackmatrix-wechat",
         "kind": "filter",
         "format": "clash",
-        "category": "china-streaming",
+        "category": "wechat",
         "policy": "direct",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBili/BiliBili.yaml",
-        "parser": "clash-classical",
-        "enabled": true
-      },
-      {
-        "id": "blackmatrix-china-streaming-youku",
-        "kind": "filter",
-        "format": "clash",
-        "category": "china-streaming",
-        "policy": "direct",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Youku/Youku.yaml",
-        "parser": "clash-classical",
-        "enabled": true
-      },
-      {
-        "id": "blackmatrix-china-streaming-iqiyi",
-        "kind": "filter",
-        "format": "clash",
-        "category": "china-streaming",
-        "policy": "direct",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/iQIYI/iQIYI.yaml",
-        "parser": "clash-classical",
-        "enabled": true
-      },
-      {
-        "id": "blackmatrix-china-streaming-acfun",
-        "kind": "filter",
-        "format": "clash",
-        "category": "china-streaming",
-        "policy": "direct",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AcFun/AcFun.yaml",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/WeChat/WeChat.yaml",
         "parser": "clash-classical",
         "enabled": true
       },
@@ -799,33 +1140,73 @@
         "enabled": true
       },
       {
-        "id": "blackmatrix-alipay",
+        "id": "restore-direct-china-services",
+        "kind": "inline",
+        "format": "clash",
+        "category": "china-services",
+        "policy": "direct",
+        "url": "local:continuity/direct-china-services.list",
+        "parser": "inline",
+        "enabled": true
+      },
+      {
+        "id": "restore-published-china-services",
+        "kind": "inline",
+        "format": "clash",
+        "category": "china-services",
+        "policy": "direct",
+        "url": "local:continuity/mihomo-china-services-continuity.list",
+        "parser": "inline",
+        "enabled": true
+      },
+      {
+        "id": "blackmatrix-china-streaming-bilibili",
         "kind": "filter",
         "format": "clash",
-        "category": "alipay",
+        "category": "china-streaming",
         "policy": "direct",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AliPay/AliPay.yaml",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBili/BiliBili.yaml",
         "parser": "clash-classical",
         "enabled": true
       },
       {
-        "id": "blackmatrix-wechat",
+        "id": "blackmatrix-china-streaming-youku",
         "kind": "filter",
         "format": "clash",
-        "category": "wechat",
+        "category": "china-streaming",
         "policy": "direct",
-        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/WeChat/WeChat.yaml",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Youku/Youku.yaml",
         "parser": "clash-classical",
         "enabled": true
       },
       {
-        "id": "rulego-direct-plus",
+        "id": "blackmatrix-china-streaming-iqiyi",
         "kind": "filter",
-        "format": "surge",
-        "category": "direct-exception",
+        "format": "clash",
+        "category": "china-streaming",
         "policy": "direct",
-        "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Direct+.list",
-        "parser": "surge",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/iQIYI/iQIYI.yaml",
+        "parser": "clash-classical",
+        "enabled": true
+      },
+      {
+        "id": "blackmatrix-china-streaming-acfun",
+        "kind": "filter",
+        "format": "clash",
+        "category": "china-streaming",
+        "policy": "direct",
+        "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AcFun/AcFun.yaml",
+        "parser": "clash-classical",
+        "enabled": true
+      },
+      {
+        "id": "restore-direct-china-streaming",
+        "kind": "inline",
+        "format": "clash",
+        "category": "china-streaming",
+        "policy": "direct",
+        "url": "local:continuity/direct-china-streaming.list",
+        "parser": "inline",
         "enabled": true
       },
       {
@@ -836,6 +1217,38 @@
         "policy": "direct",
         "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Direct/Direct.yaml",
         "parser": "clash-classical",
+        "enabled": true
+      },
+      {
+        "id": "custom-china-direct",
+        "kind": "inline",
+        "format": "clash",
+        "category": "china-direct",
+        "policy": "direct",
+        "url": "local:custom/china-direct.list",
+        "parser": "inline",
+        "enabled": true,
+        "notes": "Domestic direct host supplements."
+      },
+      {
+        "id": "custom-china-direct-windows-processes",
+        "kind": "inline",
+        "format": "clash",
+        "category": "china-direct",
+        "policy": "direct",
+        "url": "local:custom/china-direct-mihomo-processes.list",
+        "parser": "inline",
+        "enabled": true,
+        "notes": "Windows direct downloaders, cloud drives, remote desktop, LAN and mesh tools."
+      },
+      {
+        "id": "restore-direct-china-direct",
+        "kind": "inline",
+        "format": "clash",
+        "category": "china-direct",
+        "policy": "direct",
+        "url": "local:continuity/direct-china-direct.list",
+        "parser": "inline",
         "enabled": true
       },
       {
@@ -857,1235 +1270,70 @@
         "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Proxy.list",
         "parser": "surge",
         "enabled": true
-      },
-      {
-        "id": "local-apple-cma2",
-        "kind": "inline",
-        "format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "url": "inline:HOST,cma2.itunes.apple.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "补充 Apple 的精确 cma2 主机，避免 HOST,cma 规则误以为覆盖了 cma2。"
-      },
-      {
-        "id": "local-tvb-tracking",
-        "kind": "inline",
-        "format": "clash",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "url": "inline:HOST,tvbtracking.azurewebsites.net",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Preserve the existing dedicated TVB endpoint over the shared Azure suffix."
-      },
-      {
-        "id": "local-claude-1",
-        "kind": "inline",
-        "format": "clash",
-        "category": "ai",
-        "policy": "AI",
-        "url": "inline:HOST,cdn.usefathom.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for Claude; preserve existing service coverage."
-      },
-      {
-        "id": "local-claude-2",
-        "kind": "inline",
-        "format": "clash",
-        "category": "ai",
-        "policy": "AI",
-        "url": "inline:HOST-SUFFIX,anthropic.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for Claude; preserve existing service coverage."
-      },
-      {
-        "id": "local-claude-3",
-        "kind": "inline",
-        "format": "clash",
-        "category": "ai",
-        "policy": "AI",
-        "url": "inline:HOST-SUFFIX,claude.ai",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for Claude; preserve existing service coverage."
-      },
-      {
-        "id": "local-civitai-1",
-        "kind": "inline",
-        "format": "clash",
-        "category": "ai",
-        "policy": "AI",
-        "url": "inline:HOST-SUFFIX,civitai.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for Civitai; preserve existing service coverage."
-      },
-      {
-        "id": "local-apple-id-1",
-        "kind": "inline",
-        "format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "url": "inline:HOST,appleid.apple.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for AppleID; preserve existing service coverage."
-      },
-      {
-        "id": "local-apple-id-2",
-        "kind": "inline",
-        "format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "url": "inline:HOST,appleid.cdn-apple.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for AppleID; preserve existing service coverage."
-      },
-      {
-        "id": "local-apple-id-3",
-        "kind": "inline",
-        "format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "url": "inline:HOST,gsa.apple.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for AppleID; preserve existing service coverage."
-      },
-      {
-        "id": "local-apple-id-4",
-        "kind": "inline",
-        "format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "url": "inline:HOST,idmsa.apple.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for AppleID; preserve existing service coverage."
-      },
-      {
-        "id": "local-apple-mail-1",
-        "kind": "inline",
-        "format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "url": "inline:HOST-SUFFIX,mail.icloud.com.cn",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for AppleMail; preserve existing service coverage."
-      },
-      {
-        "id": "local-apple-mail-2",
-        "kind": "inline",
-        "format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "url": "inline:HOST-SUFFIX,mail.me.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for AppleMail; preserve existing service coverage."
-      },
-      {
-        "id": "local-google-drive-1",
-        "kind": "inline",
-        "format": "clash",
-        "category": "google",
-        "policy": "谷歌服务",
-        "url": "inline:HOST,www.googleapis.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for GoogleDrive; preserve existing service coverage."
-      },
-      {
-        "id": "local-google-drive-2",
-        "kind": "inline",
-        "format": "clash",
-        "category": "google",
-        "policy": "谷歌服务",
-        "url": "inline:HOST-SUFFIX,docs.google.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for GoogleDrive; preserve existing service coverage."
-      },
-      {
-        "id": "local-google-drive-3",
-        "kind": "inline",
-        "format": "clash",
-        "category": "google",
-        "policy": "谷歌服务",
-        "url": "inline:HOST-SUFFIX,drive.google.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for GoogleDrive; preserve existing service coverage."
-      },
-      {
-        "id": "local-google-drive-4",
-        "kind": "inline",
-        "format": "clash",
-        "category": "google",
-        "policy": "谷歌服务",
-        "url": "inline:HOST-SUFFIX,googledrive.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for GoogleDrive; preserve existing service coverage."
-      },
-      {
-        "id": "local-google-drive-5",
-        "kind": "inline",
-        "format": "clash",
-        "category": "google",
-        "policy": "谷歌服务",
-        "url": "inline:HOST-SUFFIX,googleusercontent.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for GoogleDrive; preserve existing service coverage."
-      },
-      {
-        "id": "local-google-drive-6",
-        "kind": "inline",
-        "format": "clash",
-        "category": "google",
-        "policy": "谷歌服务",
-        "url": "inline:PROCESS-NAME,BackupandSync",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for GoogleDrive; preserve existing service coverage."
-      },
-      {
-        "id": "local-global-media-bilibili-intl-1",
-        "kind": "inline",
-        "format": "clash",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "url": "inline:HOST-SUFFIX,bilibili.tv",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for BiliBiliIntl; preserve existing service coverage."
-      },
-      {
-        "id": "local-global-media-bilibili-intl-2",
-        "kind": "inline",
-        "format": "clash",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "url": "inline:PROCESS-NAME,com.bstar.intl",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for BiliBiliIntl; preserve existing service coverage."
-      },
-      {
-        "id": "local-global-media-paramount-plus-1",
-        "kind": "inline",
-        "format": "clash",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "url": "inline:HOST,cbsi.live.ott.irdeto.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for ParamountPlus; preserve existing service coverage."
-      },
-      {
-        "id": "local-global-media-paramount-plus-2",
-        "kind": "inline",
-        "format": "clash",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "url": "inline:HOST,cbsplaylistserver.aws.syncbak.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for ParamountPlus; preserve existing service coverage."
-      },
-      {
-        "id": "local-global-media-paramount-plus-3",
-        "kind": "inline",
-        "format": "clash",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "url": "inline:HOST,cbsservice.aws.syncbak.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for ParamountPlus; preserve existing service coverage."
-      },
-      {
-        "id": "local-global-media-paramount-plus-4",
-        "kind": "inline",
-        "format": "clash",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "url": "inline:HOST,link.theplatform.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for ParamountPlus; preserve existing service coverage."
-      },
-      {
-        "id": "local-global-media-paramount-plus-5",
-        "kind": "inline",
-        "format": "clash",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "url": "inline:HOST-SUFFIX,cbsaavideo.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for ParamountPlus; preserve existing service coverage."
-      },
-      {
-        "id": "local-global-media-paramount-plus-6",
-        "kind": "inline",
-        "format": "clash",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "url": "inline:HOST-SUFFIX,cbsi.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for ParamountPlus; preserve existing service coverage."
-      },
-      {
-        "id": "local-global-media-paramount-plus-7",
-        "kind": "inline",
-        "format": "clash",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "url": "inline:HOST-SUFFIX,cbsivideo.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for ParamountPlus; preserve existing service coverage."
-      },
-      {
-        "id": "local-global-media-paramount-plus-8",
-        "kind": "inline",
-        "format": "clash",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "url": "inline:HOST-SUFFIX,paramountplus.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for ParamountPlus; preserve existing service coverage."
-      },
-      {
-        "id": "local-global-media-paramount-plus-9",
-        "kind": "inline",
-        "format": "clash",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "url": "inline:HOST-SUFFIX,pplusstatic.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for ParamountPlus; preserve existing service coverage."
-      },
-      {
-        "id": "local-global-media-peacock-1",
-        "kind": "inline",
-        "format": "clash",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "url": "inline:HOST-SUFFIX,peacocktv.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Migration supplement for Peacock; preserve existing service coverage."
-      },
-      {
-        "id": "local-alias-apple-events-akamaized-net",
-        "kind": "inline",
-        "format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "url": "inline:HOST,apple-events.akamaized.net",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Preserve a dedicated service alias present before the upstream migration."
-      },
-      {
-        "id": "local-alias-cdn-apple-mapkit-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "url": "inline:HOST-SUFFIX,cdn-apple-mapkit.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Preserve a dedicated service alias present before the upstream migration."
-      },
-      {
-        "id": "local-alias-gsp4-cn-ls-apple-com-edgekey-net",
-        "kind": "inline",
-        "format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "url": "inline:HOST,gsp4-cn.ls.apple.com.edgekey.net",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Preserve a dedicated service alias present before the upstream migration."
-      },
-      {
-        "id": "local-alias-lookup-api-apple-com-edgekey-net",
-        "kind": "inline",
-        "format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "url": "inline:HOST,lookup-api.apple.com.edgekey.net",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Preserve a dedicated service alias present before the upstream migration."
-      },
-      {
-        "id": "local-alias-www-apple-com-edgekey-net",
-        "kind": "inline",
-        "format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "url": "inline:HOST,www.apple.com.edgekey.net",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Preserve a dedicated service alias present before the upstream migration."
-      },
-      {
-        "id": "local-alias-e16991-b-akamaiedge-net",
-        "kind": "inline",
-        "format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "url": "inline:HOST,e16991.b.akamaiedge.net",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Preserve a dedicated service alias present before the upstream migration."
-      },
-      {
-        "id": "local-alias-ls-apple-com-edgesuite-net",
-        "kind": "inline",
-        "format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "url": "inline:HOST-SUFFIX,ls.apple.com.edgesuite.net",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Preserve a dedicated service alias present before the upstream migration."
-      },
-      {
-        "id": "local-alias-e13252-dscg-akamaiedge-net",
-        "kind": "inline",
-        "format": "clash",
-        "category": "netflix",
-        "policy": "Netflix",
-        "url": "inline:HOST,e13252.dscg.akamaiedge.net",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Preserve a dedicated service alias present before the upstream migration."
-      },
-      {
-        "id": "local-alias-h-netflix-online-metrix-net",
-        "kind": "inline",
-        "format": "clash",
-        "category": "netflix",
-        "policy": "Netflix",
-        "url": "inline:HOST,h-netflix.online-metrix.net",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Preserve a dedicated service alias present before the upstream migration."
-      },
-      {
-        "id": "local-alias-api-imem-app",
-        "kind": "inline",
-        "format": "clash",
-        "category": "telegram",
-        "policy": "电报代理",
-        "url": "inline:HOST,api.imem.app",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Preserve a dedicated service alias present before the upstream migration."
-      },
-      {
-        "id": "local-alias-api-swiftgram-app",
-        "kind": "inline",
-        "format": "clash",
-        "category": "telegram",
-        "policy": "电报代理",
-        "url": "inline:HOST,api.swiftgram.app",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Preserve a dedicated service alias present before the upstream migration."
-      },
-      {
-        "id": "local-alias-mbrx-app",
-        "kind": "inline",
-        "format": "clash",
-        "category": "telegram",
-        "policy": "电报代理",
-        "url": "inline:HOST-SUFFIX,mbrx.app",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Preserve a dedicated service alias present before the upstream migration."
-      },
-      {
-        "id": "local-alias-i-joox-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "url": "inline:HOST-SUFFIX,i-joox.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Preserve a dedicated service alias present before the upstream migration."
-      },
-      {
-        "id": "local-alias-sanook-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "url": "inline:HOST-SUFFIX,sanook.com",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Preserve a dedicated service alias present before the upstream migration."
-      },
-      {
-        "id": "local-alias-live-mediashield-ava-hulustream-com-akamaized-net",
-        "kind": "inline",
-        "format": "clash",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "url": "inline:HOST,live-mediashield-ava-hulustream-com.akamaized.net",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Preserve a dedicated service alias present before the upstream migration."
-      },
-      {
-        "id": "local-apple-apple-relay-cloudflare-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "url": "inline:HOST,apple-relay.cloudflare.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-apple-cp4-cloudflare-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "url": "inline:HOST,cp4.cloudflare.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-direct-exception-steam-connection-managers",
-        "kind": "inline",
-        "format": "clash",
-        "category": "direct-exception",
-        "policy": "direct",
-        "url": "inline:HOST-WILDCARD,cmp*.steamserver.net",
-        "parser": "inline",
-        "enabled": true,
-        "notes": "Steam Connection Manager hosts listed by the Steam server directory."
-      },
-      {
-        "id": "local-direct-exception-steam-external-connection-managers",
-        "kind": "inline",
-        "format": "clash",
-        "category": "direct-exception",
-        "policy": "direct",
-        "url": "inline:HOST-WILDCARD,ext*.steamserver.net",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-steampowered-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST-SUFFIX,steampowered.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-steamusercontent-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST-SUFFIX,steamusercontent.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-steamcommunity-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST-SUFFIX,steamcommunity.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-steamgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST-SUFFIX,steamgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-steamstatic-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST-SUFFIX,steamstatic.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-store-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST-SUFFIX,store.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-accounts-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST-SUFFIX,accounts.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST,epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-www-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST,www.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-account-public-service-prod03-ol-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST,account-public-service-prod03.ol.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-launcher-public-service-prod06-ol-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST,launcher-public-service-prod06.ol.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-entitlement-public-service-prod08-ol-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST,entitlement-public-service-prod08.ol.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-catalog-public-service-prod06-ol-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST,catalog-public-service-prod06.ol.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-orderprocessor-public-service-ecomprod01-ol-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST,orderprocessor-public-service-ecomprod01.ol.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-launcherwaitingroom-public-service-prod06-ol-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST,launcherwaitingroom-public-service-prod06.ol.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-launcher-website-prod07-ol-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST,launcher-website-prod07.ol.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-accounts-launcher-website-prod07-ol-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST,accounts.launcher-website-prod07.ol.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-accountportal-website-prod07-ol-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST,accountportal-website-prod07.ol.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-static-assets-prod-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST,static-assets-prod.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-store-site-backend-static-ak-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST,store-site-backend-static.ak.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-store-content-ak-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST,store-content.ak.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-library-service-live-use1a-on-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST,library-service.live.use1a.on.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-store-datastorage-public-service-liveegs-live-use1a-on-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-store",
-        "policy": "游戏商店",
-        "url": "inline:HOST,datastorage-public-service-liveegs.live.use1a.on.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-microsoft-download-delivery",
-        "kind": "inline",
-        "format": "clash",
-        "category": "microsoft-download",
-        "policy": "微软下载",
-        "url": "inline:HOST-SUFFIX,dl.delivery.mp.microsoft.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-download-xbox-cdn",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-download",
-        "policy": "游戏下载",
-        "url": "local:game-download-xbox.list",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-ai-trae-marscode",
-        "kind": "inline",
-        "format": "clash",
-        "category": "ai",
-        "policy": "AI",
-        "url": "local:ai-trae-marscode.list",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-download-steamcontent-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-download",
-        "policy": "游戏下载",
-        "url": "inline:HOST-SUFFIX,steamcontent.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-download-dl-steam-clngaa-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-download",
-        "policy": "游戏下载",
-        "url": "inline:HOST,dl.steam.clngaa.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-download-st-dl-eccdnx-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-download",
-        "policy": "游戏下载",
-        "url": "inline:HOST,st.dl.eccdnx.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-download-steampipe-akamaized-net",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-download",
-        "policy": "游戏下载",
-        "url": "inline:HOST,steampipe.akamaized.net",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-download-client-update-steamstatic-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-download",
-        "policy": "游戏下载",
-        "url": "inline:HOST,client-update.steamstatic.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-download-client-update-fastly-steamstatic-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-download",
-        "policy": "游戏下载",
-        "url": "inline:HOST,client-update.fastly.steamstatic.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-download-client-update-akamai-steamstatic-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-download",
-        "policy": "游戏下载",
-        "url": "inline:HOST,client-update.akamai.steamstatic.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-download-download-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-download",
-        "policy": "游戏下载",
-        "url": "inline:HOST,download.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-download-download2-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-download",
-        "policy": "游戏下载",
-        "url": "inline:HOST,download2.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-download-download3-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-download",
-        "policy": "游戏下载",
-        "url": "inline:HOST,download3.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-download-download4-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-download",
-        "policy": "游戏下载",
-        "url": "inline:HOST,download4.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-download-fastly-download-epicgames-com",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-download",
-        "policy": "游戏下载",
-        "url": "inline:HOST,fastly-download.epicgames.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-game-download-epicgames-download1-akamaized-net",
-        "kind": "inline",
-        "format": "clash",
-        "category": "game-download",
-        "policy": "游戏下载",
-        "url": "inline:HOST,epicgames-download1.akamaized.net",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-china-direct-qbittorrent-exe",
-        "kind": "inline",
-        "format": "clash",
-        "category": "china-direct",
-        "policy": "direct",
-        "url": "inline:PROCESS-NAME,qbittorrent.exe",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-china-direct-aria2c-exe",
-        "kind": "inline",
-        "format": "clash",
-        "category": "china-direct",
-        "policy": "direct",
-        "url": "inline:PROCESS-NAME,aria2c.exe",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-china-direct-windows-processes",
-        "kind": "inline",
-        "format": "clash",
-        "category": "china-direct",
-        "policy": "direct",
-        "url": "local:mihomo-china-direct-windows-processes.list",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-icloud-cn",
-        "kind": "inline",
-        "format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "url": "inline:HOST-SUFFIX,icloud.cn",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-windows-search-cn",
-        "kind": "inline",
-        "format": "clash",
-        "category": "china-direct",
-        "policy": "direct",
-        "url": "inline:HOST-SUFFIX,cn.windowssearch.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-skk-127",
-        "kind": "inline",
-        "format": "clash",
-        "category": "china-direct",
-        "policy": "direct",
-        "url": "inline:HOST,127.skk.moe",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "restore-published-ai",
-        "kind": "inline",
-        "format": "clash",
-        "category": "ai",
-        "policy": "AI",
-        "url": "local:mihomo-ai-continuity.list",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "restore-published-github",
-        "kind": "inline",
-        "format": "clash",
-        "category": "github",
-        "policy": "GitHub",
-        "url": "local:mihomo-github-continuity.list",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "restore-published-google",
-        "kind": "inline",
-        "format": "clash",
-        "category": "google",
-        "policy": "谷歌服务",
-        "url": "local:mihomo-google-continuity.list",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "restore-published-netflix",
-        "kind": "inline",
-        "format": "clash",
-        "category": "netflix",
-        "policy": "Netflix",
-        "url": "local:mihomo-netflix-continuity.list",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "restore-published-telegram",
-        "kind": "inline",
-        "format": "clash",
-        "category": "telegram",
-        "policy": "电报代理",
-        "url": "local:mihomo-telegram-continuity.list",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-officecdn-direct",
-        "kind": "inline",
-        "format": "clash",
-        "category": "direct-exception",
-        "policy": "direct",
-        "url": "inline:HOST-SUFFIX,officecdn.microsoft.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "local-windowsupdate-ctldl-direct",
-        "kind": "inline",
-        "format": "clash",
-        "category": "direct-exception",
-        "policy": "direct",
-        "url": "inline:HOST-SUFFIX,ctldl.windowsupdate.com",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "restore-direct-china-direct",
-        "kind": "inline",
-        "format": "clash",
-        "category": "china-direct",
-        "policy": "direct",
-        "url": "local:direct-china-direct.list",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "restore-direct-china-services",
-        "kind": "inline",
-        "format": "clash",
-        "category": "china-services",
-        "policy": "direct",
-        "url": "local:direct-china-services.list",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "restore-direct-china-streaming",
-        "kind": "inline",
-        "format": "clash",
-        "category": "china-streaming",
-        "policy": "direct",
-        "url": "local:direct-china-streaming.list",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "restore-published-apple",
-        "kind": "inline",
-        "format": "clash",
-        "category": "apple",
-        "policy": "苹果服务",
-        "url": "local:mihomo-apple-continuity.list",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "restore-published-cloud",
-        "kind": "inline",
-        "format": "clash",
-        "category": "cloud",
-        "policy": "全球加速",
-        "url": "local:mihomo-cloud-continuity.list",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "restore-published-developer",
-        "kind": "inline",
-        "format": "clash",
-        "category": "developer",
-        "policy": "全球加速",
-        "url": "local:mihomo-developer-continuity.list",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "restore-published-global-media",
-        "kind": "inline",
-        "format": "clash",
-        "category": "global-media",
-        "policy": "国际媒体",
-        "url": "local:mihomo-global-media-continuity.list",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "restore-published-microsoft",
-        "kind": "inline",
-        "format": "clash",
-        "category": "microsoft",
-        "policy": "微软服务",
-        "url": "local:mihomo-microsoft-continuity.list",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "restore-published-social",
-        "kind": "inline",
-        "format": "clash",
-        "category": "social",
-        "policy": "全球加速",
-        "url": "local:mihomo-social-continuity.list",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "restore-published-china-services",
-        "kind": "inline",
-        "format": "clash",
-        "category": "china-services",
-        "policy": "direct",
-        "url": "local:mihomo-china-services-continuity.list",
-        "parser": "inline",
-        "enabled": true
-      },
-      {
-        "id": "restore-published-youtube",
-        "kind": "inline",
-        "format": "clash",
-        "category": "youtube",
-        "policy": "YouTube",
-        "url": "local:mihomo-youtube-continuity.list",
-        "parser": "inline",
-        "enabled": true
       }
     ]
   },
-  "source_count": 197,
-  "enabled_source_count": 197,
-  "parsed_rule_count": 14905,
-  "curated_rule_count": 13715,
-  "curation_drop_count": 1190,
-  "curation_move_count": 24,
-  "candidate_kept_rule_count": 14499,
-  "kept_rule_count": 13340,
-  "safe_rule_count": 12938,
-  "resolved_rule_count": 12938,
-  "conflicted_rule_count": 1484,
-  "duplicate_count": 375,
-  "conflict_count": 1578,
-  "resolved_conflict_count": 1578,
+  "source_count": 124,
+  "enabled_source_count": 124,
+  "parsed_rule_count": 16675,
+  "curated_rule_count": 15464,
+  "curation_drop_count": 1211,
+  "curation_move_count": 30,
+  "candidate_kept_rule_count": 15747,
+  "kept_rule_count": 14571,
+  "safe_rule_count": 14110,
+  "resolved_rule_count": 14110,
+  "conflicted_rule_count": 2104,
+  "duplicate_count": 893,
+  "conflict_count": 2349,
+  "resolved_conflict_count": 2349,
   "blackmatrix_preferred_conflict_count": 0,
   "source_preferred_conflict_count": 0,
   "direct_preferred_conflict_count": 0,
   "specific_preferred_conflict_count": 0,
-  "category_preferred_conflict_count": 114,
-  "value_category_preferred_conflict_count": 57,
-  "protective_reject_conflict_count": 13,
+  "category_preferred_conflict_count": 129,
+  "value_category_preferred_conflict_count": 67,
+  "protective_reject_conflict_count": 28,
   "fallback_conflict_count": 0,
-  "ordered_overlap_count": 1394,
-  "routing_constraint_count": 1394,
+  "ordered_overlap_count": 2124,
+  "routing_constraint_count": 2124,
   "priority_override_rule_count": 75,
   "unresolved_conflict_count": 0,
   "shared_infrastructure_risk_count": 17,
   "resolution": {
-    "resolved_rule_count": 12938,
-    "rejected_rule_count": 180,
-    "resolved_conflict_count": 1578,
+    "resolved_rule_count": 14110,
+    "rejected_rule_count": 218,
+    "resolved_conflict_count": 2349,
     "blackmatrix_preferred_conflict_count": 0,
     "source_preferred_conflict_count": 0,
     "direct_preferred_conflict_count": 0,
     "specific_preferred_conflict_count": 0,
-    "category_preferred_conflict_count": 114,
-    "value_category_preferred_conflict_count": 57,
-    "protective_reject_conflict_count": 13,
+    "category_preferred_conflict_count": 129,
+    "value_category_preferred_conflict_count": 67,
+    "protective_reject_conflict_count": 28,
     "fallback_conflict_count": 0,
     "priority_override_rule_count": 75,
-    "ordered_overlap_count": 1394,
+    "ordered_overlap_count": 2124,
     "unresolved_conflict_count": 0
   },
   "priority_preview": {
     "mode": "preview-only",
     "active": false,
     "target": "mihomo",
-    "ordered_overlap_count": 1394,
-    "live_cross_category_count": 561,
-    "discarded_overlap_count": 833,
+    "ordered_overlap_count": 2124,
+    "live_cross_category_count": 1169,
+    "discarded_overlap_count": 955,
     "apple_contract_gap_count": 0,
-    "actual_policy_mismatch_count": 0,
+    "actual_policy_mismatch_count": 2,
     "preview_candidate_decision_count": 0,
     "preview_candidate_rule_count": 0,
-    "review_required_count": 0,
+    "review_required_count": 2,
     "unwitnessed_count": 0,
     "status_counts": {
-      "enforced": 553,
+      "enforced": 1154,
       "enforced-by-specific-service-rule": 2,
-      "equivalent-policy": 6
+      "equivalent-policy": 11,
+      "review-required": 2
     }
   },
   "candidate_categories": [
@@ -2098,7 +1346,7 @@
         "direct"
       ],
       "rule_count": 25,
-      "source_count": 5
+      "source_count": 2
     },
     {
       "category": "reject",
@@ -2108,8 +1356,8 @@
       "policies": [
         "reject"
       ],
-      "rule_count": 974,
-      "source_count": 1
+      "rule_count": 1892,
+      "source_count": 2
     },
     {
       "category": "privacy",
@@ -2119,7 +1367,7 @@
       "policies": [
         "reject"
       ],
-      "rule_count": 87,
+      "rule_count": 78,
       "source_count": 1
     },
     {
@@ -2130,8 +1378,8 @@
       "policies": [
         "AI"
       ],
-      "rule_count": 244,
-      "source_count": 10
+      "rule_count": 389,
+      "source_count": 9
     },
     {
       "category": "google-voice",
@@ -2152,7 +1400,7 @@
       "policies": [
         "YouTube"
       ],
-      "rule_count": 185,
+      "rule_count": 187,
       "source_count": 3
     },
     {
@@ -2175,7 +1423,7 @@
         "电报代理"
       ],
       "rule_count": 74,
-      "source_count": 2
+      "source_count": 3
     },
     {
       "category": "spotify",
@@ -2185,8 +1433,8 @@
       "policies": [
         "国际媒体"
       ],
-      "rule_count": 30,
-      "source_count": 1
+      "rule_count": 39,
+      "source_count": 2
     },
     {
       "category": "developer",
@@ -2207,7 +1455,18 @@
       "policies": [
         "GitHub"
       ],
-      "rule_count": 72,
+      "rule_count": 73,
+      "source_count": 3
+    },
+    {
+      "category": "apple-cn",
+      "file": "outputs/mihomo/categories/candidates/apple-cn.list",
+      "filename": "apple-cn.list",
+      "policy": "苹果直连",
+      "policies": [
+        "苹果直连"
+      ],
+      "rule_count": 175,
       "source_count": 2
     },
     {
@@ -2218,8 +1477,8 @@
       "policies": [
         "苹果服务"
       ],
-      "rule_count": 1666,
-      "source_count": 20
+      "rule_count": 1662,
+      "source_count": 9
     },
     {
       "category": "social",
@@ -2241,7 +1500,7 @@
         "谷歌服务"
       ],
       "rule_count": 1103,
-      "source_count": 6
+      "source_count": 4
     },
     {
       "category": "game-download",
@@ -2251,8 +1510,8 @@
       "policies": [
         "游戏下载"
       ],
-      "rule_count": 22,
-      "source_count": 14
+      "rule_count": 29,
+      "source_count": 1
     },
     {
       "category": "microsoft-download",
@@ -2318,7 +1577,7 @@
         "游戏商店"
       ],
       "rule_count": 23,
-      "source_count": 23
+      "source_count": 1
     },
     {
       "category": "alipay",
@@ -2328,7 +1587,7 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 12,
+      "rule_count": 21,
       "source_count": 1
     },
     {
@@ -2339,7 +1598,7 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 20,
+      "rule_count": 31,
       "source_count": 1
     },
     {
@@ -2350,7 +1609,7 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 4970,
+      "rule_count": 4955,
       "source_count": 14
     },
     {
@@ -2361,7 +1620,7 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 238,
+      "rule_count": 233,
       "source_count": 5
     },
     {
@@ -2372,8 +1631,8 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 363,
-      "source_count": 7
+      "rule_count": 367,
+      "source_count": 4
     },
     {
       "category": "proxy-exception",
@@ -2408,7 +1667,7 @@
         "direct"
       ],
       "rule_count": 24,
-      "source_count": 5
+      "source_count": 2
     },
     {
       "category": "reject",
@@ -2418,8 +1677,8 @@
       "policies": [
         "reject"
       ],
-      "rule_count": 974,
-      "source_count": 1
+      "rule_count": 1871,
+      "source_count": 2
     },
     {
       "category": "privacy",
@@ -2429,7 +1688,7 @@
       "policies": [
         "reject"
       ],
-      "rule_count": 87,
+      "rule_count": 75,
       "source_count": 1
     },
     {
@@ -2440,8 +1699,8 @@
       "policies": [
         "AI"
       ],
-      "rule_count": 192,
-      "source_count": 10
+      "rule_count": 311,
+      "source_count": 9
     },
     {
       "category": "google-voice",
@@ -2462,7 +1721,7 @@
       "policies": [
         "YouTube"
       ],
-      "rule_count": 185,
+      "rule_count": 187,
       "source_count": 3
     },
     {
@@ -2485,7 +1744,7 @@
         "电报代理"
       ],
       "rule_count": 74,
-      "source_count": 2
+      "source_count": 3
     },
     {
       "category": "spotify",
@@ -2495,8 +1754,8 @@
       "policies": [
         "国际媒体"
       ],
-      "rule_count": 30,
-      "source_count": 1
+      "rule_count": 35,
+      "source_count": 2
     },
     {
       "category": "developer",
@@ -2517,7 +1776,18 @@
       "policies": [
         "GitHub"
       ],
-      "rule_count": 67,
+      "rule_count": 66,
+      "source_count": 3
+    },
+    {
+      "category": "apple-cn",
+      "file": "outputs/mihomo/categories/safe/apple-cn.list",
+      "filename": "apple-cn.list",
+      "policy": "苹果直连",
+      "policies": [
+        "苹果直连"
+      ],
+      "rule_count": 174,
       "source_count": 2
     },
     {
@@ -2528,8 +1798,8 @@
       "policies": [
         "苹果服务"
       ],
-      "rule_count": 1652,
-      "source_count": 18
+      "rule_count": 1641,
+      "source_count": 9
     },
     {
       "category": "social",
@@ -2550,8 +1820,8 @@
       "policies": [
         "谷歌服务"
       ],
-      "rule_count": 919,
-      "source_count": 6
+      "rule_count": 917,
+      "source_count": 5
     },
     {
       "category": "game-download",
@@ -2561,8 +1831,8 @@
       "policies": [
         "游戏下载"
       ],
-      "rule_count": 22,
-      "source_count": 14
+      "rule_count": 29,
+      "source_count": 1
     },
     {
       "category": "microsoft-download",
@@ -2583,8 +1853,8 @@
       "policies": [
         "微软服务"
       ],
-      "rule_count": 726,
-      "source_count": 3
+      "rule_count": 725,
+      "source_count": 4
     },
     {
       "category": "cloud",
@@ -2628,7 +1898,7 @@
         "游戏商店"
       ],
       "rule_count": 23,
-      "source_count": 23
+      "source_count": 1
     },
     {
       "category": "alipay",
@@ -2638,7 +1908,7 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 12,
+      "rule_count": 21,
       "source_count": 1
     },
     {
@@ -2649,7 +1919,7 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 19,
+      "rule_count": 29,
       "source_count": 1
     },
     {
@@ -2660,7 +1930,7 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 4935,
+      "rule_count": 4920,
       "source_count": 14
     },
     {
@@ -2671,7 +1941,7 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 212,
+      "rule_count": 207,
       "source_count": 5
     },
     {
@@ -2682,8 +1952,8 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 358,
-      "source_count": 7
+      "rule_count": 357,
+      "source_count": 4
     },
     {
       "category": "proxy-exception",
@@ -2704,7 +1974,7 @@
       "policies": [
         "全球加速"
       ],
-      "rule_count": 371,
+      "rule_count": 368,
       "source_count": 2
     }
   ],
@@ -2742,12 +2012,39 @@
   "fetch_error_count": 0,
   "sources": [
     {
+      "id": "rulego-direct-plus",
+      "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Direct+.list",
+      "resolved_url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Direct+.list",
+      "sha256": "467d7173ed8d0541ed2436c0f686aee63b8850c0f1452469a7c8439f542cfd32",
+      "from_cache": true,
+      "rule_count": 21,
+      "issue_count": 0
+    },
+    {
+      "id": "custom-direct-exception",
+      "url": "local:custom/direct-exception.list",
+      "resolved_url": "local:custom/direct-exception.list",
+      "sha256": "a72fd93f68e2e5ab2d40817979023e029ad30faa7332f21f05e2e80cc836e073",
+      "from_cache": false,
+      "rule_count": 4,
+      "issue_count": 0
+    },
+    {
       "id": "rulego-advertising",
       "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Advertising.list",
       "resolved_url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Advertising.list",
       "sha256": "2536aacb61b0d40b205d459df7f9beac4e3c0e23744a963e111a6147fabc8cc9",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 976,
+      "issue_count": 0
+    },
+    {
+      "id": "awavenue-ads",
+      "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash-Classical.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash-Classical.yaml",
+      "sha256": "eadaa338c709ccc89ede120e36fd330a4f8cc9f4e1ac3f3a4dd981159fdbff52",
+      "from_cache": true,
+      "rule_count": 997,
       "issue_count": 0
     },
     {
@@ -2755,7 +2052,7 @@
       "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Tracking.list",
       "resolved_url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Tracking.list",
       "sha256": "b27f44faaf04388f5cf6effb82c9d4cdcf931a153f1d33c056f84855d20678f2",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 90,
       "issue_count": 0
     },
@@ -2764,7 +2061,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI.yaml",
       "sha256": "cf66c50e7cfbe0aa0e9e249bfa8897d152ae35b38ab6db2936ef62860b7b61b4",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 35,
       "issue_count": 0
     },
@@ -2773,7 +2070,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Gemini/Gemini.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Gemini/Gemini.yaml",
       "sha256": "d76e9822f72a69860b7d3086db61bbbef53014c57e3dc12472150c62a4f6434b",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 13,
       "issue_count": 0
     },
@@ -2782,7 +2079,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Copilot/Copilot.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Copilot/Copilot.yaml",
       "sha256": "6be526fd6a4a2c4d374fd8cadcdae87309865fb79b8f57634823dbcb7d780a5e",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 51,
       "issue_count": 0
     },
@@ -2791,7 +2088,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Anthropic/Anthropic.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Anthropic/Anthropic.yaml",
       "sha256": "af16ff9b3d5d587f93fa1761292401c8cc716fd52e7263f8ced577b90d7507c5",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 3,
       "issue_count": 0
     },
@@ -2800,7 +2097,7 @@
       "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/AI.list",
       "resolved_url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/AI.list",
       "sha256": "ad467bbd9aeab7dbc200376ddf789bfc9c00054d831d4f20869291eaecdd42f9",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 79,
       "issue_count": 0
     },
@@ -2809,89 +2106,35 @@
       "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AI.list",
       "resolved_url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AI.list",
       "sha256": "82a8806f260c92b605f7a6abd2a0f20b79239cba4b578773b2f93151ac3e971b",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 55,
       "issue_count": 0
     },
     {
-      "id": "blackmatrix-apple",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple_Classical.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple_Classical.yaml",
-      "sha256": "635fa6c279ba3616e82a0334818fdeac99ac46c8d1a309490aefcce438cb6ea6",
-      "from_cache": false,
-      "rule_count": 1592,
+      "id": "metacubex-ai",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list",
+      "resolved_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list",
+      "sha256": "ac3d120373edd73fcb90e49b564b7e8038d1ccbe32f51232c3d277e505f9d253",
+      "from_cache": true,
+      "rule_count": 253,
       "issue_count": 0
     },
     {
-      "id": "blackmatrix-apple-media",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleMedia/AppleMedia.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleMedia/AppleMedia.yaml",
-      "sha256": "991459ec6d4672f45251b8d488b6c2798ecb4803616a28be80b23b2cd23183bc",
+      "id": "custom-ai",
+      "url": "local:custom/ai.list",
+      "resolved_url": "local:custom/ai.list",
+      "sha256": "18800a75a14ea3522ed0566179b49d75ed9858a9cb5866f93082eeedf5300332",
       "from_cache": false,
-      "rule_count": 52,
+      "rule_count": 28,
       "issue_count": 0
     },
     {
-      "id": "blackmatrix-apple-music",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleMusic/AppleMusic.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleMusic/AppleMusic.yaml",
-      "sha256": "ba4bf225975f9e3aae88fa8b53275b3be9356b61cf0f52149a9864c0c53791e3",
+      "id": "restore-published-ai",
+      "url": "local:continuity/mihomo-ai-continuity.list",
+      "resolved_url": "local:continuity/mihomo-ai-continuity.list",
+      "sha256": "a88239de903d5eda5837c44d01792a5eb6dd315e7f762cbea36ab1a904a9c0d8",
       "from_cache": false,
-      "rule_count": 10,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-apple-news",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleNews/AppleNews.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleNews/AppleNews.yaml",
-      "sha256": "f45b1892d69cac07cbf55d3d498fbaebb22eb686e55f5485e4f697c2ed0eeb54",
-      "from_cache": false,
-      "rule_count": 2,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-apple-proxy",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleProxy/AppleProxy.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleProxy/AppleProxy.yaml",
-      "sha256": "683103c41509c1f660c71d39ce5290e1a13a4176ec061822f4e8e83934afba4b",
-      "from_cache": false,
-      "rule_count": 40,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-apple-tv",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleTV/AppleTV.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleTV/AppleTV.yaml",
-      "sha256": "8c82bfeb31a2ce0abd508d07b4fe5f24a54274b53717de0120b46f55ba5fb70a",
-      "from_cache": false,
-      "rule_count": 8,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-appstore",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppStore/AppStore.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppStore/AppStore.yaml",
-      "sha256": "96b8bdfd20cd3937ab08b2eaba286eac7e83e3e580c1e967861f7622ad9d43bf",
-      "from_cache": false,
-      "rule_count": 2,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-youtube",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.yaml",
-      "sha256": "2f84cc9d35c8559ebea4c43aa9b30bb43b36313d70684f23a359f1acabb879bb",
-      "from_cache": false,
-      "rule_count": 183,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-netflix",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Netflix/Netflix_Classical.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Netflix/Netflix_Classical.yaml",
-      "sha256": "82962baecece6de61b21e7eb51cb4c4f14f33d5023611ad63e885b24740bb721",
-      "from_cache": false,
-      "rule_count": 1157,
+      "rule_count": 86,
       "issue_count": 0
     },
     {
@@ -2899,89 +2142,80 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleVoice/GoogleVoice.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleVoice/GoogleVoice.yaml",
       "sha256": "6c569656f01fa0acfc0966e644c2bf514dc53d6950d3e45448c233954588439d",
+      "from_cache": true,
+      "rule_count": 1,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-youtube",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.yaml",
+      "sha256": "2f84cc9d35c8559ebea4c43aa9b30bb43b36313d70684f23a359f1acabb879bb",
+      "from_cache": true,
+      "rule_count": 183,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-youtube-music",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTubeMusic/YouTubeMusic.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTubeMusic/YouTubeMusic.yaml",
+      "sha256": "226e55117e8363b1ee23e1777b5254d5767503dc0ec9ae94c283c04ead784786",
+      "from_cache": true,
+      "rule_count": 1,
+      "issue_count": 0
+    },
+    {
+      "id": "metacubex-youtube",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.list",
+      "resolved_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.list",
+      "sha256": "f49ac374f30def59e3265156447309953b8bae7a25ae9694eafeec434f85b9b1",
+      "from_cache": true,
+      "rule_count": 179,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-published-youtube",
+      "url": "local:continuity/mihomo-youtube-continuity.list",
+      "resolved_url": "local:continuity/mihomo-youtube-continuity.list",
+      "sha256": "5cb499ce6582e1e3eade93ca95f575a27a7a7f7866f6c74adfd6f6fff6375d39",
       "from_cache": false,
       "rule_count": 1,
       "issue_count": 0
     },
     {
-      "id": "blackmatrix-google",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.yaml",
-      "sha256": "dfb4bf0a0095e48f024fbb7c31564a928e6c7d450b662aca9803119489a9237c",
-      "from_cache": false,
-      "rule_count": 701,
+      "id": "blackmatrix-netflix",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Netflix/Netflix_Classical.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Netflix/Netflix_Classical.yaml",
+      "sha256": "82962baecece6de61b21e7eb51cb4c4f14f33d5023611ad63e885b24740bb721",
+      "from_cache": true,
+      "rule_count": 1157,
       "issue_count": 0
     },
     {
-      "id": "blackmatrix-google-earth",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleEarth/GoogleEarth.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleEarth/GoogleEarth.yaml",
-      "sha256": "afed267cf0c6a423761509a8555fcae07d8ee0a6b07131fd3fc3955d8856e3d8",
-      "from_cache": false,
-      "rule_count": 16,
+      "id": "metacubex-netflix",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.list",
+      "resolved_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.list",
+      "sha256": "125b0767cd787387d77bb0b42444418e96d23eedd2f941188c00bd613de4f720",
+      "from_cache": true,
+      "rule_count": 24,
       "issue_count": 0
     },
     {
-      "id": "blackmatrix-microsoft",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.yaml",
-      "sha256": "a289a1d52394e92ceee26a5c83953cd292609717d39fb2970d189dc7877b2a4d",
+      "id": "custom-netflix",
+      "url": "local:custom/netflix.list",
+      "resolved_url": "local:custom/netflix.list",
+      "sha256": "343e8b68e9336766fc24eb46a1b95c90849ffb0d3f49c47e859bbed224688c17",
       "from_cache": false,
-      "rule_count": 670,
+      "rule_count": 2,
       "issue_count": 0
     },
     {
-      "id": "blackmatrix-onedrive",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OneDrive/OneDrive.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OneDrive/OneDrive.yaml",
-      "sha256": "6f5902a52d1a0f48b69f7ebe021c4f14361e2c3f5426388923f2034740e60991",
+      "id": "restore-published-netflix",
+      "url": "local:continuity/mihomo-netflix-continuity.list",
+      "resolved_url": "local:continuity/mihomo-netflix-continuity.list",
+      "sha256": "6c7d5e7724647de22b157985690eb47c1416c8b06399008ed65629cd24379692",
       "from_cache": false,
-      "rule_count": 18,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-dropbox",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Dropbox/Dropbox.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Dropbox/Dropbox.yaml",
-      "sha256": "8dc09c2d1173000d9544cc7d0b1be5392d9d12887328b5c57e37804fdd8cbc2a",
-      "from_cache": false,
-      "rule_count": 17,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-mega",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/MEGA/MEGA.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/MEGA/MEGA.yaml",
-      "sha256": "dd3ccf10d0ec9ce2c74387c02bacd50a726c2bc79c543a51727d850f07e313ed",
-      "from_cache": false,
-      "rule_count": 14,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-bing",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Bing/Bing.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Bing/Bing.yaml",
-      "sha256": "b8e907098fd67486dbaa32878addbc29cbb284331363d1e8a806320cbcbfe9f1",
-      "from_cache": false,
-      "rule_count": 9,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-github",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitHub/GitHub.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitHub/GitHub.yaml",
-      "sha256": "a2641ce2f10857831b600623f97d354e6f8db7b20dff175c5313c2c46e0b6867",
-      "from_cache": false,
-      "rule_count": 31,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-spotify",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.yaml",
-      "sha256": "e74599390a87e5ed6da929f80be9c173cf3017e41b8f69362c2028d248875a79",
-      "from_cache": false,
-      "rule_count": 30,
+      "rule_count": 409,
       "issue_count": 0
     },
     {
@@ -2989,89 +2223,53 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram.yaml",
       "sha256": "e78efc3f18069f1f1e3f88c15cd55f85424367b58ce8474af08c2fdf054704e0",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 46,
       "issue_count": 0
     },
     {
-      "id": "blackmatrix-social-twitter",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitter/Twitter.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitter/Twitter.yaml",
-      "sha256": "67c46c3988da5cdc387eacee945c2950464691af0e2746929455cd9295c3ff2b",
-      "from_cache": false,
-      "rule_count": 33,
+      "id": "metacubex-telegram",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.list",
+      "resolved_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.list",
+      "sha256": "2448b2699519cd258b10232fcacd01e89b7db04c8ce7fc860a4962518370a329",
+      "from_cache": true,
+      "rule_count": 21,
       "issue_count": 0
     },
     {
-      "id": "blackmatrix-social-facebook",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Facebook/Facebook.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Facebook/Facebook.yaml",
-      "sha256": "c82828bf136de47a26458f2303d3acf2a06aaca2a18c19e67f315387ef977ed0",
+      "id": "custom-telegram",
+      "url": "local:custom/telegram.list",
+      "resolved_url": "local:custom/telegram.list",
+      "sha256": "e44313132ea72afc354daeff3949bff408399666c3bf7bd65267c748940fd54f",
       "from_cache": false,
-      "rule_count": 570,
+      "rule_count": 3,
       "issue_count": 0
     },
     {
-      "id": "blackmatrix-social-instagram",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Instagram/Instagram.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Instagram/Instagram.yaml",
-      "sha256": "3ea6152876ff1c998b9434761898af1242bcc6bcaeaed74023910d9d08c64e39",
+      "id": "restore-published-telegram",
+      "url": "local:continuity/mihomo-telegram-continuity.list",
+      "resolved_url": "local:continuity/mihomo-telegram-continuity.list",
+      "sha256": "8fe1b3de3ea330b2066f4dcfe47efddf0e48958a57d935aa56f158d650072a48",
       "from_cache": false,
-      "rule_count": 4,
+      "rule_count": 28,
       "issue_count": 0
     },
     {
-      "id": "blackmatrix-social-whatsapp",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Whatsapp/Whatsapp.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Whatsapp/Whatsapp.yaml",
-      "sha256": "fce89bfff5101fee701336bb28934c7af7c570d1594fd5244e6db1743f0bb254",
-      "from_cache": false,
-      "rule_count": 17,
+      "id": "blackmatrix-spotify",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.yaml",
+      "sha256": "e74599390a87e5ed6da929f80be9c173cf3017e41b8f69362c2028d248875a79",
+      "from_cache": true,
+      "rule_count": 30,
       "issue_count": 0
     },
     {
-      "id": "blackmatrix-social-line",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Line/Line.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Line/Line.yaml",
-      "sha256": "23af95c3f877d0754cd663ba3d4179aae821dc693be3b37cf7e98a02d0cb46b4",
-      "from_cache": false,
-      "rule_count": 24,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-social-kakaotalk",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/KakaoTalk/KakaoTalk.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/KakaoTalk/KakaoTalk.yaml",
-      "sha256": "4623ea42c2d45b1b8067d09cc856470741bafd9e9840eca36035e9e3615bb2f0",
-      "from_cache": false,
-      "rule_count": 15,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-social-discord",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Discord/Discord.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Discord/Discord.yaml",
-      "sha256": "ce5e3cf18e7353fea35edce91f66e1dfa2a38331203b7fb245c535620d02bf8b",
-      "from_cache": false,
-      "rule_count": 29,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-social-reddit",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Reddit/Reddit.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Reddit/Reddit.yaml",
-      "sha256": "bf20bcd7b2f841eb9cb2170f7e52ba4437f897eb697ac9e3f4041e674eb4cf2e",
-      "from_cache": false,
-      "rule_count": 8,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-social-threads",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Threads/Threads.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Threads/Threads.yaml",
-      "sha256": "25bbce496dfbd2c86b4614281e07a24a791d0baf30068241aeeffe9441c8aebd",
-      "from_cache": false,
-      "rule_count": 1,
+      "id": "metacubex-spotify",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.list",
+      "resolved_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.list",
+      "sha256": "c176d1b754c3796d7ac0a0416560210d320af9adc47bd01f06c536739c06be90",
+      "from_cache": true,
+      "rule_count": 28,
       "issue_count": 0
     },
     {
@@ -3079,7 +2277,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitLab/GitLab.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitLab/GitLab.yaml",
       "sha256": "73e06133716dd197115133bd350d3ef7214257fa366d60e3c6e9b8d300a0fcf8",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 6,
       "issue_count": 0
     },
@@ -3088,7 +2286,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Docker/Docker.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Docker/Docker.yaml",
       "sha256": "df274e8a4058cc25e82f8ecc0ae912875425e01a1dd424bb7ae263d576fcd3e3",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 7,
       "issue_count": 0
     },
@@ -3097,7 +2295,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Figma/Figma.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Figma/Figma.yaml",
       "sha256": "2d9cdc42a6ed097e24c1c955bdf409bf0616d3cfc67192ecfee37b4ef28cb5f9",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 1,
       "issue_count": 0
     },
@@ -3106,7 +2304,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Notion/Notion.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Notion/Notion.yaml",
       "sha256": "b92f5bdc0ac6a51ac3f5a7e53fd308aaecac4bfd4ad78605feb3db62aeb0e250",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 6,
       "issue_count": 0
     },
@@ -3115,7 +2313,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Npmjs/Npmjs.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Npmjs/Npmjs.yaml",
       "sha256": "54b382876517ec81f0598232809a943cf601cd3766e57520f955835c6593b788",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 3,
       "issue_count": 0
     },
@@ -3124,7 +2322,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Jetbrains/Jetbrains.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Jetbrains/Jetbrains.yaml",
       "sha256": "6c7697252813345c651357427fabbfb4bcd2c480067f356314566e38c0bdeb20",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 14,
       "issue_count": 0
     },
@@ -3133,7 +2331,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/SourceForge/SourceForge.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/SourceForge/SourceForge.yaml",
       "sha256": "44f498ae168cd8bc69d759bb162d9c37f52dd317a23b60d2a7f7a94be6b375e9",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 4,
       "issue_count": 0
     },
@@ -3142,7 +2340,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Vercel/Vercel.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Vercel/Vercel.yaml",
       "sha256": "2707c9916860125e2d136505faa2759dc47050811958fc34091e141cd13bec04",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 27,
       "issue_count": 0
     },
@@ -3151,8 +2349,359 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Slack/Slack.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Slack/Slack.yaml",
       "sha256": "afce83215850f474ba424af8522fc40f1af42a05ae8048c7536283762a72674c",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 11,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-published-developer",
+      "url": "local:continuity/mihomo-developer-continuity.list",
+      "resolved_url": "local:continuity/mihomo-developer-continuity.list",
+      "sha256": "6b6df86ee23f24aa37f0065c7b2db9c2eed7ad729ee201938d0a37a129e46650",
+      "from_cache": false,
+      "rule_count": 19,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-github",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitHub/GitHub.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitHub/GitHub.yaml",
+      "sha256": "a2641ce2f10857831b600623f97d354e6f8db7b20dff175c5313c2c46e0b6867",
+      "from_cache": true,
+      "rule_count": 31,
+      "issue_count": 0
+    },
+    {
+      "id": "metacubex-github",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.list",
+      "resolved_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.list",
+      "sha256": "c054d358e0ae0d07f18a48e6da19c6ac1d5d193a20e7520d54226509ab662c9a",
+      "from_cache": true,
+      "rule_count": 64,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-published-github",
+      "url": "local:continuity/mihomo-github-continuity.list",
+      "resolved_url": "local:continuity/mihomo-github-continuity.list",
+      "sha256": "eb2ec15f1ec75a2b7af32c574bb05bed7c7d2a082cdd01279eb51d0a5f2de384",
+      "from_cache": false,
+      "rule_count": 41,
+      "issue_count": 0
+    },
+    {
+      "id": "metacubex-apple-cn",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-cn.list",
+      "resolved_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-cn.list",
+      "sha256": "007806f3dae22353ae4c45cf1b5d3291499ad21a520df8157e5226f6e99caa2f",
+      "from_cache": true,
+      "rule_count": 165,
+      "issue_count": 0
+    },
+    {
+      "id": "custom-apple-cn",
+      "url": "local:custom/apple-cn.list",
+      "resolved_url": "local:custom/apple-cn.list",
+      "sha256": "7e96f5ec5c537f956b3bb6f3a056863d415756898eb02e57af012a077c116942",
+      "from_cache": false,
+      "rule_count": 10,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-apple",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple_Classical.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple_Classical.yaml",
+      "sha256": "635fa6c279ba3616e82a0334818fdeac99ac46c8d1a309490aefcce438cb6ea6",
+      "from_cache": true,
+      "rule_count": 1592,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-apple-media",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleMedia/AppleMedia.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleMedia/AppleMedia.yaml",
+      "sha256": "991459ec6d4672f45251b8d488b6c2798ecb4803616a28be80b23b2cd23183bc",
+      "from_cache": true,
+      "rule_count": 52,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-apple-music",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleMusic/AppleMusic.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleMusic/AppleMusic.yaml",
+      "sha256": "ba4bf225975f9e3aae88fa8b53275b3be9356b61cf0f52149a9864c0c53791e3",
+      "from_cache": true,
+      "rule_count": 10,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-apple-news",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleNews/AppleNews.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleNews/AppleNews.yaml",
+      "sha256": "f45b1892d69cac07cbf55d3d498fbaebb22eb686e55f5485e4f697c2ed0eeb54",
+      "from_cache": true,
+      "rule_count": 2,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-apple-proxy",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleProxy/AppleProxy.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleProxy/AppleProxy.yaml",
+      "sha256": "683103c41509c1f660c71d39ce5290e1a13a4176ec061822f4e8e83934afba4b",
+      "from_cache": true,
+      "rule_count": 40,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-apple-tv",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleTV/AppleTV.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleTV/AppleTV.yaml",
+      "sha256": "8c82bfeb31a2ce0abd508d07b4fe5f24a54274b53717de0120b46f55ba5fb70a",
+      "from_cache": true,
+      "rule_count": 8,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-appstore",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppStore/AppStore.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppStore/AppStore.yaml",
+      "sha256": "96b8bdfd20cd3937ab08b2eaba286eac7e83e3e580c1e967861f7622ad9d43bf",
+      "from_cache": true,
+      "rule_count": 2,
+      "issue_count": 0
+    },
+    {
+      "id": "custom-apple",
+      "url": "local:custom/apple.list",
+      "resolved_url": "local:custom/apple.list",
+      "sha256": "4a20b8e13129d668d681d7a8a95dfd0cfdc6176756d5fbf0edd4635a30b37675",
+      "from_cache": false,
+      "rule_count": 13,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-published-apple",
+      "url": "local:continuity/mihomo-apple-continuity.list",
+      "resolved_url": "local:continuity/mihomo-apple-continuity.list",
+      "sha256": "154e418a26c600fe7a62264ed855aa3df7f25f1bd7bdb0ea322f33d9862931ad",
+      "from_cache": false,
+      "rule_count": 8,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-social-twitter",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitter/Twitter.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitter/Twitter.yaml",
+      "sha256": "67c46c3988da5cdc387eacee945c2950464691af0e2746929455cd9295c3ff2b",
+      "from_cache": true,
+      "rule_count": 33,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-social-facebook",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Facebook/Facebook.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Facebook/Facebook.yaml",
+      "sha256": "c82828bf136de47a26458f2303d3acf2a06aaca2a18c19e67f315387ef977ed0",
+      "from_cache": true,
+      "rule_count": 570,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-social-instagram",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Instagram/Instagram.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Instagram/Instagram.yaml",
+      "sha256": "3ea6152876ff1c998b9434761898af1242bcc6bcaeaed74023910d9d08c64e39",
+      "from_cache": true,
+      "rule_count": 4,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-social-whatsapp",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Whatsapp/Whatsapp.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Whatsapp/Whatsapp.yaml",
+      "sha256": "fce89bfff5101fee701336bb28934c7af7c570d1594fd5244e6db1743f0bb254",
+      "from_cache": true,
+      "rule_count": 17,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-social-line",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Line/Line.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Line/Line.yaml",
+      "sha256": "23af95c3f877d0754cd663ba3d4179aae821dc693be3b37cf7e98a02d0cb46b4",
+      "from_cache": true,
+      "rule_count": 24,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-social-kakaotalk",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/KakaoTalk/KakaoTalk.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/KakaoTalk/KakaoTalk.yaml",
+      "sha256": "4623ea42c2d45b1b8067d09cc856470741bafd9e9840eca36035e9e3615bb2f0",
+      "from_cache": true,
+      "rule_count": 15,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-social-discord",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Discord/Discord.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Discord/Discord.yaml",
+      "sha256": "ce5e3cf18e7353fea35edce91f66e1dfa2a38331203b7fb245c535620d02bf8b",
+      "from_cache": true,
+      "rule_count": 29,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-social-reddit",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Reddit/Reddit.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Reddit/Reddit.yaml",
+      "sha256": "bf20bcd7b2f841eb9cb2170f7e52ba4437f897eb697ac9e3f4041e674eb4cf2e",
+      "from_cache": true,
+      "rule_count": 8,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-social-threads",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Threads/Threads.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Threads/Threads.yaml",
+      "sha256": "25bbce496dfbd2c86b4614281e07a24a791d0baf30068241aeeffe9441c8aebd",
+      "from_cache": true,
+      "rule_count": 1,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-published-social",
+      "url": "local:continuity/mihomo-social-continuity.list",
+      "resolved_url": "local:continuity/mihomo-social-continuity.list",
+      "sha256": "b332ed5d9f2a727fa3a44128898ea2dd1be1de939ac71a977e13546129529d90",
+      "from_cache": false,
+      "rule_count": 83,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-google",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.yaml",
+      "sha256": "dfb4bf0a0095e48f024fbb7c31564a928e6c7d450b662aca9803119489a9237c",
+      "from_cache": true,
+      "rule_count": 701,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-google-earth",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleEarth/GoogleEarth.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleEarth/GoogleEarth.yaml",
+      "sha256": "afed267cf0c6a423761509a8555fcae07d8ee0a6b07131fd3fc3955d8856e3d8",
+      "from_cache": true,
+      "rule_count": 16,
+      "issue_count": 0
+    },
+    {
+      "id": "custom-google",
+      "url": "local:custom/google.list",
+      "resolved_url": "local:custom/google.list",
+      "sha256": "2fe2ea9ae0dc62b18f3be66912e190e8a0e7bf6f5979f749445c274e0fa3f915",
+      "from_cache": false,
+      "rule_count": 5,
+      "issue_count": 0
+    },
+    {
+      "id": "custom-google-mihomo",
+      "url": "local:custom/google-mihomo.list",
+      "resolved_url": "local:custom/google-mihomo.list",
+      "sha256": "067cc07e2baadb38914429a7dcf7176f4c0ccdee73e69ff09d1d2de6b02711ff",
+      "from_cache": false,
+      "rule_count": 1,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-published-google",
+      "url": "local:continuity/mihomo-google-continuity.list",
+      "resolved_url": "local:continuity/mihomo-google-continuity.list",
+      "sha256": "1b924b4ad763c52a60711e51bc400da108e5f36acb6bccdfabee09cf72a0fb71",
+      "from_cache": false,
+      "rule_count": 383,
+      "issue_count": 0
+    },
+    {
+      "id": "custom-game-download",
+      "url": "local:custom/game-download.list",
+      "resolved_url": "local:custom/game-download.list",
+      "sha256": "7c129085ea29b4758350e30f2aed6c9701b1b37db2ff1d24dd86c64d4c2b6777",
+      "from_cache": false,
+      "rule_count": 29,
+      "issue_count": 0
+    },
+    {
+      "id": "custom-microsoft-download",
+      "url": "local:custom/microsoft-download.list",
+      "resolved_url": "local:custom/microsoft-download.list",
+      "sha256": "2092be5480f448ac123b53f2367e73f30ac46a9a371a7af05269fd41155810ce",
+      "from_cache": false,
+      "rule_count": 1,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-microsoft",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.yaml",
+      "sha256": "a289a1d52394e92ceee26a5c83953cd292609717d39fb2970d189dc7877b2a4d",
+      "from_cache": true,
+      "rule_count": 670,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-onedrive",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OneDrive/OneDrive.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OneDrive/OneDrive.yaml",
+      "sha256": "6f5902a52d1a0f48b69f7ebe021c4f14361e2c3f5426388923f2034740e60991",
+      "from_cache": true,
+      "rule_count": 18,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-bing",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Bing/Bing.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Bing/Bing.yaml",
+      "sha256": "b8e907098fd67486dbaa32878addbc29cbb284331363d1e8a806320cbcbfe9f1",
+      "from_cache": true,
+      "rule_count": 9,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-published-microsoft",
+      "url": "local:continuity/mihomo-microsoft-continuity.list",
+      "resolved_url": "local:continuity/mihomo-microsoft-continuity.list",
+      "sha256": "ffdf31a7c00351eeddc1384034c5aa1097d208d8b13756cdc4442589f9008095",
+      "from_cache": false,
+      "rule_count": 56,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-dropbox",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Dropbox/Dropbox.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Dropbox/Dropbox.yaml",
+      "sha256": "8dc09c2d1173000d9544cc7d0b1be5392d9d12887328b5c57e37804fdd8cbc2a",
+      "from_cache": true,
+      "rule_count": 17,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-mega",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/MEGA/MEGA.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/MEGA/MEGA.yaml",
+      "sha256": "dd3ccf10d0ec9ce2c74387c02bacd50a726c2bc79c543a51727d850f07e313ed",
+      "from_cache": true,
+      "rule_count": 14,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-published-cloud",
+      "url": "local:continuity/mihomo-cloud-continuity.list",
+      "resolved_url": "local:continuity/mihomo-cloud-continuity.list",
+      "sha256": "94a6d71b0ee4ccdbe6cbe6044b38a54e6705131f58aa5c002ecda0d6191bfff0",
+      "from_cache": false,
+      "rule_count": 12,
       "issue_count": 0
     },
     {
@@ -3160,7 +2709,7 @@
       "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Streaming/CN.list",
       "resolved_url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Streaming/CN.list",
       "sha256": "8a79fd534b92d7ac33e9290bd141b423822dc50525a525938486a340b6b5bcda",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 16,
       "issue_count": 0
     },
@@ -3169,7 +2718,7 @@
       "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Streaming/!CN.list",
       "resolved_url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Streaming/!CN.list",
       "sha256": "8e3a7945de96310575837ad55fd724aecaf3b3894a7eac2a979311d6d5fa88ce",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 242,
       "issue_count": 0
     },
@@ -3178,7 +2727,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Disney/Disney.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Disney/Disney.yaml",
       "sha256": "5788df2a9935ecdbacc06c87c3f9c7cc4ec39fe3d61aea1f33be66d79e6b5a3a",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 174,
       "issue_count": 0
     },
@@ -3187,7 +2736,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/HBO/HBO.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/HBO/HBO.yaml",
       "sha256": "0fbca42b02a6ae923258118dddf5bd9894e788f1d18679340d6a05b051abf703",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 48,
       "issue_count": 0
     },
@@ -3196,7 +2745,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Hulu/Hulu.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Hulu/Hulu.yaml",
       "sha256": "1dc853a5cfcaacc6cc738179466c5518342efc4683e267becd78b480dde7025e",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 59,
       "issue_count": 0
     },
@@ -3205,7 +2754,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AmazonPrimeVideo/AmazonPrimeVideo.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AmazonPrimeVideo/AmazonPrimeVideo.yaml",
       "sha256": "393c6113b32767d9d5f3b62b65d1bec3d9a8d10aee41b225652350b73db5b256",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 26,
       "issue_count": 0
     },
@@ -3214,7 +2763,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/PrimeVideo/PrimeVideo.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/PrimeVideo/PrimeVideo.yaml",
       "sha256": "472c6ef0b6066a6cecb718a3638a353a952e2331ae843078cae26f0faab08a00",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 16,
       "issue_count": 0
     },
@@ -3223,7 +2772,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitch/Twitch.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitch/Twitch.yaml",
       "sha256": "397c2f2e0c5d5a7bb868525f644ff34d3452325e90d978ae6bcae973630ee282",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 22,
       "issue_count": 0
     },
@@ -3232,7 +2781,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AbemaTV/AbemaTV.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AbemaTV/AbemaTV.yaml",
       "sha256": "36947b96f2b247258e3c89d414a08a60f3f8860bc80fc7b34f763c0c6bfbfc94",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 23,
       "issue_count": 0
     },
@@ -3241,7 +2790,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/iQIYIIntl/iQIYIIntl.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/iQIYIIntl/iQIYIIntl.yaml",
       "sha256": "003893e269adf30bd9cccf647a196d49789d47ab4bd780c6a7e5b7f6bf7297f3",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 21,
       "issue_count": 0
     },
@@ -3250,7 +2799,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/NaverTV/NaverTV.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/NaverTV/NaverTV.yaml",
       "sha256": "d2bee63adca660c585b5b7a36e97d232d6b2b0f9470f638ad4c386b48dbb6dcf",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 2,
       "issue_count": 0
     },
@@ -3259,7 +2808,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TVB/TVB.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TVB/TVB.yaml",
       "sha256": "7f08f5c6af4edee2253d365f0b211f1e378df1c2872f87159700882b99405622",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 21,
       "issue_count": 0
     },
@@ -3268,7 +2817,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AsianMedia/AsianMedia.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AsianMedia/AsianMedia.yaml",
       "sha256": "3e4c6e0a085ef11b673ffa3502b1ea2ca60606fe2157d417d66a88227a02cffe",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 31,
       "issue_count": 0
     },
@@ -3277,7 +2826,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/JOOX/JOOX.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/JOOX/JOOX.yaml",
       "sha256": "bbfe81ab160edaa50dabfa1ddc03970f18b902cd3d1e323c1bec62331d58e923",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 7,
       "issue_count": 0
     },
@@ -3286,170 +2835,44 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/KKBOX/KKBOX.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/KKBOX/KKBOX.yaml",
       "sha256": "33add1b34f550eafec77185a575a44d9f2c6fc6bed87c91d56bdc55a970103c3",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 9,
       "issue_count": 0
     },
     {
-      "id": "blackmatrix-youtube-music",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTubeMusic/YouTubeMusic.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTubeMusic/YouTubeMusic.yaml",
-      "sha256": "226e55117e8363b1ee23e1777b5254d5767503dc0ec9ae94c283c04ead784786",
-      "from_cache": false,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-china-streaming-bilibili",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBili/BiliBili.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBili/BiliBili.yaml",
-      "sha256": "fba635689995726aebbb522699f157f5dd910783950daa4bb475f167fe7b40de",
-      "from_cache": false,
-      "rule_count": 129,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-china-streaming-youku",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Youku/Youku.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Youku/Youku.yaml",
-      "sha256": "ae16b5c263e8e916086871c2b6c28687707bff3963a069804561b0a5f594b0c9",
-      "from_cache": false,
-      "rule_count": 35,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-china-streaming-iqiyi",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/iQIYI/iQIYI.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/iQIYI/iQIYI.yaml",
-      "sha256": "46dae845399159d1145a65fc11ce94cbef73cf3d65ac5cd32be8bd71928ea496",
-      "from_cache": false,
-      "rule_count": 57,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-china-streaming-acfun",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AcFun/AcFun.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AcFun/AcFun.yaml",
-      "sha256": "8ebab71305e051894f603826be6144788c1452e48fe5a4e8782360f0a1e51f7f",
-      "from_cache": false,
-      "rule_count": 4,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-china-services-alibaba",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Alibaba/Alibaba_Classical.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Alibaba/Alibaba_Classical.yaml",
-      "sha256": "4355584dd493f784ab6a010bd1cdfc4713994cc1c992237d2663a7b04b088198",
-      "from_cache": false,
-      "rule_count": 1321,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-china-services-baidu",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Baidu/Baidu.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Baidu/Baidu.yaml",
-      "sha256": "178ccb2d030efb23039388ad62de8d20a7579620a1ce69389fd27eef97bda9db",
-      "from_cache": false,
-      "rule_count": 251,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-china-services-tencent",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Tencent/Tencent_Classical.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Tencent/Tencent_Classical.yaml",
-      "sha256": "5677b8499e76c76275aafa3932b8ccdd0dab82bb13a7eee86a748cf6a8a771a4",
-      "from_cache": false,
-      "rule_count": 2518,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-china-services-xiaomi",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/XiaoMi/XiaoMi.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/XiaoMi/XiaoMi.yaml",
-      "sha256": "eb8b3acd06fcc3fbc1b1cf5b8606f78aadc34a7e0ffea00d6091ef7328358e42",
-      "from_cache": false,
-      "rule_count": 159,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-china-services-jingdong",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/JingDong/JingDong.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/JingDong/JingDong.yaml",
-      "sha256": "20a052bb10e0601f25afca13df5cae1448c022ed148f9d523870fd075f9c9c5e",
-      "from_cache": false,
-      "rule_count": 249,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-china-services-pinduoduo",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Pinduoduo/Pinduoduo.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Pinduoduo/Pinduoduo.yaml",
-      "sha256": "9c022acf368bd6bcdfadf9f7445e84c2d13c586209b192e25643a9ffc8720473",
-      "from_cache": false,
-      "rule_count": 3,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-china-services-meituan",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/MeiTuan/MeiTuan.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/MeiTuan/MeiTuan.yaml",
-      "sha256": "a7238babc4f9385cfe0d02002ab98d834744843b8ade2684728fcfb02acd1990",
-      "from_cache": false,
-      "rule_count": 7,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-china-services-didi",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/DiDi/DiDi.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/DiDi/DiDi.yaml",
-      "sha256": "ba6dc39684ec5a5df8e065a59d031f1ea2a3292e6f58cb28a2d6742e9a0ac73a",
-      "from_cache": false,
-      "rule_count": 25,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-china-services-12306",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/12306/12306.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/12306/12306.yaml",
-      "sha256": "b8c7201b36e7ddb8913562912ae812a4cbd76e8d4d3998c1377222b74e0a0acd",
+      "id": "custom-global-media",
+      "url": "local:custom/global-media.list",
+      "resolved_url": "local:custom/global-media.list",
+      "sha256": "d622fc627ee71303913b7e7d0b402b9629c243cfa0788d45246b81b407c9bebc",
       "from_cache": false,
       "rule_count": 15,
       "issue_count": 0
     },
     {
-      "id": "blackmatrix-china-services-sina",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Sina/Sina.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Sina/Sina.yaml",
-      "sha256": "033124117b8a8d380c731fa5c62a741f91643fc6a2ad7e9f52828a9d037e6163",
+      "id": "custom-global-media-mihomo",
+      "url": "local:custom/global-media-mihomo.list",
+      "resolved_url": "local:custom/global-media-mihomo.list",
+      "sha256": "573da9175d0d6b9635a1f43b58e7430516c2624289b293c5aa8b679b42e98340",
       "from_cache": false,
-      "rule_count": 108,
+      "rule_count": 1,
       "issue_count": 0
     },
     {
-      "id": "blackmatrix-china-services-weibo",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Weibo/Weibo.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Weibo/Weibo.yaml",
-      "sha256": "5cf5800ad6e4deebf0f10a8a095df9ecd9bb305a023db879ae526fd959993cb8",
+      "id": "restore-published-global-media",
+      "url": "local:continuity/mihomo-global-media-continuity.list",
+      "resolved_url": "local:continuity/mihomo-global-media-continuity.list",
+      "sha256": "f582d87e599405539eb34f8881e696752c68de1629ae48882e3e1f3cf17d492d",
       "from_cache": false,
-      "rule_count": 4,
+      "rule_count": 94,
       "issue_count": 0
     },
     {
-      "id": "blackmatrix-china-services-zhihu",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Zhihu/Zhihu.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Zhihu/Zhihu.yaml",
-      "sha256": "e7ec2f8854196964b2da78ebddb00edd7ef6cc81ccaa73b6c04ce17677498a40",
+      "id": "custom-game-store",
+      "url": "local:custom/game-store.list",
+      "resolved_url": "local:custom/game-store.list",
+      "sha256": "5d7789bc3624530d982cd0470707f448fd8ee581aa486974b3fb92bf16393a68",
       "from_cache": false,
-      "rule_count": 7,
-      "issue_count": 0
-    },
-    {
-      "id": "blackmatrix-china-services-douban",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/DouBan/DouBan.yaml",
-      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/DouBan/DouBan.yaml",
-      "sha256": "ad834d7b8ad1504c683c80fac93a5b4ab7b2d727029d743ebc0c133b40b0ff23",
-      "from_cache": false,
-      "rule_count": 3,
+      "rule_count": 23,
       "issue_count": 0
     },
     {
@@ -3457,7 +2880,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AliPay/AliPay.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AliPay/AliPay.yaml",
       "sha256": "0bad2e7ba4a5f12d4e2e3956805512517e47fe611c7927633fd4f18265db40e4",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 21,
       "issue_count": 0
     },
@@ -3466,17 +2889,188 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/WeChat/WeChat.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/WeChat/WeChat.yaml",
       "sha256": "10a541b6a4a2d13b47c61bc67fca72c78ba9c0a024bc439e3d83f8e398abb60a",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 31,
       "issue_count": 0
     },
     {
-      "id": "rulego-direct-plus",
-      "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Direct+.list",
-      "resolved_url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Direct+.list",
-      "sha256": "467d7173ed8d0541ed2436c0f686aee63b8850c0f1452469a7c8439f542cfd32",
+      "id": "blackmatrix-china-services-alibaba",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Alibaba/Alibaba_Classical.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Alibaba/Alibaba_Classical.yaml",
+      "sha256": "4355584dd493f784ab6a010bd1cdfc4713994cc1c992237d2663a7b04b088198",
+      "from_cache": true,
+      "rule_count": 1321,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-services-baidu",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Baidu/Baidu.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Baidu/Baidu.yaml",
+      "sha256": "178ccb2d030efb23039388ad62de8d20a7579620a1ce69389fd27eef97bda9db",
+      "from_cache": true,
+      "rule_count": 251,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-services-tencent",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Tencent/Tencent_Classical.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Tencent/Tencent_Classical.yaml",
+      "sha256": "5677b8499e76c76275aafa3932b8ccdd0dab82bb13a7eee86a748cf6a8a771a4",
+      "from_cache": true,
+      "rule_count": 2518,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-services-xiaomi",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/XiaoMi/XiaoMi.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/XiaoMi/XiaoMi.yaml",
+      "sha256": "eb8b3acd06fcc3fbc1b1cf5b8606f78aadc34a7e0ffea00d6091ef7328358e42",
+      "from_cache": true,
+      "rule_count": 159,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-services-jingdong",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/JingDong/JingDong.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/JingDong/JingDong.yaml",
+      "sha256": "20a052bb10e0601f25afca13df5cae1448c022ed148f9d523870fd075f9c9c5e",
+      "from_cache": true,
+      "rule_count": 249,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-services-pinduoduo",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Pinduoduo/Pinduoduo.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Pinduoduo/Pinduoduo.yaml",
+      "sha256": "9c022acf368bd6bcdfadf9f7445e84c2d13c586209b192e25643a9ffc8720473",
+      "from_cache": true,
+      "rule_count": 3,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-services-meituan",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/MeiTuan/MeiTuan.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/MeiTuan/MeiTuan.yaml",
+      "sha256": "a7238babc4f9385cfe0d02002ab98d834744843b8ade2684728fcfb02acd1990",
+      "from_cache": true,
+      "rule_count": 7,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-services-didi",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/DiDi/DiDi.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/DiDi/DiDi.yaml",
+      "sha256": "ba6dc39684ec5a5df8e065a59d031f1ea2a3292e6f58cb28a2d6742e9a0ac73a",
+      "from_cache": true,
+      "rule_count": 25,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-services-12306",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/12306/12306.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/12306/12306.yaml",
+      "sha256": "b8c7201b36e7ddb8913562912ae812a4cbd76e8d4d3998c1377222b74e0a0acd",
+      "from_cache": true,
+      "rule_count": 15,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-services-sina",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Sina/Sina.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Sina/Sina.yaml",
+      "sha256": "033124117b8a8d380c731fa5c62a741f91643fc6a2ad7e9f52828a9d037e6163",
+      "from_cache": true,
+      "rule_count": 108,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-services-weibo",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Weibo/Weibo.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Weibo/Weibo.yaml",
+      "sha256": "5cf5800ad6e4deebf0f10a8a095df9ecd9bb305a023db879ae526fd959993cb8",
+      "from_cache": true,
+      "rule_count": 4,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-services-zhihu",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Zhihu/Zhihu.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Zhihu/Zhihu.yaml",
+      "sha256": "e7ec2f8854196964b2da78ebddb00edd7ef6cc81ccaa73b6c04ce17677498a40",
+      "from_cache": true,
+      "rule_count": 7,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-services-douban",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/DouBan/DouBan.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/DouBan/DouBan.yaml",
+      "sha256": "ad834d7b8ad1504c683c80fac93a5b4ab7b2d727029d743ebc0c133b40b0ff23",
+      "from_cache": true,
+      "rule_count": 3,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-direct-china-services",
+      "url": "local:continuity/direct-china-services.list",
+      "resolved_url": "local:continuity/direct-china-services.list",
+      "sha256": "36b0d722ba97caf453e0eb2fdcf7edbd7167cbd52eb1db69925b7d08b3fca5ea",
       "from_cache": false,
-      "rule_count": 21,
+      "rule_count": 287,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-published-china-services",
+      "url": "local:continuity/mihomo-china-services-continuity.list",
+      "resolved_url": "local:continuity/mihomo-china-services-continuity.list",
+      "sha256": "2f88616ff09c4166fa68fce1b8c593460360e0d60b7850fafcb752a91273c222",
+      "from_cache": false,
+      "rule_count": 23,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-streaming-bilibili",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBili/BiliBili.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBili/BiliBili.yaml",
+      "sha256": "fba635689995726aebbb522699f157f5dd910783950daa4bb475f167fe7b40de",
+      "from_cache": true,
+      "rule_count": 129,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-streaming-youku",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Youku/Youku.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Youku/Youku.yaml",
+      "sha256": "ae16b5c263e8e916086871c2b6c28687707bff3963a069804561b0a5f594b0c9",
+      "from_cache": true,
+      "rule_count": 35,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-streaming-iqiyi",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/iQIYI/iQIYI.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/iQIYI/iQIYI.yaml",
+      "sha256": "46dae845399159d1145a65fc11ce94cbef73cf3d65ac5cd32be8bd71928ea496",
+      "from_cache": true,
+      "rule_count": 57,
+      "issue_count": 0
+    },
+    {
+      "id": "blackmatrix-china-streaming-acfun",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AcFun/AcFun.yaml",
+      "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AcFun/AcFun.yaml",
+      "sha256": "8ebab71305e051894f603826be6144788c1452e48fe5a4e8782360f0a1e51f7f",
+      "from_cache": true,
+      "rule_count": 4,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-direct-china-streaming",
+      "url": "local:continuity/direct-china-streaming.list",
+      "resolved_url": "local:continuity/direct-china-streaming.list",
+      "sha256": "7720dbe45fddfde5faae98e76ee825ca30c15cc2a7dfa5b134496bcecca73365",
+      "from_cache": false,
+      "rule_count": 13,
       "issue_count": 0
     },
     {
@@ -3484,8 +3078,35 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Direct/Direct.yaml",
       "resolved_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Direct/Direct.yaml",
       "sha256": "059ab2909b5c55fde7d7cb7b0c171dea2566c6e8d0d9e0bed5947db5452dfbdc",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 267,
+      "issue_count": 0
+    },
+    {
+      "id": "custom-china-direct",
+      "url": "local:custom/china-direct.list",
+      "resolved_url": "local:custom/china-direct.list",
+      "sha256": "52bfdeab598ca4f05fabf83d35980783d1fe7cf007bd71833ffe7fd7fc303a4c",
+      "from_cache": false,
+      "rule_count": 2,
+      "issue_count": 0
+    },
+    {
+      "id": "custom-china-direct-windows-processes",
+      "url": "local:custom/china-direct-mihomo-processes.list",
+      "resolved_url": "local:custom/china-direct-mihomo-processes.list",
+      "sha256": "276649fc1fdb22abe9577fb7a647fec88dfdd802d23799f2acf0ff1f455b2096",
+      "from_cache": false,
+      "rule_count": 24,
+      "issue_count": 0
+    },
+    {
+      "id": "restore-direct-china-direct",
+      "url": "local:continuity/direct-china-direct.list",
+      "resolved_url": "local:continuity/direct-china-direct.list",
+      "sha256": "e11b3d8fc0e4b7a788468c103f7b0506086433c01a078f2ec08deff0acfb939b",
+      "from_cache": false,
+      "rule_count": 92,
       "issue_count": 0
     },
     {
@@ -3493,7 +3114,7 @@
       "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Proxy+.list",
       "resolved_url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Proxy+.list",
       "sha256": "2d4f4e156663de6b5d1e4d49be23799f8a0a08ef7c061cb0d133e194be07bf7c",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 1,
       "issue_count": 0
     },
@@ -3502,1016 +3123,8 @@
       "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Proxy.list",
       "resolved_url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Proxy.list",
       "sha256": "2292abb55f20caf031ffbb7011c84b85c2246f54ae050fe416323da1fd2b8ead",
-      "from_cache": false,
+      "from_cache": true,
       "rule_count": 513,
-      "issue_count": 0
-    },
-    {
-      "id": "local-apple-cma2",
-      "url": "inline:HOST,cma2.itunes.apple.com",
-      "resolved_url": "inline:HOST,cma2.itunes.apple.com",
-      "sha256": "396472da5dd589ed52bbff6ba5e722c3dd92230a0605c07e520682fb0989d96a",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-tvb-tracking",
-      "url": "inline:HOST,tvbtracking.azurewebsites.net",
-      "resolved_url": "inline:HOST,tvbtracking.azurewebsites.net",
-      "sha256": "9036f50f7bcafd823e437b3b804ad8927621117590bf8559273bd7e5f5331be4",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-claude-1",
-      "url": "inline:HOST,cdn.usefathom.com",
-      "resolved_url": "inline:HOST,cdn.usefathom.com",
-      "sha256": "83e161abd2b52b46616f9ecaffe06e906b617733859bdf7ebc8c8547f7bb8739",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-claude-2",
-      "url": "inline:HOST-SUFFIX,anthropic.com",
-      "resolved_url": "inline:HOST-SUFFIX,anthropic.com",
-      "sha256": "028fadb1d656e624ab46a519c28c8a778683c2b7c80424a4ecd33813f337b4be",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-claude-3",
-      "url": "inline:HOST-SUFFIX,claude.ai",
-      "resolved_url": "inline:HOST-SUFFIX,claude.ai",
-      "sha256": "e45c5bba849910c0a78eb8323a9493a47eac009aa9b52af8f482b8a96d7f9a6b",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-civitai-1",
-      "url": "inline:HOST-SUFFIX,civitai.com",
-      "resolved_url": "inline:HOST-SUFFIX,civitai.com",
-      "sha256": "f876d21d4c425c289bf4520d0d3acb702c4fc7d8ace0b5d15ee29034dd00ea55",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-apple-id-1",
-      "url": "inline:HOST,appleid.apple.com",
-      "resolved_url": "inline:HOST,appleid.apple.com",
-      "sha256": "0d58557e35ae7c593512cc5f49c45a7680d0b9c1d80b256a2862db6aefb82be7",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-apple-id-2",
-      "url": "inline:HOST,appleid.cdn-apple.com",
-      "resolved_url": "inline:HOST,appleid.cdn-apple.com",
-      "sha256": "bbda0eb17509d2e8b792a794125e4a3d44aa6c91da5a61c0069d80650a20562c",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-apple-id-3",
-      "url": "inline:HOST,gsa.apple.com",
-      "resolved_url": "inline:HOST,gsa.apple.com",
-      "sha256": "71f736508ca3a5dd854b567238a371fd239213098076e83de4e3d5b06d234d48",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-apple-id-4",
-      "url": "inline:HOST,idmsa.apple.com",
-      "resolved_url": "inline:HOST,idmsa.apple.com",
-      "sha256": "d9109d9aa3477f58eaa016177295b27bddeae5303c2ca961af6386aa429affd6",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-apple-mail-1",
-      "url": "inline:HOST-SUFFIX,mail.icloud.com.cn",
-      "resolved_url": "inline:HOST-SUFFIX,mail.icloud.com.cn",
-      "sha256": "73614c77d40f70371574f515b2740599225a4902611ccfb8823bab850923656b",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-apple-mail-2",
-      "url": "inline:HOST-SUFFIX,mail.me.com",
-      "resolved_url": "inline:HOST-SUFFIX,mail.me.com",
-      "sha256": "25705da965c0382e0f4a7bc01dc7cbad7489683761fc0d02fc17c9c92be03497",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-google-drive-1",
-      "url": "inline:HOST,www.googleapis.com",
-      "resolved_url": "inline:HOST,www.googleapis.com",
-      "sha256": "ff945757e28bcfe53f734e63814510fae0eff1aec7157b66339ecf8329f8f2c1",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-google-drive-2",
-      "url": "inline:HOST-SUFFIX,docs.google.com",
-      "resolved_url": "inline:HOST-SUFFIX,docs.google.com",
-      "sha256": "21f6d12bb5f06271aae888bd288f0e138229b2d79f74eae63fd37339947bacfe",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-google-drive-3",
-      "url": "inline:HOST-SUFFIX,drive.google.com",
-      "resolved_url": "inline:HOST-SUFFIX,drive.google.com",
-      "sha256": "316c828b5de72170d89c7ce963029e162ec190dcad8aec03f119c5bc57e57cf0",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-google-drive-4",
-      "url": "inline:HOST-SUFFIX,googledrive.com",
-      "resolved_url": "inline:HOST-SUFFIX,googledrive.com",
-      "sha256": "7419076972c077004ceb3e5b117fe383244e26907c0964d17b72a3f804099d58",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-google-drive-5",
-      "url": "inline:HOST-SUFFIX,googleusercontent.com",
-      "resolved_url": "inline:HOST-SUFFIX,googleusercontent.com",
-      "sha256": "4df021ec68321fd779c5977265c47d59a40d046982d03b158fe35e5fb0b5b092",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-google-drive-6",
-      "url": "inline:PROCESS-NAME,BackupandSync",
-      "resolved_url": "inline:PROCESS-NAME,BackupandSync",
-      "sha256": "9b48deb2b58111ce63145989043bbed33b01c6c34795451cd512981bbda98dc7",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-global-media-bilibili-intl-1",
-      "url": "inline:HOST-SUFFIX,bilibili.tv",
-      "resolved_url": "inline:HOST-SUFFIX,bilibili.tv",
-      "sha256": "90abd56f8d20e1cc12f2e5eed24b5e5636075c71cd407ecbfff05582aa4033ff",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-global-media-bilibili-intl-2",
-      "url": "inline:PROCESS-NAME,com.bstar.intl",
-      "resolved_url": "inline:PROCESS-NAME,com.bstar.intl",
-      "sha256": "1413a5f6f899a718cd591755ff36735fad020682ef9831852c64c7f4773bf182",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-global-media-paramount-plus-1",
-      "url": "inline:HOST,cbsi.live.ott.irdeto.com",
-      "resolved_url": "inline:HOST,cbsi.live.ott.irdeto.com",
-      "sha256": "d9d80c6d51a428cef27bacf24b33e1c34baf01addde88f4c7a6a938a6a82590f",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-global-media-paramount-plus-2",
-      "url": "inline:HOST,cbsplaylistserver.aws.syncbak.com",
-      "resolved_url": "inline:HOST,cbsplaylistserver.aws.syncbak.com",
-      "sha256": "54c36daff99cc1468536d37d0cdb1238b058ee38bd5d3b58a05db8d0928287b5",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-global-media-paramount-plus-3",
-      "url": "inline:HOST,cbsservice.aws.syncbak.com",
-      "resolved_url": "inline:HOST,cbsservice.aws.syncbak.com",
-      "sha256": "6678fdcae4c0787b8ebced263ad59a28e80a6dd1a6b8add8f51699a197ee6fa3",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-global-media-paramount-plus-4",
-      "url": "inline:HOST,link.theplatform.com",
-      "resolved_url": "inline:HOST,link.theplatform.com",
-      "sha256": "7f8296686994bd5b6b1884c08f83d568492339751567ffbed5e8779720b22b7a",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-global-media-paramount-plus-5",
-      "url": "inline:HOST-SUFFIX,cbsaavideo.com",
-      "resolved_url": "inline:HOST-SUFFIX,cbsaavideo.com",
-      "sha256": "366d71e0b9825567cdfa0fbc766f8469ee5517233e78619c1391f7adef1f514a",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-global-media-paramount-plus-6",
-      "url": "inline:HOST-SUFFIX,cbsi.com",
-      "resolved_url": "inline:HOST-SUFFIX,cbsi.com",
-      "sha256": "7c4a1c1368c63cf46f15ca91d30b34e684c1b64e2789d0274b49df0d5da8c391",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-global-media-paramount-plus-7",
-      "url": "inline:HOST-SUFFIX,cbsivideo.com",
-      "resolved_url": "inline:HOST-SUFFIX,cbsivideo.com",
-      "sha256": "17d5f41af1f492019147d86f1b9d1e6ec4d60632df1903f463035e5e52003876",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-global-media-paramount-plus-8",
-      "url": "inline:HOST-SUFFIX,paramountplus.com",
-      "resolved_url": "inline:HOST-SUFFIX,paramountplus.com",
-      "sha256": "94fa42e5b1dda58e0ba988e3f4fa5a0344b4700b5642312e0999f7b2ba98b0cf",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-global-media-paramount-plus-9",
-      "url": "inline:HOST-SUFFIX,pplusstatic.com",
-      "resolved_url": "inline:HOST-SUFFIX,pplusstatic.com",
-      "sha256": "80631f0801aa88d621bed4488033ca43c5587c61778c28414336a197c693c177",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-global-media-peacock-1",
-      "url": "inline:HOST-SUFFIX,peacocktv.com",
-      "resolved_url": "inline:HOST-SUFFIX,peacocktv.com",
-      "sha256": "5f59dc1cd2a1e4892c95eedd3b28506933ee2b93a0d3efb16e3b521f480a4b22",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-alias-apple-events-akamaized-net",
-      "url": "inline:HOST,apple-events.akamaized.net",
-      "resolved_url": "inline:HOST,apple-events.akamaized.net",
-      "sha256": "ef9f114ca0d4b3103d63731d347b65e5603140d66c996179c8a04c88d5220f15",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-alias-cdn-apple-mapkit-com",
-      "url": "inline:HOST-SUFFIX,cdn-apple-mapkit.com",
-      "resolved_url": "inline:HOST-SUFFIX,cdn-apple-mapkit.com",
-      "sha256": "ea140b6264c9ca8cfeffa8969fa18b445906cc16efc9a570700d99b32f63f632",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-alias-gsp4-cn-ls-apple-com-edgekey-net",
-      "url": "inline:HOST,gsp4-cn.ls.apple.com.edgekey.net",
-      "resolved_url": "inline:HOST,gsp4-cn.ls.apple.com.edgekey.net",
-      "sha256": "350fb21278fdaa31f761a5245fe3e7afeaf5a7796475d4ced3a83dca15fff372",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-alias-lookup-api-apple-com-edgekey-net",
-      "url": "inline:HOST,lookup-api.apple.com.edgekey.net",
-      "resolved_url": "inline:HOST,lookup-api.apple.com.edgekey.net",
-      "sha256": "26b924a8b0d908d3adbd5458c318f4aa4bd5e61ab4362461dbb14b04d5b03d5b",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-alias-www-apple-com-edgekey-net",
-      "url": "inline:HOST,www.apple.com.edgekey.net",
-      "resolved_url": "inline:HOST,www.apple.com.edgekey.net",
-      "sha256": "b261a3cda244c292748205104a01c7e69236d8b8943a8b09ec4d2b67c1380d05",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-alias-e16991-b-akamaiedge-net",
-      "url": "inline:HOST,e16991.b.akamaiedge.net",
-      "resolved_url": "inline:HOST,e16991.b.akamaiedge.net",
-      "sha256": "32c4424db9bf25d74499c2d9908be35e8ed1e12438b7a4582218c0f3a371abb8",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-alias-ls-apple-com-edgesuite-net",
-      "url": "inline:HOST-SUFFIX,ls.apple.com.edgesuite.net",
-      "resolved_url": "inline:HOST-SUFFIX,ls.apple.com.edgesuite.net",
-      "sha256": "c8ca39c8b88b6796ab3b6ddd006faee72f5e90383bcc1a856add53d1b5a984f2",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-alias-e13252-dscg-akamaiedge-net",
-      "url": "inline:HOST,e13252.dscg.akamaiedge.net",
-      "resolved_url": "inline:HOST,e13252.dscg.akamaiedge.net",
-      "sha256": "1381a4bfa739030851328045db5074fcb2d4f9fdcecb911834b8656ab212d89f",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-alias-h-netflix-online-metrix-net",
-      "url": "inline:HOST,h-netflix.online-metrix.net",
-      "resolved_url": "inline:HOST,h-netflix.online-metrix.net",
-      "sha256": "c431ad7367e6991bc37ae2f9a55b7ad71216ccf48e21bd88429a6376880cff7f",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-alias-api-imem-app",
-      "url": "inline:HOST,api.imem.app",
-      "resolved_url": "inline:HOST,api.imem.app",
-      "sha256": "1d38fd2e1ea8d77ac2c904ab2c55cd00266dbb23a8f1d29a07826be18ef6dc0c",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-alias-api-swiftgram-app",
-      "url": "inline:HOST,api.swiftgram.app",
-      "resolved_url": "inline:HOST,api.swiftgram.app",
-      "sha256": "f7b0005f08b5a04963d2f78d74ac20157735e693b433c91e22dd9702b2017dbe",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-alias-mbrx-app",
-      "url": "inline:HOST-SUFFIX,mbrx.app",
-      "resolved_url": "inline:HOST-SUFFIX,mbrx.app",
-      "sha256": "213d943a7a6cb2110de59386e32beeae1ef1d4af1e812dfd0a143f6e5a8b48e5",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-alias-i-joox-com",
-      "url": "inline:HOST-SUFFIX,i-joox.com",
-      "resolved_url": "inline:HOST-SUFFIX,i-joox.com",
-      "sha256": "f7d82945eb245c8df93330e753afd7ed7cb111004dab114d2f544d9542f4eab2",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-alias-sanook-com",
-      "url": "inline:HOST-SUFFIX,sanook.com",
-      "resolved_url": "inline:HOST-SUFFIX,sanook.com",
-      "sha256": "5946b41de6a337ebb8ff7a8ac44da1450a4a0da8db82c2f39fdafd4720ade39b",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-alias-live-mediashield-ava-hulustream-com-akamaized-net",
-      "url": "inline:HOST,live-mediashield-ava-hulustream-com.akamaized.net",
-      "resolved_url": "inline:HOST,live-mediashield-ava-hulustream-com.akamaized.net",
-      "sha256": "1ae2a0e5ab8226d2ad9ea92d9ea6accd17b150ef5f942dea2c0ffb472963977d",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-apple-apple-relay-cloudflare-com",
-      "url": "inline:HOST,apple-relay.cloudflare.com",
-      "resolved_url": "inline:HOST,apple-relay.cloudflare.com",
-      "sha256": "e20d237f709a284cf2554ec3099c437c2889621be517392b54e8d94cea0df11a",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-apple-cp4-cloudflare-com",
-      "url": "inline:HOST,cp4.cloudflare.com",
-      "resolved_url": "inline:HOST,cp4.cloudflare.com",
-      "sha256": "90653155d5f712d0aac637466891bdf6f0b64feab98384092ae09651ffb511fa",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-direct-exception-steam-connection-managers",
-      "url": "inline:HOST-WILDCARD,cmp*.steamserver.net",
-      "resolved_url": "inline:HOST-WILDCARD,cmp*.steamserver.net",
-      "sha256": "ec5d8d0fca3ee30e6db437ee56365940dcb27c7f1ac25b91e8516b5c136cb892",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-direct-exception-steam-external-connection-managers",
-      "url": "inline:HOST-WILDCARD,ext*.steamserver.net",
-      "resolved_url": "inline:HOST-WILDCARD,ext*.steamserver.net",
-      "sha256": "e0c0e84af62fd3692f43fb2d1212d4b4fa7d90bbce7614ce8c5ca31aec59c6f5",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-steampowered-com",
-      "url": "inline:HOST-SUFFIX,steampowered.com",
-      "resolved_url": "inline:HOST-SUFFIX,steampowered.com",
-      "sha256": "e5f14eb1cc0b9e8d8ce46cc7bad28cbcc2a852460ef13a96f00697717f7ba605",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-steamusercontent-com",
-      "url": "inline:HOST-SUFFIX,steamusercontent.com",
-      "resolved_url": "inline:HOST-SUFFIX,steamusercontent.com",
-      "sha256": "e6763cfb7bf8afae74a2065248a4be4ad0143298d3bd6b05db11058b5af3adad",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-steamcommunity-com",
-      "url": "inline:HOST-SUFFIX,steamcommunity.com",
-      "resolved_url": "inline:HOST-SUFFIX,steamcommunity.com",
-      "sha256": "6c83d44ad801e5f52f26cfbfb839df66456ac5e4c1e6a44b4218e39fc42c4c7d",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-steamgames-com",
-      "url": "inline:HOST-SUFFIX,steamgames.com",
-      "resolved_url": "inline:HOST-SUFFIX,steamgames.com",
-      "sha256": "66573ca8014e343fbd289ac36b106619fb0a9f6aa4693f5747db696395a34c75",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-steamstatic-com",
-      "url": "inline:HOST-SUFFIX,steamstatic.com",
-      "resolved_url": "inline:HOST-SUFFIX,steamstatic.com",
-      "sha256": "9e302e3c599c60e042ebce1f0e84d9c0904e29e8d98815c17e107c016225e1ef",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-store-epicgames-com",
-      "url": "inline:HOST-SUFFIX,store.epicgames.com",
-      "resolved_url": "inline:HOST-SUFFIX,store.epicgames.com",
-      "sha256": "47ccd6998cd7222fb649965c43110eb415869d393bd374a636aa592f49abe4cd",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-accounts-epicgames-com",
-      "url": "inline:HOST-SUFFIX,accounts.epicgames.com",
-      "resolved_url": "inline:HOST-SUFFIX,accounts.epicgames.com",
-      "sha256": "27acd9171ee4d617dc7a53dc8bd0fa59a39a41b597b114022c61219736125c4b",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-epicgames-com",
-      "url": "inline:HOST,epicgames.com",
-      "resolved_url": "inline:HOST,epicgames.com",
-      "sha256": "a15a8910b504944093cff6535fd9d9b078cd8fa671ffd86a71985670a28a7d1e",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-www-epicgames-com",
-      "url": "inline:HOST,www.epicgames.com",
-      "resolved_url": "inline:HOST,www.epicgames.com",
-      "sha256": "cfbbddafc782d631ecf4a8e0fbd8a39e9c9eca0e8e5185df35ce160502e418cf",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-account-public-service-prod03-ol-epicgames-com",
-      "url": "inline:HOST,account-public-service-prod03.ol.epicgames.com",
-      "resolved_url": "inline:HOST,account-public-service-prod03.ol.epicgames.com",
-      "sha256": "0f363a99d4a36f65e304207a55c6c94b8e87cdb5858eb21259153e341d0eaa0c",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-launcher-public-service-prod06-ol-epicgames-com",
-      "url": "inline:HOST,launcher-public-service-prod06.ol.epicgames.com",
-      "resolved_url": "inline:HOST,launcher-public-service-prod06.ol.epicgames.com",
-      "sha256": "bf13f204c1d20561d3da272916e18c32cdf508c9832556a7ab8c2914469502e5",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-entitlement-public-service-prod08-ol-epicgames-com",
-      "url": "inline:HOST,entitlement-public-service-prod08.ol.epicgames.com",
-      "resolved_url": "inline:HOST,entitlement-public-service-prod08.ol.epicgames.com",
-      "sha256": "28dd03f588c107718edaccd63b1959522c3c797bfa3ceaabf24a998f9ab046ad",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-catalog-public-service-prod06-ol-epicgames-com",
-      "url": "inline:HOST,catalog-public-service-prod06.ol.epicgames.com",
-      "resolved_url": "inline:HOST,catalog-public-service-prod06.ol.epicgames.com",
-      "sha256": "593d0e4feccbe3170f91915b9a197d2da40bfab6de4128e2b9579a7f3936abbb",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-orderprocessor-public-service-ecomprod01-ol-epicgames-com",
-      "url": "inline:HOST,orderprocessor-public-service-ecomprod01.ol.epicgames.com",
-      "resolved_url": "inline:HOST,orderprocessor-public-service-ecomprod01.ol.epicgames.com",
-      "sha256": "bfb6ae4d92ae1af2e30dcb3d1f8c03a67a2d60d7937ebbd1c70b5245a86933c5",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-launcherwaitingroom-public-service-prod06-ol-epicgames-com",
-      "url": "inline:HOST,launcherwaitingroom-public-service-prod06.ol.epicgames.com",
-      "resolved_url": "inline:HOST,launcherwaitingroom-public-service-prod06.ol.epicgames.com",
-      "sha256": "4bf786491c3f5fc744f8057d74d25cf7954c6ce90ccd4713cd9b688f316d1f8a",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-launcher-website-prod07-ol-epicgames-com",
-      "url": "inline:HOST,launcher-website-prod07.ol.epicgames.com",
-      "resolved_url": "inline:HOST,launcher-website-prod07.ol.epicgames.com",
-      "sha256": "283ee1d4a50d6cebc8e21b8d753f9259e5d555275beb041a982811304c9d3438",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-accounts-launcher-website-prod07-ol-epicgames-com",
-      "url": "inline:HOST,accounts.launcher-website-prod07.ol.epicgames.com",
-      "resolved_url": "inline:HOST,accounts.launcher-website-prod07.ol.epicgames.com",
-      "sha256": "41fccb8f01233e6acb9bb54e4b96fd5f81ed2f9327ebc84792e7f65d9db3c086",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-accountportal-website-prod07-ol-epicgames-com",
-      "url": "inline:HOST,accountportal-website-prod07.ol.epicgames.com",
-      "resolved_url": "inline:HOST,accountportal-website-prod07.ol.epicgames.com",
-      "sha256": "5e046c224b6b6cfa61e2b5b8c8143cc18e963a05e57821f9b13b0c0194ebc5a7",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-static-assets-prod-epicgames-com",
-      "url": "inline:HOST,static-assets-prod.epicgames.com",
-      "resolved_url": "inline:HOST,static-assets-prod.epicgames.com",
-      "sha256": "7c8f33c4012e25c60947fe78e4d1b1bcf6b6690d81f68bb600b4b9f6b885288a",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-store-site-backend-static-ak-epicgames-com",
-      "url": "inline:HOST,store-site-backend-static.ak.epicgames.com",
-      "resolved_url": "inline:HOST,store-site-backend-static.ak.epicgames.com",
-      "sha256": "7f315dde4c76ebd85474288eb19c89a40a6b850018b9a1ba5a4ef089a35fe5e0",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-store-content-ak-epicgames-com",
-      "url": "inline:HOST,store-content.ak.epicgames.com",
-      "resolved_url": "inline:HOST,store-content.ak.epicgames.com",
-      "sha256": "351e09b6c059c181ed3d4ae22a53b2ee07efeeeb536689b2ad24d52c0227258e",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-library-service-live-use1a-on-epicgames-com",
-      "url": "inline:HOST,library-service.live.use1a.on.epicgames.com",
-      "resolved_url": "inline:HOST,library-service.live.use1a.on.epicgames.com",
-      "sha256": "3215cc50fc0cb44dac79c83ab3cb3f6e70e654fb239394911128c6e030b1b379",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-store-datastorage-public-service-liveegs-live-use1a-on-epicgames-com",
-      "url": "inline:HOST,datastorage-public-service-liveegs.live.use1a.on.epicgames.com",
-      "resolved_url": "inline:HOST,datastorage-public-service-liveegs.live.use1a.on.epicgames.com",
-      "sha256": "da3697ad15a2cc427699260a33b39b890ce22d33110d5ffada0a20da8fed22ae",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-microsoft-download-delivery",
-      "url": "inline:HOST-SUFFIX,dl.delivery.mp.microsoft.com",
-      "resolved_url": "inline:HOST-SUFFIX,dl.delivery.mp.microsoft.com",
-      "sha256": "b58c4a8c30dc44ecf3da3059b9b4cfdcddfcb4615cbc7fe485d8e6e6cb2a8ef8",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-download-xbox-cdn",
-      "url": "local:game-download-xbox.list",
-      "resolved_url": "local:game-download-xbox.list",
-      "sha256": "41d4d2c514f1dfd8455c0a4ca8bb1a9960c5cb3e2000d81f9e947ee96ffe868f",
-      "from_cache": false,
-      "rule_count": 9,
-      "issue_count": 0
-    },
-    {
-      "id": "local-ai-trae-marscode",
-      "url": "local:ai-trae-marscode.list",
-      "resolved_url": "local:ai-trae-marscode.list",
-      "sha256": "b9ad52d44f6cbbb737c4655ba9a8dff68177f9b1d2da28969e3c8ebace3958c1",
-      "from_cache": false,
-      "rule_count": 2,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-download-steamcontent-com",
-      "url": "inline:HOST-SUFFIX,steamcontent.com",
-      "resolved_url": "inline:HOST-SUFFIX,steamcontent.com",
-      "sha256": "1513fa593edf589154b9348cdb2b103907e6c4efd9ecf5a4d87618b6458a203a",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-download-dl-steam-clngaa-com",
-      "url": "inline:HOST,dl.steam.clngaa.com",
-      "resolved_url": "inline:HOST,dl.steam.clngaa.com",
-      "sha256": "f5392d99cb88517ba5d453dea5ea00fc425b828010a774fd36749a348e1078a5",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-download-st-dl-eccdnx-com",
-      "url": "inline:HOST,st.dl.eccdnx.com",
-      "resolved_url": "inline:HOST,st.dl.eccdnx.com",
-      "sha256": "cc70eabd1b3313342a89a6f6d6ee2e5a6ea390aa40c1a17f3c5ff61c92bfc9ec",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-download-steampipe-akamaized-net",
-      "url": "inline:HOST,steampipe.akamaized.net",
-      "resolved_url": "inline:HOST,steampipe.akamaized.net",
-      "sha256": "e5d2283cf6bf348fe53f7adf2a89c594faa59d36832f789e22db47d8e5ea4fd9",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-download-client-update-steamstatic-com",
-      "url": "inline:HOST,client-update.steamstatic.com",
-      "resolved_url": "inline:HOST,client-update.steamstatic.com",
-      "sha256": "bc7e0c8f047a7d00cb0443655740f522acd7e09c581ac0d67b9af4fd447696a0",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-download-client-update-fastly-steamstatic-com",
-      "url": "inline:HOST,client-update.fastly.steamstatic.com",
-      "resolved_url": "inline:HOST,client-update.fastly.steamstatic.com",
-      "sha256": "eecd7048efdc2ec0439d4f665ed7757704580f8f4ef5d8e7e70b4e96c515cf35",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-download-client-update-akamai-steamstatic-com",
-      "url": "inline:HOST,client-update.akamai.steamstatic.com",
-      "resolved_url": "inline:HOST,client-update.akamai.steamstatic.com",
-      "sha256": "6a388ddf1b20ccf2504d6e640b33804250fe42286109c9c2fed2e1a314f4cf52",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-download-download-epicgames-com",
-      "url": "inline:HOST,download.epicgames.com",
-      "resolved_url": "inline:HOST,download.epicgames.com",
-      "sha256": "4065cf386fa614c001733e6d3d36a3bff299d1804ff1c7aa764acca91557be9c",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-download-download2-epicgames-com",
-      "url": "inline:HOST,download2.epicgames.com",
-      "resolved_url": "inline:HOST,download2.epicgames.com",
-      "sha256": "2908d040ec8c271c6459914a6bae119d344ff38f866db5049894c2ff9ede3156",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-download-download3-epicgames-com",
-      "url": "inline:HOST,download3.epicgames.com",
-      "resolved_url": "inline:HOST,download3.epicgames.com",
-      "sha256": "0dfe1d132c0c96f5fbf31a7a97f01bb259db64c3c59a3204c71a36148bdffe8c",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-download-download4-epicgames-com",
-      "url": "inline:HOST,download4.epicgames.com",
-      "resolved_url": "inline:HOST,download4.epicgames.com",
-      "sha256": "4187fc30cd43eeca3918bc0bf50eafa1c99ccbb1c6e072b95b01cc747fa0eab4",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-download-fastly-download-epicgames-com",
-      "url": "inline:HOST,fastly-download.epicgames.com",
-      "resolved_url": "inline:HOST,fastly-download.epicgames.com",
-      "sha256": "469a5b1670602542a14c83bdff48048a95e70532d6dad7360431f2902d30f9cb",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-game-download-epicgames-download1-akamaized-net",
-      "url": "inline:HOST,epicgames-download1.akamaized.net",
-      "resolved_url": "inline:HOST,epicgames-download1.akamaized.net",
-      "sha256": "a124c535001c5b368a4b8d95eea965c44310bd723f0c2c3efa54289b588e07a2",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-china-direct-qbittorrent-exe",
-      "url": "inline:PROCESS-NAME,qbittorrent.exe",
-      "resolved_url": "inline:PROCESS-NAME,qbittorrent.exe",
-      "sha256": "befe879d7afca2815ed18c552972b5ed3ef27add43925d5c07e8b95a4124b709",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-china-direct-aria2c-exe",
-      "url": "inline:PROCESS-NAME,aria2c.exe",
-      "resolved_url": "inline:PROCESS-NAME,aria2c.exe",
-      "sha256": "686dd4dd31501ee7a267f646a5e39a9420b0f4dadf8215286f3050342c828658",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-china-direct-windows-processes",
-      "url": "local:mihomo-china-direct-windows-processes.list",
-      "resolved_url": "local:mihomo-china-direct-windows-processes.list",
-      "sha256": "70f6a172695aa03e060c96e70d8a569ae72876504f7288d659df8ac4c94742fd",
-      "from_cache": false,
-      "rule_count": 18,
-      "issue_count": 0
-    },
-    {
-      "id": "local-icloud-cn",
-      "url": "inline:HOST-SUFFIX,icloud.cn",
-      "resolved_url": "inline:HOST-SUFFIX,icloud.cn",
-      "sha256": "1d41cc84ed55bae86b7dceced1dfb415bc217c51c46afcf0b2f9b0cdcbf42d75",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-windows-search-cn",
-      "url": "inline:HOST-SUFFIX,cn.windowssearch.com",
-      "resolved_url": "inline:HOST-SUFFIX,cn.windowssearch.com",
-      "sha256": "edc99bc75561bcc27a5b828e6d4bd9459b37f69c3f4c2ec27fa632b7ae2e33c7",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-skk-127",
-      "url": "inline:HOST,127.skk.moe",
-      "resolved_url": "inline:HOST,127.skk.moe",
-      "sha256": "e5afa2aaef10e4653c98681268b997a68fda4129f2741ac6742a338127bf540f",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "restore-published-ai",
-      "url": "local:mihomo-ai-continuity.list",
-      "resolved_url": "local:mihomo-ai-continuity.list",
-      "sha256": "a88239de903d5eda5837c44d01792a5eb6dd315e7f762cbea36ab1a904a9c0d8",
-      "from_cache": false,
-      "rule_count": 86,
-      "issue_count": 0
-    },
-    {
-      "id": "restore-published-github",
-      "url": "local:mihomo-github-continuity.list",
-      "resolved_url": "local:mihomo-github-continuity.list",
-      "sha256": "eb2ec15f1ec75a2b7af32c574bb05bed7c7d2a082cdd01279eb51d0a5f2de384",
-      "from_cache": false,
-      "rule_count": 41,
-      "issue_count": 0
-    },
-    {
-      "id": "restore-published-google",
-      "url": "local:mihomo-google-continuity.list",
-      "resolved_url": "local:mihomo-google-continuity.list",
-      "sha256": "1b924b4ad763c52a60711e51bc400da108e5f36acb6bccdfabee09cf72a0fb71",
-      "from_cache": false,
-      "rule_count": 383,
-      "issue_count": 0
-    },
-    {
-      "id": "restore-published-netflix",
-      "url": "local:mihomo-netflix-continuity.list",
-      "resolved_url": "local:mihomo-netflix-continuity.list",
-      "sha256": "6c7d5e7724647de22b157985690eb47c1416c8b06399008ed65629cd24379692",
-      "from_cache": false,
-      "rule_count": 409,
-      "issue_count": 0
-    },
-    {
-      "id": "restore-published-telegram",
-      "url": "local:mihomo-telegram-continuity.list",
-      "resolved_url": "local:mihomo-telegram-continuity.list",
-      "sha256": "8fe1b3de3ea330b2066f4dcfe47efddf0e48958a57d935aa56f158d650072a48",
-      "from_cache": false,
-      "rule_count": 28,
-      "issue_count": 0
-    },
-    {
-      "id": "local-officecdn-direct",
-      "url": "inline:HOST-SUFFIX,officecdn.microsoft.com",
-      "resolved_url": "inline:HOST-SUFFIX,officecdn.microsoft.com",
-      "sha256": "357dd53089173a128d6846f951801c29b9d52d393904cf6b5effa0ba31541e46",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "local-windowsupdate-ctldl-direct",
-      "url": "inline:HOST-SUFFIX,ctldl.windowsupdate.com",
-      "resolved_url": "inline:HOST-SUFFIX,ctldl.windowsupdate.com",
-      "sha256": "6a7c1c14d5e89fbf384e7e021e71acbdccb89a24ef0c6924a52309a5a76c8bd3",
-      "from_cache": true,
-      "rule_count": 1,
-      "issue_count": 0
-    },
-    {
-      "id": "restore-direct-china-direct",
-      "url": "local:direct-china-direct.list",
-      "resolved_url": "local:direct-china-direct.list",
-      "sha256": "e11b3d8fc0e4b7a788468c103f7b0506086433c01a078f2ec08deff0acfb939b",
-      "from_cache": false,
-      "rule_count": 92,
-      "issue_count": 0
-    },
-    {
-      "id": "restore-direct-china-services",
-      "url": "local:direct-china-services.list",
-      "resolved_url": "local:direct-china-services.list",
-      "sha256": "36b0d722ba97caf453e0eb2fdcf7edbd7167cbd52eb1db69925b7d08b3fca5ea",
-      "from_cache": false,
-      "rule_count": 287,
-      "issue_count": 0
-    },
-    {
-      "id": "restore-direct-china-streaming",
-      "url": "local:direct-china-streaming.list",
-      "resolved_url": "local:direct-china-streaming.list",
-      "sha256": "7720dbe45fddfde5faae98e76ee825ca30c15cc2a7dfa5b134496bcecca73365",
-      "from_cache": false,
-      "rule_count": 13,
-      "issue_count": 0
-    },
-    {
-      "id": "restore-published-apple",
-      "url": "local:mihomo-apple-continuity.list",
-      "resolved_url": "local:mihomo-apple-continuity.list",
-      "sha256": "154e418a26c600fe7a62264ed855aa3df7f25f1bd7bdb0ea322f33d9862931ad",
-      "from_cache": false,
-      "rule_count": 8,
-      "issue_count": 0
-    },
-    {
-      "id": "restore-published-cloud",
-      "url": "local:mihomo-cloud-continuity.list",
-      "resolved_url": "local:mihomo-cloud-continuity.list",
-      "sha256": "94a6d71b0ee4ccdbe6cbe6044b38a54e6705131f58aa5c002ecda0d6191bfff0",
-      "from_cache": false,
-      "rule_count": 12,
-      "issue_count": 0
-    },
-    {
-      "id": "restore-published-developer",
-      "url": "local:mihomo-developer-continuity.list",
-      "resolved_url": "local:mihomo-developer-continuity.list",
-      "sha256": "6b6df86ee23f24aa37f0065c7b2db9c2eed7ad729ee201938d0a37a129e46650",
-      "from_cache": false,
-      "rule_count": 19,
-      "issue_count": 0
-    },
-    {
-      "id": "restore-published-global-media",
-      "url": "local:mihomo-global-media-continuity.list",
-      "resolved_url": "local:mihomo-global-media-continuity.list",
-      "sha256": "f582d87e599405539eb34f8881e696752c68de1629ae48882e3e1f3cf17d492d",
-      "from_cache": false,
-      "rule_count": 94,
-      "issue_count": 0
-    },
-    {
-      "id": "restore-published-microsoft",
-      "url": "local:mihomo-microsoft-continuity.list",
-      "resolved_url": "local:mihomo-microsoft-continuity.list",
-      "sha256": "ffdf31a7c00351eeddc1384034c5aa1097d208d8b13756cdc4442589f9008095",
-      "from_cache": false,
-      "rule_count": 56,
-      "issue_count": 0
-    },
-    {
-      "id": "restore-published-social",
-      "url": "local:mihomo-social-continuity.list",
-      "resolved_url": "local:mihomo-social-continuity.list",
-      "sha256": "b332ed5d9f2a727fa3a44128898ea2dd1be1de939ac71a977e13546129529d90",
-      "from_cache": false,
-      "rule_count": 83,
-      "issue_count": 0
-    },
-    {
-      "id": "restore-published-china-services",
-      "url": "local:mihomo-china-services-continuity.list",
-      "resolved_url": "local:mihomo-china-services-continuity.list",
-      "sha256": "2f88616ff09c4166fa68fce1b8c593460360e0d60b7850fafcb752a91273c222",
-      "from_cache": false,
-      "rule_count": 23,
-      "issue_count": 0
-    },
-    {
-      "id": "restore-published-youtube",
-      "url": "local:mihomo-youtube-continuity.list",
-      "resolved_url": "local:mihomo-youtube-continuity.list",
-      "sha256": "5cb499ce6582e1e3eade93ca95f575a27a7a7f7866f6c74adfd6f6fff6375d39",
-      "from_cache": false,
-      "rule_count": 1,
       "issue_count": 0
     }
   ],

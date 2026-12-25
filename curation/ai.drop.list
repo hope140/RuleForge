@@ -7,29 +7,39 @@
 IP-ASN,14061
 IP-ASN,20473
 IP-ASN,132203
+DOMAIN-SUFFIX,arkoselabs.com
 DOMAIN-SUFFIX,auth0.com
 DOMAIN-SUFFIX,algolia.net
 DOMAIN-SUFFIX,challenges.cloudflare.com
+DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,identrust.com
 DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,launchdarkly.com
+DOMAIN-SUFFIX,livekit.cloud
 DOMAIN-SUFFIX,segment.io
 DOMAIN-SUFFIX,sentry.io
+DOMAIN-SUFFIX,statsig.com
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,byteoversea.com
 
-# Exact hosts in the Copilot list that are ordinary Bing/Microsoft/MSN,
-# Office, telemetry or App Center infrastructure.  These DOMAIN entries are
-# applied only to rules already classified as AI; the Microsoft/Bing sources
-# retain the ordinary service coverage.
+# Exact hosts that are shared multi-tenant telemetry, analytics, support,
+# Bing/Microsoft/MSN, Office, or App Center infrastructure.  These DOMAIN
+# entries are applied only to rules already classified as AI; ordinary
+# Microsoft/Bing/general routing remains unaffected.
+DOMAIN,api-iam.intercom.io
 DOMAIN,api.msn.com
 DOMAIN,assets.msn.com
+DOMAIN,browser-intake-datadoghq.com
+DOMAIN,browser-intake-us5-datadoghq.com
+DOMAIN,cdn.growthbook.io
+DOMAIN,cdn.usefathom.com
 DOMAIN,in.appcenter.ms
 DOMAIN,location.microsoft.com
 DOMAIN,odc.officeapps.live.com
 DOMAIN,r.bing.com
 DOMAIN,self.events.data.microsoft.com
 DOMAIN,services.bingapis.com
+DOMAIN,static.cloudflareinsights.com
 DOMAIN,www.bing.com

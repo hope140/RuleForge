@@ -1,0 +1,14 @@
+# Apple global services, Apple ID, iCloud global, and Apple Intelligence / Private Relay supplements.
+HOST,cma2.itunes.apple.com
+HOST,appleid.apple.com
+HOST,gsa.apple.com
+HOST,idmsa.apple.com
+HOST-SUFFIX,mail.me.com
+HOST,apple-events.akamaized.net
+HOST-SUFFIX,cdn-apple-mapkit.com
+HOST,lookup-api.apple.com.edgekey.net
+HOST,www.apple.com.edgekey.net
+HOST,e16991.b.akamaiedge.net
+HOST-SUFFIX,ls.apple.com.edgesuite.net
+HOST,apple-relay.cloudflare.com
+HOST,cp4.cloudflare.com

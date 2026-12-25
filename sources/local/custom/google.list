@@ -1,0 +1,6 @@
+# Google Drive supplements (cross-client).
+HOST,www.googleapis.com
+HOST-SUFFIX,docs.google.com
+HOST-SUFFIX,drive.google.com
+HOST-SUFFIX,googledrive.com
+HOST-SUFFIX,googleusercontent.com

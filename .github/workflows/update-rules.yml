@@ -116,7 +116,7 @@ jobs:
         run: |
           set -euo pipefail
           mapfile -t providers < <(find outputs/mihomo/categories/safe -maxdepth 1 -type f -name '*.list' | sort)
-          test "${#providers[@]}" -eq 28
+          test "${#providers[@]}" -eq 29
           if grep -RniE '^(host|host-suffix|host-keyword|host-wildcard|user-agent),' outputs/mihomo/categories/safe; then
             echo "Quantumult X or unsupported rules found in Mihomo outputs" >&2
             exit 1
@@ -124,10 +124,17 @@ jobs:
 
           home="$RUNNER_TEMP/mihomo-home"
           mkdir -p "$home/rule_providers" "$home/proxy_providers"
-          # Supply ASN data up front; the isolated DNS test disables geodata downloads.
+          # Supply GeoIP/GeoSite/ASN data up front for geodata-mode: true validation
+          # and the isolated DNS test (which disables geodata downloads).
           curl --fail --location --retry 3 --max-time 60 --output "$home/ASN.mmdb" \
             https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/GeoLite2-ASN.mmdb
+          curl --fail --location --retry 3 --max-time 60 --output "$home/geoip.dat" \
+            https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip.dat
+          curl --fail --location --retry 3 --max-time 60 --output "$home/geosite.dat" \
+            https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat
           test -s "$home/ASN.mmdb"
+          test -s "$home/geoip.dat"
+          test -s "$home/geosite.dat"
           cp outputs/mihomo/categories/safe/*.list "$home/rule_providers/"
           if compgen -G "outputs/mihomo/priority/*.list" > /dev/null; then
             cp outputs/mihomo/priority/*.list "$home/rule_providers/"
@@ -251,9 +258,9 @@ jobs:
             done
           }
 
-          verify_tree mihomo outputs/mihomo/categories/safe 28
+          verify_tree mihomo outputs/mihomo/categories/safe 29
           verify_tree mihomo-priority outputs/mihomo/priority ""
-          verify_tree qx outputs/quantumult-x/categories/safe 28
+          verify_tree qx outputs/quantumult-x/categories/safe 29
 
           filter="$GITHUB_WORKSPACE/outputs/quantumult-x/filter_remote.safe.conf"
           filter_download="$download_dir/qx-filter_remote.safe.conf"
@@ -309,9 +316,9 @@ jobs:
             done
           }
 
-          verify_alias_tree mihomo outputs/mihomo/categories/safe 28
+          verify_alias_tree mihomo outputs/mihomo/categories/safe 29
           verify_alias_tree mihomo-priority outputs/mihomo/priority ""
-          verify_alias_tree qx outputs/quantumult-x/categories/safe 28
+          verify_alias_tree qx outputs/quantumult-x/categories/safe 29
 
           curl --fail --silent --show-error --location --retry 5 --retry-all-errors --retry-delay 3 \
             --output "$download_dir/filter_remote.safe.conf" \

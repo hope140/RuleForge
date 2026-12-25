@@ -1,0 +1,16 @@
+# International media supplements (cross-client).
+HOST,tvbtracking.azurewebsites.net
+HOST-SUFFIX,bilibili.tv
+HOST,cbsi.live.ott.irdeto.com
+HOST,cbsplaylistserver.aws.syncbak.com
+HOST,cbsservice.aws.syncbak.com
+HOST,link.theplatform.com
+HOST-SUFFIX,cbsaavideo.com
+HOST-SUFFIX,cbsi.com
+HOST-SUFFIX,cbsivideo.com
+HOST-SUFFIX,paramountplus.com
+HOST-SUFFIX,pplusstatic.com
+HOST-SUFFIX,peacocktv.com
+HOST-SUFFIX,i-joox.com
+HOST-SUFFIX,sanook.com
+HOST,live-mediashield-ava-hulustream-com.akamaized.net

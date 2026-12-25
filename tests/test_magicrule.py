@@ -245,9 +245,11 @@ class MagicRuleTests(unittest.TestCase):
     def test_generated_routes_preserve_migrated_service_coverage(self):
         expected = {
             "claude.ai": "AI", "civitai.com": "AI",
-            "appleid.apple.com": "苹果服务", "appleid.cdn-apple.com": "苹果服务",
-            "mail.icloud.com.cn": "苹果服务", "mail.me.com": "苹果服务",
-            "drive.google.com": "谷歌服务", "npmjs.com": "全球加速",
+            "windsurf.com": "AI", "codeium.com": "AI", "poe.com": "AI", "huggingface.co": "AI",
+            "appleid.apple.com": "苹果服务", "appleid.cdn-apple.com": "苹果直连",
+            "mail.icloud.com.cn": "苹果直连", "mail.me.com": "苹果服务",
+            "updates.cdn-apple.com": "苹果直连", "apps.mzstatic.com": "苹果直连",
+            "drive.google.com": "谷歌服务", "apis.google.com": "谷歌服务", "npmjs.com": "全球加速",
             "registry.npmjs.org": "全球加速", "npm.community": "全球加速",
             "bilibili.tv": "国际媒体", "paramountplus.com": "国际媒体",
             "peacocktv.com": "国际媒体", "qwen.ai": "direct",
@@ -287,7 +289,7 @@ class MagicRuleTests(unittest.TestCase):
             "api.imem.app": "电报代理", "api.swiftgram.app": "电报代理", "mbrx.app": "电报代理",
             "e13252.dscg.akamaiedge.net": "Netflix", "h-netflix.online-metrix.net": "Netflix",
             "apple-events.akamaized.net": "苹果服务", "cdn-apple-mapkit.com": "苹果服务",
-            "gsp4-cn.ls.apple.com.edgekey.net": "苹果服务", "ls.apple.com.edgesuite.net": "苹果服务",
+            "gsp4-cn.ls.apple.com.edgekey.net": "苹果直连", "ls.apple.com.edgesuite.net": "苹果服务",
             "storage.googleapis.com": "谷歌服务", "events.statsigapi.net": "AI",
             "discord-attachments-uploads-prd.storage.googleapis.com": "全球加速",
             "alt1-mtalk.google.com": "direct", "alt8-mtalk.google.com": "direct",

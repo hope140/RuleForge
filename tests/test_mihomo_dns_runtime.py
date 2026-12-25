@@ -48,16 +48,20 @@ def probe(provider: str) -> list[str]:
         geodata = os.environ.get("RULEFORGE_GEODATA_DIR")
         if geodata:
             geodata_dir = Path(geodata)
-            for filename in ("ASN.mmdb", "geoip.metadb", "Country.mmdb", "country.mmdb"):
+            for filename in ("ASN.mmdb", "geoip.dat", "geosite.dat", "geoip.metadb", "Country.mmdb", "country.mmdb"):
                 source_file = geodata_dir / filename
                 if source_file.is_file() and source_file.stat().st_size:
                     target_name = "Country.mmdb" if filename == "country.mmdb" else filename
                     shutil.copyfile(source_file, home / target_name)
         if not (home / "ASN.mmdb").is_file() and any(line.startswith("IP-ASN,") for line in provider.splitlines()):
             raise RuntimeError("Provider needs ASN.mmdb; set RULEFORGE_GEODATA_DIR to its directory")
-        has_geoip = (home / "geoip.metadb").is_file() or (home / "Country.mmdb").is_file()
+        has_geoip = (
+            (home / "geoip.dat").is_file()
+            or (home / "geoip.metadb").is_file()
+            or (home / "Country.mmdb").is_file()
+        )
         if not has_geoip and any(line.startswith("GEOIP,") for line in provider.splitlines()):
-            raise RuntimeError("Provider needs geoip.metadb or Country.mmdb; set RULEFORGE_GEODATA_DIR to its directory")
+            raise RuntimeError("Provider needs geoip.dat, geoip.metadb, or Country.mmdb; set RULEFORGE_GEODATA_DIR to its directory")
         backend.bind((LOCAL, 0))
         backend.listen()
         backend.settimeout(5)
@@ -71,6 +75,7 @@ def probe(provider: str) -> list[str]:
         # Even unexpected geodata downloads can only reach our mock backend.
         config = {
             "port": port, "allow-lan": False, "mode": "rule", "ipv6": False,
+            "geodata-mode": (home / "geoip.dat").is_file(),
             "external-controller": f"{LOCAL}:{ctrl_port}",
             "find-process-mode": "off", "geo-auto-update": False,
             "geox-url": {key: f"http://{LOCAL}:{backend_port}/disabled"

@@ -5,11 +5,11 @@
 ## 摘要
 
 - 目标：`mihomo`
-- 存活的跨分类重叠：561
-- 实际策略不一致：0
+- 存活的跨分类重叠：1169
+- 实际策略不一致：2
 - Apple 统一策略缺口：0
 - 可自动生成的候选规则：0
-- 仍需审阅：0
+- 仍需审阅：2
 - 无法构造验证样例：0
 
 ## 候选优先规则
@@ -22,4 +22,5 @@
 
 | 验证样例 | 预期策略 | 当前策略 | 关系 | 原因 |
 | --- | --- | --- | --- | --- |
-| 无 |  |  |  |  |
+| `weather-analytics-events.apple.com` | `苹果服务` | `reject` | `nested-host-suffix` | third-rule-interference / value-category-contract / high |
+| `gsp4-cn.ls.apple.com.edgekey.net` | `苹果服务` | `苹果直连` | `host-keyword-overlap` | third-rule-interference / value-category-contract / high |

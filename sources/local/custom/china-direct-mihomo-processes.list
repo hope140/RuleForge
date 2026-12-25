@@ -1,11 +1,14 @@
-# Windows executable names for domestic downloaders, P2P clients, cloud drives,
-# remote desktop tools, and LAN file transfer utilities.
+# Mihomo-only Windows executable names for domestic downloaders, P2P clients,
+# cloud drives, remote desktop tools, LAN transfer, and mesh VPN utilities.
+# Cross-platform P2P & download managers
+PROCESS-NAME,qbittorrent.exe
+PROCESS-NAME,aria2c.exe
 # Tencent / WeGame download engines
 PROCESS-NAME,TinyDL64.exe
 PROCESS-NAME,TinyDL.exe
 PROCESS-NAME,TenioDL.exe
 PROCESS-NAME,DownloadSDKServer.exe
-# Domestic downloaders & BT/P2P clients (Windows counterparts of existing china-direct entries)
+# Domestic downloaders & BT/P2P clients
 PROCESS-NAME,Thunder.exe
 PROCESS-NAME,BitComet.exe
 PROCESS-NAME,BitComet_x64.exe
@@ -17,8 +20,12 @@ PROCESS-NAME,BaiduNetdisk.exe
 PROCESS-NAME,BaiduNetdiskHost.exe
 PROCESS-NAME,aDrive.exe
 PROCESS-NAME,QuarkCloudDrive.exe
-# Domestic remote desktop & LAN transfer tools
+# Domestic remote desktop & LAN / mesh transfer tools
 PROCESS-NAME,SunloginClient.exe
 PROCESS-NAME,ToDesk.exe
 PROCESS-NAME,ToDesk_Service.exe
 PROCESS-NAME,localsend_app.exe
+PROCESS-NAME,tailscaled.exe
+PROCESS-NAME,tailscale-ipn.exe
+PROCESS-NAME,zerotier-one_x64.exe
+PROCESS-NAME,syncthing.exe

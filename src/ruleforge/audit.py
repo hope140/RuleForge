@@ -474,6 +474,17 @@ _CATEGORY_PREFERENCES: dict[frozenset[str], str] = {
     frozenset(("ai", "google")): "ai",
     frozenset(("youtube", "google")): "youtube",
     frozenset(("google", "china-direct")): "google",
+    frozenset(("apple-cn", "apple")): "apple-cn",
+    frozenset(("apple-cn", "china-direct")): "apple-cn",
+    frozenset(("apple-cn", "china-services")): "apple-cn",
+    frozenset(("apple-cn", "proxy")): "apple-cn",
+    frozenset(("apple-cn", "global-media")): "apple-cn",
+    frozenset(("apple-cn", "microsoft")): "apple-cn",
+    frozenset(("apple-cn", "google")): "apple-cn",
+    frozenset(("apple-cn", "ai")): "apple-cn",
+    frozenset(("apple-cn", "developer")): "apple-cn",
+    frozenset(("apple-cn", "cloud")): "apple-cn",
+    frozenset(("apple-cn", "social")): "apple-cn",
     frozenset(("apple", "china-direct")): "apple",
     frozenset(("ai", "global-media")): "ai",
     frozenset(("developer", "github")): "developer",
@@ -497,11 +508,14 @@ _CATEGORY_PREFERENCES: dict[frozenset[str], str] = {
     frozenset(("google", "proxy")): "google",
     frozenset(("youtube", "proxy")): "youtube",
     frozenset(("apple", "proxy")): "apple",
+    frozenset(("game-download", "china-direct")): "game-download",
 }
 
 _VALUE_CATEGORY_PREFERENCES: dict[tuple[frozenset[str], str], str] = {
     (frozenset(("ai", "developer")), "grazie.aws.intellij.net"): "ai",
     (frozenset(("ai", "github")), "copilot-proxy.githubusercontent.com"): "ai",
+    (frozenset(("ai", "github")), "production-copilot-host-westus.webpubsub.azure.com"): "ai",
+    (frozenset(("ai", "china-services")), "qwen.ai"): "china-services",
     (frozenset(("ai", "github")), "copilot-telemetry-service.githubusercontent.com"): "github",
     (frozenset(("ai", "github")), "copilot-telemetry.githubusercontent.com"): "github",
     (frozenset(("ai", "github")), "copilot-workspace.githubnext.com"): "github",
@@ -627,7 +641,14 @@ def _value_category_rule(conflict: Conflict) -> tuple[Rule, Rule] | None:
     # Apple service ownership is an explicit business contract.  Keep it in
     # the value-category tier so a deliberately specific third-party rule
     # cannot reclassify an Apple endpoint merely by being a HOST rule.
-    if "apple" in categories and "direct-exception" not in categories:
+    # When apple-cn and apple overlap directly, let apple-cn win so domestic
+    # CDN / iCloud CN endpoints stay on direct while proxy endpoints stay on apple.
+    if (
+        categories & {"apple", "apple-cn"}
+        and "direct-exception" not in categories
+        and categories != {"apple", "apple-cn"}
+    ):
+        apple_category = "apple-cn" if "apple-cn" in categories else "apple"
         apple_values = (conflict.left.value, conflict.right.value)
         if any(
             value.casefold() in _APPLE_SERVICE_HOSTS
@@ -638,7 +659,7 @@ def _value_category_rule(conflict: Conflict) -> tuple[Rule, Rule] | None:
             )
             for value in apple_values
         ):
-            return _preferred_category_rule(conflict, "apple")
+            return _preferred_category_rule(conflict, apple_category)
     return None
 
 

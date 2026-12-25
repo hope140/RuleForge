@@ -1,748 +1,8 @@
 schema_version: 1
 target: quantumult-x
-description: 当前个人 QuanX 配置使用的公开分流种子来源
+description: "当前个人 QuanX 配置使用的公开分流种子来源"
 sources:
-  - id: rulego-advertising
-    kind: filter
-    format: surge
-    category: reject
-    policy: reject
-    url: https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Advertising.list
-    parser: surge
-    enabled: true
-
-  - id: rulego-tracking
-    kind: filter
-    format: surge
-    category: privacy
-    policy: reject
-    url: https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Tracking.list
-    parser: surge
-    enabled: true
-
-  - id: blackmatrix-openai
-    kind: filter
-    format: quantumult-x
-    category: ai
-    policy: AI
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/OpenAI/OpenAI.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-gemini
-    kind: filter
-    format: quantumult-x
-    category: ai
-    policy: AI
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Gemini/Gemini.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-copilot
-    kind: filter
-    format: quantumult-x
-    category: ai
-    policy: AI
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Copilot/Copilot.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-anthropic
-    kind: filter
-    format: quantumult-x
-    category: ai
-    policy: AI
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Anthropic/Anthropic.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: rulego-ai-supplement
-    kind: filter
-    format: surge
-    category: ai
-    policy: AI
-    url: https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/AI.list
-    parser: surge
-    enabled: true
-    notes: 保留 Blackmatrix 没有完整独立列表的 OpenRouter、Cursor、Perplexity、Grok 等覆盖；与其他 AI 源使用同一策略。
-
-  - id: acl4ssr-ai
-    kind: filter
-    format: surge
-    category: ai
-    policy: AI
-    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AI.list
-    parser: surge
-    enabled: true
-    notes: 作为 AI 交叉来源，统一转换为 Quantumult X 规则并参与去重和冲突审计；不直接复制其客户端格式。
-
-  - id: local-openai-oaistatsig
-    kind: inline
-    format: quantumult-x
-    category: ai
-    policy: AI
-    url: "inline:HOST-SUFFIX,oaistatsig.com"
-    parser: quantumult-x
-    enabled: true
-    notes: QX 没有 Mihomo 的 GEOSITE,openai 兜底，补充 OpenAI Statsig telemetry 根域。
-
-  - id: blackmatrix-apple
-    kind: filter
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Apple/Apple.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-apple-media
-    kind: filter
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleMedia/AppleMedia.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-apple-music
-    kind: filter
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleMusic/AppleMusic.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-apple-news
-    kind: filter
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleNews/AppleNews.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-apple-proxy
-    kind: filter
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleProxy/AppleProxy.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-apple-tv
-    kind: filter
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleTV/AppleTV.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-appstore
-    kind: filter
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppStore/AppStore.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-youtube
-    kind: filter
-    format: quantumult-x
-    category: youtube
-    policy: YouTube
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/YouTube/YouTube.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-netflix
-    kind: filter
-    format: quantumult-x
-    category: netflix
-    policy: Netflix
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Netflix/Netflix.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-google-voice
-    kind: filter
-    format: quantumult-x
-    category: google-voice
-    policy: 美国节点
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GoogleVoice/GoogleVoice.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-google
-    kind: filter
-    format: quantumult-x
-    category: google
-    policy: 谷歌服务
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Google/Google.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-google-earth
-    kind: filter
-    format: quantumult-x
-    category: google
-    policy: 谷歌服务
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GoogleEarth/GoogleEarth.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-microsoft
-    kind: filter
-    format: quantumult-x
-    category: microsoft
-    policy: 微软服务
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Microsoft/Microsoft.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-onedrive
-    kind: filter
-    format: quantumult-x
-    category: microsoft
-    policy: 微软服务
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/OneDrive/OneDrive.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-dropbox
-    kind: filter
-    format: quantumult-x
-    category: cloud
-    policy: 全球加速
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Dropbox/Dropbox.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-mega
-    kind: filter
-    format: quantumult-x
-    category: cloud
-    policy: 全球加速
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/MEGA/MEGA.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-bing
-    kind: filter
-    format: quantumult-x
-    category: microsoft
-    policy: 微软服务
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Bing/Bing.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-github
-    kind: filter
-    format: quantumult-x
-    category: github
-    policy: GitHub
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GitHub/GitHub.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-spotify
-    kind: filter
-    format: quantumult-x
-    category: spotify
-    policy: 国际媒体
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Spotify/Spotify.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-telegram
-    kind: filter
-    format: quantumult-x
-    category: telegram
-    policy: 电报代理
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Telegram/Telegram.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-social-twitter
-    kind: filter
-    format: quantumult-x
-    category: social
-    policy: 全球加速
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Twitter/Twitter.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-social-facebook
-    kind: filter
-    format: quantumult-x
-    category: social
-    policy: 全球加速
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Facebook/Facebook.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-social-instagram
-    kind: filter
-    format: quantumult-x
-    category: social
-    policy: 全球加速
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Instagram/Instagram.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-social-whatsapp
-    kind: filter
-    format: quantumult-x
-    category: social
-    policy: 全球加速
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Whatsapp/Whatsapp.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-social-line
-    kind: filter
-    format: quantumult-x
-    category: social
-    policy: 全球加速
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Line/Line.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-social-kakaotalk
-    kind: filter
-    format: quantumult-x
-    category: social
-    policy: 全球加速
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/KakaoTalk/KakaoTalk.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-social-discord
-    kind: filter
-    format: quantumult-x
-    category: social
-    policy: 全球加速
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Discord/Discord.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-social-reddit
-    kind: filter
-    format: quantumult-x
-    category: social
-    policy: 全球加速
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Reddit/Reddit.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-social-threads
-    kind: filter
-    format: quantumult-x
-    category: social
-    policy: 全球加速
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Threads/Threads.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-developer-gitlab
-    kind: filter
-    format: quantumult-x
-    category: developer
-    policy: 全球加速
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GitLab/GitLab.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-developer-docker
-    kind: filter
-    format: quantumult-x
-    category: developer
-    policy: 全球加速
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Docker/Docker.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-developer-figma
-    kind: filter
-    format: quantumult-x
-    category: developer
-    policy: 全球加速
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Figma/Figma.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-developer-notion
-    kind: filter
-    format: quantumult-x
-    category: developer
-    policy: 全球加速
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Notion/Notion.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-developer-npmjs
-    kind: filter
-    format: quantumult-x
-    category: developer
-    policy: 全球加速
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Npmjs/Npmjs.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-developer-jetbrains
-    kind: filter
-    format: quantumult-x
-    category: developer
-    policy: 全球加速
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Jetbrains/Jetbrains.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-developer-sourceforge
-    kind: filter
-    format: quantumult-x
-    category: developer
-    policy: 全球加速
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/SourceForge/SourceForge.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-developer-vercel
-    kind: filter
-    format: quantumult-x
-    category: developer
-    policy: 全球加速
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Vercel/Vercel.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-developer-slack
-    kind: filter
-    format: quantumult-x
-    category: developer
-    policy: 全球加速
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Slack/Slack.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: rulego-china-media
-    kind: filter
-    format: surge
-    category: china-media
-    policy: 港台番剧
-    url: https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Streaming/CN.list
-    parser: surge
-    enabled: true
-
-  - id: rulego-global-media
-    kind: filter
-    format: surge
-    category: global-media
-    policy: 国际媒体
-    url: https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Streaming/!CN.list
-    parser: surge
-    enabled: true
-
-  - id: blackmatrix-global-media-disney
-    kind: filter
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Disney/Disney.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-global-media-hbo
-    kind: filter
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/HBO/HBO.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-global-media-hulu
-    kind: filter
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Hulu/Hulu.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-global-media-amazon-prime-video
-    kind: filter
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AmazonPrimeVideo/AmazonPrimeVideo.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-global-media-prime-video
-    kind: filter
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/PrimeVideo/PrimeVideo.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-global-media-twitch
-    kind: filter
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Twitch/Twitch.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-global-media-abema-tv
-    kind: filter
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AbemaTV/AbemaTV.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-global-media-iqiyi-intl
-    kind: filter
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/iQIYIIntl/iQIYIIntl.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-global-media-naver-tv
-    kind: filter
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/NaverTV/NaverTV.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-global-media-tvb
-    kind: filter
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/TVB/TVB.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-global-media-asian
-    kind: filter
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AsianMedia/AsianMedia.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-global-media-joox
-    kind: filter
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/JOOX/JOOX.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-global-media-kkbox
-    kind: filter
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/KKBOX/KKBOX.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-youtube-music
-    kind: filter
-    format: quantumult-x
-    category: youtube
-    policy: YouTube
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/YouTubeMusic/YouTubeMusic.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-china-streaming-bilibili
-    kind: filter
-    format: quantumult-x
-    category: china-streaming
-    policy: direct
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/BiliBili/BiliBili.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-china-streaming-youku
-    kind: filter
-    format: quantumult-x
-    category: china-streaming
-    policy: direct
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Youku/Youku.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-china-streaming-iqiyi
-    kind: filter
-    format: quantumult-x
-    category: china-streaming
-    policy: direct
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/iQIYI/iQIYI.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-china-streaming-acfun
-    kind: filter
-    format: quantumult-x
-    category: china-streaming
-    policy: direct
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AcFun/AcFun.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-china-services-alibaba
-    kind: filter
-    format: quantumult-x
-    category: china-services
-    policy: direct
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Alibaba/Alibaba.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-china-services-baidu
-    kind: filter
-    format: quantumult-x
-    category: china-services
-    policy: direct
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Baidu/Baidu.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-china-services-tencent
-    kind: filter
-    format: quantumult-x
-    category: china-services
-    policy: direct
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Tencent/Tencent.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-china-services-xiaomi
-    kind: filter
-    format: quantumult-x
-    category: china-services
-    policy: direct
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/XiaoMi/XiaoMi.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-china-services-jingdong
-    kind: filter
-    format: quantumult-x
-    category: china-services
-    policy: direct
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/JingDong/JingDong.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-china-services-pinduoduo
-    kind: filter
-    format: quantumult-x
-    category: china-services
-    policy: direct
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Pinduoduo/Pinduoduo.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-china-services-meituan
-    kind: filter
-    format: quantumult-x
-    category: china-services
-    policy: direct
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/MeiTuan/MeiTuan.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-china-services-didi
-    kind: filter
-    format: quantumult-x
-    category: china-services
-    policy: direct
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/DiDi/DiDi.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-china-services-12306
-    kind: filter
-    format: quantumult-x
-    category: china-services
-    policy: direct
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/12306/12306.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-china-services-sina
-    kind: filter
-    format: quantumult-x
-    category: china-services
-    policy: direct
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Sina/Sina.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-china-services-weibo
-    kind: filter
-    format: quantumult-x
-    category: china-services
-    policy: direct
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Weibo/Weibo.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-china-services-zhihu
-    kind: filter
-    format: quantumult-x
-    category: china-services
-    policy: direct
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Zhihu/Zhihu.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-china-services-douban
-    kind: filter
-    format: quantumult-x
-    category: china-services
-    policy: direct
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/DouBan/DouBan.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-alipay
-    kind: filter
-    format: quantumult-x
-    category: alipay
-    policy: direct
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AliPay/AliPay.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: blackmatrix-wechat
-    kind: filter
-    format: quantumult-x
-    category: wechat
-    policy: direct
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/WeChat/WeChat.list
-    parser: quantumult-x
-    enabled: true
-
+  # --- direct-exception (direct) ---
   - id: rulego-direct-plus
     kind: filter
     format: surge
@@ -751,7 +11,991 @@ sources:
     url: https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Direct+.list
     parser: surge
     enabled: true
-
+  - id: custom-direct-exception
+    kind: inline
+    format: quantumult-x
+    category: direct-exception
+    policy: direct
+    url: local:custom/direct-exception.list
+    parser: quantumult-x
+    enabled: true
+    notes: "Explicit direct exceptions (Steam session hosts, Office CDN, Windows CTL)."
+  # --- reject (reject) ---
+  - id: rulego-advertising
+    kind: filter
+    format: surge
+    category: reject
+    policy: reject
+    url: https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Advertising.list
+    parser: surge
+    enabled: true
+  - id: awavenue-ads
+    kind: filter
+    format: quantumult-x
+    category: reject
+    policy: reject
+    url: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-QuantumultX.list
+    parser: quantumult-x
+    enabled: true
+    notes: "Active AWAvenue Ads Rule targeting Chinese app splash/SDK/HTTPDNS ads."
+  # --- privacy (reject) ---
+  - id: rulego-tracking
+    kind: filter
+    format: surge
+    category: privacy
+    policy: reject
+    url: https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Tracking.list
+    parser: surge
+    enabled: true
+  # --- ai (AI) ---
+  - id: blackmatrix-openai
+    kind: filter
+    format: quantumult-x
+    category: ai
+    policy: AI
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/OpenAI/OpenAI.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-gemini
+    kind: filter
+    format: quantumult-x
+    category: ai
+    policy: AI
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Gemini/Gemini.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-copilot
+    kind: filter
+    format: quantumult-x
+    category: ai
+    policy: AI
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Copilot/Copilot.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-anthropic
+    kind: filter
+    format: quantumult-x
+    category: ai
+    policy: AI
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Anthropic/Anthropic.list
+    parser: quantumult-x
+    enabled: true
+  - id: rulego-ai-supplement
+    kind: filter
+    format: surge
+    category: ai
+    policy: AI
+    url: https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/AI.list
+    parser: surge
+    enabled: true
+    notes: "保留 Blackmatrix 没有完整独立列表的 OpenRouter、Cursor、Perplexity、Grok 等覆盖；与其他 AI 源使用同一策略。"
+  - id: acl4ssr-ai
+    kind: filter
+    format: surge
+    category: ai
+    policy: AI
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AI.list
+    parser: surge
+    enabled: true
+    notes: "作为 AI 交叉来源，统一转换为 Quantumult X 规则并参与去重和冲突审计；不直接复制其客户端格式。"
+  - id: metacubex-ai
+    kind: filter
+    format: domain-set
+    category: ai
+    policy: AI
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list
+    parser: domain-set
+    enabled: true
+    notes: "Active MetaCubeX/meta-rules-dat non-CN AI domain set."
+  - id: custom-ai
+    kind: inline
+    format: quantumult-x
+    category: ai
+    policy: AI
+    url: local:custom/ai.list
+    parser: quantumult-x
+    enabled: true
+    notes: "Custom AI service supplements (Claude, Civitai, Trae, Windsurf, Augment, Poe, HF, etc.)."
+  - id: restore-published-ai
+    kind: inline
+    format: quantumult-x
+    category: ai
+    policy: AI
+    url: local:continuity/quantumult-x-ai-continuity.list
+    parser: quantumult-x
+    enabled: true
+  # --- google-voice (美国节点) ---
+  - id: blackmatrix-google-voice
+    kind: filter
+    format: quantumult-x
+    category: google-voice
+    policy: 美国节点
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GoogleVoice/GoogleVoice.list
+    parser: quantumult-x
+    enabled: true
+  # --- youtube (YouTube) ---
+  - id: blackmatrix-youtube
+    kind: filter
+    format: quantumult-x
+    category: youtube
+    policy: YouTube
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/YouTube/YouTube.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-youtube-music
+    kind: filter
+    format: quantumult-x
+    category: youtube
+    policy: YouTube
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/YouTubeMusic/YouTubeMusic.list
+    parser: quantumult-x
+    enabled: true
+  - id: metacubex-youtube
+    kind: filter
+    format: domain-set
+    category: youtube
+    policy: YouTube
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.list
+    parser: domain-set
+    enabled: true
+    notes: "Active MetaCubeX/meta-rules-dat YouTube domain set."
+  - id: restore-published-youtube
+    kind: inline
+    format: quantumult-x
+    category: youtube
+    policy: YouTube
+    url: local:continuity/quantumult-x-youtube-continuity.list
+    parser: quantumult-x
+    enabled: true
+  # --- netflix (Netflix) ---
+  - id: blackmatrix-netflix
+    kind: filter
+    format: quantumult-x
+    category: netflix
+    policy: Netflix
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Netflix/Netflix.list
+    parser: quantumult-x
+    enabled: true
+  - id: metacubex-netflix
+    kind: filter
+    format: domain-set
+    category: netflix
+    policy: Netflix
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.list
+    parser: domain-set
+    enabled: true
+    notes: "Active MetaCubeX/meta-rules-dat Netflix domain set."
+  - id: custom-netflix
+    kind: inline
+    format: quantumult-x
+    category: netflix
+    policy: Netflix
+    url: local:custom/netflix.list
+    parser: quantumult-x
+    enabled: true
+    notes: "Netflix endpoint supplements."
+  - id: restore-published-netflix
+    kind: inline
+    format: quantumult-x
+    category: netflix
+    policy: Netflix
+    url: local:continuity/quantumult-x-netflix-continuity.list
+    parser: quantumult-x
+    enabled: true
+  # --- telegram (电报代理) ---
+  - id: blackmatrix-telegram
+    kind: filter
+    format: quantumult-x
+    category: telegram
+    policy: 电报代理
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Telegram/Telegram.list
+    parser: quantumult-x
+    enabled: true
+  - id: metacubex-telegram
+    kind: filter
+    format: domain-set
+    category: telegram
+    policy: 电报代理
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.list
+    parser: domain-set
+    enabled: true
+    notes: "Active MetaCubeX/meta-rules-dat Telegram domain set."
+  - id: custom-telegram
+    kind: inline
+    format: quantumult-x
+    category: telegram
+    policy: 电报代理
+    url: local:custom/telegram.list
+    parser: quantumult-x
+    enabled: true
+    notes: "Third-party Telegram client endpoint supplements."
+  - id: restore-published-telegram
+    kind: inline
+    format: quantumult-x
+    category: telegram
+    policy: 电报代理
+    url: local:continuity/quantumult-x-telegram-continuity.list
+    parser: quantumult-x
+    enabled: true
+  # --- spotify (国际媒体) ---
+  - id: blackmatrix-spotify
+    kind: filter
+    format: quantumult-x
+    category: spotify
+    policy: 国际媒体
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Spotify/Spotify.list
+    parser: quantumult-x
+    enabled: true
+  - id: metacubex-spotify
+    kind: filter
+    format: domain-set
+    category: spotify
+    policy: 国际媒体
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.list
+    parser: domain-set
+    enabled: true
+    notes: "Active MetaCubeX/meta-rules-dat Spotify domain set."
+  # --- developer (全球加速) ---
+  - id: blackmatrix-developer-gitlab
+    kind: filter
+    format: quantumult-x
+    category: developer
+    policy: 全球加速
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GitLab/GitLab.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-developer-docker
+    kind: filter
+    format: quantumult-x
+    category: developer
+    policy: 全球加速
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Docker/Docker.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-developer-figma
+    kind: filter
+    format: quantumult-x
+    category: developer
+    policy: 全球加速
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Figma/Figma.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-developer-notion
+    kind: filter
+    format: quantumult-x
+    category: developer
+    policy: 全球加速
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Notion/Notion.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-developer-npmjs
+    kind: filter
+    format: quantumult-x
+    category: developer
+    policy: 全球加速
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Npmjs/Npmjs.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-developer-jetbrains
+    kind: filter
+    format: quantumult-x
+    category: developer
+    policy: 全球加速
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Jetbrains/Jetbrains.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-developer-sourceforge
+    kind: filter
+    format: quantumult-x
+    category: developer
+    policy: 全球加速
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/SourceForge/SourceForge.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-developer-vercel
+    kind: filter
+    format: quantumult-x
+    category: developer
+    policy: 全球加速
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Vercel/Vercel.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-developer-slack
+    kind: filter
+    format: quantumult-x
+    category: developer
+    policy: 全球加速
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Slack/Slack.list
+    parser: quantumult-x
+    enabled: true
+  - id: restore-published-developer
+    kind: inline
+    format: quantumult-x
+    category: developer
+    policy: 全球加速
+    url: local:continuity/quantumult-x-developer-continuity.list
+    parser: quantumult-x
+    enabled: true
+  # --- github (GitHub) ---
+  - id: blackmatrix-github
+    kind: filter
+    format: quantumult-x
+    category: github
+    policy: GitHub
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GitHub/GitHub.list
+    parser: quantumult-x
+    enabled: true
+  - id: metacubex-github
+    kind: filter
+    format: domain-set
+    category: github
+    policy: GitHub
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.list
+    parser: domain-set
+    enabled: true
+    notes: "Active MetaCubeX/meta-rules-dat GitHub domain set."
+  - id: restore-published-github
+    kind: inline
+    format: quantumult-x
+    category: github
+    policy: GitHub
+    url: local:continuity/quantumult-x-github-continuity.list
+    parser: quantumult-x
+    enabled: true
+  # --- apple-cn (苹果直连) ---
+  - id: metacubex-apple-cn
+    kind: filter
+    format: domain-set
+    category: apple-cn
+    policy: 苹果直连
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-cn.list
+    parser: domain-set
+    enabled: true
+    notes: "Active MetaCubeX/meta-rules-dat Apple China CDN and domestic update endpoints."
+  - id: custom-apple-cn
+    kind: inline
+    format: quantumult-x
+    category: apple-cn
+    policy: 苹果直连
+    url: local:custom/apple-cn.list
+    parser: quantumult-x
+    enabled: true
+    notes: "Apple China iCloud CN and domestic CDN supplements."
+  # --- apple (苹果服务) ---
+  - id: blackmatrix-apple
+    kind: filter
+    format: quantumult-x
+    category: apple
+    policy: 苹果服务
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Apple/Apple.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-apple-media
+    kind: filter
+    format: quantumult-x
+    category: apple
+    policy: 苹果服务
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleMedia/AppleMedia.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-apple-music
+    kind: filter
+    format: quantumult-x
+    category: apple
+    policy: 苹果服务
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleMusic/AppleMusic.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-apple-news
+    kind: filter
+    format: quantumult-x
+    category: apple
+    policy: 苹果服务
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleNews/AppleNews.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-apple-proxy
+    kind: filter
+    format: quantumult-x
+    category: apple
+    policy: 苹果服务
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleProxy/AppleProxy.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-apple-tv
+    kind: filter
+    format: quantumult-x
+    category: apple
+    policy: 苹果服务
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleTV/AppleTV.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-appstore
+    kind: filter
+    format: quantumult-x
+    category: apple
+    policy: 苹果服务
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppStore/AppStore.list
+    parser: quantumult-x
+    enabled: true
+  - id: custom-apple
+    kind: inline
+    format: quantumult-x
+    category: apple
+    policy: 苹果服务
+    url: local:custom/apple.list
+    parser: quantumult-x
+    enabled: true
+    notes: "Apple global service, Apple ID, and Private Relay supplements."
+  - id: restore-published-apple
+    kind: inline
+    format: quantumult-x
+    category: apple
+    policy: 苹果服务
+    url: local:continuity/quantumult-x-apple-continuity.list
+    parser: quantumult-x
+    enabled: true
+  # --- social (全球加速) ---
+  - id: blackmatrix-social-twitter
+    kind: filter
+    format: quantumult-x
+    category: social
+    policy: 全球加速
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Twitter/Twitter.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-social-facebook
+    kind: filter
+    format: quantumult-x
+    category: social
+    policy: 全球加速
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Facebook/Facebook.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-social-instagram
+    kind: filter
+    format: quantumult-x
+    category: social
+    policy: 全球加速
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Instagram/Instagram.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-social-whatsapp
+    kind: filter
+    format: quantumult-x
+    category: social
+    policy: 全球加速
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Whatsapp/Whatsapp.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-social-line
+    kind: filter
+    format: quantumult-x
+    category: social
+    policy: 全球加速
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Line/Line.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-social-kakaotalk
+    kind: filter
+    format: quantumult-x
+    category: social
+    policy: 全球加速
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/KakaoTalk/KakaoTalk.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-social-discord
+    kind: filter
+    format: quantumult-x
+    category: social
+    policy: 全球加速
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Discord/Discord.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-social-reddit
+    kind: filter
+    format: quantumult-x
+    category: social
+    policy: 全球加速
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Reddit/Reddit.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-social-threads
+    kind: filter
+    format: quantumult-x
+    category: social
+    policy: 全球加速
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Threads/Threads.list
+    parser: quantumult-x
+    enabled: true
+  - id: restore-published-social
+    kind: inline
+    format: quantumult-x
+    category: social
+    policy: 全球加速
+    url: local:continuity/quantumult-x-social-continuity.list
+    parser: quantumult-x
+    enabled: true
+  # --- google (谷歌服务) ---
+  - id: blackmatrix-google
+    kind: filter
+    format: quantumult-x
+    category: google
+    policy: 谷歌服务
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Google/Google.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-google-earth
+    kind: filter
+    format: quantumult-x
+    category: google
+    policy: 谷歌服务
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GoogleEarth/GoogleEarth.list
+    parser: quantumult-x
+    enabled: true
+  - id: custom-google
+    kind: inline
+    format: quantumult-x
+    category: google
+    policy: 谷歌服务
+    url: local:custom/google.list
+    parser: quantumult-x
+    enabled: true
+    notes: "Google Drive domain supplements."
+  - id: custom-google-qx
+    kind: inline
+    format: quantumult-x
+    category: google
+    policy: 谷歌服务
+    url: local:custom/google-qx.list
+    parser: quantumult-x
+    enabled: true
+    notes: "Quantumult X-only Google Drive User-Agent rules."
+  - id: restore-published-google
+    kind: inline
+    format: quantumult-x
+    category: google
+    policy: 谷歌服务
+    url: local:continuity/quantumult-x-google-continuity.list
+    parser: quantumult-x
+    enabled: true
+  # --- game-download (游戏下载) ---
+  - id: custom-game-download
+    kind: inline
+    format: quantumult-x
+    category: game-download
+    policy: 游戏下载
+    url: local:custom/game-download.list
+    parser: quantumult-x
+    enabled: true
+    notes: "Game content CDN and client update hosts (Steam, Epic, Xbox, PSN, Nintendo, Blizzard, EA)."
+  # --- microsoft-download (微软下载) ---
+  - id: custom-microsoft-download
+    kind: inline
+    format: quantumult-x
+    category: microsoft-download
+    policy: 微软下载
+    url: local:custom/microsoft-download.list
+    parser: quantumult-x
+    enabled: true
+    notes: "Microsoft Store and shared Windows delivery download host."
+  # --- microsoft (微软服务) ---
+  - id: blackmatrix-microsoft
+    kind: filter
+    format: quantumult-x
+    category: microsoft
+    policy: 微软服务
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Microsoft/Microsoft.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-onedrive
+    kind: filter
+    format: quantumult-x
+    category: microsoft
+    policy: 微软服务
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/OneDrive/OneDrive.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-bing
+    kind: filter
+    format: quantumult-x
+    category: microsoft
+    policy: 微软服务
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Bing/Bing.list
+    parser: quantumult-x
+    enabled: true
+  - id: restore-published-microsoft
+    kind: inline
+    format: quantumult-x
+    category: microsoft
+    policy: 微软服务
+    url: local:continuity/quantumult-x-microsoft-continuity.list
+    parser: quantumult-x
+    enabled: true
+  # --- cloud (全球加速) ---
+  - id: blackmatrix-dropbox
+    kind: filter
+    format: quantumult-x
+    category: cloud
+    policy: 全球加速
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Dropbox/Dropbox.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-mega
+    kind: filter
+    format: quantumult-x
+    category: cloud
+    policy: 全球加速
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/MEGA/MEGA.list
+    parser: quantumult-x
+    enabled: true
+  - id: restore-published-cloud
+    kind: inline
+    format: quantumult-x
+    category: cloud
+    policy: 全球加速
+    url: local:continuity/quantumult-x-cloud-continuity.list
+    parser: quantumult-x
+    enabled: true
+  # --- china-media (港台番剧) ---
+  - id: rulego-china-media
+    kind: filter
+    format: surge
+    category: china-media
+    policy: 港台番剧
+    url: https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Streaming/CN.list
+    parser: surge
+    enabled: true
+  # --- global-media (国际媒体) ---
+  - id: rulego-global-media
+    kind: filter
+    format: surge
+    category: global-media
+    policy: 国际媒体
+    url: https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Streaming/!CN.list
+    parser: surge
+    enabled: true
+  - id: blackmatrix-global-media-disney
+    kind: filter
+    format: quantumult-x
+    category: global-media
+    policy: 国际媒体
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Disney/Disney.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-global-media-hbo
+    kind: filter
+    format: quantumult-x
+    category: global-media
+    policy: 国际媒体
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/HBO/HBO.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-global-media-hulu
+    kind: filter
+    format: quantumult-x
+    category: global-media
+    policy: 国际媒体
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Hulu/Hulu.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-global-media-amazon-prime-video
+    kind: filter
+    format: quantumult-x
+    category: global-media
+    policy: 国际媒体
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AmazonPrimeVideo/AmazonPrimeVideo.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-global-media-prime-video
+    kind: filter
+    format: quantumult-x
+    category: global-media
+    policy: 国际媒体
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/PrimeVideo/PrimeVideo.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-global-media-twitch
+    kind: filter
+    format: quantumult-x
+    category: global-media
+    policy: 国际媒体
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Twitch/Twitch.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-global-media-abema-tv
+    kind: filter
+    format: quantumult-x
+    category: global-media
+    policy: 国际媒体
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AbemaTV/AbemaTV.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-global-media-iqiyi-intl
+    kind: filter
+    format: quantumult-x
+    category: global-media
+    policy: 国际媒体
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/iQIYIIntl/iQIYIIntl.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-global-media-naver-tv
+    kind: filter
+    format: quantumult-x
+    category: global-media
+    policy: 国际媒体
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/NaverTV/NaverTV.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-global-media-tvb
+    kind: filter
+    format: quantumult-x
+    category: global-media
+    policy: 国际媒体
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/TVB/TVB.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-global-media-asian
+    kind: filter
+    format: quantumult-x
+    category: global-media
+    policy: 国际媒体
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AsianMedia/AsianMedia.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-global-media-joox
+    kind: filter
+    format: quantumult-x
+    category: global-media
+    policy: 国际媒体
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/JOOX/JOOX.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-global-media-kkbox
+    kind: filter
+    format: quantumult-x
+    category: global-media
+    policy: 国际媒体
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/KKBOX/KKBOX.list
+    parser: quantumult-x
+    enabled: true
+  - id: custom-global-media
+    kind: inline
+    format: quantumult-x
+    category: global-media
+    policy: 国际媒体
+    url: local:custom/global-media.list
+    parser: quantumult-x
+    enabled: true
+    notes: "International media domain supplements."
+  - id: custom-global-media-qx
+    kind: inline
+    format: quantumult-x
+    category: global-media
+    policy: 国际媒体
+    url: local:custom/global-media-qx.list
+    parser: quantumult-x
+    enabled: true
+    notes: "Quantumult X-only international media User-Agent rules."
+  - id: restore-published-global-media
+    kind: inline
+    format: quantumult-x
+    category: global-media
+    policy: 国际媒体
+    url: local:continuity/quantumult-x-global-media-continuity.list
+    parser: quantumult-x
+    enabled: true
+  # --- game-store (游戏商店) ---
+  - id: custom-game-store
+    kind: inline
+    format: quantumult-x
+    category: game-store
+    policy: 游戏商店
+    url: local:custom/game-store.list
+    parser: quantumult-x
+    enabled: true
+    notes: "Game store, community, and launcher endpoints (Steam, Epic)."
+  # --- alipay (direct) ---
+  - id: blackmatrix-alipay
+    kind: filter
+    format: quantumult-x
+    category: alipay
+    policy: direct
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AliPay/AliPay.list
+    parser: quantumult-x
+    enabled: true
+  # --- wechat (direct) ---
+  - id: blackmatrix-wechat
+    kind: filter
+    format: quantumult-x
+    category: wechat
+    policy: direct
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/WeChat/WeChat.list
+    parser: quantumult-x
+    enabled: true
+  # --- china-services (direct) ---
+  - id: blackmatrix-china-services-alibaba
+    kind: filter
+    format: quantumult-x
+    category: china-services
+    policy: direct
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Alibaba/Alibaba.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-china-services-baidu
+    kind: filter
+    format: quantumult-x
+    category: china-services
+    policy: direct
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Baidu/Baidu.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-china-services-tencent
+    kind: filter
+    format: quantumult-x
+    category: china-services
+    policy: direct
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Tencent/Tencent.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-china-services-xiaomi
+    kind: filter
+    format: quantumult-x
+    category: china-services
+    policy: direct
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/XiaoMi/XiaoMi.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-china-services-jingdong
+    kind: filter
+    format: quantumult-x
+    category: china-services
+    policy: direct
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/JingDong/JingDong.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-china-services-pinduoduo
+    kind: filter
+    format: quantumult-x
+    category: china-services
+    policy: direct
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Pinduoduo/Pinduoduo.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-china-services-meituan
+    kind: filter
+    format: quantumult-x
+    category: china-services
+    policy: direct
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/MeiTuan/MeiTuan.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-china-services-didi
+    kind: filter
+    format: quantumult-x
+    category: china-services
+    policy: direct
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/DiDi/DiDi.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-china-services-12306
+    kind: filter
+    format: quantumult-x
+    category: china-services
+    policy: direct
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/12306/12306.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-china-services-sina
+    kind: filter
+    format: quantumult-x
+    category: china-services
+    policy: direct
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Sina/Sina.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-china-services-weibo
+    kind: filter
+    format: quantumult-x
+    category: china-services
+    policy: direct
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Weibo/Weibo.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-china-services-zhihu
+    kind: filter
+    format: quantumult-x
+    category: china-services
+    policy: direct
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Zhihu/Zhihu.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-china-services-douban
+    kind: filter
+    format: quantumult-x
+    category: china-services
+    policy: direct
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/DouBan/DouBan.list
+    parser: quantumult-x
+    enabled: true
+  - id: restore-direct-china-services
+    kind: inline
+    format: quantumult-x
+    category: china-services
+    policy: direct
+    url: local:continuity/direct-china-services.list
+    parser: quantumult-x
+    enabled: true
+  - id: restore-published-china-services
+    kind: inline
+    format: quantumult-x
+    category: china-services
+    policy: direct
+    url: local:continuity/quantumult-x-china-services-continuity.list
+    parser: quantumult-x
+    enabled: true
+  # --- china-streaming (direct) ---
+  - id: blackmatrix-china-streaming-bilibili
+    kind: filter
+    format: quantumult-x
+    category: china-streaming
+    policy: direct
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/BiliBili/BiliBili.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-china-streaming-youku
+    kind: filter
+    format: quantumult-x
+    category: china-streaming
+    policy: direct
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Youku/Youku.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-china-streaming-iqiyi
+    kind: filter
+    format: quantumult-x
+    category: china-streaming
+    policy: direct
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/iQIYI/iQIYI.list
+    parser: quantumult-x
+    enabled: true
+  - id: blackmatrix-china-streaming-acfun
+    kind: filter
+    format: quantumult-x
+    category: china-streaming
+    policy: direct
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AcFun/AcFun.list
+    parser: quantumult-x
+    enabled: true
+  - id: restore-direct-china-streaming
+    kind: inline
+    format: quantumult-x
+    category: china-streaming
+    policy: direct
+    url: local:continuity/direct-china-streaming.list
+    parser: quantumult-x
+    enabled: true
+  # --- china-direct (direct) ---
   - id: blackmatrix-direct
     kind: filter
     format: quantumult-x
@@ -760,16 +1004,33 @@ sources:
     url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Direct/Direct.list
     parser: quantumult-x
     enabled: true
-
+  - id: custom-china-direct
+    kind: inline
+    format: quantumult-x
+    category: china-direct
+    policy: direct
+    url: local:custom/china-direct.list
+    parser: quantumult-x
+    enabled: true
+    notes: "Domestic direct host supplements."
+  - id: restore-direct-china-direct
+    kind: inline
+    format: quantumult-x
+    category: china-direct
+    policy: direct
+    url: local:continuity/direct-china-direct.list
+    parser: quantumult-x
+    enabled: true
+  # --- proxy-exception (全球加速) ---
   - id: rulego-proxy-plus
     kind: filter
     format: surge
     category: proxy-exception
-    policy: proxy
+    policy: 全球加速
     url: https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Proxy+.list
     parser: surge
     enabled: true
-
+  # --- proxy (全球加速) ---
   - id: rulego-proxy
     kind: filter
     format: surge
@@ -777,1048 +1038,4 @@ sources:
     policy: 全球加速
     url: https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Proxy.list
     parser: surge
-    enabled: true
-
-  - id: local-apple-cma2
-    kind: inline
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: "inline:HOST,cma2.itunes.apple.com"
-    parser: quantumult-x
-    enabled: true
-    notes: 补充 Apple 的精确 cma2 主机，避免 HOST,cma 规则误以为覆盖了 cma2。
-
-  - id: local-tvb-tracking
-    kind: inline
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: "inline:HOST,tvbtracking.azurewebsites.net"
-    parser: quantumult-x
-    enabled: true
-    notes: Preserve the existing dedicated TVB endpoint over the shared Azure suffix.
-
-  - id: local-claude-1
-    kind: inline
-    format: quantumult-x
-    category: ai
-    policy: AI
-    url: "inline:HOST,cdn.usefathom.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for Claude; preserve existing service coverage."
-
-  - id: local-claude-2
-    kind: inline
-    format: quantumult-x
-    category: ai
-    policy: AI
-    url: "inline:HOST-SUFFIX,anthropic.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for Claude; preserve existing service coverage."
-
-  - id: local-claude-3
-    kind: inline
-    format: quantumult-x
-    category: ai
-    policy: AI
-    url: "inline:HOST-SUFFIX,claude.ai"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for Claude; preserve existing service coverage."
-
-  - id: local-civitai-1
-    kind: inline
-    format: quantumult-x
-    category: ai
-    policy: AI
-    url: "inline:HOST-SUFFIX,civitai.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for Civitai; preserve existing service coverage."
-
-  - id: local-apple-id-1
-    kind: inline
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: "inline:HOST,appleid.apple.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for AppleID; preserve existing service coverage."
-
-  - id: local-apple-id-2
-    kind: inline
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: "inline:HOST,appleid.cdn-apple.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for AppleID; preserve existing service coverage."
-
-  - id: local-apple-id-3
-    kind: inline
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: "inline:HOST,gsa.apple.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for AppleID; preserve existing service coverage."
-
-  - id: local-apple-id-4
-    kind: inline
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: "inline:HOST,idmsa.apple.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for AppleID; preserve existing service coverage."
-
-  - id: local-apple-mail-1
-    kind: inline
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: "inline:HOST-SUFFIX,mail.icloud.com.cn"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for AppleMail; preserve existing service coverage."
-
-  - id: local-apple-mail-2
-    kind: inline
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: "inline:HOST-SUFFIX,mail.me.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for AppleMail; preserve existing service coverage."
-
-  - id: local-google-drive-1
-    kind: inline
-    format: quantumult-x
-    category: google
-    policy: 谷歌服务
-    url: "inline:HOST,www.googleapis.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for GoogleDrive; preserve existing service coverage."
-
-  - id: local-google-drive-2
-    kind: inline
-    format: quantumult-x
-    category: google
-    policy: 谷歌服务
-    url: "inline:HOST-SUFFIX,docs.google.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for GoogleDrive; preserve existing service coverage."
-
-  - id: local-google-drive-3
-    kind: inline
-    format: quantumult-x
-    category: google
-    policy: 谷歌服务
-    url: "inline:HOST-SUFFIX,drive.google.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for GoogleDrive; preserve existing service coverage."
-
-  - id: local-google-drive-4
-    kind: inline
-    format: quantumult-x
-    category: google
-    policy: 谷歌服务
-    url: "inline:HOST-SUFFIX,googledrive.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for GoogleDrive; preserve existing service coverage."
-
-  - id: local-google-drive-5
-    kind: inline
-    format: quantumult-x
-    category: google
-    policy: 谷歌服务
-    url: "inline:HOST-SUFFIX,googleusercontent.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for GoogleDrive; preserve existing service coverage."
-
-  - id: local-google-drive-6
-    kind: inline
-    format: quantumult-x
-    category: google
-    policy: 谷歌服务
-    url: "inline:USER-AGENT,%E4%BA%91%E7%AB%AF%E7%A1%AC%E7%9B%98*"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for GoogleDrive; preserve existing service coverage."
-
-  - id: local-google-drive-7
-    kind: inline
-    format: quantumult-x
-    category: google
-    policy: 谷歌服务
-    url: "inline:USER-AGENT,*com.google.Drive*"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for GoogleDrive; preserve existing service coverage."
-
-  - id: local-google-drive-8
-    kind: inline
-    format: quantumult-x
-    category: google
-    policy: 谷歌服务
-    url: "inline:USER-AGENT,Google.Drive*"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for GoogleDrive; preserve existing service coverage."
-
-  - id: local-global-media-bilibili-intl-1
-    kind: inline
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: "inline:HOST-SUFFIX,bilibili.tv"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for BiliBiliIntl; preserve existing service coverage."
-
-  - id: local-global-media-paramount-plus-1
-    kind: inline
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: "inline:HOST,cbsi.live.ott.irdeto.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for ParamountPlus; preserve existing service coverage."
-
-  - id: local-global-media-paramount-plus-2
-    kind: inline
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: "inline:HOST,cbsplaylistserver.aws.syncbak.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for ParamountPlus; preserve existing service coverage."
-
-  - id: local-global-media-paramount-plus-3
-    kind: inline
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: "inline:HOST,cbsservice.aws.syncbak.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for ParamountPlus; preserve existing service coverage."
-
-  - id: local-global-media-paramount-plus-4
-    kind: inline
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: "inline:HOST,link.theplatform.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for ParamountPlus; preserve existing service coverage."
-
-  - id: local-global-media-paramount-plus-5
-    kind: inline
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: "inline:HOST-SUFFIX,cbsaavideo.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for ParamountPlus; preserve existing service coverage."
-
-  - id: local-global-media-paramount-plus-6
-    kind: inline
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: "inline:HOST-SUFFIX,cbsi.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for ParamountPlus; preserve existing service coverage."
-
-  - id: local-global-media-paramount-plus-7
-    kind: inline
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: "inline:HOST-SUFFIX,cbsivideo.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for ParamountPlus; preserve existing service coverage."
-
-  - id: local-global-media-paramount-plus-8
-    kind: inline
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: "inline:HOST-SUFFIX,paramountplus.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for ParamountPlus; preserve existing service coverage."
-
-  - id: local-global-media-paramount-plus-9
-    kind: inline
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: "inline:HOST-SUFFIX,pplusstatic.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for ParamountPlus; preserve existing service coverage."
-
-  - id: local-global-media-paramount-plus-10
-    kind: inline
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: "inline:USER-AGENT,PPlus*"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for ParamountPlus; preserve existing service coverage."
-
-  - id: local-global-media-peacock-1
-    kind: inline
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: "inline:HOST-SUFFIX,peacocktv.com"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for Peacock; preserve existing service coverage."
-  - id: local-global-media-peacock-2
-    kind: inline
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: "inline:USER-AGENT,PeacockMobile*"
-    parser: quantumult-x
-    enabled: true
-    notes: "Migration supplement for Peacock; preserve existing service coverage."
-
-  - id: local-alias-apple-events-akamaized-net
-    kind: inline
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: "inline:HOST,apple-events.akamaized.net"
-    parser: quantumult-x
-    enabled: true
-    notes: Preserve a dedicated service alias present before the upstream migration.
-
-  - id: local-alias-cdn-apple-mapkit-com
-    kind: inline
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: "inline:HOST-SUFFIX,cdn-apple-mapkit.com"
-    parser: quantumult-x
-    enabled: true
-    notes: Preserve a dedicated service alias present before the upstream migration.
-
-  - id: local-alias-gsp4-cn-ls-apple-com-edgekey-net
-    kind: inline
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: "inline:HOST,gsp4-cn.ls.apple.com.edgekey.net"
-    parser: quantumult-x
-    enabled: true
-    notes: Preserve a dedicated service alias present before the upstream migration.
-
-  - id: local-alias-lookup-api-apple-com-edgekey-net
-    kind: inline
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: "inline:HOST,lookup-api.apple.com.edgekey.net"
-    parser: quantumult-x
-    enabled: true
-    notes: Preserve a dedicated service alias present before the upstream migration.
-
-  - id: local-alias-www-apple-com-edgekey-net
-    kind: inline
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: "inline:HOST,www.apple.com.edgekey.net"
-    parser: quantumult-x
-    enabled: true
-    notes: Preserve a dedicated service alias present before the upstream migration.
-
-  - id: local-alias-e16991-b-akamaiedge-net
-    kind: inline
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: "inline:HOST,e16991.b.akamaiedge.net"
-    parser: quantumult-x
-    enabled: true
-    notes: Preserve a dedicated service alias present before the upstream migration.
-
-  - id: local-alias-ls-apple-com-edgesuite-net
-    kind: inline
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: "inline:HOST-SUFFIX,ls.apple.com.edgesuite.net"
-    parser: quantumult-x
-    enabled: true
-    notes: Preserve a dedicated service alias present before the upstream migration.
-
-  - id: local-alias-e13252-dscg-akamaiedge-net
-    kind: inline
-    format: quantumult-x
-    category: netflix
-    policy: Netflix
-    url: "inline:HOST,e13252.dscg.akamaiedge.net"
-    parser: quantumult-x
-    enabled: true
-    notes: Preserve a dedicated service alias present before the upstream migration.
-
-  - id: local-alias-h-netflix-online-metrix-net
-    kind: inline
-    format: quantumult-x
-    category: netflix
-    policy: Netflix
-    url: "inline:HOST,h-netflix.online-metrix.net"
-    parser: quantumult-x
-    enabled: true
-    notes: Preserve a dedicated service alias present before the upstream migration.
-
-  - id: local-alias-api-imem-app
-    kind: inline
-    format: quantumult-x
-    category: telegram
-    policy: 电报代理
-    url: "inline:HOST,api.imem.app"
-    parser: quantumult-x
-    enabled: true
-    notes: Preserve a dedicated service alias present before the upstream migration.
-
-  - id: local-alias-api-swiftgram-app
-    kind: inline
-    format: quantumult-x
-    category: telegram
-    policy: 电报代理
-    url: "inline:HOST,api.swiftgram.app"
-    parser: quantumult-x
-    enabled: true
-    notes: Preserve a dedicated service alias present before the upstream migration.
-
-  - id: local-alias-mbrx-app
-    kind: inline
-    format: quantumult-x
-    category: telegram
-    policy: 电报代理
-    url: "inline:HOST-SUFFIX,mbrx.app"
-    parser: quantumult-x
-    enabled: true
-    notes: Preserve a dedicated service alias present before the upstream migration.
-
-  - id: local-alias-i-joox-com
-    kind: inline
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: "inline:HOST-SUFFIX,i-joox.com"
-    parser: quantumult-x
-    enabled: true
-    notes: Preserve a dedicated service alias present before the upstream migration.
-
-  - id: local-alias-sanook-com
-    kind: inline
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: "inline:HOST-SUFFIX,sanook.com"
-    parser: quantumult-x
-    enabled: true
-    notes: Preserve a dedicated service alias present before the upstream migration.
-
-  - id: local-alias-live-mediashield-ava-hulustream-com-akamaized-net
-    kind: inline
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: "inline:HOST,live-mediashield-ava-hulustream-com.akamaized.net"
-    parser: quantumult-x
-    enabled: true
-    notes: Preserve a dedicated service alias present before the upstream migration.
-
-  # Reviewed Apple relay endpoints on a shared CDN.
-  - id: local-apple-apple-relay-cloudflare-com
-    kind: inline
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: "inline:HOST,apple-relay.cloudflare.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-apple-cp4-cloudflare-com
-    kind: inline
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: "inline:HOST,cp4.cloudflare.com"
-    parser: quantumult-x
-    enabled: true
-
-
-  # Steam client sessions use direct connections independently of the web store.
-  - id: local-direct-exception-steam-connection-managers
-    kind: inline
-    format: quantumult-x
-    category: direct-exception
-    policy: direct
-    url: "inline:HOST-WILDCARD,cmp*.steamserver.net"
-    parser: quantumult-x
-    enabled: true
-    notes: Steam Connection Manager hosts listed by the Steam server directory.
-
-  - id: local-direct-exception-steam-external-connection-managers
-    kind: inline
-    format: quantumult-x
-    category: direct-exception
-    policy: direct
-    url: "inline:HOST-WILDCARD,ext*.steamserver.net"
-    parser: quantumult-x
-    enabled: true
-
-  # Steam and Epic web store, accounts and launcher services.
-  - id: local-game-store-steampowered-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST-SUFFIX,steampowered.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-steamusercontent-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST-SUFFIX,steamusercontent.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-steamcommunity-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST-SUFFIX,steamcommunity.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-steamgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST-SUFFIX,steamgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-steamstatic-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST-SUFFIX,steamstatic.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-store-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST-SUFFIX,store.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-accounts-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST-SUFFIX,accounts.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST,epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-www-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST,www.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-account-public-service-prod03-ol-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST,account-public-service-prod03.ol.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-launcher-public-service-prod06-ol-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST,launcher-public-service-prod06.ol.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-entitlement-public-service-prod08-ol-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST,entitlement-public-service-prod08.ol.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-catalog-public-service-prod06-ol-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST,catalog-public-service-prod06.ol.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-orderprocessor-public-service-ecomprod01-ol-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST,orderprocessor-public-service-ecomprod01.ol.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-
-  - id: local-game-store-launcherwaitingroom-public-service-prod06-ol-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST,launcherwaitingroom-public-service-prod06.ol.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-launcher-website-prod07-ol-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST,launcher-website-prod07.ol.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-accounts-launcher-website-prod07-ol-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST,accounts.launcher-website-prod07.ol.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-accountportal-website-prod07-ol-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST,accountportal-website-prod07.ol.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-static-assets-prod-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST,static-assets-prod.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-store-site-backend-static-ak-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST,store-site-backend-static.ak.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-store-content-ak-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST,store-content.ak.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-library-service-live-use1a-on-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST,library-service.live.use1a.on.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-store-datastorage-public-service-liveegs-live-use1a-on-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-store
-    policy: 游戏商店
-    url: "inline:HOST,datastorage-public-service-liveegs.live.use1a.on.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  # Steam and Epic content downloads. Use only dedicated CDN names.
-  - id: local-microsoft-download-delivery
-    kind: inline
-    format: quantumult-x
-    category: microsoft-download
-    policy: 微软下载
-    url: "inline:HOST-SUFFIX,dl.delivery.mp.microsoft.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-download-xbox-cdn
-    kind: inline
-    format: quantumult-x
-    category: game-download
-    policy: 游戏下载
-    url: local:game-download-xbox.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-ai-trae-marscode
-    kind: inline
-    format: quantumult-x
-    category: ai
-    policy: AI
-    url: local:ai-trae-marscode.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-download-steamcontent-com
-    kind: inline
-    format: quantumult-x
-    category: game-download
-    policy: 游戏下载
-    url: "inline:HOST-SUFFIX,steamcontent.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-download-steampipe-akamaized-net
-    kind: inline
-    format: quantumult-x
-    category: game-download
-    policy: 游戏下载
-    url: "inline:HOST,steampipe.akamaized.net"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-download-client-update-steamstatic-com
-    kind: inline
-    format: quantumult-x
-    category: game-download
-    policy: 游戏下载
-    url: "inline:HOST,client-update.steamstatic.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-download-client-update-fastly-steamstatic-com
-    kind: inline
-    format: quantumult-x
-    category: game-download
-    policy: 游戏下载
-    url: "inline:HOST,client-update.fastly.steamstatic.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-download-client-update-akamai-steamstatic-com
-    kind: inline
-    format: quantumult-x
-    category: game-download
-    policy: 游戏下载
-    url: "inline:HOST,client-update.akamai.steamstatic.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-download-download-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-download
-    policy: 游戏下载
-    url: "inline:HOST,download.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-download-download2-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-download
-    policy: 游戏下载
-    url: "inline:HOST,download2.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-download-download3-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-download
-    policy: 游戏下载
-    url: "inline:HOST,download3.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-download-download4-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-download
-    policy: 游戏下载
-    url: "inline:HOST,download4.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-download-fastly-download-epicgames-com
-    kind: inline
-    format: quantumult-x
-    category: game-download
-    policy: 游戏下载
-    url: "inline:HOST,fastly-download.epicgames.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-game-download-epicgames-download1-akamaized-net
-    kind: inline
-    format: quantumult-x
-    category: game-download
-    policy: 游戏下载
-    url: "inline:HOST,epicgames-download1.akamaized.net"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-icloud-cn
-    kind: inline
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: "inline:HOST-SUFFIX,icloud.cn"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-windows-search-cn
-    kind: inline
-    format: quantumult-x
-    category: china-direct
-    policy: direct
-    url: "inline:HOST-SUFFIX,cn.windowssearch.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-skk-127
-    kind: inline
-    format: quantumult-x
-    category: china-direct
-    policy: direct
-    url: "inline:HOST,127.skk.moe"
-    parser: quantumult-x
-    enabled: true
-
-  - id: restore-published-ai
-    kind: inline
-    format: quantumult-x
-    category: ai
-    policy: AI
-    url: local:quantumult-x-ai-continuity.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: restore-published-github
-    kind: inline
-    format: quantumult-x
-    category: github
-    policy: GitHub
-    url: local:quantumult-x-github-continuity.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: restore-published-google
-    kind: inline
-    format: quantumult-x
-    category: google
-    policy: 谷歌服务
-    url: local:quantumult-x-google-continuity.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: restore-published-netflix
-    kind: inline
-    format: quantumult-x
-    category: netflix
-    policy: Netflix
-    url: local:quantumult-x-netflix-continuity.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: restore-published-telegram
-    kind: inline
-    format: quantumult-x
-    category: telegram
-    policy: 电报代理
-    url: local:quantumult-x-telegram-continuity.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-officecdn-direct
-    kind: inline
-    format: quantumult-x
-    category: direct-exception
-    policy: direct
-    url: "inline:HOST-SUFFIX,officecdn.microsoft.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: local-windowsupdate-ctldl-direct
-    kind: inline
-    format: quantumult-x
-    category: direct-exception
-    policy: direct
-    url: "inline:HOST-SUFFIX,ctldl.windowsupdate.com"
-    parser: quantumult-x
-    enabled: true
-
-  - id: restore-direct-china-direct
-    kind: inline
-    format: quantumult-x
-    category: china-direct
-    policy: direct
-    url: local:direct-china-direct.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: restore-direct-china-services
-    kind: inline
-    format: quantumult-x
-    category: china-services
-    policy: direct
-    url: local:direct-china-services.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: restore-direct-china-streaming
-    kind: inline
-    format: quantumult-x
-    category: china-streaming
-    policy: direct
-    url: local:direct-china-streaming.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: restore-published-apple
-    kind: inline
-    format: quantumult-x
-    category: apple
-    policy: 苹果服务
-    url: local:quantumult-x-apple-continuity.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: restore-published-cloud
-    kind: inline
-    format: quantumult-x
-    category: cloud
-    policy: 全球加速
-    url: local:quantumult-x-cloud-continuity.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: restore-published-developer
-    kind: inline
-    format: quantumult-x
-    category: developer
-    policy: 全球加速
-    url: local:quantumult-x-developer-continuity.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: restore-published-global-media
-    kind: inline
-    format: quantumult-x
-    category: global-media
-    policy: 国际媒体
-    url: local:quantumult-x-global-media-continuity.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: restore-published-microsoft
-    kind: inline
-    format: quantumult-x
-    category: microsoft
-    policy: 微软服务
-    url: local:quantumult-x-microsoft-continuity.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: restore-published-social
-    kind: inline
-    format: quantumult-x
-    category: social
-    policy: 全球加速
-    url: local:quantumult-x-social-continuity.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: restore-published-china-services
-    kind: inline
-    format: quantumult-x
-    category: china-services
-    policy: direct
-    url: local:quantumult-x-china-services-continuity.list
-    parser: quantumult-x
-    enabled: true
-
-  - id: restore-published-youtube
-    kind: inline
-    format: quantumult-x
-    category: youtube
-    policy: YouTube
-    url: local:quantumult-x-youtube-continuity.list
-    parser: quantumult-x
     enabled: true

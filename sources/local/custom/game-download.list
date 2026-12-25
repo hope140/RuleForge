@@ -1,0 +1,34 @@
+# Game content download CDNs & client update hosts (default DIRECT via 游戏下载).
+# Steam content & client updates
+HOST-SUFFIX,steamcontent.com
+HOST,dl.steam.clngaa.com
+HOST,st.dl.eccdnx.com
+HOST,steampipe.akamaized.net
+HOST,client-update.steamstatic.com
+HOST,client-update.fastly.steamstatic.com
+HOST,client-update.akamai.steamstatic.com
+# Epic Games content downloads
+HOST,download.epicgames.com
+HOST,download2.epicgames.com
+HOST,download3.epicgames.com
+HOST,download4.epicgames.com
+HOST,fastly-download.epicgames.com
+HOST,epicgames-download1.akamaized.net
+# Xbox & Microsoft Store game downloads
+HOST,assets1.xboxlive.com
+HOST,assets2.xboxlive.com
+HOST,assets1.xboxlive.cn
+HOST,assets2.xboxlive.cn
+HOST,d1.xboxlive.cn
+HOST,d2.xboxlive.cn
+HOST,xvcf1.xboxlive.com
+HOST,xvcf2.xboxlive.com
+HOST,download.xbox.com
+# PlayStation, Nintendo, Blizzard, EA download CDNs
+HOST-SUFFIX,dl.playstation.net
+HOST,gs2.ww.prod.dl.playstation.net
+HOST,gst.prod.dl.playstation.net
+HOST,atum.hac.lp1.d4c.nintendo.net
+HOST,blzddist1-a.akamaihd.net
+HOST,level3.blizzard.com
+HOST,origin-a.akamaihd.net

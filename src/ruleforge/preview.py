@@ -16,6 +16,7 @@ _NETWORK_RULE_TYPES = {"IP-CIDR", "IP6-CIDR"}
 _AUTO_SPECIFIC_TYPES = {"HOST", "HOST-SUFFIX", "IP-CIDR", "IP6-CIDR"}
 _CONFIDENCE_RANK = {"low": 0, "medium": 1, "high": 2}
 _APPLE_POLICY = "苹果服务"
+_APPLE_POLICIES = frozenset({"苹果服务", "苹果直连"})
 _APPLE_SERVICE_SUFFIXES = ("apple.com", "icloud.com", "mzstatic.com")
 _APPLE_SERVICE_HOSTS = {
     "apple-relay.cloudflare.com",
@@ -381,10 +382,10 @@ def build_priority_preview(resolution: ResolutionResult, *, target: str) -> Prio
         elif actual is None:
             status = "review-required"
             disposition_reason = "no-current-match"
-        elif apple_contract and actual.policy == _APPLE_POLICY:
+        elif apple_contract and actual.policy in _APPLE_POLICIES:
             status = "enforced" if actual.rule == winner else "equivalent-policy"
             disposition_reason = "apple-policy-already-active"
-        elif apple_contract and winner.policy != _APPLE_POLICY:
+        elif apple_contract and winner.policy not in _APPLE_POLICIES:
             status = "review-required"
             disposition_reason = "apple-policy-missing"
         elif actual.policy == winner.policy:
@@ -437,7 +438,7 @@ def build_priority_preview(resolution: ResolutionResult, *, target: str) -> Prio
     seen_apple_gaps: set[tuple[str, str]] = set()
     for rule in resolution.rules:
         if (
-            rule.policy in {_APPLE_POLICY, "reject"}
+            rule.policy in _APPLE_POLICIES | {"reject"}
             or rule.category == "direct-exception"
         ):
             continue
@@ -447,7 +448,7 @@ def build_priority_preview(resolution: ResolutionResult, *, target: str) -> Prio
         actual = simulate_route(ordered_rules, probe)
         if (
             actual is None
-            or actual.policy in {_APPLE_POLICY, "reject"}
+            or actual.policy in _APPLE_POLICIES | {"reject"}
             or actual.rule.category == "direct-exception"
             or rule.value in existing_apple_candidate_values
         ):

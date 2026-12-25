@@ -18,16 +18,20 @@ from .shared_cloud import (
 # endpoints such as anthropic.auth0.com remain eligible for review and routing.
 SHARED_INFRA_SUFFIXES = frozenset(
     {
+        "arkoselabs.com",
         "auth0.com",
         "algolia.net",
         "byteoversea.com",
         "challenges.cloudflare.com",
+        "featuregates.org",
         "identrust.com",
         "intercom.io",
         "intercomcdn.com",
         "launchdarkly.com",
+        "livekit.cloud",
         "segment.io",
         "sentry.io",
+        "statsig.com",
         "stripe.com",
         "statsigapi.net",
     }
@@ -75,14 +79,20 @@ SHARED_INFRASTRUCTURE_ROOTS = frozenset(
 # category remains responsible for the ordinary service traffic.
 AI_EXCLUDED_HOSTS = frozenset(
     {
+        "api-iam.intercom.io",
         "api.msn.com",
         "assets.msn.com",
+        "browser-intake-datadoghq.com",
+        "browser-intake-us5-datadoghq.com",
+        "cdn.growthbook.io",
+        "cdn.usefathom.com",
         "in.appcenter.ms",
         "location.microsoft.com",
         "odc.officeapps.live.com",
         "r.bing.com",
         "self.events.data.microsoft.com",
         "services.bingapis.com",
+        "static.cloudflareinsights.com",
         "www.bing.com",
     }
 )
@@ -116,6 +126,17 @@ CATEGORY_RULE_EXCLUSIONS = frozenset(
         ("microsoft", "USER-AGENT", "Microsoft*"),
         ("ai", "HOST", "storage.googleapis.com"),
         ("ai", "HOST-SUFFIX", "storage.googleapis.com"),
+        # Shared multi-tenant SaaS endpoints that leaked into AI lists
+        # (service-specific endpoints like chatgpt.livekit.cloud and
+        # openai-api.arkoselabs.com remain kept).
+        ("ai", "HOST-SUFFIX", "host.livekit.cloud"),
+        ("ai", "HOST-SUFFIX", "turn.livekit.cloud"),
+        ("ai", "HOST-SUFFIX", "api.statsig.com"),
+        ("ai", "HOST-SUFFIX", "client-api.arkoselabs.com"),
+        # Do not disable browser Safe Browsing phishing/malware protection.
+        ("privacy", "HOST", "safebrowsing.googleapis.com"),
+        ("privacy", "HOST", "safebrowsing.googleapis-cn.com"),
+        ("privacy", "HOST", "token.safebrowsing.apple"),
     }
 )
 
@@ -141,6 +162,8 @@ BUSINESS_RULE_EXCLUSIONS = frozenset(
         # Datadog documents this as its shared US5 log API, not an AI tenant.
         # Claude uses it, but hostname routing cannot identify the sender.
         ("ai", "HOST", "http-intake.logs.us5.datadoghq.com"),
+        # Keep Chrome/Google connectivity beacon under Google instead of reject.
+        ("reject", "HOST", "beacons.gvt2.com"),
     }
 )
 
@@ -192,6 +215,9 @@ CATEGORY_RECLASSIFICATIONS = {
         "Netflix",
         "netflix-service",
     ),
+    # Google core OAuth / JS SDK API belongs to google, not AI.
+    ("ai", "HOST", "apis.google.com"): ("google", "谷歌服务", "google-core-api"),
+    ("ai", "HOST-SUFFIX", "apis.google.com"): ("google", "谷歌服务", "google-core-api"),
 }
 
 _AUDIT_EXEMPT_CATEGORIES = frozenset({"reject", "privacy"})

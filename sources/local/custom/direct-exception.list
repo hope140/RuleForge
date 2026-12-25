@@ -1,0 +1,7 @@
+# Explicit direct exceptions that must precede business and reject rules.
+# Steam client connection managers (login & session stability).
+HOST-WILDCARD,cmp*.steamserver.net
+HOST-WILDCARD,ext*.steamserver.net
+# Microsoft Office CDN & Windows certificate trust list updates.
+HOST-SUFFIX,officecdn.microsoft.com
+HOST-SUFFIX,ctldl.windowsupdate.com

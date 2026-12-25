@@ -8,11 +8,11 @@
 
 - `id`：稳定的内部标识
 - `kind`：资源类型，公开来源使用 `filter`，本地精确例外使用 `inline`
-- `format`：上游格式，例如 `quantumult-x`、`clash` 或 `surge`
+- `format`：上游格式，例如 `quantumult-x`、`clash`、`surge` 或 `domain-set`
 - `category`：业务分类
 - `policy`：目标客户端通过规则分类使用的策略
-- `url`：公开 HTTP(S) 资源地址或 `inline:` 本地规则数据
-- `parser`：解析方式
+- `url`：公开 HTTP(S) 资源地址、`local:custom/<name>.list`、`local:continuity/<name>.list` 或 `inline:` 本地规则数据
+- `parser`：解析方式（支持 `quantumult-x`、`clash-classical`、`surge`、`domain-set`、`inline`）
 - `resolver`：可选动态下载解析器；历史 MagicRule 来源使用 `magicrule`
 - `enabled`：是否纳入构建
 - `notes`：特殊处理或保留原因
@@ -31,9 +31,12 @@
 
 ## 来源角色
 
-- `Blackmatrix7/ios_rule_script`：QX 文本列表与 Clash classical YAML，作为主要来源。
+- `MetaCubeX/meta-rules-dat`：活跃每日更新的 `domain-set` 上游，覆盖 AI、Apple CN、GitHub、Telegram、YouTube、Netflix、Spotify 等高频变动业务。
+- `TG-Twilight/AWAvenue-Ads-Rule`：活跃维护的秋风广告规则，针对国内 App 开屏广告、SDK 广告与 HTTPDNS。
+- `Blackmatrix7/ios_rule_script`（已于 2026-11-28 归档只读）：保留作为存量 QX 文本列表与 Clash classical YAML 多类型规则基线。
 - `ConnersHua/RuleGo`：补充 Surge 格式的跨客户端分类规则，经过本项目转换后使用。
 - `ACL4SSR/ACL4SSR`：作为交叉来源，优先用于发现主来源遗漏的规则；不把它的客户端配置格式直接当作 Quantumult X 输出。
+- `sources/local/custom/` 与 `sources/local/continuity/`：前者集中维护跨端/单端业务补充规则，后者隔离保存历史迁移基线。
 
 同一个 `category` 可以登记多个来源。构建时会先把同类来源合并，再统一规范化；共享云厂商 ASN 和通用 SaaS 根域等明确排除项会进入 Curation 报告，不参加后续冲突裁决，最后分别输出候选版和已按优先级裁决的规则版。
 

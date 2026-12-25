@@ -21,22 +21,40 @@ class ProfileDNSTests(unittest.TestCase):
                     section, r"(?i)\b(?:223\.5\.5\.5|223\.6\.6\.6|2400:3200:|alidns\.(?:com|cn|net)\b)",
                 )
         self.assertIn("  default-nameserver:\n    - 119.29.29.29\n    - 180.184.1.1\n", mihomo_dns)
-        for key in ("nameserver", "proxy-server-nameserver"):
+        self.assertIn("  cache-algorithm: arc\n", mihomo_dns)
+        for key in ("nameserver", "direct-nameserver", "proxy-server-nameserver"):
             self.assertIn(f'  {key}:\n    - "https://doh.pub/dns-query"\n    - 180.184.1.1\n', mihomo_dns)
         self.assertIn("no-system\n", qx_dns)
+        self.assertIn("no-ipv6\n", qx_dns)
+        self.assertIn("prefer-doh3\n", qx_dns)
+        self.assertIn("doh-server=https://doh.pub/dns-query\n", qx_dns)
         self.assertIn("server=119.29.29.29\n", qx_dns)
         self.assertIn("server=180.184.1.1\n", qx_dns)
 
     def test_profile_hardening_and_policy_alignment(self) -> None:
         mihomo = (ROOT / "profiles/mihomo/config.example.yaml").read_text(encoding="utf-8")
         qx = (ROOT / "profiles/quantumult-x/config.example.conf").read_text(encoding="utf-8")
-        self.assertIn("\nsniffer:\n  enable: true\n", mihomo)
-        for domain in ("+.msftconnecttest.com", "+.msftncsi.com", "+.stun.*.*", "+.cmpassport.com", "+.cmbchina.com"):
+        self.assertIn("\ngeodata-mode: true\n", mihomo)
+        self.assertIn("  strict-route: true\n", mihomo)
+        self.assertIn('    - "tcp://any:53"\n', mihomo)
+        self.assertIn("\nsniffer:\n  enable: true\n  force-dns-mapping: true\n  parse-pure-ip: true\n  override-destination: true\n", mihomo)
+        for domain in (
+            "geosite:private", "geosite:connectivity-check", "+.push.apple.com", "+.ts.net",
+            "+.msftconnecttest.com", "+.msftncsi.com", "+.stun.*.*", "+.cmpassport.com", "+.cmbchina.com",
+        ):
             self.assertIn(f'    - "{domain}"', mihomo)
+        self.assertIn("  - GEOSITE,private,DIRECT\n", mihomo)
+        self.assertIn("  - GEOIP,private,DIRECT,no-resolve\n", mihomo)
+        self.assertIn("static=苹果直连, direct, 苹果服务, 全球加速,", qx)
+        self.assertIn("static=AI, 美国节点, 日本节点, 狮城节点, 台湾节点, 韩国节点, 特殊节点, 全球加速, 香港节点,", qx)
+        self.assertIn("tolerance=50,", qx)
         self.assertIn("static=国际媒体, 香港节点, 台湾节点, 日本节点, 韩国节点, 狮城节点, 美国节点,", qx)
         self.assertIn("static=谷歌服务, 全球加速, ", qx)
         self.assertIn("static=GitHub, 全球加速, ", qx)
         self.assertIn("tag=BoxJS重写@chavyleung, update-interval=86400, opt-parser=false, enabled=false", qx)
+        self.assertIn("host-suffix, lan, direct\n", qx)
+        self.assertIn("ip-cidr, 169.254.0.0/16, direct\n", qx)
+        self.assertIn("ip6-cidr, fc00::/7, direct\n", qx)
         self.assertLess(qx.index("geoip, cn, direct\n"), qx.index("geoip, cn-without-bgp, direct\n"))
         self.assertLess(qx.index("geoip, cn-without-bgp, direct\n"), qx.index("final, 兜底策略"))
 

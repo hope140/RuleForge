@@ -1,8 +1,78 @@
 {
-  "kept_rule_count": 13715,
-  "dropped_rule_count": 1190,
-  "moved_rule_count": 24,
+  "kept_rule_count": 15464,
+  "dropped_rule_count": 1211,
+  "moved_rule_count": 30,
   "dropped": [
+    {
+      "source_id": "rulego-direct-plus",
+      "category": "direct-exception",
+      "policy": "direct",
+      "rule_type": "HOST",
+      "value": "redirector.gvt1.com",
+      "line_number": 14,
+      "raw": "DOMAIN,redirector.gvt1.com",
+      "reason": "specificity-routing-correction"
+    },
+    {
+      "source_id": "awavenue-ads",
+      "category": "reject",
+      "policy": "reject",
+      "rule_type": "HOST",
+      "value": "beacons.gvt2.com",
+      "line_number": 300,
+      "raw": "DOMAIN,beacons.gvt2.com",
+      "reason": "business-category-correction"
+    },
+    {
+      "source_id": "rulego-tracking",
+      "category": "privacy",
+      "policy": "reject",
+      "rule_type": "HOST",
+      "value": "token.safebrowsing.apple",
+      "line_number": 67,
+      "raw": "DOMAIN,token.safebrowsing.apple",
+      "reason": "shared-infrastructure-root"
+    },
+    {
+      "source_id": "rulego-tracking",
+      "category": "privacy",
+      "policy": "reject",
+      "rule_type": "HOST",
+      "value": "safebrowsing.googleapis.com",
+      "line_number": 76,
+      "raw": "DOMAIN,safebrowsing.googleapis.com",
+      "reason": "shared-infrastructure-root"
+    },
+    {
+      "source_id": "rulego-tracking",
+      "category": "privacy",
+      "policy": "reject",
+      "rule_type": "HOST",
+      "value": "safebrowsing.googleapis-cn.com",
+      "line_number": 77,
+      "raw": "DOMAIN,safebrowsing.googleapis-cn.com",
+      "reason": "shared-infrastructure-root"
+    },
+    {
+      "source_id": "blackmatrix-openai",
+      "category": "ai",
+      "policy": "AI",
+      "rule_type": "HOST",
+      "value": "browser-intake-datadoghq.com",
+      "line_number": 12,
+      "raw": "DOMAIN,browser-intake-datadoghq.com",
+      "reason": "shared-microsoft-infrastructure-host"
+    },
+    {
+      "source_id": "blackmatrix-openai",
+      "category": "ai",
+      "policy": "AI",
+      "rule_type": "HOST",
+      "value": "static.cloudflareinsights.com",
+      "line_number": 18,
+      "raw": "DOMAIN,static.cloudflareinsights.com",
+      "reason": "shared-microsoft-infrastructure-host"
+    },
     {
       "source_id": "blackmatrix-openai",
       "category": "ai",
@@ -18,10 +88,50 @@
       "category": "ai",
       "policy": "AI",
       "rule_type": "HOST-SUFFIX",
+      "value": "api.statsig.com",
+      "line_number": 21,
+      "raw": "DOMAIN-SUFFIX,api.statsig.com",
+      "reason": "shared-infrastructure-root"
+    },
+    {
+      "source_id": "blackmatrix-openai",
+      "category": "ai",
+      "policy": "AI",
+      "rule_type": "HOST-SUFFIX",
       "value": "auth0.com",
       "line_number": 22,
       "raw": "DOMAIN-SUFFIX,auth0.com",
       "reason": "shared-infrastructure-root-suffix"
+    },
+    {
+      "source_id": "blackmatrix-openai",
+      "category": "ai",
+      "policy": "AI",
+      "rule_type": "HOST-SUFFIX",
+      "value": "client-api.arkoselabs.com",
+      "line_number": 25,
+      "raw": "DOMAIN-SUFFIX,client-api.arkoselabs.com",
+      "reason": "shared-infrastructure-root"
+    },
+    {
+      "source_id": "blackmatrix-openai",
+      "category": "ai",
+      "policy": "AI",
+      "rule_type": "HOST-SUFFIX",
+      "value": "featuregates.org",
+      "line_number": 27,
+      "raw": "DOMAIN-SUFFIX,featuregates.org",
+      "reason": "shared-infrastructure-root-suffix"
+    },
+    {
+      "source_id": "blackmatrix-openai",
+      "category": "ai",
+      "policy": "AI",
+      "rule_type": "HOST-SUFFIX",
+      "value": "host.livekit.cloud",
+      "line_number": 28,
+      "raw": "DOMAIN-SUFFIX,host.livekit.cloud",
+      "reason": "shared-infrastructure-root"
     },
     {
       "source_id": "blackmatrix-openai",
@@ -97,6 +207,16 @@
       "source_id": "blackmatrix-openai",
       "category": "ai",
       "policy": "AI",
+      "rule_type": "HOST-SUFFIX",
+      "value": "turn.livekit.cloud",
+      "line_number": 42,
+      "raw": "DOMAIN-SUFFIX,turn.livekit.cloud",
+      "reason": "shared-infrastructure-root"
+    },
+    {
+      "source_id": "blackmatrix-openai",
+      "category": "ai",
+      "policy": "AI",
       "rule_type": "IP-ASN",
       "value": "20473",
       "line_number": 46,
@@ -161,7 +281,7 @@
       "value": "browser-intake-datadoghq.com",
       "line_number": 15,
       "raw": "DOMAIN,browser-intake-datadoghq.com",
-      "reason": "copilot-source-business-boundary"
+      "reason": "shared-microsoft-infrastructure-host"
     },
     {
       "source_id": "blackmatrix-copilot",
@@ -271,7 +391,7 @@
       "value": "static.cloudflareinsights.com",
       "line_number": 29,
       "raw": "DOMAIN,static.cloudflareinsights.com",
-      "reason": "copilot-source-business-boundary"
+      "reason": "shared-microsoft-infrastructure-host"
     },
     {
       "source_id": "blackmatrix-copilot",
@@ -567,6 +687,26 @@
       "source_id": "rulego-ai-supplement",
       "category": "ai",
       "policy": "AI",
+      "rule_type": "HOST-SUFFIX",
+      "value": "livekit.cloud",
+      "line_number": 30,
+      "raw": "DOMAIN-SUFFIX,livekit.cloud",
+      "reason": "shared-infrastructure-root-suffix"
+    },
+    {
+      "source_id": "rulego-ai-supplement",
+      "category": "ai",
+      "policy": "AI",
+      "rule_type": "HOST",
+      "value": "api-iam.intercom.io",
+      "line_number": 36,
+      "raw": "DOMAIN,api-iam.intercom.io",
+      "reason": "shared-microsoft-infrastructure-host"
+    },
+    {
+      "source_id": "rulego-ai-supplement",
+      "category": "ai",
+      "policy": "AI",
       "rule_type": "HOST-WILDCARD",
       "value": "scontent-*.xx.fbcdn.net",
       "line_number": 93,
@@ -618,6 +758,26 @@
       "category": "ai",
       "policy": "AI",
       "rule_type": "HOST-SUFFIX",
+      "value": "client-api.arkoselabs.com",
+      "line_number": 31,
+      "raw": "DOMAIN-SUFFIX,client-api.arkoselabs.com",
+      "reason": "shared-infrastructure-root"
+    },
+    {
+      "source_id": "acl4ssr-ai",
+      "category": "ai",
+      "policy": "AI",
+      "rule_type": "HOST-SUFFIX",
+      "value": "featuregates.org",
+      "line_number": 37,
+      "raw": "DOMAIN-SUFFIX,featuregates.org",
+      "reason": "shared-infrastructure-root-suffix"
+    },
+    {
+      "source_id": "acl4ssr-ai",
+      "category": "ai",
+      "policy": "AI",
+      "rule_type": "HOST-SUFFIX",
       "value": "identrust.com",
       "line_number": 42,
       "raw": "DOMAIN-SUFFIX,identrust.com",
@@ -644,34 +804,64 @@
       "reason": "shared-infrastructure-root-suffix"
     },
     {
-      "source_id": "blackmatrix-apple",
-      "category": "apple",
-      "policy": "苹果服务",
+      "source_id": "metacubex-ai",
+      "category": "ai",
+      "policy": "AI",
       "rule_type": "HOST-SUFFIX",
-      "value": "dispatcher.is.autonavi.com",
-      "line_number": 689,
-      "raw": "DOMAIN-SUFFIX,dispatcher.is.autonavi.com",
+      "value": "host.livekit.cloud",
+      "line_number": 106,
+      "raw": "+.host.livekit.cloud",
+      "reason": "shared-infrastructure-root"
+    },
+    {
+      "source_id": "metacubex-ai",
+      "category": "ai",
+      "policy": "AI",
+      "rule_type": "HOST-SUFFIX",
+      "value": "turn.livekit.cloud",
+      "line_number": 188,
+      "raw": "+.turn.livekit.cloud",
+      "reason": "shared-infrastructure-root"
+    },
+    {
+      "source_id": "metacubex-ai",
+      "category": "ai",
+      "policy": "AI",
+      "rule_type": "HOST",
+      "value": "browser-intake-datadoghq.com",
+      "line_number": 217,
+      "raw": "browser-intake-datadoghq.com",
+      "reason": "shared-microsoft-infrastructure-host"
+    },
+    {
+      "source_id": "metacubex-ai",
+      "category": "ai",
+      "policy": "AI",
+      "rule_type": "HOST",
+      "value": "http-intake.logs.us5.datadoghq.com",
+      "line_number": 230,
+      "raw": "http-intake.logs.us5.datadoghq.com",
       "reason": "business-category-correction"
     },
     {
-      "source_id": "blackmatrix-apple",
-      "category": "apple",
-      "policy": "苹果服务",
-      "rule_type": "HOST-SUFFIX",
-      "value": "digicert.com",
-      "line_number": 1567,
-      "raw": "DOMAIN-SUFFIX,digicert.com",
-      "reason": "shared-infrastructure-root"
+      "source_id": "restore-published-ai",
+      "category": "ai",
+      "policy": "AI",
+      "rule_type": "HOST",
+      "value": "browser-intake-us5-datadoghq.com",
+      "line_number": 8,
+      "raw": "DOMAIN,browser-intake-us5-datadoghq.com",
+      "reason": "shared-microsoft-infrastructure-host"
     },
     {
-      "source_id": "blackmatrix-apple-proxy",
-      "category": "apple",
-      "policy": "苹果服务",
-      "rule_type": "HOST-SUFFIX",
-      "value": "digicert.com",
-      "line_number": 44,
-      "raw": "DOMAIN-SUFFIX,digicert.com",
-      "reason": "shared-infrastructure-root"
+      "source_id": "restore-published-ai",
+      "category": "ai",
+      "policy": "AI",
+      "rule_type": "HOST",
+      "value": "cdn.growthbook.io",
+      "line_number": 18,
+      "raw": "DOMAIN,cdn.growthbook.io",
+      "reason": "shared-microsoft-infrastructure-host"
     },
     {
       "source_id": "blackmatrix-netflix",
@@ -11464,33 +11654,33 @@
       "reason": "shared-cloud-network"
     },
     {
-      "source_id": "blackmatrix-microsoft",
-      "category": "microsoft",
-      "policy": "微软服务",
+      "source_id": "blackmatrix-apple",
+      "category": "apple",
+      "policy": "苹果服务",
       "rule_type": "HOST-SUFFIX",
-      "value": "edgesuite.net",
-      "line_number": 186,
-      "raw": "DOMAIN-SUFFIX,edgesuite.net",
+      "value": "dispatcher.is.autonavi.com",
+      "line_number": 689,
+      "raw": "DOMAIN-SUFFIX,dispatcher.is.autonavi.com",
+      "reason": "business-category-correction"
+    },
+    {
+      "source_id": "blackmatrix-apple",
+      "category": "apple",
+      "policy": "苹果服务",
+      "rule_type": "HOST-SUFFIX",
+      "value": "digicert.com",
+      "line_number": 1567,
+      "raw": "DOMAIN-SUFFIX,digicert.com",
       "reason": "shared-infrastructure-root"
     },
     {
-      "source_id": "blackmatrix-microsoft",
-      "category": "microsoft",
-      "policy": "微软服务",
+      "source_id": "blackmatrix-apple-proxy",
+      "category": "apple",
+      "policy": "苹果服务",
       "rule_type": "HOST-SUFFIX",
-      "value": "here.com",
-      "line_number": 217,
-      "raw": "DOMAIN-SUFFIX,here.com",
-      "reason": "shared-infrastructure-root"
-    },
-    {
-      "source_id": "blackmatrix-microsoft",
-      "category": "microsoft",
-      "policy": "微软服务",
-      "rule_type": "HOST-SUFFIX",
-      "value": "msftconnecttest.com",
-      "line_number": 439,
-      "raw": "DOMAIN-SUFFIX,msftconnecttest.com",
+      "value": "digicert.com",
+      "line_number": 44,
+      "raw": "DOMAIN-SUFFIX,digicert.com",
       "reason": "shared-infrastructure-root"
     },
     {
@@ -11524,6 +11714,36 @@
       "reason": "shared-cloud-network"
     },
     {
+      "source_id": "blackmatrix-microsoft",
+      "category": "microsoft",
+      "policy": "微软服务",
+      "rule_type": "HOST-SUFFIX",
+      "value": "edgesuite.net",
+      "line_number": 186,
+      "raw": "DOMAIN-SUFFIX,edgesuite.net",
+      "reason": "shared-infrastructure-root"
+    },
+    {
+      "source_id": "blackmatrix-microsoft",
+      "category": "microsoft",
+      "policy": "微软服务",
+      "rule_type": "HOST-SUFFIX",
+      "value": "here.com",
+      "line_number": 217,
+      "raw": "DOMAIN-SUFFIX,here.com",
+      "reason": "shared-infrastructure-root"
+    },
+    {
+      "source_id": "blackmatrix-microsoft",
+      "category": "microsoft",
+      "policy": "微软服务",
+      "rule_type": "HOST-SUFFIX",
+      "value": "msftconnecttest.com",
+      "line_number": 439,
+      "raw": "DOMAIN-SUFFIX,msftconnecttest.com",
+      "reason": "shared-infrastructure-root"
+    },
+    {
       "source_id": "rulego-global-media",
       "category": "global-media",
       "policy": "国际媒体",
@@ -11552,6 +11772,26 @@
       "line_number": 18,
       "raw": "DOMAIN,www.amazon.com",
       "reason": "shared-infrastructure-root"
+    },
+    {
+      "source_id": "restore-published-global-media",
+      "category": "global-media",
+      "policy": "国际媒体",
+      "rule_type": "HOST-SUFFIX",
+      "value": "s3-ap-southeast-1.amazonaws.com",
+      "line_number": 88,
+      "raw": "DOMAIN-SUFFIX,s3-ap-southeast-1.amazonaws.com",
+      "reason": "shared-infrastructure-root"
+    },
+    {
+      "source_id": "blackmatrix-wechat",
+      "category": "wechat",
+      "policy": "direct",
+      "rule_type": "IP-ASN",
+      "value": "132203",
+      "line_number": 40,
+      "raw": "IP-ASN,132203",
+      "reason": "shared-infrastructure-asn"
     },
     {
       "source_id": "blackmatrix-china-services-alibaba",
@@ -11844,26 +12084,6 @@
       "reason": "shared-cloud-network"
     },
     {
-      "source_id": "blackmatrix-wechat",
-      "category": "wechat",
-      "policy": "direct",
-      "rule_type": "IP-ASN",
-      "value": "132203",
-      "line_number": 40,
-      "raw": "IP-ASN,132203",
-      "reason": "shared-infrastructure-asn"
-    },
-    {
-      "source_id": "rulego-direct-plus",
-      "category": "direct-exception",
-      "policy": "direct",
-      "rule_type": "HOST",
-      "value": "redirector.gvt1.com",
-      "line_number": 14,
-      "raw": "DOMAIN,redirector.gvt1.com",
-      "reason": "specificity-routing-correction"
-    },
-    {
       "source_id": "blackmatrix-direct",
       "category": "china-direct",
       "policy": "direct",
@@ -11892,19 +12112,19 @@
       "line_number": 551,
       "raw": "DOMAIN,gateway.icloud.com",
       "reason": "business-category-correction"
-    },
-    {
-      "source_id": "restore-published-global-media",
-      "category": "global-media",
-      "policy": "国际媒体",
-      "rule_type": "HOST-SUFFIX",
-      "value": "s3-ap-southeast-1.amazonaws.com",
-      "line_number": 88,
-      "raw": "DOMAIN-SUFFIX,s3-ap-southeast-1.amazonaws.com",
-      "reason": "shared-infrastructure-root"
     }
   ],
   "moved": [
+    {
+      "source_id": "blackmatrix-gemini",
+      "rule_type": "HOST-SUFFIX",
+      "value": "apis.google.com",
+      "from_category": "ai",
+      "from_policy": "AI",
+      "to_category": "google",
+      "to_policy": "谷歌服务",
+      "reason": "google-core-api"
+    },
     {
       "source_id": "rulego-ai-supplement",
       "rule_type": "HOST-SUFFIX",
@@ -11956,14 +12176,14 @@
       "reason": "apple-service"
     },
     {
-      "source_id": "blackmatrix-microsoft",
-      "rule_type": "HOST-SUFFIX",
-      "value": "tenor.com",
-      "from_category": "microsoft",
-      "from_policy": "微软服务",
-      "to_category": "proxy",
-      "to_policy": "全球加速",
-      "reason": "tenor-general-proxy"
+      "source_id": "metacubex-ai",
+      "rule_type": "HOST",
+      "value": "copilotprodattachments.blob.core.windows.net",
+      "from_category": "ai",
+      "from_policy": "AI",
+      "to_category": "microsoft",
+      "to_policy": "微软服务",
+      "reason": "microsoft-attachment-service"
     },
     {
       "source_id": "blackmatrix-github",
@@ -11994,6 +12214,56 @@
       "to_category": "developer",
       "to_policy": "全球加速",
       "reason": "package-registry-service"
+    },
+    {
+      "source_id": "metacubex-github",
+      "rule_type": "HOST-SUFFIX",
+      "value": "npm.community",
+      "from_category": "github",
+      "from_policy": "GitHub",
+      "to_category": "developer",
+      "to_policy": "全球加速",
+      "reason": "package-registry-service"
+    },
+    {
+      "source_id": "metacubex-github",
+      "rule_type": "HOST-SUFFIX",
+      "value": "npmjs.com",
+      "from_category": "github",
+      "from_policy": "GitHub",
+      "to_category": "developer",
+      "to_policy": "全球加速",
+      "reason": "package-registry-service"
+    },
+    {
+      "source_id": "metacubex-github",
+      "rule_type": "HOST-SUFFIX",
+      "value": "npmjs.org",
+      "from_category": "github",
+      "from_policy": "GitHub",
+      "to_category": "developer",
+      "to_policy": "全球加速",
+      "reason": "package-registry-service"
+    },
+    {
+      "source_id": "metacubex-github",
+      "rule_type": "HOST",
+      "value": "copilotprodattachments.blob.core.windows.net",
+      "from_category": "github",
+      "from_policy": "GitHub",
+      "to_category": "microsoft",
+      "to_policy": "微软服务",
+      "reason": "microsoft-attachment-service"
+    },
+    {
+      "source_id": "blackmatrix-microsoft",
+      "rule_type": "HOST-SUFFIX",
+      "value": "tenor.com",
+      "from_category": "microsoft",
+      "from_policy": "微软服务",
+      "to_category": "proxy",
+      "to_policy": "全球加速",
+      "reason": "tenor-general-proxy"
     },
     {
       "source_id": "rulego-global-media",
@@ -12086,6 +12356,26 @@
       "reason": "international-media-service"
     },
     {
+      "source_id": "custom-global-media",
+      "rule_type": "HOST-SUFFIX",
+      "value": "i-joox.com",
+      "from_category": "global-media",
+      "from_policy": "国际媒体",
+      "to_category": "global-media",
+      "to_policy": "国际媒体",
+      "reason": "international-media-service"
+    },
+    {
+      "source_id": "custom-global-media",
+      "rule_type": "HOST-SUFFIX",
+      "value": "sanook.com",
+      "from_category": "global-media",
+      "from_policy": "国际媒体",
+      "to_category": "global-media",
+      "to_policy": "国际媒体",
+      "reason": "international-media-service"
+    },
+    {
       "source_id": "blackmatrix-china-services-tencent",
       "rule_type": "HOST-SUFFIX",
       "value": "joox.com",
@@ -12124,26 +12414,6 @@
       "to_category": "apple",
       "to_policy": "苹果服务",
       "reason": "apple-service"
-    },
-    {
-      "source_id": "local-alias-i-joox-com",
-      "rule_type": "HOST-SUFFIX",
-      "value": "i-joox.com",
-      "from_category": "global-media",
-      "from_policy": "国际媒体",
-      "to_category": "global-media",
-      "to_policy": "国际媒体",
-      "reason": "international-media-service"
-    },
-    {
-      "source_id": "local-alias-sanook-com",
-      "rule_type": "HOST-SUFFIX",
-      "value": "sanook.com",
-      "from_category": "global-media",
-      "from_policy": "国际媒体",
-      "to_category": "global-media",
-      "to_policy": "国际媒体",
-      "reason": "international-media-service"
     }
   ]
 }

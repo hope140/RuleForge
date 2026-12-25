@@ -16,6 +16,7 @@ rules:
   - RULE-SET,spotify,国际媒体
   - RULE-SET,developer,全球加速
   - RULE-SET,github,GitHub
+  - RULE-SET,apple-cn,苹果直连
   - RULE-SET,apple,苹果服务
   - RULE-SET,social,全球加速
   - RULE-SET,google,谷歌服务

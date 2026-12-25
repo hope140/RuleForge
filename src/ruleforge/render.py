@@ -171,6 +171,7 @@ _MIHOMO_PRIORITY_PROVIDER_SLUGS = {
     "Netflix": "priority-netflix",
     "电报代理": "priority-telegram",
     "GitHub": "priority-github",
+    "苹果直连": "priority-apple-cn",
     "苹果服务": "priority-apple",
     "谷歌服务": "priority-google",
     "微软下载": "priority-microsoft-download",

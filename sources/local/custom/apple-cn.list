@@ -1,0 +1,11 @@
+# Apple China / iCloud CN / domestic CDN supplements (default DIRECT via 苹果直连).
+HOST-SUFFIX,apple.com.cn
+HOST-SUFFIX,cn.apple.com
+HOST-SUFFIX,icloud.com.cn
+HOST-SUFFIX,icloud.cn
+HOST-SUFFIX,mail.icloud.com.cn
+HOST-SUFFIX,apple-dns.com.cn
+HOST-SUFFIX,itunesradio.com.cn
+HOST,gsp4-cn.ls.apple.com.edgekey.net
+HOST,iosapps.itunes.apple.com
+HOST,osxapps.itunes.apple.com

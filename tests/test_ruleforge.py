@@ -169,7 +169,7 @@ class RuleForgeTests(unittest.TestCase):
             self.assertEqual(list(root.glob(".ruleforge-backup-*")), [])
 
     def test_manifest_has_unique_seed_sources(self) -> None:
-        expected_counts = {"quantumultx.yaml": 196, "mihomo.yaml": 197}
+        expected_counts = {"quantumultx.yaml": 123, "mihomo.yaml": 124}
         for filename, target in (("quantumultx.yaml", "quantumult-x"), ("mihomo.yaml", "mihomo")):
             manifest, sources = load_manifest(ROOT / "sources" / filename)
             self.assertEqual(manifest["target"], target)
@@ -182,7 +182,12 @@ class RuleForgeTests(unittest.TestCase):
         rules = []
         for source in sources:
             if source.enabled and source.kind == "inline":
-                rules.extend(parse_resource(source.url.removeprefix("inline:"), source).rules)
+                text = (
+                    Path(source.local_path).read_text(encoding="utf-8")
+                    if source.local_path
+                    else source.url.removeprefix("inline:")
+                )
+                rules.extend(parse_resource(text, source).rules)
         for domain, category in (
             ("dl.steam.clngaa.com", "game-download"),
             ("st.dl.eccdnx.com", "game-download"),
@@ -1550,7 +1555,8 @@ sources:
         profile_filter = profile.split("[filter_remote]", 1)[1].split("[rewrite_remote]", 1)[0]
         profile_filter_lines = [line for line in profile_filter.splitlines() if line.strip()]
         self.assertEqual(profile_filter_lines, generated_filter_lines[1:])
-        self.assertIn("static=AI, 香港节点, 台湾节点, 日本节点, 韩国节点, 狮城节点, 美国节点", profile)
+        self.assertIn("static=AI, 美国节点, 日本节点, 狮城节点, 台湾节点, 韩国节点, 特殊节点, 全球加速, 香港节点", profile)
+        self.assertIn("static=苹果直连, direct, 苹果服务, 全球加速", profile)
         self.assertIn("event-interaction https://raw.githubusercontent.com/KOP-XIAO/QuantumultX", profile)
 
     def test_category_renderers_remove_stale_files_and_keep_empty_declared_categories(self) -> None:
@@ -1578,7 +1584,7 @@ sources:
         _, sources = load_manifest(ROOT / "sources" / "mihomo.yaml")
         content = (ROOT / "profiles" / "mihomo" / "config.example.yaml").read_text(encoding="utf-8")
         categories = {source.category for source in sources}
-        self.assertEqual(len(categories), 28)
+        self.assertEqual(len(categories), 29)
         for category in categories:
             self.assertIn(f"  {category}:", content)
             self.assertIn(f"RULE-SET,{category},", content)
@@ -1609,7 +1615,8 @@ sources:
         self.assertEqual(content.count("include-all: true"), 6)
         self.assertEqual(content.count("expected-status: 204"), 8)
         self.assertNotIn("empty-fallback: DIRECT", content)
-        self.assertIn("tolerance: 10", content)
+        self.assertIn("tolerance: 50", content)
+        self.assertNotIn("tolerance: 10", content)
         import json
         build = json.loads((ROOT / "outputs" / "mihomo" / "build.json").read_text(encoding="utf-8"))
         expected_intervals = 2 + len(build["safe_categories"]) + len(build.get("priority_providers", []))
@@ -1641,11 +1648,35 @@ sources:
 
     def test_quantumultx_has_openai_statsig_fallback(self) -> None:
         _, sources = load_manifest(ROOT / "sources" / "quantumultx.yaml")
-        self.assertTrue(any(source.id == "local-openai-oaistatsig" for source in sources))
+        self.assertTrue(any(source.id == "custom-ai" for source in sources))
         content = (ROOT / "outputs" / "quantumult-x" / "categories" / "safe" / "ai.list").read_text(
             encoding="utf-8"
         )
         self.assertIn("host-suffix,oaistatsig.com,AI", content)
+
+    def test_domain_set_parser_and_safe_browsing_curation(self) -> None:
+        source = Source("meta-demo", "filter", "domain-set", "ai", "AI", "https://example.test/ai.list", "domain-set")
+        parsed = parse_resource("# comment\n+.claude.ai\n.openai.com\napi.example.com\n*.sub.example.org\n", source)
+        self.assertFalse(parsed.issues)
+        self.assertEqual(
+            [(r.rule_type, r.value) for r in parsed.rules],
+            [
+                ("HOST-SUFFIX", "claude.ai"),
+                ("HOST-SUFFIX", "openai.com"),
+                ("HOST", "api.example.com"),
+                ("HOST-WILDCARD", "*.sub.example.org"),
+            ],
+        )
+        for target in ("mihomo", "quantumult-x"):
+            privacy = (ROOT / "outputs" / target / "categories" / "safe" / "privacy.list").read_text(encoding="utf-8")
+            self.assertNotIn("safebrowsing.googleapis.com", privacy)
+            self.assertNotIn("token.safebrowsing.apple", privacy)
+            ai = (ROOT / "outputs" / target / "categories" / "safe" / "ai.list").read_text(encoding="utf-8")
+            self.assertNotIn("apis.google.com", ai)
+            self.assertNotIn("static.cloudflareinsights.com", ai)
+            self.assertNotIn("browser-intake-datadoghq.com", ai)
+            self.assertNotIn(",livekit.cloud", ai)
+            self.assertIn("chatgpt.livekit.cloud", ai)
 
     def test_generated_china_media_filter_is_not_empty(self) -> None:
         content = (ROOT / "outputs" / "quantumult-x" / "categories" / "safe" / "china-media.list").read_text(

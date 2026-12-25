@@ -1,6 +1,6 @@
 # Mihomo 示例配置
 
-[`config.example.yaml`](config.example.yaml) 是一份不含真实订阅和密钥的通用 Mihomo 配置。它使用两个订阅提供者，并引用本仓库生成的 28 个远程 Rule Provider。
+[`config.example.yaml`](config.example.yaml) 是一份不含真实订阅和密钥的通用 Mihomo 配置。它使用两个订阅提供者，并引用本仓库生成的 29 个远程 Rule Provider。
 
 ## 使用方法
 
@@ -17,28 +17,28 @@
 - `mixed-port` 使用 7890。
 - 外部控制器只监听 `127.0.0.1:9090`。
 - `secret` 为空。
-- `allow-lan`、TUN 与 IPv6 默认关闭。
-- DNS 使用 Fake-IP 模式。
+- `allow-lan`、TUN 与 IPv6 默认关闭（TUN 开启时内置 `strict-route: true` 与 `any:53` / `tcp://any:53` 双协议 DNS 劫持）。
+- DNS 使用 Fake-IP 模式与 `cache-algorithm: arc`，并配置 `direct-nameserver` 与包含 `geosite:private`、`geosite:connectivity-check`、Apple Push、Tailscale、NTP/STUN、游戏平台的 `fake-ip-filter`。
 - `find-process-mode` 使用 `strict`，以支持规则中的 `PROCESS-NAME`。
 - 策略选择和 Fake-IP 状态会保存。
-- GeoSite 使用 MetaCubeX 的 `geosite.dat`，每 24 小时自动更新。
+- 启用 `geodata-mode: true`，使用 MetaCubeX 的 `geoip.dat` 与 `geosite.dat`，每 24 小时自动更新，确保 `GEOIP,CN`、`GEOIP,CN-WITHOUT-BGP`、`GEOIP,GOOGLE`、`GEOIP,NETFLIX`、`GEOIP,private` 等多标签规则均可稳定匹配。
 - Proxy Provider 的节点 UDP 默认显式关闭（`override.udp: false`）。只有确认机场服务端和具体节点支持 UDP 后，才应改为 `true`；该设置会影响 provider 下的节点，不等于策略组本身的 UDP 标记。
-- `GEOSITE,cn,DIRECT` 位于明确代理规则之后，用于优先按域名覆盖常见中国站点；其后的末尾兜底 `GEOIP,CN,DIRECT` 与 `GEOIP,CN-WITHOUT-BGP,DIRECT` 刻意不带 `no-resolve`（与 QX 模板一致），分别覆盖全球 BGP 可见与未在全球 BGP 宣告的 APNIC 中国大陆 IP（如部分二级运营商、PCDN、游戏下载及政企专网节点），以便未被 `GEOSITE,cn` 收录的国内业务域名与纯 IP 连接仍可直连，同时前面 28 个分类规则集仍保持全量 `no-resolve`。
-- 跨分类优先覆盖规则会按策略拆分为远程 `outputs/mihomo/priority/priority-*.list` Rule Provider，置于安全分类之后、业务分类 Rule Provider 之前，与全部 28 个分类一同自动每日刷新，避免在配置模板中展开大量内联规则。
+- 本地私有域名/网段优先使用 `GEOSITE,private,DIRECT`、完整 IPv4/IPv6 私有段及 `GEOIP,private,DIRECT,no-resolve` 直连；`GEOSITE,cn,DIRECT` 位于明确代理规则之后，用于优先按域名覆盖常见中国站点；其后的末尾兜底 `GEOIP,CN,DIRECT` 与 `GEOIP,CN-WITHOUT-BGP,DIRECT` 刻意不带 `no-resolve`（与 QX 模板一致），分别覆盖全球 BGP 可见与未在全球 BGP 宣告的 APNIC 中国大陆 IP（如部分二级运营商、PCDN、游戏下载及政企专网节点），以便未被 `GEOSITE,cn` 收录的国内业务域名与纯 IP 连接仍可直连，同时前面 29 个分类规则集仍保持全量 `no-resolve`。
+- 跨分类优先覆盖规则会按策略拆分为远程 `outputs/mihomo/priority/priority-*.list` Rule Provider，置于安全分类之后、业务分类 Rule Provider 之前，与全部 29 个分类一同自动每日刷新，避免在配置模板中展开大量内联规则。
 
 控制器目前只允许本机访问。若要改成局域网或公网监听，应先设置随机密钥，并同时限制防火墙和访问来源。
 
 ## 策略组
 
-业务策略组排在地区测速组之前。地区组从两个订阅中筛选香港、台湾、日本、韩国、新加坡和美国节点，「特殊节点」是全量手选组，包含匹配地区的节点、多地区节点和无地区标签的节点。英文地区短码按字母边界识别，支持 `HK01`、`US-01` 等编号标签；`Australia`、`Business` 等单词中的字母不会被当作地区短码。地区组使用 `url-test`，业务组再引用地区组。模板保留订阅原始节点名称，不额外添加前缀。
+业务策略组排在地区测速组之前。地区组从两个订阅中筛选香港、台湾、日本、韩国、新加坡和美国节点，`url-test` 容差设为 `tolerance: 50`（ms）避免频繁抖动切节点；「特殊节点」是全量手选组，包含匹配地区的节点、多地区节点和无地区标签的节点。英文地区短码按字母边界识别，支持 `HK01`、`US-01` 等编号标签；`Australia`、`Business` 等单词中的字母不会被当作地区短码。地区组使用 `url-test`，业务组再引用地区组。模板保留订阅原始节点名称，不额外添加前缀。
 
-策略组主要使用 Orz-3 mini 的彩色图标。「游戏商店」和「游戏下载」分别使用 Koolson Qure 的手柄和下载箭头，与 QX 一致。地区测速要求健康检查返回 HTTP 204；如果订阅没有匹配地区，模板不会显式把空组回退到 `DIRECT`，应在客户端检查 provider 内容和节点筛选结果。业务组中是否允许 `DIRECT` 仍由各业务组的 `proxies` 列表决定。
+策略组主要使用 Orz-3 mini 的彩色图标。「苹果直连」「微软下载」「游戏商店」「游戏下载」使用 Koolson Qure 彩色图标，与 QX 一致。地区测速要求健康检查返回 HTTP 204；如果订阅没有匹配地区，模板不会显式把空组回退到 `DIRECT`，应在客户端检查 provider 内容和节点筛选结果。业务组中是否允许 `DIRECT` 仍由各业务组的 `proxies` 列表决定。
 
-「微软服务」和「游戏商店」默认跟随全球加速，「微软下载」和「游戏下载」默认直连。Spotify 跟随「国际媒体」，不再显示独立组。从旧版升级时，保留自己的订阅地址并更新完整模板；手工合并需同步策略组、Rule Provider 和路由规则，并删除旧「海外抖音」「Spotify」策略以及 TikTok Provider 和引用。
+「AI」与「苹果服务」默认首选「美国节点」；「苹果直连」「微软下载」和「游戏下载」默认直连；「微软服务」和「游戏商店」默认跟随全球加速。Spotify 跟随「国际媒体」，不再显示独立组。从旧版升级时，保留自己的订阅地址并更新完整模板；手工合并需同步策略组、Rule Provider 和路由规则，并删除旧「海外抖音」「Spotify」策略以及 TikTok Provider 和引用。
 
 ## 规则更新
 
-模板引用 28 个业务分类 Classical 文本 Rule Provider 及按策略拆分的远程 `priority-*` 优先覆盖 Rule Provider，并额外加载 GeoSite 数据库。规则文件不带策略列，`rules` 中的 `RULE-SET` 负责把分类交给对应策略组；`priority-*` 优先规则集在安全分类之后、业务 Rule Provider 之前命中，`RULE-SET,ai,AI` 后紧跟 `GEOSITE,openai,AI`，用于覆盖 curated AI 清单之外的 OpenAI 域名；`GEOSITE,cn,DIRECT` 与末尾 `GEOIP,CN,DIRECT`、`GEOIP,CN-WITHOUT-BGP,DIRECT` 负责中国站点与纯 IP 兜底。构建时会将共享云厂商 ASN 和通用 SaaS 根域从 AI 分类中排除，并把宽泛共享根域写入 `outputs/mihomo/audit.json` 的风险清单，专用分类为 high、宽泛策略分类为 medium。
+模板引用 29 个业务分类 Classical 文本 Rule Provider 及按策略拆分的远程 `priority-*` 优先覆盖 Rule Provider，并额外加载 GeoIP/GeoSite 数据库。规则文件不带策略列，`rules` 中的 `RULE-SET` 负责把分类交给对应策略组；`priority-*` 优先规则集在安全分类之后、业务 Rule Provider 之前命中，`RULE-SET,ai,AI` 后紧跟 `GEOSITE,openai,AI`，用于覆盖 curated AI 清单之外的 OpenAI 域名；`GEOSITE,cn,DIRECT` 与末尾 `GEOIP,CN,DIRECT`、`GEOIP,CN-WITHOUT-BGP,DIRECT` 负责中国站点与纯 IP 兜底。构建时会将共享云厂商 ASN 和通用 SaaS 根域从 AI 分类中排除，并把宽泛共享根域写入 `outputs/mihomo/audit.json` 的风险清单，专用分类为 high、宽泛策略分类为 medium。
 
 每个 Rule Provider 的刷新间隔为 86400 秒，也就是 24 小时。GitHub Actions 每天更新一次仓库中的规则文件，客户端按自己的刷新间隔重新下载。若订阅节点本身经过实测支持 UDP，再把对应 Proxy Provider 的 `override.udp` 从 `false` 改为 `true`，不能仅修改策略组的 UDP 标记。若不支持 UDP，应保持关闭，或对地区敏感的 UDP/443 流量明确阻止并使用 TCP fallback。
 

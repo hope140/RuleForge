@@ -1,0 +1,26 @@
+# Game store, community, launcher, and account endpoints (default Proxy via 游戏商店).
+# Steam
+HOST-SUFFIX,steampowered.com
+HOST-SUFFIX,steamusercontent.com
+HOST-SUFFIX,steamcommunity.com
+HOST-SUFFIX,steamgames.com
+HOST-SUFFIX,steamstatic.com
+# Epic Games
+HOST-SUFFIX,store.epicgames.com
+HOST-SUFFIX,accounts.epicgames.com
+HOST,epicgames.com
+HOST,www.epicgames.com
+HOST,account-public-service-prod03.ol.epicgames.com
+HOST,launcher-public-service-prod06.ol.epicgames.com
+HOST,entitlement-public-service-prod08.ol.epicgames.com
+HOST,catalog-public-service-prod06.ol.epicgames.com
+HOST,orderprocessor-public-service-ecomprod01.ol.epicgames.com
+HOST,launcherwaitingroom-public-service-prod06.ol.epicgames.com
+HOST,launcher-website-prod07.ol.epicgames.com
+HOST,accounts.launcher-website-prod07.ol.epicgames.com
+HOST,accountportal-website-prod07.ol.epicgames.com
+HOST,static-assets-prod.epicgames.com
+HOST,store-site-backend-static.ak.epicgames.com
+HOST,store-content.ak.epicgames.com
+HOST,library-service.live.use1a.on.epicgames.com
+HOST,datastorage-public-service-liveegs.live.use1a.on.epicgames.com

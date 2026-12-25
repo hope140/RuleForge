@@ -30,6 +30,7 @@ _ALLOWED_COMBINATIONS = {
     ("filter", "surge", "surge"),
     ("filter", "quantumult-x", "quantumult-x"),
     ("filter", "clash", "clash-classical"),
+    ("filter", "domain-set", "domain-set"),
     ("inline", "quantumult-x", "quantumult-x"),
     ("inline", "clash", "inline"),
 }
@@ -185,9 +186,10 @@ def load_manifest(path: str | Path) -> tuple[dict[str, Any], list[Source]]:
         local_path = ""
         if url.startswith("local:"):
             filename = url.removeprefix("local:")
+            basename = filename.rsplit("/", 1)[-1]
             if (item["kind"] != "inline" or resolver
-                    or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*\.list", filename)
-                    or re.fullmatch(r"(?:con|prn|aux|nul|com[0-9]|lpt[0-9])\.list", filename)):
+                    or not re.fullmatch(r"(?:(?:custom|continuity)/)?[a-z0-9]+(?:-[a-z0-9]+)*\.list", filename)
+                    or re.fullmatch(r"(?:con|prn|aux|nul|com[0-9]|lpt[0-9])\.list", basename)):
                 raise ManifestError(f"invalid local rule list for source {source_id}")
             directory = manifest_path.resolve().parent / "local"
             candidate = directory / filename

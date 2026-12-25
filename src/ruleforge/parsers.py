@@ -102,9 +102,39 @@ def _unwrap_clash_payload(raw: str, source: Source) -> str | None:
     return raw
 
 
+def _parse_domain_set_line(stripped: str, raw: str, line_number: int, source: Source) -> tuple[Rule | None, ParseIssue | None]:
+    token = stripped
+    if token.startswith("+."):
+        rule_type, value = "HOST-SUFFIX", token[2:]
+    elif token.startswith("."):
+        rule_type, value = "HOST-SUFFIX", token[1:]
+    elif "*" in token:
+        rule_type, value = "HOST-WILDCARD", token
+    else:
+        rule_type, value = "HOST", token
+    value = _normalize_value(rule_type, value)
+    if not value or any(ch in value for ch in " ,\t/\\"):
+        return None, ParseIssue(source.id, line_number, f"invalid domain-set entry: {stripped}", raw)
+    return (
+        Rule(
+            source_id=source.id,
+            source_format=source.format,
+            category=source.category,
+            policy=source.policy,
+            rule_type=rule_type,
+            value=value,
+            options=(),
+            line_number=line_number,
+            raw=raw,
+        ),
+        None,
+    )
+
+
 def parse_resource(text: str, source: Source) -> ParseResult:
     rules: list[Rule] = []
     issues: list[ParseIssue] = []
+    is_domain_set = source.parser.lower() == "domain-set"
     for line_number, raw_line in enumerate(text.splitlines(), start=1):
         raw = raw_line.strip()
         if not raw or raw.startswith(COMMENT_PREFIXES):
@@ -114,6 +144,13 @@ def parse_resource(text: str, source: Source) -> ParseResult:
             continue
         stripped = INLINE_COMMENT_RE.sub("", raw).strip()
         if not stripped:
+            continue
+        if is_domain_set:
+            rule, issue = _parse_domain_set_line(stripped, raw, line_number, source)
+            if issue is not None:
+                issues.append(issue)
+            elif rule is not None:
+                rules.append(rule)
             continue
         parts = [part.strip() for part in stripped.split(",")]
         if len(parts) < 2:

@@ -103,9 +103,16 @@ class DiagnosticsTests(unittest.TestCase):
                     self.assertTrue(source.url.endswith(f'-{category}-continuity.list'))
                 self.assertFalse(any('/RuleForge/' in s.url for s in sources))
                 expected_direct = {'officecdn.microsoft.com', 'ctldl.windowsupdate.com'}
-                direct = {source.url.rsplit(',', 1)[-1] for source in sources
-                          if source.enabled and source.category == 'direct-exception'
-                          and source.policy == 'direct'}
+                direct = set()
+                for source in sources:
+                    if source.enabled and source.category == 'direct-exception' and source.policy == 'direct':
+                        if source.local_path:
+                            for line in Path(source.local_path).read_text(encoding='utf-8').splitlines():
+                                line = line.strip()
+                                if line and not line.startswith('#'):
+                                    direct.add(line.rsplit(',', 1)[-1])
+                        elif source.url.startswith('inline:'):
+                            direct.add(source.url.rsplit(',', 1)[-1])
                 self.assertTrue(expected_direct <= direct)
 
     def test_shared_facebook_cdn_is_not_pinned_to_ai(self):

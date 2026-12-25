@@ -1,0 +1,4 @@
+# Third-party Telegram client endpoint supplements (cross-client).
+HOST,api.imem.app
+HOST,api.swiftgram.app
+HOST-SUFFIX,mbrx.app

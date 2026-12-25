@@ -18,6 +18,7 @@ ROUTING_CATEGORY_ORDER = (
     "spotify",
     "developer",
     "github",
+    "apple-cn",
     "apple",
     "social",
     "google",
@@ -61,6 +62,7 @@ ROUTING_CATEGORY_CONSTRAINTS = (
     ("microsoft-download", "microsoft"),
     ("netflix", "global-media"),
     ("developer", "github"),
+    ("apple-cn", "apple"),
     ("social", "google"),
     ("github", "proxy"),
     ("telegram", "proxy"),
@@ -116,7 +118,7 @@ def rule_specificity_key(rule: Rule) -> tuple[int, int, int, str, str]:
 
 
 def _is_apple_service_rule(rule: Rule) -> bool:
-    if rule.category != "apple" or rule.rule_type not in {"HOST", "HOST-SUFFIX"}:
+    if rule.category not in {"apple", "apple-cn"} or rule.rule_type not in {"HOST", "HOST-SUFFIX"}:
         return False
     value = rule.value.casefold().rstrip(".")
     return value in _APPLE_SERVICE_HOSTS or any(

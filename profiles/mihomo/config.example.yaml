@@ -15,8 +15,9 @@ external-controller: "127.0.0.1:9090"
 secret: ""
 
 # GeoSite handles domain-based CN routing before Fake-IP addresses reach GEOIP.
-# GEOIP continues to use the existing MMDB mode; GeoSite is refreshed every 24 hours.
-geodata-mode: false
+# geodata-mode: true enables geoip.dat so multi-tag GEOIP rules (CN, CN-WITHOUT-BGP,
+# GOOGLE, NETFLIX, private) resolve reliably; GeoIP/GeoSite refresh every 24 hours.
+geodata-mode: true
 geosite-matcher: succinct
 geodata-loader: standard
 geo-auto-update: true
@@ -35,14 +36,17 @@ tun:
   enable: false
   stack: mixed
   auto-route: true
+  strict-route: true
   auto-detect-interface: true
   dns-hijack:
     - "any:53"
+    - "tcp://any:53"
 
 sniffer:
   enable: true
+  force-dns-mapping: true
   parse-pure-ip: true
-  override-destination: false
+  override-destination: true
   sniff:
     HTTP:
       ports: [80, 8080-8880]
@@ -58,10 +62,13 @@ sniffer:
 dns:
   enable: true
   ipv6: false
+  cache-algorithm: arc
   enhanced-mode: fake-ip
   fake-ip-range: 198.18.0.1/16
   fake-ip-filter-mode: blacklist
   fake-ip-filter:
+    - "geosite:private"
+    - "geosite:connectivity-check"
     - "+.lan"
     - "+.local"
     - "localhost"
@@ -69,11 +76,22 @@ dns:
     - "+.in-addr.arpa"
     - "+.ip6.arpa"
     - "time.*.com"
+    - "time.*.gov"
+    - "time.*.edu.cn"
+    - "time.*.apple.com"
     - "ntp.*.com"
+    - "+.pool.ntp.org"
     - "+.msftconnecttest.com"
     - "+.msftncsi.com"
     - "+.stun.*.*"
     - "+.stun.*.*.*"
+    - "+.push.apple.com"
+    - "+.ts.net"
+    - "+.steamcontent.com"
+    - "+.xboxlive.com"
+    - "+.playstation.net"
+    - "+.nintendo.net"
+    - "localhost.ptlogin2.qq.com"
     - "+.cmpassport.com"
     - "+.jegotrip.com.cn"
     - "+.icitymobile.mobi"
@@ -84,6 +102,9 @@ dns:
     - 119.29.29.29
     - 180.184.1.1
   nameserver:
+    - "https://doh.pub/dns-query"
+    - 180.184.1.1
+  direct-nameserver:
     - "https://doh.pub/dns-query"
     - 180.184.1.1
   proxy-server-nameserver:
@@ -134,10 +155,14 @@ proxy-groups:
     icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Download.png"
     type: select
     proxies: [DIRECT, 微软服务, 全球加速]
+  - name: 苹果直连
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple.png"
+    type: select
+    proxies: [DIRECT, 苹果服务, 全球加速]
   - name: 苹果服务
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/Apple.png"
     type: select
-    proxies: [香港节点, 台湾节点, 日本节点, 韩国节点, 狮城节点, 美国节点, 特殊节点, 全球加速, DIRECT]
+    proxies: [美国节点, 香港节点, 台湾节点, 日本节点, 韩国节点, 狮城节点, 特殊节点, 全球加速, DIRECT]
   - name: 港台番剧
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/StreamingCN.png"
     type: select
@@ -153,15 +178,15 @@ proxy-groups:
   - name: AI
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/OpenAI.png"
     type: select
-    proxies: [香港节点, 台湾节点, 日本节点, 韩国节点, 狮城节点, 美国节点, 特殊节点, 全球加速, DIRECT]
+    proxies: [美国节点, 日本节点, 狮城节点, 台湾节点, 韩国节点, 特殊节点, 全球加速, 香港节点, DIRECT]
   - name: 谷歌服务
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/Google.png"
     type: select
-    proxies: [全球加速, 香港节点, 台湾节点, 日本节点, 韩国节点, 狮城节点, 美国节点]
+    proxies: [全球加速, 香港节点, 台湾节点, 日本节点, 韩国节点, 狮城节点, 美国节点, 特殊节点]
   - name: GitHub
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/github.png"
     type: select
-    proxies: [全球加速, 香港节点, 台湾节点, 日本节点, 韩国节点, 狮城节点, 美国节点]
+    proxies: [全球加速, 香港节点, 台湾节点, 日本节点, 韩国节点, 狮城节点, 美国节点, 特殊节点]
   - name: YouTube
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/YouTube.png"
     type: select
@@ -194,7 +219,7 @@ proxy-groups:
     interval: 600
     timeout: 5000
     expected-status: 204
-    tolerance: 10
+    tolerance: 50
     lazy: true
   - name: 台湾节点
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png"
@@ -206,7 +231,7 @@ proxy-groups:
     interval: 600
     timeout: 5000
     expected-status: 204
-    tolerance: 10
+    tolerance: 50
     lazy: true
   - name: 日本节点
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png"
@@ -218,7 +243,7 @@ proxy-groups:
     interval: 600
     timeout: 5000
     expected-status: 204
-    tolerance: 10
+    tolerance: 50
     lazy: true
   - name: 韩国节点
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/KR.png"
@@ -230,7 +255,7 @@ proxy-groups:
     interval: 600
     timeout: 5000
     expected-status: 204
-    tolerance: 10
+    tolerance: 50
     lazy: true
   - name: 狮城节点
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png"
@@ -242,7 +267,7 @@ proxy-groups:
     interval: 600
     timeout: 5000
     expected-status: 204
-    tolerance: 10
+    tolerance: 50
     lazy: true
   - name: 美国节点
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png"
@@ -254,7 +279,7 @@ proxy-groups:
     interval: 600
     timeout: 5000
     expected-status: 204
-    tolerance: 10
+    tolerance: 50
     lazy: true
   - name: 特殊节点
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/Manual.png"
@@ -280,6 +305,7 @@ rule-providers:
   spotify: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/spotify.list", path: ./rule_providers/spotify.list, interval: 86400 }
   developer: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/developer.list", path: ./rule_providers/developer.list, interval: 86400 }
   github: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/github.list", path: ./rule_providers/github.list, interval: 86400 }
+  apple-cn: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/apple-cn.list", path: ./rule_providers/apple-cn.list, interval: 86400 }
   apple: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/apple.list", path: ./rule_providers/apple.list, interval: 86400 }
   social: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/social.list", path: ./rule_providers/social.list, interval: 86400 }
   google: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/google.list", path: ./rule_providers/google.list, interval: 86400 }
@@ -300,13 +326,19 @@ rule-providers:
   # END RULEFORGE GENERATED PROVIDERS
 
 rules:
+  - GEOSITE,private,DIRECT
   - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
   - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
   - IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
   - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
   - IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
+  - IP-CIDR,169.254.0.0/16,DIRECT,no-resolve
   - IP-CIDR,224.0.0.0/4,DIRECT,no-resolve
+  - IP-CIDR6,::1/128,DIRECT,no-resolve
+  - IP-CIDR6,fc00::/7,DIRECT,no-resolve
   - IP-CIDR6,fe80::/10,DIRECT,no-resolve
+  - IP-CIDR6,ff00::/8,DIRECT,no-resolve
+  - GEOIP,private,DIRECT,no-resolve
   # BEGIN RULEFORGE GENERATED RULES
   - RULE-SET,direct-exception,DIRECT
   - RULE-SET,reject,REJECT
@@ -324,6 +356,7 @@ rules:
   - RULE-SET,spotify,国际媒体
   - RULE-SET,developer,全球加速
   - RULE-SET,github,GitHub
+  - RULE-SET,apple-cn,苹果直连
   - RULE-SET,apple,苹果服务
   - RULE-SET,social,全球加速
   - RULE-SET,google,谷歌服务

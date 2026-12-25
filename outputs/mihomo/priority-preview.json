@@ -2,20 +2,104 @@
   "mode": "preview-only",
   "active": false,
   "target": "mihomo",
-  "ordered_overlap_count": 1394,
-  "live_cross_category_count": 561,
-  "discarded_overlap_count": 833,
+  "ordered_overlap_count": 2124,
+  "live_cross_category_count": 1169,
+  "discarded_overlap_count": 955,
   "apple_contract_gap_count": 0,
-  "actual_policy_mismatch_count": 0,
+  "actual_policy_mismatch_count": 2,
   "preview_candidate_decision_count": 0,
   "preview_candidate_rule_count": 0,
-  "review_required_count": 0,
+  "review_required_count": 2,
   "unwitnessed_count": 0,
   "status_counts": {
-    "enforced": 553,
+    "enforced": 1154,
     "enforced-by-specific-service-rule": 2,
-    "equivalent-policy": 6
+    "equivalent-policy": 11,
+    "review-required": 2
   },
   "override_candidates": [],
-  "items": []
+  "items": [
+    {
+      "relation": "nested-host-suffix",
+      "confidence": "high",
+      "method": "value-category-contract",
+      "status": "review-required",
+      "disposition_reason": "third-rule-interference",
+      "reason": "Both rules are retained. An explicit value-category override provides the first-match order.",
+      "probe": {
+        "domain": "weather-analytics-events.apple.com",
+        "ip": null,
+        "process": null,
+        "destination_port": null,
+        "inbound_port": null
+      },
+      "expected_rule": {
+        "source_id": "blackmatrix-apple",
+        "category": "apple",
+        "policy": "苹果服务",
+        "rule_type": "HOST-SUFFIX",
+        "value": "apple.com",
+        "line_number": 106
+      },
+      "compared_rule": {
+        "source_id": "blackmatrix-direct",
+        "category": "china-direct",
+        "policy": "direct",
+        "rule_type": "HOST-SUFFIX",
+        "value": "weather-analytics-events.apple.com",
+        "line_number": 201
+      },
+      "actual_rule": {
+        "source_id": "awavenue-ads",
+        "category": "reject",
+        "policy": "reject",
+        "rule_type": "HOST",
+        "value": "weather-analytics-events.apple.com",
+        "line_number": 953
+      },
+      "expected_policy": "苹果服务",
+      "actual_policy": "reject"
+    },
+    {
+      "relation": "host-keyword-overlap",
+      "confidence": "high",
+      "method": "value-category-contract",
+      "status": "review-required",
+      "disposition_reason": "third-rule-interference",
+      "reason": "Both rules are retained. An explicit value-category override provides the first-match order.",
+      "probe": {
+        "domain": "gsp4-cn.ls.apple.com.edgekey.net",
+        "ip": null,
+        "process": null,
+        "destination_port": null,
+        "inbound_port": null
+      },
+      "expected_rule": {
+        "source_id": "blackmatrix-apple",
+        "category": "apple",
+        "policy": "苹果服务",
+        "rule_type": "HOST-SUFFIX",
+        "value": "gsp4-cn.ls.apple.com.edgekey.net",
+        "line_number": 788
+      },
+      "compared_rule": {
+        "source_id": "blackmatrix-direct",
+        "category": "china-direct",
+        "policy": "direct",
+        "rule_type": "HOST-KEYWORD",
+        "value": "ls.apple.com",
+        "line_number": 224
+      },
+      "actual_rule": {
+        "source_id": "custom-apple-cn",
+        "category": "apple-cn",
+        "policy": "苹果直连",
+        "rule_type": "HOST",
+        "value": "gsp4-cn.ls.apple.com.edgekey.net",
+        "line_number": 9
+      },
+      "expected_policy": "苹果服务",
+      "actual_policy": "苹果直连"
+    }
+  ]
 }

@@ -24,8 +24,8 @@ RuleForge 收集多个公开项目的代理分流规则，经过统一解析、�
 
 - [已裁决 Classical 规则](outputs/mihomo/categories/safe/)不包含策略列，具体策略由配置中的 `RULE-SET` 指定。
 - [候选分类规则](outputs/mihomo/categories/candidates/)用于审阅合并和裁决前的候选项。
-- [Rule Provider 片段](outputs/mihomo/rule-providers.safe.yaml)包含 28 个业务分类及按策略拆分的远程 `priority-*` 优先覆盖规则提供者。
-- [路由规则片段](outputs/mihomo/rules.safe.yaml)按业务优先级引用 `priority-*` 与 28 个业务 Rule Provider（零内联细碎规则）。
+- [Rule Provider 片段](outputs/mihomo/rule-providers.safe.yaml)包含 29 个业务分类及按策略拆分的远程 `priority-*` 优先覆盖规则提供者。
+- [路由规则片段](outputs/mihomo/rules.safe.yaml)按业务优先级引用 `priority-*` 与 29 个业务 Rule Provider（零内联细碎规则）。
 - [通用配置示例](profiles/mihomo/config.example.yaml)提供双订阅、地区测速组和业务策略组。
 - [构建摘要](outputs/mihomo/build.json)与[冲突报告](outputs/mihomo/conflicts.md)记录 Mihomo 来源的构建结果。
 - [Curation 报告](outputs/mihomo/curation.json)记录共享基础设施排除项和业务分类纠正。
@@ -37,7 +37,7 @@ RuleForge 收集多个公开项目的代理分流规则，经过统一解析、�
 
 下载 [完整 Quantumult X 配置模板](profiles/quantumult-x/config.example.conf) 后，在 `[server_remote]` 或客户端的节点管理中加入自己的订阅。模板的策略组、DNS、远程重写、本地规则、定时任务和 MITM 分区沿用既有实际模板；公共文件不包含节点订阅、账号信息或本地证书材料。
 
-模板每天刷新 28 个分类规则文件及跨分类优先规则。使用旧配置时，先按新版模板同步「微软服务」「微软下载」「游戏商店」和「游戏下载」策略，再合入[远程过滤器片段](outputs/quantumult-x/filter_remote.safe.conf)，删除旧「海外抖音」「Spotify」策略及旧 TikTok 过滤器引用。具体合入位置见 [QX 模板说明](profiles/quantumult-x/README.md)。
+模板每天刷新 29 个分类规则文件及跨分类优先规则。使用旧配置时，先按新版模板同步「苹果直连」「微软服务」「微软下载」「游戏商店」和「游戏下载」策略，再合入[远程过滤器片段](outputs/quantumult-x/filter_remote.safe.conf)，删除旧「海外抖音」「Spotify」策略及旧 TikTok 过滤器引用。具体合入位置见 [QX 模板说明](profiles/quantumult-x/README.md)。
 
 ## Mihomo 配置示例
 
@@ -48,9 +48,9 @@ https://example.invalid/REPLACE_WITH_SUBSCRIPTION_1
 https://example.invalid/REPLACE_WITH_SUBSCRIPTION_2
 ```
 
-模板默认只监听本机，`secret` 为空，TUN 与 IPv6 关闭，DNS 使用 Fake-IP。模板同时启用 GeoSite 中国域名数据库，避免 Fake-IP 流量只能依赖 `GEOIP,CN`。Proxy Provider 节点 UDP 默认显式关闭，确认服务端支持后再按 provider 开启。业务策略组排在地区测速组之前，保留订阅原始节点名称，策略组图标主要来自 Orz-3 mini，两个游戏组与 QX 共用 Koolson Qure 彩色图标。完整使用说明见 [Mihomo 模板说明](profiles/mihomo/README.md)。
+模板默认只监听本机，`secret` 为空，TUN 与 IPv6 关闭，DNS 使用 Fake-IP 与 `cache-algorithm: arc`。模板启用 `geodata-mode: true` 与 GeoSite/GeoIP 数据库（24 小时自动更新），使 `GEOSITE,private`、`GEOSITE,cn` 及 `GEOIP,CN`、`GEOIP,CN-WITHOUT-BGP`、`GEOIP,GOOGLE`、`GEOIP,NETFLIX` 等多标签规则均可稳定命中。Proxy Provider 节点 UDP 默认显式关闭，确认服务端支持后再按 provider 开启。业务策略组排在地区测速组之前（`AI` 与 `苹果服务` 默认首选 `美国节点`，`苹果直连` 默认 `DIRECT`，地区测速容差 `tolerance: 50`），保留订阅原始节点名称，策略组图标主要来自 Orz-3 mini，两个游戏组及苹果直连/微软下载使用 Koolson Qure 彩色图标。完整使用说明见 [Mihomo 模板说明](profiles/mihomo/README.md)。
 
-28 个 Mihomo Rule Provider 指向本仓库 `main` 分支，每 86400 秒刷新一次；GeoSite 数据也按 24 小时自动更新。Quantumult X 完整模板中的远程规则和重写资源同样统一为每日刷新。
+29 个 Mihomo Rule Provider 指向本仓库 `main` 分支，每 86400 秒刷新一次；GeoIP 与 GeoSite 数据也按 24 小时自动更新。Quantumult X 完整模板中的远程规则和重写资源同样统一为每日刷新。
 
 ## 业务分类
 
@@ -61,8 +61,9 @@ https://example.invalid/REPLACE_WITH_SUBSCRIPTION_2
 | `china-services` | `direct` | 国内电商、地图、出行和常用服务 |
 | `china-streaming` | `direct` | 哔哩哔哩、优酷、爱奇艺和 AcFun |
 | `china-direct`、`direct-exception` | `direct` | 国内直连与明确的直连例外 |
-| `ai` | `AI` | OpenAI、Claude、Gemini、Copilot 等 AI 服务 |
-| `apple` | `苹果服务` | Apple 相关服务 |
+| `ai` | `AI` | OpenAI、Claude、Gemini、Copilot、Windsurf、Cursor、Perplexity、Grok 等 AI 服务（默认首选美国节点） |
+| `apple-cn` | `苹果直连` | Apple 国内 CDN、App Store/iOS 更新与云上贵州（`icloud.com.cn` / `icloud.cn`），默认直连 |
+| `apple` | `苹果服务` | Apple 全球服务、Apple Intelligence、iCloud Private Relay、Apple TV+ 与 Apple News |
 | `google-voice` | `美国节点` | Google Voice |
 | `google` | `谷歌服务` | Google 相关服务 |
 | `microsoft-download` | 微软下载 | 微软商店及复用同一内容域名的 Windows 下载，默认直连 |
@@ -76,17 +77,17 @@ https://example.invalid/REPLACE_WITH_SUBSCRIPTION_2
 | `youtube` | `YouTube` | YouTube |
 | `netflix` | `Netflix` | Netflix |
 | `game-store` | 游戏商店 | Steam 商店、社区网页及 Epic 商店、账户、启动器和游戏库服务，默认跟随全球加速 |
-| `game-download` | 游戏下载 | Steam、Epic、Xbox 专用内容下载域名及 Steam 客户端更新主机，默认直连 |
+| `game-download` | 游戏下载 | Steam、Epic、Xbox、PlayStation、Nintendo、Blizzard、EA 专用内容下载域名及 Steam 客户端更新主机，默认直连 |
 | `china-media` | `港台番剧` | 国内及港台媒体补充规则 |
 | `global-media` | `国际媒体` | 国际流媒体 |
-| `proxy-exception` | QX 内置 `proxy`，Mihomo 为「全球加速」 | 明确的代理例外 |
+| `proxy-exception` | `全球加速` | 明确的代理例外 |
 | `proxy` | `全球加速` | 全球代理兜底 |
 
 Mihomo 模板在 AI 规则后使用 `GEOSITE,openai,AI` 覆盖官方 OpenAI 域名，再处理其他业务和代理规则；最后使用 `GEOSITE,cn,DIRECT` 作为中国域名兜底，再依次使用不带 `no-resolve` 的 `GEOIP,CN,DIRECT` 与 `GEOIP,CN-WITHOUT-BGP,DIRECT` 兜底识别未收录在 `GEOSITE,cn` 中的中国大陆 IP 站点（含未在全球公网 BGP 宣告的大陆二级运营商/PCDN/专网 IP；前面 28 个分类规则集中的 IP/ASN/GeoIP 规则均保持 `no-resolve`）。
 
 Steam 客户端登录和维持会话使用的 `cmp*.steamserver.net` 和 `ext*.steamserver.net` 通过 `direct-exception` 直连。网页登录与社区随「游戏商店」，内容下载与客户端更新随「游戏下载」。
 
-微软下载只新增 `dl.delivery.mp.microsoft.com` 及其子域。微软商店与 Windows 更新共用此 [下载域名](https://learn.microsoft.com/windows/privacy/windows-11-endpoints-non-enterprise-editions)，用到该域名的 Windows 更新也走「微软下载」。Xbox 走这个域名时同样适用；[已明确用途的 Xbox 下载主机](sources/local/game-download-xbox.list)归入「游戏下载」，不把整个 Xbox 域名或登录、联机划入直连。TikTok 不再有独立策略，按其他适用规则和兜底处理。
+微软下载只新增 `dl.delivery.mp.microsoft.com` 及其子域。微软商店与 Windows 更新共用此 [下载域名](https://learn.microsoft.com/windows/privacy/windows-11-endpoints-non-enterprise-editions)，用到该域名的 Windows 更新也走「微软下载」。Xbox 走这个域名时同样适用；[已明确用途的游戏下载主机](sources/local/custom/game-download.list)归入「游戏下载」，不把整个 Xbox 域名或登录、联机划入直连。TikTok 不再有独立策略，按其他适用规则和兜底处理。
 
 ## 生成过程
 
@@ -114,11 +115,11 @@ Steam 客户端登录和维持会话使用的 `cmp*.steamserver.net` 和 `ext*.s
 
 ## 规则来源
 
-当前主要来源为 [Blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)，并使用 [ConnersHua/RuleGo](https://github.com/ConnersHua/RuleGo) 与 [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR) 补充。两端分别读取 76 个对应客户端的列表，不再依赖 MagicRule 索引。
+当前活跃上游为 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat)（AI、Apple CN、GitHub、Telegram、YouTube、Netflix、Spotify 每日更新域名集）、[TG-Twilight/AWAvenue-Ads-Rule](https://github.com/TG-Twilight/AWAvenue-Ads-Rule)（秋风广告规则）、[ConnersHua/RuleGo](https://github.com/ConnersHua/RuleGo) 与 [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)，并保留已归档的 [Blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) 列表作为存量多类型覆盖基础。本地补充统一归档在 [`sources/local/custom/`](sources/local/README.md)（主动维护）与 `sources/local/continuity/`（历史迁移基线）中。
 
 保留已审阅的本地补充和既有策略。NPM 使用上游的 Npmjs 分类；Copilot 仅纳入明确的服务端点。换源不改订阅地址。详细说明见[来源迁移与验证](docs/source-recovery-2026-11-30.md)。
 
-Quantumult X 与 Mihomo 使用两份独立清单。两份清单保持相同的业务分类和策略边界，各自采用适合目标客户端的上游格式，生成结果不会互相作为输入。QX 没有 Mihomo 的 `GEOSITE,openai` 兜底，因此额外登记了 `oaistatsig.com` 的 QX 补充规则。
+Quantumult X 与 Mihomo 使用两份独立清单。两份清单保持相同的 29 个业务分类和策略边界，各自采用适合目标客户端的上游格式，生成结果不会互相作为输入。`oaistatsig.com` 等常用补充已统一维护在 `sources/local/custom/ai.list` 中。
 
 - [Quantumult X 来源清单](sources/quantumultx.yaml)
 - [Mihomo 来源清单](sources/mihomo.yaml)
@@ -169,7 +170,7 @@ python tools/ruleforge.py preflight --report preflight.md
 
 被拦时，在对应 Actions 运行的 **Check for rule loss before publishing** 步骤或 Summary 查看客户端、来源 ID 或分类名，以及变更前后的条数。确认属于有意的大幅减少后，可审阅并提交对应的重新生成产物作为新基线。也可在本地用 `python tools/ruleforge.py check-release --baseline /path/to/published/outputs --candidate outputs` 复查。
 
-CI 使用固定版本的 Mihomo v1.19.30，并校验下载文件的 SHA256。内核检查通过后，工作流会按刚发布的提交 SHA 下载 28 个 Mihomo、28 个 Quantumult X 规则文件、QX 远程过滤器及优先规则、Mihomo 路由片段、两端完整模板和两套优先规则预览，与本地构建结果逐字节比对；同时确认 `main` 分支公开地址仍可读取。
+CI 使用固定版本的 Mihomo v1.19.30，并校验下载文件的 SHA256。内核检查通过后，工作流会按刚发布的提交 SHA 下载 29 个 Mihomo、29 个 Quantumult X 规则文件、QX 远程过滤器及优先规则、Mihomo 路由片段、两端完整模板和两套优先规则预览，与本地构建结果逐字节比对；同时确认 `main` 分支公开地址仍可读取。
 
 ## 使用边界
 
@@ -184,7 +185,9 @@ CI 使用固定版本的 Mihomo v1.19.30，并校验下载文件的 SHA256。内
 
 感谢以下公开规则项目及其维护者。
 
-- [MagicRule](https://github.com/magical404/MagicRule)
-- [Blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)（当前主要规则来源）
+- [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat)（活跃 GeoSite / GeoIP 规则来源）
+- [TG-Twilight/AWAvenue-Ads-Rule](https://github.com/TG-Twilight/AWAvenue-Ads-Rule)（活跃广告拦截规则来源）
+- [Blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)（已归档，存量多类型规则基线）
 - [ConnersHua/RuleGo](https://github.com/ConnersHua/RuleGo)
 - [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)
+- [MagicRule](https://github.com/magical404/MagicRule)
