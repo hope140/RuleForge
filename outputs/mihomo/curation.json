@@ -1,5 +1,5 @@
 {
-  "kept_rule_count": 15466,
+  "kept_rule_count": 15482,
   "dropped_rule_count": 1213,
   "moved_rule_count": 39,
   "dropped": [
@@ -19,7 +19,7 @@
       "policy": "reject",
       "rule_type": "HOST",
       "value": "beacons.gvt2.com",
-      "line_number": 300,
+      "line_number": 301,
       "raw": "DOMAIN,beacons.gvt2.com",
       "reason": "business-category-correction"
     },
@@ -29,7 +29,7 @@
       "policy": "reject",
       "rule_type": "HOST",
       "value": "p2pupdate.gamedl.qq.com",
-      "line_number": 679,
+      "line_number": 682,
       "raw": "DOMAIN,p2pupdate.gamedl.qq.com",
       "reason": "tencent-game-update-exception"
     },
@@ -39,7 +39,7 @@
       "policy": "reject",
       "rule_type": "HOST",
       "value": "p2pupgrade.gamedl.qq.com",
-      "line_number": 680,
+      "line_number": 683,
       "raw": "DOMAIN,p2pupgrade.gamedl.qq.com",
       "reason": "tencent-game-update-exception"
     },

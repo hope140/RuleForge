@@ -1,9 +1,9 @@
 {
-  "kept_rule_count": 14811,
-  "safe_rule_count": 14180,
-  "conflicted_rule_count": 2290,
+  "kept_rule_count": 14827,
+  "safe_rule_count": 14194,
+  "conflicted_rule_count": 2295,
   "duplicate_count": 956,
-  "conflict_count": 2603,
+  "conflict_count": 2608,
   "shared_infrastructure_risk_count": 17,
   "duplicates": [
     {
@@ -242,7 +242,7 @@
         "rule_type": "HOST",
         "value": "ad.qingting.fm",
         "options": [],
-        "line_number": 60,
+        "line_number": 61,
         "raw": "DOMAIN,ad.qingting.fm,reject"
       }
     },
@@ -266,7 +266,7 @@
         "rule_type": "HOST",
         "value": "ad.tencentmusic.com",
         "options": [],
-        "line_number": 65,
+        "line_number": 66,
         "raw": "DOMAIN,ad.tencentmusic.com,reject"
       }
     },
@@ -290,7 +290,7 @@
         "rule_type": "HOST",
         "value": "ad.toutiao.com",
         "options": [],
-        "line_number": 66,
+        "line_number": 67,
         "raw": "DOMAIN,ad.toutiao.com,reject"
       }
     },
@@ -314,7 +314,7 @@
         "rule_type": "HOST",
         "value": "ad.ximalaya.com",
         "options": [],
-        "line_number": 69,
+        "line_number": 70,
         "raw": "DOMAIN,ad.ximalaya.com,reject"
       }
     },
@@ -338,7 +338,7 @@
         "rule_type": "HOST",
         "value": "adapi.izuiyou.com",
         "options": [],
-        "line_number": 73,
+        "line_number": 74,
         "raw": "DOMAIN,adapi.izuiyou.com,reject"
       }
     },
@@ -362,7 +362,7 @@
         "rule_type": "HOST",
         "value": "adc.hpplay.cn",
         "options": [],
-        "line_number": 80,
+        "line_number": 81,
         "raw": "DOMAIN,adc.hpplay.cn,reject"
       }
     },
@@ -386,7 +386,7 @@
         "rule_type": "HOST",
         "value": "adcdn.hpplay.cn",
         "options": [],
-        "line_number": 82,
+        "line_number": 83,
         "raw": "DOMAIN,adcdn.hpplay.cn,reject"
       }
     },
@@ -410,7 +410,7 @@
         "rule_type": "HOST",
         "value": "adeng.hpplay.cn",
         "options": [],
-        "line_number": 88,
+        "line_number": 89,
         "raw": "DOMAIN,adeng.hpplay.cn,reject"
       }
     },
@@ -434,7 +434,7 @@
         "rule_type": "HOST",
         "value": "adimg.uve.weibo.com",
         "options": [],
-        "line_number": 94,
+        "line_number": 95,
         "raw": "DOMAIN,adimg.uve.weibo.com,reject"
       }
     },
@@ -458,7 +458,7 @@
         "rule_type": "HOST",
         "value": "adlog.vivo.com.cn",
         "options": [],
-        "line_number": 99,
+        "line_number": 100,
         "raw": "DOMAIN,adlog.vivo.com.cn,reject"
       }
     },
@@ -482,7 +482,7 @@
         "rule_type": "HOST",
         "value": "admarketing.yahoo.net",
         "options": [],
-        "line_number": 102,
+        "line_number": 103,
         "raw": "DOMAIN,admarketing.yahoo.net,reject"
       }
     },
@@ -506,7 +506,7 @@
         "rule_type": "HOST",
         "value": "adreq.vivo.com.cn",
         "options": [],
-        "line_number": 104,
+        "line_number": 105,
         "raw": "DOMAIN,adreq.vivo.com.cn,reject"
       }
     },
@@ -530,7 +530,7 @@
         "rule_type": "HOST",
         "value": "ads-img-qc.xhscdn.com",
         "options": [],
-        "line_number": 109,
+        "line_number": 110,
         "raw": "DOMAIN,ads-img-qc.xhscdn.com,reject"
       }
     },
@@ -554,7 +554,7 @@
         "rule_type": "HOST",
         "value": "ads-marketing-vivofs.vivo.com.cn",
         "options": [],
-        "line_number": 110,
+        "line_number": 111,
         "raw": "DOMAIN,ads-marketing-vivofs.vivo.com.cn,reject"
       }
     },
@@ -578,7 +578,7 @@
         "rule_type": "HOST",
         "value": "ads-video-al.xhscdn.com",
         "options": [],
-        "line_number": 113,
+        "line_number": 114,
         "raw": "DOMAIN,ads-video-al.xhscdn.com,reject"
       }
     },
@@ -602,7 +602,7 @@
         "rule_type": "HOST",
         "value": "ads-video-qc.xhscdn.com",
         "options": [],
-        "line_number": 114,
+        "line_number": 115,
         "raw": "DOMAIN,ads-video-qc.xhscdn.com,reject"
       }
     },
@@ -626,7 +626,7 @@
         "rule_type": "HOST",
         "value": "ads.auctions.yahoo.com",
         "options": [],
-        "line_number": 118,
+        "line_number": 119,
         "raw": "DOMAIN,ads.auctions.yahoo.com,reject"
       }
     },
@@ -650,7 +650,7 @@
         "rule_type": "HOST",
         "value": "ads.finance.yahoo.com",
         "options": [],
-        "line_number": 120,
+        "line_number": 121,
         "raw": "DOMAIN,ads.finance.yahoo.com,reject"
       }
     },
@@ -674,7 +674,7 @@
         "rule_type": "HOST",
         "value": "ads.pinterest.com",
         "options": [],
-        "line_number": 128,
+        "line_number": 129,
         "raw": "DOMAIN,ads.pinterest.com,reject"
       }
     },
@@ -698,7 +698,7 @@
         "rule_type": "HOST",
         "value": "ads.service.kugou.com",
         "options": [],
-        "line_number": 132,
+        "line_number": 133,
         "raw": "DOMAIN,ads.service.kugou.com,reject"
       }
     },
@@ -722,7 +722,7 @@
         "rule_type": "HOST",
         "value": "ads.youtube.com",
         "options": [],
-        "line_number": 134,
+        "line_number": 135,
         "raw": "DOMAIN,ads.youtube.com,reject"
       }
     },
@@ -746,7 +746,7 @@
         "rule_type": "HOST",
         "value": "adsdk.vivo.com.cn",
         "options": [],
-        "line_number": 145,
+        "line_number": 146,
         "raw": "DOMAIN,adsdk.vivo.com.cn,reject"
       }
     },
@@ -770,7 +770,7 @@
         "rule_type": "HOST",
         "value": "adse.wsa.ximalaya.com",
         "options": [],
-        "line_number": 147,
+        "line_number": 148,
         "raw": "DOMAIN,adse.wsa.ximalaya.com,reject"
       }
     },
@@ -794,7 +794,7 @@
         "rule_type": "HOST",
         "value": "adse.ximalaya.com",
         "options": [],
-        "line_number": 148,
+        "line_number": 149,
         "raw": "DOMAIN,adse.ximalaya.com,reject"
       }
     },
@@ -818,7 +818,7 @@
         "rule_type": "HOST",
         "value": "adsebs.ximalaya.com",
         "options": [],
-        "line_number": 149,
+        "line_number": 150,
         "raw": "DOMAIN,adsebs.ximalaya.com,reject"
       }
     },
@@ -842,7 +842,7 @@
         "rule_type": "HOST",
         "value": "adserviceretry.kugou.com",
         "options": [],
-        "line_number": 154,
+        "line_number": 155,
         "raw": "DOMAIN,adserviceretry.kugou.com,reject"
       }
     },
@@ -866,7 +866,7 @@
         "rule_type": "HOST",
         "value": "adsfile.bssdlbig.kugou.com",
         "options": [],
-        "line_number": 155,
+        "line_number": 156,
         "raw": "DOMAIN,adsfile.bssdlbig.kugou.com,reject"
       }
     },
@@ -890,7 +890,7 @@
         "rule_type": "HOST",
         "value": "adsfs.oppomobile.com",
         "options": [],
-        "line_number": 161,
+        "line_number": 162,
         "raw": "DOMAIN,adsfs.oppomobile.com,reject"
       }
     },
@@ -914,7 +914,7 @@
         "rule_type": "HOST",
         "value": "adsmind.gdtimg.com",
         "options": [],
-        "line_number": 165,
+        "line_number": 166,
         "raw": "DOMAIN,adsmind.gdtimg.com,reject"
       }
     },
@@ -938,7 +938,7 @@
         "rule_type": "HOST",
         "value": "adsmind.ugdtimg.com",
         "options": [],
-        "line_number": 166,
+        "line_number": 167,
         "raw": "DOMAIN,adsmind.ugdtimg.com,reject"
       }
     },
@@ -962,7 +962,7 @@
         "rule_type": "HOST",
         "value": "adsp.xunlei.com",
         "options": [],
-        "line_number": 168,
+        "line_number": 169,
         "raw": "DOMAIN,adsp.xunlei.com,reject"
       }
     },
@@ -986,7 +986,7 @@
         "rule_type": "HOST",
         "value": "adstats.tencentmusic.com",
         "options": [],
-        "line_number": 170,
+        "line_number": 171,
         "raw": "DOMAIN,adstats.tencentmusic.com,reject"
       }
     },
@@ -1010,7 +1010,7 @@
         "rule_type": "HOST",
         "value": "adstore-index-1252524079.file.myqcloud.com",
         "options": [],
-        "line_number": 173,
+        "line_number": 174,
         "raw": "DOMAIN,adstore-index-1252524079.file.myqcloud.com,reject"
       }
     },
@@ -1034,7 +1034,7 @@
         "rule_type": "HOST",
         "value": "adstrategy.biz.weibo.com",
         "options": [],
-        "line_number": 174,
+        "line_number": 175,
         "raw": "DOMAIN,adstrategy.biz.weibo.com,reject"
       }
     },
@@ -1058,7 +1058,7 @@
         "rule_type": "HOST",
         "value": "adui.tg.meitu.com",
         "options": [],
-        "line_number": 180,
+        "line_number": 181,
         "raw": "DOMAIN,adui.tg.meitu.com,reject"
       }
     },
@@ -1082,7 +1082,7 @@
         "rule_type": "HOST",
         "value": "adx.sogaha.cn",
         "options": [],
-        "line_number": 201,
+        "line_number": 202,
         "raw": "DOMAIN,adx.sogaha.cn,reject"
       }
     },
@@ -1106,7 +1106,7 @@
         "rule_type": "HOST",
         "value": "adxlog.vivo.com.cn",
         "options": [],
-        "line_number": 204,
+        "line_number": 205,
         "raw": "DOMAIN,adxlog.vivo.com.cn,reject"
       }
     },
@@ -1130,7 +1130,7 @@
         "rule_type": "HOST",
         "value": "als.baidu.com",
         "options": [],
-        "line_number": 220,
+        "line_number": 221,
         "raw": "DOMAIN,als.baidu.com,reject"
       }
     },
@@ -1154,7 +1154,7 @@
         "rule_type": "HOST",
         "value": "api-ad.kajicam.com",
         "options": [],
-        "line_number": 253,
+        "line_number": 254,
         "raw": "DOMAIN,api-ad.kajicam.com,reject"
       }
     },
@@ -1178,7 +1178,7 @@
         "rule_type": "HOST",
         "value": "api.ad.xiaomi.com",
         "options": [],
-        "line_number": 257,
+        "line_number": 258,
         "raw": "DOMAIN,api.ad.xiaomi.com,reject"
       }
     },
@@ -1202,7 +1202,7 @@
         "rule_type": "HOST",
         "value": "bootpreload.uve.weibo.com",
         "options": [],
-        "line_number": 310,
+        "line_number": 311,
         "raw": "DOMAIN,bootpreload.uve.weibo.com,reject"
       }
     },
@@ -1226,7 +1226,7 @@
         "rule_type": "HOST",
         "value": "dsp.fcbox.com",
         "options": [],
-        "line_number": 391,
+        "line_number": 394,
         "raw": "DOMAIN,dsp.fcbox.com,reject"
       }
     },
@@ -1250,7 +1250,7 @@
         "rule_type": "HOST",
         "value": "ggx.cmvideo.cn",
         "options": [],
-        "line_number": 434,
+        "line_number": 437,
         "raw": "DOMAIN,ggx.cmvideo.cn,reject"
       }
     },
@@ -1274,7 +1274,7 @@
         "rule_type": "HOST",
         "value": "ggx03.miguvideo.com",
         "options": [],
-        "line_number": 436,
+        "line_number": 439,
         "raw": "DOMAIN,ggx03.miguvideo.com,reject"
       }
     },
@@ -1298,7 +1298,7 @@
         "rule_type": "HOST",
         "value": "gorgon.youdao.com",
         "options": [],
-        "line_number": 444,
+        "line_number": 447,
         "raw": "DOMAIN,gorgon.youdao.com,reject"
       }
     },
@@ -1322,7 +1322,7 @@
         "rule_type": "HOST",
         "value": "hc-ssp.sm.cn",
         "options": [],
-        "line_number": 457,
+        "line_number": 460,
         "raw": "DOMAIN,hc-ssp.sm.cn,reject"
       }
     },
@@ -1346,7 +1346,7 @@
         "rule_type": "HOST",
         "value": "iad.g.163.com",
         "options": [],
-        "line_number": 484,
+        "line_number": 487,
         "raw": "DOMAIN,iad.g.163.com,reject"
       }
     },
@@ -1370,7 +1370,7 @@
         "rule_type": "HOST",
         "value": "iadmusicmat.music.126.net",
         "options": [],
-        "line_number": 488,
+        "line_number": 491,
         "raw": "DOMAIN,iadmusicmat.music.126.net,reject"
       }
     },
@@ -1394,7 +1394,7 @@
         "rule_type": "HOST",
         "value": "mobads-logs.baidu.com",
         "options": [],
-        "line_number": 618,
+        "line_number": 621,
         "raw": "DOMAIN,mobads-logs.baidu.com,reject"
       }
     },
@@ -1418,7 +1418,7 @@
         "rule_type": "HOST",
         "value": "mobads-pre-config.cdn.bcebos.com",
         "options": [],
-        "line_number": 619,
+        "line_number": 622,
         "raw": "DOMAIN,mobads-pre-config.cdn.bcebos.com,reject"
       }
     },
@@ -1442,7 +1442,7 @@
         "rule_type": "HOST",
         "value": "mobads.baidu.com",
         "options": [],
-        "line_number": 620,
+        "line_number": 623,
         "raw": "DOMAIN,mobads.baidu.com,reject"
       }
     },
@@ -1466,7 +1466,7 @@
         "rule_type": "HOST",
         "value": "mobilead.kuwo.cn",
         "options": [],
-        "line_number": 624,
+        "line_number": 627,
         "raw": "DOMAIN,mobilead.kuwo.cn,reject"
       }
     },
@@ -1490,7 +1490,7 @@
         "rule_type": "HOST",
         "value": "mobilelog.kugou.com",
         "options": [],
-        "line_number": 625,
+        "line_number": 628,
         "raw": "DOMAIN,mobilelog.kugou.com,reject"
       }
     },
@@ -1514,7 +1514,7 @@
         "rule_type": "HOST",
         "value": "nadvideo2.baidu.com",
         "options": [],
-        "line_number": 644,
+        "line_number": 647,
         "raw": "DOMAIN,nadvideo2.baidu.com,reject"
       }
     },
@@ -1538,7 +1538,7 @@
         "rule_type": "HOST",
         "value": "nex.163.com",
         "options": [],
-        "line_number": 646,
+        "line_number": 649,
         "raw": "DOMAIN,nex.163.com,reject"
       }
     },
@@ -1562,7 +1562,7 @@
         "rule_type": "HOST",
         "value": "nsclick.baidu.com",
         "options": [],
-        "line_number": 650,
+        "line_number": 653,
         "raw": "DOMAIN,nsclick.baidu.com,reject"
       }
     },
@@ -1586,7 +1586,7 @@
         "rule_type": "HOST",
         "value": "optimus-ads.amap.com",
         "options": [],
-        "line_number": 663,
+        "line_number": 666,
         "raw": "DOMAIN,optimus-ads.amap.com,reject"
       }
     },
@@ -1610,7 +1610,7 @@
         "rule_type": "HOST",
         "value": "pgdt.gtimg.cn",
         "options": [],
-        "line_number": 694,
+        "line_number": 697,
         "raw": "DOMAIN,pgdt.gtimg.cn,reject"
       }
     },
@@ -1634,7 +1634,7 @@
         "rule_type": "HOST",
         "value": "pgdt.ugdtimg.com",
         "options": [],
-        "line_number": 695,
+        "line_number": 698,
         "raw": "DOMAIN,pgdt.ugdtimg.com,reject"
       }
     },
@@ -1658,7 +1658,7 @@
         "rule_type": "HOST",
         "value": "pin.hpplay.cn",
         "options": [],
-        "line_number": 700,
+        "line_number": 703,
         "raw": "DOMAIN,pin.hpplay.cn,reject"
       }
     },
@@ -1682,7 +1682,7 @@
         "rule_type": "HOST",
         "value": "pl.cp31.ott.cibntv.net",
         "options": [],
-        "line_number": 703,
+        "line_number": 706,
         "raw": "DOMAIN,pl.cp31.ott.cibntv.net,reject"
       }
     },
@@ -1706,7 +1706,7 @@
         "rule_type": "HOST",
         "value": "rp.hpplay.cn",
         "options": [],
-        "line_number": 735,
+        "line_number": 739,
         "raw": "DOMAIN,rp.hpplay.cn,reject"
       }
     },
@@ -1730,7 +1730,7 @@
         "rule_type": "HOST",
         "value": "saad.ms.zhangyue.net",
         "options": [],
-        "line_number": 745,
+        "line_number": 749,
         "raw": "DOMAIN,saad.ms.zhangyue.net,reject"
       }
     },
@@ -1754,7 +1754,7 @@
         "rule_type": "HOST",
         "value": "t7z.cupid.ptqy.gitv.tv",
         "options": [],
-        "line_number": 837,
+        "line_number": 845,
         "raw": "DOMAIN,t7z.cupid.ptqy.gitv.tv,reject"
       }
     },
@@ -1778,7 +1778,7 @@
         "rule_type": "HOST",
         "value": "tmead.y.qq.com",
         "options": [],
-        "line_number": 853,
+        "line_number": 862,
         "raw": "DOMAIN,tmead.y.qq.com,reject"
       }
     },
@@ -1802,7 +1802,7 @@
         "rule_type": "HOST",
         "value": "ykad-data.youku.com",
         "options": [],
-        "line_number": 985,
+        "line_number": 999,
         "raw": "DOMAIN,ykad-data.youku.com,reject"
       }
     },
@@ -1826,7 +1826,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "1rtb.com",
         "options": [],
-        "line_number": 993,
+        "line_number": 1007,
         "raw": "DOMAIN-SUFFIX,1rtb.com,reject"
       }
     },
@@ -1850,7 +1850,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "adintl.cn",
         "options": [],
-        "line_number": 996,
+        "line_number": 1010,
         "raw": "DOMAIN-SUFFIX,adintl.cn,reject"
       }
     },
@@ -1874,7 +1874,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "ubixioe.com",
         "options": [],
-        "line_number": 1000,
+        "line_number": 1016,
         "raw": "DOMAIN-SUFFIX,ubixioe.com,reject"
       }
     },
@@ -1898,7 +1898,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "unityads.unity3d.com",
         "options": [],
-        "line_number": 1001,
+        "line_number": 1017,
         "raw": "DOMAIN-SUFFIX,unityads.unity3d.com,reject"
       }
     },
@@ -1922,7 +1922,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "vlion.cn",
         "options": [],
-        "line_number": 1002,
+        "line_number": 1018,
         "raw": "DOMAIN-SUFFIX,vlion.cn,reject"
       }
     },
@@ -1946,7 +1946,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "zhangyuyidong.cn",
         "options": [],
-        "line_number": 1004,
+        "line_number": 1020,
         "raw": "DOMAIN-SUFFIX,zhangyuyidong.cn,reject"
       }
     },
@@ -2007,7 +2007,7 @@
         "rule_type": "HOST",
         "value": "miav-cse.avlyun.com",
         "options": [],
-        "line_number": 610,
+        "line_number": 613,
         "raw": "DOMAIN,miav-cse.avlyun.com,reject"
       },
       "dropped": {
@@ -2031,7 +2031,7 @@
         "rule_type": "HOST",
         "value": "miui-fxcse.avlyun.com",
         "options": [],
-        "line_number": 614,
+        "line_number": 617,
         "raw": "DOMAIN,miui-fxcse.avlyun.com,reject"
       },
       "dropped": {
@@ -2055,7 +2055,7 @@
         "rule_type": "HOST",
         "value": "hm.baidu.com",
         "options": [],
-        "line_number": 462,
+        "line_number": 465,
         "raw": "DOMAIN,hm.baidu.com,reject"
       },
       "dropped": {
@@ -2079,7 +2079,7 @@
         "rule_type": "HOST",
         "value": "hmma.baidu.com",
         "options": [],
-        "line_number": 463,
+        "line_number": 466,
         "raw": "DOMAIN,hmma.baidu.com,reject"
       },
       "dropped": {
@@ -2127,7 +2127,7 @@
         "rule_type": "HOST",
         "value": "browsercfg-drcn.cloud.dbankcloud.cn",
         "options": [],
-        "line_number": 314,
+        "line_number": 315,
         "raw": "DOMAIN,browsercfg-drcn.cloud.dbankcloud.cn,reject"
       },
       "dropped": {
@@ -2151,7 +2151,7 @@
         "rule_type": "HOST",
         "value": "data.mistat.xiaomi.com",
         "options": [],
-        "line_number": 378,
+        "line_number": 381,
         "raw": "DOMAIN,data.mistat.xiaomi.com,reject"
       },
       "dropped": {
@@ -2199,7 +2199,7 @@
         "rule_type": "HOST",
         "value": "api.installer.xiaomi.com",
         "options": [],
-        "line_number": 264,
+        "line_number": 265,
         "raw": "DOMAIN,api.installer.xiaomi.com,reject"
       },
       "dropped": {
@@ -2223,7 +2223,7 @@
         "rule_type": "HOST",
         "value": "safebrowsing.urlsec.qq.com",
         "options": [],
-        "line_number": 747,
+        "line_number": 751,
         "raw": "DOMAIN,safebrowsing.urlsec.qq.com,reject"
       },
       "dropped": {
@@ -22988,7 +22988,7 @@
         "rule_type": "HOST",
         "value": "vi.l.qq.com",
         "options": [],
-        "line_number": 934,
+        "line_number": 948,
         "raw": "DOMAIN,vi.l.qq.com,reject"
       }
     },
@@ -23003,7 +23003,7 @@
         "rule_type": "HOST",
         "value": "api.statsig.com",
         "options": [],
-        "line_number": 269,
+        "line_number": 270,
         "raw": "DOMAIN,api.statsig.com,reject"
       },
       "right": {
@@ -23029,7 +23029,7 @@
         "rule_type": "HOST",
         "value": "adstudio-assets.scdn.co",
         "options": [],
-        "line_number": 175,
+        "line_number": 176,
         "raw": "DOMAIN,adstudio-assets.scdn.co,reject"
       },
       "right": {
@@ -23237,7 +23237,7 @@
         "rule_type": "HOST",
         "value": "iadsdk.apple.com",
         "options": [],
-        "line_number": 489,
+        "line_number": 492,
         "raw": "DOMAIN,iadsdk.apple.com,reject"
       },
       "right": {
@@ -25109,7 +25109,7 @@
         "rule_type": "HOST",
         "value": "iadsdk.apple.com",
         "options": [],
-        "line_number": 489,
+        "line_number": 492,
         "raw": "DOMAIN,iadsdk.apple.com,reject"
       },
       "right": {
@@ -28047,7 +28047,7 @@
         "rule_type": "HOST",
         "value": "crashlyticsreports-pa.googleapis.com",
         "options": [],
-        "line_number": 368,
+        "line_number": 371,
         "raw": "DOMAIN,crashlyticsreports-pa.googleapis.com,reject"
       },
       "right": {
@@ -28073,7 +28073,7 @@
         "rule_type": "HOST",
         "value": "firebaselogging-pa.googleapis.com",
         "options": [],
-        "line_number": 418,
+        "line_number": 421,
         "raw": "DOMAIN,firebaselogging-pa.googleapis.com,reject"
       },
       "right": {
@@ -28099,7 +28099,7 @@
         "rule_type": "HOST",
         "value": "googletagservices-cn.com",
         "options": [],
-        "line_number": 443,
+        "line_number": 446,
         "raw": "DOMAIN,googletagservices-cn.com,reject"
       },
       "right": {
@@ -28125,7 +28125,7 @@
         "rule_type": "HOST",
         "value": "googleadservices-cn.com",
         "options": [],
-        "line_number": 441,
+        "line_number": 444,
         "raw": "DOMAIN,googleadservices-cn.com,reject"
       },
       "right": {
@@ -28151,7 +28151,7 @@
         "rule_type": "HOST",
         "value": "adservice.google.com",
         "options": [],
-        "line_number": 152,
+        "line_number": 153,
         "raw": "DOMAIN,adservice.google.com,reject"
       },
       "right": {
@@ -28177,7 +28177,7 @@
         "rule_type": "HOST",
         "value": "google-analytics.com",
         "options": [],
-        "line_number": 438,
+        "line_number": 441,
         "raw": "DOMAIN,google-analytics.com,reject"
       },
       "right": {
@@ -28203,7 +28203,7 @@
         "rule_type": "HOST",
         "value": "googleadservices.com",
         "options": [],
-        "line_number": 442,
+        "line_number": 445,
         "raw": "DOMAIN,googleadservices.com,reject"
       },
       "right": {
@@ -28229,7 +28229,7 @@
         "rule_type": "HOST",
         "value": "app-measurement.com",
         "options": [],
-        "line_number": 275,
+        "line_number": 276,
         "raw": "DOMAIN,app-measurement.com,reject"
       },
       "right": {
@@ -28255,7 +28255,7 @@
         "rule_type": "HOST",
         "value": "doubleclick-cn.net",
         "options": [],
-        "line_number": 387,
+        "line_number": 390,
         "raw": "DOMAIN,doubleclick-cn.net,reject"
       },
       "right": {
@@ -29507,7 +29507,7 @@
         "rule_type": "HOST",
         "value": "apd-pcdnwxlogin.teg.tencent-cloud.net",
         "options": [],
-        "line_number": 241,
+        "line_number": 242,
         "raw": "DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net,reject"
       },
       "right": {
@@ -30367,7 +30367,7 @@
         "rule_type": "HOST",
         "value": "errlog.umeng.com",
         "options": [],
-        "line_number": 404,
+        "line_number": 407,
         "raw": "DOMAIN,errlog.umeng.com,reject"
       },
       "right": {
@@ -30575,7 +30575,7 @@
         "rule_type": "HOST",
         "value": "tracking.miui.com",
         "options": [],
-        "line_number": 887,
+        "line_number": 896,
         "raw": "DOMAIN,tracking.miui.com,reject"
       },
       "right": {
@@ -33459,7 +33459,7 @@
         "rule_type": "HOST",
         "value": "vi.l.qq.com",
         "options": [],
-        "line_number": 934,
+        "line_number": 948,
         "raw": "DOMAIN,vi.l.qq.com,reject"
       },
       "right": {
@@ -35773,7 +35773,7 @@
         "rule_type": "HOST",
         "value": "ad.player.baidu.com",
         "options": [],
-        "line_number": 59,
+        "line_number": 60,
         "raw": "DOMAIN,ad.player.baidu.com,reject"
       },
       "right": {
@@ -35799,7 +35799,7 @@
         "rule_type": "HOST",
         "value": "ad.qq.com",
         "options": [],
-        "line_number": 61,
+        "line_number": 62,
         "raw": "DOMAIN,ad.qq.com,reject"
       },
       "right": {
@@ -35825,7 +35825,7 @@
         "rule_type": "HOST",
         "value": "ad4.sina.com.cn",
         "options": [],
-        "line_number": 72,
+        "line_number": 73,
         "raw": "DOMAIN,ad4.sina.com.cn,reject"
       },
       "right": {
@@ -35851,7 +35851,7 @@
         "rule_type": "HOST",
         "value": "adash-emas.cn-hangzhou.aliyuncs.com",
         "options": [],
-        "line_number": 75,
+        "line_number": 76,
         "raw": "DOMAIN,adash-emas.cn-hangzhou.aliyuncs.com,reject"
       },
       "right": {
@@ -35877,7 +35877,7 @@
         "rule_type": "HOST",
         "value": "adashbc.ut.taobao.com",
         "options": [],
-        "line_number": 76,
+        "line_number": 77,
         "raw": "DOMAIN,adashbc.ut.taobao.com,reject"
       },
       "right": {
@@ -35903,7 +35903,7 @@
         "rule_type": "HOST",
         "value": "adashx.m.taobao.com",
         "options": [],
-        "line_number": 77,
+        "line_number": 78,
         "raw": "DOMAIN,adashx.m.taobao.com,reject"
       },
       "right": {
@@ -35929,7 +35929,7 @@
         "rule_type": "HOST",
         "value": "adashxgc.ut.taobao.com",
         "options": [],
-        "line_number": 78,
+        "line_number": 79,
         "raw": "DOMAIN,adashxgc.ut.taobao.com,reject"
       },
       "right": {
@@ -35955,7 +35955,7 @@
         "rule_type": "HOST",
         "value": "adbox.sina.com.cn",
         "options": [],
-        "line_number": 79,
+        "line_number": 80,
         "raw": "DOMAIN,adbox.sina.com.cn,reject"
       },
       "right": {
@@ -35981,7 +35981,7 @@
         "rule_type": "HOST",
         "value": "adcdn.tencentmusic.com",
         "options": [],
-        "line_number": 83,
+        "line_number": 84,
         "raw": "DOMAIN,adcdn.tencentmusic.com,reject"
       },
       "right": {
@@ -36007,7 +36007,7 @@
         "rule_type": "HOST",
         "value": "adclick.g.doubleclick.net",
         "options": [],
-        "line_number": 84,
+        "line_number": 85,
         "raw": "DOMAIN,adclick.g.doubleclick.net,reject"
       },
       "right": {
@@ -36033,7 +36033,7 @@
         "rule_type": "HOST",
         "value": "adclick.tencentmusic.com",
         "options": [],
-        "line_number": 85,
+        "line_number": 86,
         "raw": "DOMAIN,adclick.tencentmusic.com,reject"
       },
       "right": {
@@ -36059,7 +36059,7 @@
         "rule_type": "HOST",
         "value": "addata.jd.com",
         "options": [],
-        "line_number": 87,
+        "line_number": 88,
         "raw": "DOMAIN,addata.jd.com,reject"
       },
       "right": {
@@ -36085,7 +36085,7 @@
         "rule_type": "HOST",
         "value": "adexpo.tencentmusic.com",
         "options": [],
-        "line_number": 91,
+        "line_number": 92,
         "raw": "DOMAIN,adexpo.tencentmusic.com,reject"
       },
       "right": {
@@ -36111,7 +36111,7 @@
         "rule_type": "HOST",
         "value": "adfilter.imtt.qq.com",
         "options": [],
-        "line_number": 92,
+        "line_number": 93,
         "raw": "DOMAIN,adfilter.imtt.qq.com,reject"
       },
       "right": {
@@ -36137,7 +36137,7 @@
         "rule_type": "HOST",
         "value": "ads-api.twitter.com",
         "options": [],
-        "line_number": 106,
+        "line_number": 107,
         "raw": "DOMAIN,ads-api.twitter.com,reject"
       },
       "right": {
@@ -36163,7 +36163,7 @@
         "rule_type": "HOST",
         "value": "ads.google.cn",
         "options": [],
-        "line_number": 121,
+        "line_number": 122,
         "raw": "DOMAIN,ads.google.cn,reject"
       },
       "right": {
@@ -36189,7 +36189,7 @@
         "rule_type": "HOST",
         "value": "ads.linkedin.com",
         "options": [],
-        "line_number": 127,
+        "line_number": 128,
         "raw": "DOMAIN,ads.linkedin.com,reject"
       },
       "right": {
@@ -36215,7 +36215,7 @@
         "rule_type": "HOST",
         "value": "adscdn.baidu.com",
         "options": [],
-        "line_number": 144,
+        "line_number": 145,
         "raw": "DOMAIN,adscdn.baidu.com,reject"
       },
       "right": {
@@ -36241,7 +36241,7 @@
         "rule_type": "HOST",
         "value": "adse.test.ximalaya.com",
         "options": [],
-        "line_number": 146,
+        "line_number": 147,
         "raw": "DOMAIN,adse.test.ximalaya.com,reject"
       },
       "right": {
@@ -36267,7 +36267,7 @@
         "rule_type": "HOST",
         "value": "adsense.google.cn",
         "options": [],
-        "line_number": 150,
+        "line_number": 151,
         "raw": "DOMAIN,adsense.google.cn,reject"
       },
       "right": {
@@ -36293,7 +36293,7 @@
         "rule_type": "HOST",
         "value": "adservice.google.com",
         "options": [],
-        "line_number": 152,
+        "line_number": 153,
         "raw": "DOMAIN,adservice.google.com,reject"
       },
       "right": {
@@ -36319,7 +36319,7 @@
         "rule_type": "HOST",
         "value": "adservice.google.com",
         "options": [],
-        "line_number": 152,
+        "line_number": 153,
         "raw": "DOMAIN,adservice.google.com,reject"
       },
       "right": {
@@ -36345,7 +36345,7 @@
         "rule_type": "HOST",
         "value": "adsfile.qq.com",
         "options": [],
-        "line_number": 156,
+        "line_number": 157,
         "raw": "DOMAIN,adsfile.qq.com,reject"
       },
       "right": {
@@ -36371,7 +36371,7 @@
         "rule_type": "HOST",
         "value": "adsfilebssdlbig.ali.kugou.com",
         "options": [],
-        "line_number": 157,
+        "line_number": 158,
         "raw": "DOMAIN,adsfilebssdlbig.ali.kugou.com,reject"
       },
       "right": {
@@ -36397,7 +36397,7 @@
         "rule_type": "HOST",
         "value": "adsfileretry.service.kugou.com",
         "options": [],
-        "line_number": 158,
+        "line_number": 159,
         "raw": "DOMAIN,adsfileretry.service.kugou.com,reject"
       },
       "right": {
@@ -36423,7 +36423,7 @@
         "rule_type": "HOST",
         "value": "adslvfile.qq.com",
         "options": [],
-        "line_number": 162,
+        "line_number": 163,
         "raw": "DOMAIN,adslvfile.qq.com,reject"
       },
       "right": {
@@ -36449,7 +36449,7 @@
         "rule_type": "HOST",
         "value": "adstextview.qq.com",
         "options": [],
-        "line_number": 171,
+        "line_number": 172,
         "raw": "DOMAIN,adstextview.qq.com,reject"
       },
       "right": {
@@ -36475,7 +36475,7 @@
         "rule_type": "HOST",
         "value": "adstore-1252524079.file.myqcloud.com",
         "options": [],
-        "line_number": 172,
+        "line_number": 173,
         "raw": "DOMAIN,adstore-1252524079.file.myqcloud.com,reject"
       },
       "right": {
@@ -36501,7 +36501,7 @@
         "rule_type": "HOST",
         "value": "adstudio-assets.scdn.co",
         "options": [],
-        "line_number": 175,
+        "line_number": 176,
         "raw": "DOMAIN,adstudio-assets.scdn.co,reject"
       },
       "right": {
@@ -36527,7 +36527,7 @@
         "rule_type": "HOST",
         "value": "adtrack.quark.cn",
         "options": [],
-        "line_number": 177,
+        "line_number": 178,
         "raw": "DOMAIN,adtrack.quark.cn,reject"
       },
       "right": {
@@ -36553,7 +36553,7 @@
         "rule_type": "HOST",
         "value": "adv.sec.intl.miui.com",
         "options": [],
-        "line_number": 182,
+        "line_number": 183,
         "raw": "DOMAIN,adv.sec.intl.miui.com,reject"
       },
       "right": {
@@ -36579,7 +36579,7 @@
         "rule_type": "HOST",
         "value": "adv.sec.miui.com",
         "options": [],
-        "line_number": 183,
+        "line_number": 184,
         "raw": "DOMAIN,adv.sec.miui.com,reject"
       },
       "right": {
@@ -36605,7 +36605,7 @@
         "rule_type": "HOST",
         "value": "adx-open-service.youku.com",
         "options": [],
-        "line_number": 192,
+        "line_number": 193,
         "raw": "DOMAIN,adx-open-service.youku.com,reject"
       },
       "right": {
@@ -36631,7 +36631,7 @@
         "rule_type": "HOST",
         "value": "aegis.qq.com",
         "options": [],
-        "line_number": 207,
+        "line_number": 208,
         "raw": "DOMAIN,aegis.qq.com,reject"
       },
       "right": {
@@ -36657,7 +36657,7 @@
         "rule_type": "HOST",
         "value": "afs.googlesyndication.com",
         "options": [],
-        "line_number": 209,
+        "line_number": 210,
         "raw": "DOMAIN,afs.googlesyndication.com,reject"
       },
       "right": {
@@ -36683,7 +36683,7 @@
         "rule_type": "HOST",
         "value": "alicoccdncnc-xn.inter.71edge.com",
         "options": [],
-        "line_number": 214,
+        "line_number": 215,
         "raw": "DOMAIN,alicoccdncnc-xn.inter.71edge.com,reject"
       },
       "right": {
@@ -36709,7 +36709,7 @@
         "rule_type": "HOST",
         "value": "alicoccdnct-xn.inter.71edge.com",
         "options": [],
-        "line_number": 215,
+        "line_number": 216,
         "raw": "DOMAIN,alicoccdnct-xn.inter.71edge.com,reject"
       },
       "right": {
@@ -36735,7 +36735,7 @@
         "rule_type": "HOST",
         "value": "alltbcsp2p.baidu.com",
         "options": [],
-        "line_number": 216,
+        "line_number": 217,
         "raw": "DOMAIN,alltbcsp2p.baidu.com,reject"
       },
       "right": {
@@ -36761,7 +36761,7 @@
         "rule_type": "HOST",
         "value": "alog.umeng.com",
         "options": [],
-        "line_number": 217,
+        "line_number": 218,
         "raw": "DOMAIN,alog.umeng.com,reject"
       },
       "right": {
@@ -36787,7 +36787,7 @@
         "rule_type": "HOST",
         "value": "alogsus.umeng.com",
         "options": [],
-        "line_number": 218,
+        "line_number": 219,
         "raw": "DOMAIN,alogsus.umeng.com,reject"
       },
       "right": {
@@ -36813,7 +36813,7 @@
         "rule_type": "HOST",
         "value": "alogus.umeng.com",
         "options": [],
-        "line_number": 219,
+        "line_number": 220,
         "raw": "DOMAIN,alogus.umeng.com,reject"
       },
       "right": {
@@ -36839,7 +36839,7 @@
         "rule_type": "HOST",
         "value": "amdcopen.m.taobao.com",
         "options": [],
-        "line_number": 221,
+        "line_number": 222,
         "raw": "DOMAIN,amdcopen.m.taobao.com,reject"
       },
       "right": {
@@ -36865,7 +36865,7 @@
         "rule_type": "HOST",
         "value": "an.facebook.com",
         "options": [],
-        "line_number": 222,
+        "line_number": 223,
         "raw": "DOMAIN,an.facebook.com,reject"
       },
       "right": {
@@ -36891,7 +36891,7 @@
         "rule_type": "HOST",
         "value": "analytics.pointdrive.linkedin.com",
         "options": [],
-        "line_number": 229,
+        "line_number": 230,
         "raw": "DOMAIN,analytics.pointdrive.linkedin.com,reject"
       },
       "right": {
@@ -36917,7 +36917,7 @@
         "rule_type": "HOST",
         "value": "analytics.query.yahoo.com",
         "options": [],
-        "line_number": 230,
+        "line_number": 231,
         "raw": "DOMAIN,analytics.query.yahoo.com,reject"
       },
       "right": {
@@ -36943,7 +36943,7 @@
         "rule_type": "HOST",
         "value": "analytics.tiktok.com",
         "options": [],
-        "line_number": 233,
+        "line_number": 234,
         "raw": "DOMAIN,analytics.tiktok.com,reject"
       },
       "right": {
@@ -36969,7 +36969,7 @@
         "rule_type": "HOST",
         "value": "android.bugly.qq.com",
         "options": [],
-        "line_number": 237,
+        "line_number": 238,
         "raw": "DOMAIN,android.bugly.qq.com,reject"
       },
       "right": {
@@ -36995,7 +36995,7 @@
         "rule_type": "HOST",
         "value": "apd-pcdnwxlogin.teg.tencent-cloud.net",
         "options": [],
-        "line_number": 241,
+        "line_number": 242,
         "raw": "DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net,reject"
       },
       "right": {
@@ -37021,7 +37021,7 @@
         "rule_type": "HOST",
         "value": "apd-pcdnwxnat.teg.tencent-cloud.net",
         "options": [],
-        "line_number": 242,
+        "line_number": 243,
         "raw": "DOMAIN,apd-pcdnwxnat.teg.tencent-cloud.net,reject"
       },
       "right": {
@@ -37047,7 +37047,7 @@
         "rule_type": "HOST",
         "value": "apd-pcdnwxstat.teg.tencent-cloud.net",
         "options": [],
-        "line_number": 243,
+        "line_number": 244,
         "raw": "DOMAIN,apd-pcdnwxstat.teg.tencent-cloud.net,reject"
       },
       "right": {
@@ -37073,7 +37073,7 @@
         "rule_type": "HOST",
         "value": "api-adservices.apple.com",
         "options": [],
-        "line_number": 254,
+        "line_number": 255,
         "raw": "DOMAIN,api-adservices.apple.com,reject"
       },
       "right": {
@@ -37099,7 +37099,7 @@
         "rule_type": "HOST",
         "value": "api.installer.xiaomi.com",
         "options": [],
-        "line_number": 264,
+        "line_number": 265,
         "raw": "DOMAIN,api.installer.xiaomi.com,reject"
       },
       "right": {
@@ -37125,7 +37125,7 @@
         "rule_type": "HOST",
         "value": "app-measurement.com",
         "options": [],
-        "line_number": 275,
+        "line_number": 276,
         "raw": "DOMAIN,app-measurement.com,reject"
       },
       "right": {
@@ -37151,7 +37151,7 @@
         "rule_type": "HOST",
         "value": "appcfg.v.qq.com",
         "options": [],
-        "line_number": 276,
+        "line_number": 277,
         "raw": "DOMAIN,appcfg.v.qq.com,reject"
       },
       "right": {
@@ -37177,7 +37177,7 @@
         "rule_type": "HOST",
         "value": "applog-perf.uc.cn",
         "options": [],
-        "line_number": 277,
+        "line_number": 278,
         "raw": "DOMAIN,applog-perf.uc.cn,reject"
       },
       "right": {
@@ -37203,7 +37203,7 @@
         "rule_type": "HOST",
         "value": "applog.lc.quark.cn",
         "options": [],
-        "line_number": 278,
+        "line_number": 279,
         "raw": "DOMAIN,applog.lc.quark.cn,reject"
       },
       "right": {
@@ -37229,7 +37229,7 @@
         "rule_type": "HOST",
         "value": "applog.uc.cn",
         "options": [],
-        "line_number": 279,
+        "line_number": 280,
         "raw": "DOMAIN,applog.uc.cn,reject"
       },
       "right": {
@@ -37255,7 +37255,7 @@
         "rule_type": "HOST",
         "value": "aspect-upush.umeng.com",
         "options": [],
-        "line_number": 283,
+        "line_number": 284,
         "raw": "DOMAIN,aspect-upush.umeng.com,reject"
       },
       "right": {
@@ -37281,7 +37281,7 @@
         "rule_type": "HOST",
         "value": "audid-api.taobao.com",
         "options": [],
-        "line_number": 285,
+        "line_number": 286,
         "raw": "DOMAIN,audid-api.taobao.com,reject"
       },
       "right": {
@@ -37307,7 +37307,7 @@
         "rule_type": "HOST",
         "value": "audid.umeng.com",
         "options": [],
-        "line_number": 286,
+        "line_number": 287,
         "raw": "DOMAIN,audid.umeng.com,reject"
       },
       "right": {
@@ -37333,7 +37333,7 @@
         "rule_type": "HOST",
         "value": "badjs.weixinbridge.com",
         "options": [],
-        "line_number": 288,
+        "line_number": 289,
         "raw": "DOMAIN,badjs.weixinbridge.com,reject"
       },
       "right": {
@@ -37359,7 +37359,7 @@
         "rule_type": "HOST",
         "value": "baichuan-sdk.alicdn.com",
         "options": [],
-        "line_number": 289,
+        "line_number": 290,
         "raw": "DOMAIN,baichuan-sdk.alicdn.com,reject"
       },
       "right": {
@@ -37385,7 +37385,7 @@
         "rule_type": "HOST",
         "value": "baichuan-sdk.taobao.com",
         "options": [],
-        "line_number": 290,
+        "line_number": 291,
         "raw": "DOMAIN,baichuan-sdk.taobao.com,reject"
       },
       "right": {
@@ -37411,7 +37411,7 @@
         "rule_type": "HOST",
         "value": "bdcdncnc.inter.71edge.com",
         "options": [],
-        "line_number": 295,
+        "line_number": 296,
         "raw": "DOMAIN,bdcdncnc.inter.71edge.com,reject"
       },
       "right": {
@@ -37437,7 +37437,7 @@
         "rule_type": "HOST",
         "value": "beacon-api.aliyuncs.com",
         "options": [],
-        "line_number": 296,
+        "line_number": 297,
         "raw": "DOMAIN,beacon-api.aliyuncs.com,reject"
       },
       "right": {
@@ -37463,7 +37463,7 @@
         "rule_type": "HOST",
         "value": "beacon.qq.com",
         "options": [],
-        "line_number": 297,
+        "line_number": 298,
         "raw": "DOMAIN,beacon.qq.com,reject"
       },
       "right": {
@@ -37489,7 +37489,7 @@
         "rule_type": "HOST",
         "value": "beaconcdn.qq.com",
         "options": [],
-        "line_number": 298,
+        "line_number": 299,
         "raw": "DOMAIN,beaconcdn.qq.com,reject"
       },
       "right": {
@@ -37515,7 +37515,7 @@
         "rule_type": "HOST",
         "value": "bes-mtj.baidu.com",
         "options": [],
-        "line_number": 301,
+        "line_number": 302,
         "raw": "DOMAIN,bes-mtj.baidu.com,reject"
       },
       "right": {
@@ -37541,7 +37541,7 @@
         "rule_type": "HOST",
         "value": "bgg.baidu.com",
         "options": [],
-        "line_number": 302,
+        "line_number": 303,
         "raw": "DOMAIN,bgg.baidu.com,reject"
       },
       "right": {
@@ -37567,7 +37567,7 @@
         "rule_type": "HOST",
         "value": "biz.weibo.com",
         "options": [],
-        "line_number": 305,
+        "line_number": 306,
         "raw": "DOMAIN,biz.weibo.com,reject"
       },
       "right": {
@@ -37593,7 +37593,7 @@
         "rule_type": "HOST",
         "value": "books-analytics-events.apple.com",
         "options": [],
-        "line_number": 308,
+        "line_number": 309,
         "raw": "DOMAIN,books-analytics-events.apple.com,reject"
       },
       "right": {
@@ -37619,7 +37619,7 @@
         "rule_type": "HOST",
         "value": "browser.events.data.msn.cn",
         "options": [],
-        "line_number": 312,
+        "line_number": 313,
         "raw": "DOMAIN,browser.events.data.msn.cn,reject"
       },
       "right": {
@@ -37645,7 +37645,7 @@
         "rule_type": "HOST",
         "value": "browser.events.data.msn.com",
         "options": [],
-        "line_number": 313,
+        "line_number": 314,
         "raw": "DOMAIN,browser.events.data.msn.com,reject"
       },
       "right": {
@@ -37671,7 +37671,7 @@
         "rule_type": "HOST",
         "value": "browser.events.data.msn.com",
         "options": [],
-        "line_number": 313,
+        "line_number": 314,
         "raw": "DOMAIN,browser.events.data.msn.com,reject"
       },
       "right": {
@@ -37697,7 +37697,7 @@
         "rule_type": "HOST",
         "value": "bsrv.qq.com",
         "options": [],
-        "line_number": 315,
+        "line_number": 316,
         "raw": "DOMAIN,bsrv.qq.com,reject"
       },
       "right": {
@@ -37723,7 +37723,7 @@
         "rule_type": "HOST",
         "value": "business-api.tiktok.com",
         "options": [],
-        "line_number": 316,
+        "line_number": 317,
         "raw": "DOMAIN,business-api.tiktok.com,reject"
       },
       "right": {
@@ -37747,9 +37747,35 @@
         "category": "reject",
         "policy": "reject",
         "rule_type": "HOST",
+        "value": "c.gdt.qq.com",
+        "options": [],
+        "line_number": 321,
+        "raw": "DOMAIN,c.gdt.qq.com,reject"
+      },
+      "right": {
+        "source_id": "blackmatrix-china-services-tencent",
+        "source_format": "quantumult-x",
+        "category": "china-services",
+        "policy": "direct",
+        "rule_type": "HOST-SUFFIX",
+        "value": "qq.com",
+        "options": [],
+        "line_number": 1053,
+        "raw": "HOST-SUFFIX,qq.com,Tencent"
+      }
+    },
+    {
+      "kind": "semantic-overlap",
+      "relation": "host-inside-host-suffix",
+      "left": {
+        "source_id": "awavenue-ads",
+        "source_format": "quantumult-x",
+        "category": "reject",
+        "policy": "reject",
+        "rule_type": "HOST",
         "value": "c.gj.qq.com",
         "options": [],
-        "line_number": 320,
+        "line_number": 322,
         "raw": "DOMAIN,c.gj.qq.com,reject"
       },
       "right": {
@@ -37775,8 +37801,34 @@
         "rule_type": "HOST",
         "value": "c2.gdt.qq.com",
         "options": [],
-        "line_number": 323,
+        "line_number": 325,
         "raw": "DOMAIN,c2.gdt.qq.com,reject"
+      },
+      "right": {
+        "source_id": "blackmatrix-china-services-tencent",
+        "source_format": "quantumult-x",
+        "category": "china-services",
+        "policy": "direct",
+        "rule_type": "HOST-SUFFIX",
+        "value": "qq.com",
+        "options": [],
+        "line_number": 1053,
+        "raw": "HOST-SUFFIX,qq.com,Tencent"
+      }
+    },
+    {
+      "kind": "semantic-overlap",
+      "relation": "host-inside-host-suffix",
+      "left": {
+        "source_id": "awavenue-ads",
+        "source_format": "quantumult-x",
+        "category": "reject",
+        "policy": "reject",
+        "rule_type": "HOST",
+        "value": "c3.gdt.qq.com",
+        "options": [],
+        "line_number": 326,
+        "raw": "DOMAIN,c3.gdt.qq.com,reject"
       },
       "right": {
         "source_id": "blackmatrix-china-services-tencent",
@@ -37801,7 +37853,7 @@
         "rule_type": "HOST",
         "value": "canvas-cdn.gdt.qq.com",
         "options": [],
-        "line_number": 324,
+        "line_number": 327,
         "raw": "DOMAIN,canvas-cdn.gdt.qq.com,reject"
       },
       "right": {
@@ -37827,7 +37879,7 @@
         "rule_type": "HOST",
         "value": "cbjs.baidu.com",
         "options": [],
-        "line_number": 326,
+        "line_number": 329,
         "raw": "DOMAIN,cbjs.baidu.com,reject"
       },
       "right": {
@@ -37853,7 +37905,7 @@
         "rule_type": "HOST",
         "value": "ccc-x.jd.com",
         "options": [],
-        "line_number": 327,
+        "line_number": 330,
         "raw": "DOMAIN,ccc-x.jd.com,reject"
       },
       "right": {
@@ -37879,7 +37931,7 @@
         "rule_type": "HOST",
         "value": "ccs.umeng.com",
         "options": [],
-        "line_number": 328,
+        "line_number": 331,
         "raw": "DOMAIN,ccs.umeng.com,reject"
       },
       "right": {
@@ -37905,7 +37957,7 @@
         "rule_type": "HOST",
         "value": "cdn-ads.oss-cn-shanghai.aliyuncs.com",
         "options": [],
-        "line_number": 330,
+        "line_number": 333,
         "raw": "DOMAIN,cdn-ads.oss-cn-shanghai.aliyuncs.com,reject"
       },
       "right": {
@@ -37931,7 +37983,7 @@
         "rule_type": "HOST",
         "value": "cdn.ynuf.aliapp.org",
         "options": [],
-        "line_number": 338,
+        "line_number": 341,
         "raw": "DOMAIN,cdn.ynuf.aliapp.org,reject"
       },
       "right": {
@@ -37957,7 +38009,7 @@
         "rule_type": "HOST",
         "value": "cfg.imtt.qq.com",
         "options": [],
-        "line_number": 339,
+        "line_number": 342,
         "raw": "DOMAIN,cfg.imtt.qq.com,reject"
       },
       "right": {
@@ -37983,7 +38035,7 @@
         "rule_type": "HOST",
         "value": "chat1.jd.com",
         "options": [],
-        "line_number": 340,
+        "line_number": 343,
         "raw": "DOMAIN,chat1.jd.com,reject"
       },
       "right": {
@@ -38009,7 +38061,7 @@
         "rule_type": "HOST",
         "value": "click.googleanalytics.com",
         "options": [],
-        "line_number": 344,
+        "line_number": 347,
         "raw": "DOMAIN,click.googleanalytics.com,reject"
       },
       "right": {
@@ -38035,7 +38087,7 @@
         "rule_type": "HOST",
         "value": "client-upload.cn-shanghai.log.aliyuncs.com",
         "options": [],
-        "line_number": 348,
+        "line_number": 351,
         "raw": "DOMAIN,client-upload.cn-shanghai.log.aliyuncs.com,reject"
       },
       "right": {
@@ -38061,7 +38113,7 @@
         "rule_type": "HOST",
         "value": "cnlogs.umeng.com",
         "options": [],
-        "line_number": 355,
+        "line_number": 358,
         "raw": "DOMAIN,cnlogs.umeng.com,reject"
       },
       "right": {
@@ -38087,7 +38139,7 @@
         "rule_type": "HOST",
         "value": "cnlogs.umengcloud.com",
         "options": [],
-        "line_number": 356,
+        "line_number": 359,
         "raw": "DOMAIN,cnlogs.umengcloud.com,reject"
       },
       "right": {
@@ -38113,7 +38165,7 @@
         "rule_type": "HOST",
         "value": "cnzz.com",
         "options": [],
-        "line_number": 357,
+        "line_number": 360,
         "raw": "DOMAIN,cnzz.com,reject"
       },
       "right": {
@@ -38139,7 +38191,7 @@
         "rule_type": "HOST",
         "value": "collect.kugou.com",
         "options": [],
-        "line_number": 358,
+        "line_number": 361,
         "raw": "DOMAIN,collect.kugou.com,reject"
       },
       "right": {
@@ -38165,7 +38217,7 @@
         "rule_type": "HOST",
         "value": "commdata.v.qq.com",
         "options": [],
-        "line_number": 359,
+        "line_number": 362,
         "raw": "DOMAIN,commdata.v.qq.com,reject"
       },
       "right": {
@@ -38191,7 +38243,7 @@
         "rule_type": "HOST",
         "value": "cpro.baidustatic.com",
         "options": [],
-        "line_number": 366,
+        "line_number": 369,
         "raw": "DOMAIN,cpro.baidustatic.com,reject"
       },
       "right": {
@@ -38217,7 +38269,7 @@
         "rule_type": "HOST",
         "value": "crash2.zhihu.com",
         "options": [],
-        "line_number": 367,
+        "line_number": 370,
         "raw": "DOMAIN,crash2.zhihu.com,reject"
       },
       "right": {
@@ -38243,7 +38295,7 @@
         "rule_type": "HOST",
         "value": "crashlyticsreports-pa.googleapis.com",
         "options": [],
-        "line_number": 368,
+        "line_number": 371,
         "raw": "DOMAIN,crashlyticsreports-pa.googleapis.com,reject"
       },
       "right": {
@@ -38269,7 +38321,7 @@
         "rule_type": "HOST",
         "value": "crashlyticsreports-pa.googleapis.com",
         "options": [],
-        "line_number": 368,
+        "line_number": 371,
         "raw": "DOMAIN,crashlyticsreports-pa.googleapis.com,reject"
       },
       "right": {
@@ -38295,7 +38347,7 @@
         "rule_type": "HOST",
         "value": "data-sdk-uuid-log.d.meituan.net",
         "options": [],
-        "line_number": 373,
+        "line_number": 376,
         "raw": "DOMAIN,data-sdk-uuid-log.d.meituan.net,reject"
       },
       "right": {
@@ -38321,7 +38373,7 @@
         "rule_type": "HOST",
         "value": "data.mistat.india.xiaomi.com",
         "options": [],
-        "line_number": 376,
+        "line_number": 379,
         "raw": "DOMAIN,data.mistat.india.xiaomi.com,reject"
       },
       "right": {
@@ -38347,7 +38399,7 @@
         "rule_type": "HOST",
         "value": "data.mistat.rus.xiaomi.com",
         "options": [],
-        "line_number": 377,
+        "line_number": 380,
         "raw": "DOMAIN,data.mistat.rus.xiaomi.com,reject"
       },
       "right": {
@@ -38373,7 +38425,7 @@
         "rule_type": "HOST",
         "value": "data.mistat.xiaomi.com",
         "options": [],
-        "line_number": 378,
+        "line_number": 381,
         "raw": "DOMAIN,data.mistat.xiaomi.com,reject"
       },
       "right": {
@@ -38399,7 +38451,7 @@
         "rule_type": "HOST",
         "value": "datacollection.uve.weibo.com",
         "options": [],
-        "line_number": 379,
+        "line_number": 382,
         "raw": "DOMAIN,datacollection.uve.weibo.com,reject"
       },
       "right": {
@@ -38425,7 +38477,7 @@
         "rule_type": "HOST",
         "value": "diagnosis.ad.xiaomi.com",
         "options": [],
-        "line_number": 383,
+        "line_number": 386,
         "raw": "DOMAIN,diagnosis.ad.xiaomi.com,reject"
       },
       "right": {
@@ -38451,7 +38503,7 @@
         "rule_type": "HOST",
         "value": "doubleclick-cn.net",
         "options": [],
-        "line_number": 387,
+        "line_number": 390,
         "raw": "DOMAIN,doubleclick-cn.net,reject"
       },
       "right": {
@@ -38477,7 +38529,7 @@
         "rule_type": "HOST",
         "value": "dsp-x.jd.com",
         "options": [],
-        "line_number": 390,
+        "line_number": 393,
         "raw": "DOMAIN,dsp-x.jd.com,reject"
       },
       "right": {
@@ -38503,7 +38555,7 @@
         "rule_type": "HOST",
         "value": "du-app.cn-hangzhou.log.aliyuncs.com",
         "options": [],
-        "line_number": 393,
+        "line_number": 396,
         "raw": "DOMAIN,du-app.cn-hangzhou.log.aliyuncs.com,reject"
       },
       "right": {
@@ -38529,7 +38581,7 @@
         "rule_type": "HOST",
         "value": "dualstack-logs.amap.com",
         "options": [],
-        "line_number": 394,
+        "line_number": 397,
         "raw": "DOMAIN,dualstack-logs.amap.com,reject"
       },
       "right": {
@@ -38555,7 +38607,7 @@
         "rule_type": "HOST",
         "value": "dxp.baidu.com",
         "options": [],
-        "line_number": 395,
+        "line_number": 398,
         "raw": "DOMAIN,dxp.baidu.com,reject"
       },
       "right": {
@@ -38581,7 +38633,7 @@
         "rule_type": "HOST",
         "value": "dyp2p-ali.douyucdn.cn",
         "options": [],
-        "line_number": 396,
+        "line_number": 399,
         "raw": "DOMAIN,dyp2p-ali.douyucdn.cn,reject"
       },
       "right": {
@@ -38607,7 +38659,7 @@
         "rule_type": "HOST",
         "value": "dyp2p-hw.douyucdn.cn",
         "options": [],
-        "line_number": 397,
+        "line_number": 400,
         "raw": "DOMAIN,dyp2p-hw.douyucdn.cn,reject"
       },
       "right": {
@@ -38633,7 +38685,7 @@
         "rule_type": "HOST",
         "value": "e.ad.xiaomi.com",
         "options": [],
-        "line_number": 398,
+        "line_number": 401,
         "raw": "DOMAIN,e.ad.xiaomi.com,reject"
       },
       "right": {
@@ -38659,7 +38711,7 @@
         "rule_type": "HOST",
         "value": "eclick.baidu.com",
         "options": [],
-        "line_number": 399,
+        "line_number": 402,
         "raw": "DOMAIN,eclick.baidu.com,reject"
       },
       "right": {
@@ -38685,7 +38737,7 @@
         "rule_type": "HOST",
         "value": "edge.ads.twitch.tv",
         "options": [],
-        "line_number": 400,
+        "line_number": 403,
         "raw": "DOMAIN,edge.ads.twitch.tv,reject"
       },
       "right": {
@@ -38711,7 +38763,7 @@
         "rule_type": "HOST",
         "value": "ef-dongfeng.tanx.com",
         "options": [],
-        "line_number": 401,
+        "line_number": 404,
         "raw": "DOMAIN,ef-dongfeng.tanx.com,reject"
       },
       "right": {
@@ -38737,7 +38789,7 @@
         "rule_type": "HOST",
         "value": "entry.baidu.com",
         "options": [],
-        "line_number": 403,
+        "line_number": 406,
         "raw": "DOMAIN,entry.baidu.com,reject"
       },
       "right": {
@@ -38763,7 +38815,7 @@
         "rule_type": "HOST",
         "value": "errlog.umeng.com",
         "options": [],
-        "line_number": 404,
+        "line_number": 407,
         "raw": "DOMAIN,errlog.umeng.com,reject"
       },
       "right": {
@@ -38789,7 +38841,7 @@
         "rule_type": "HOST",
         "value": "errlogos.umeng.com",
         "options": [],
-        "line_number": 405,
+        "line_number": 408,
         "raw": "DOMAIN,errlogos.umeng.com,reject"
       },
       "right": {
@@ -38815,7 +38867,7 @@
         "rule_type": "HOST",
         "value": "errnewlog.umeng.com",
         "options": [],
-        "line_number": 406,
+        "line_number": 409,
         "raw": "DOMAIN,errnewlog.umeng.com,reject"
       },
       "right": {
@@ -38841,7 +38893,7 @@
         "rule_type": "HOST",
         "value": "errnewlogos.umeng.com",
         "options": [],
-        "line_number": 407,
+        "line_number": 410,
         "raw": "DOMAIN,errnewlogos.umeng.com,reject"
       },
       "right": {
@@ -38867,7 +38919,7 @@
         "rule_type": "HOST",
         "value": "events.reddit.com",
         "options": [],
-        "line_number": 411,
+        "line_number": 414,
         "raw": "DOMAIN,events.reddit.com,reject"
       },
       "right": {
@@ -38893,7 +38945,7 @@
         "rule_type": "HOST",
         "value": "events.redditmedia.com",
         "options": [],
-        "line_number": 412,
+        "line_number": 415,
         "raw": "DOMAIN,events.redditmedia.com,reject"
       },
       "right": {
@@ -38919,7 +38971,7 @@
         "rule_type": "HOST",
         "value": "fclog.baidu.com",
         "options": [],
-        "line_number": 415,
+        "line_number": 418,
         "raw": "DOMAIN,fclog.baidu.com,reject"
       },
       "right": {
@@ -38945,7 +38997,7 @@
         "rule_type": "HOST",
         "value": "feed-image.baidu.com",
         "options": [],
-        "line_number": 416,
+        "line_number": 419,
         "raw": "DOMAIN,feed-image.baidu.com,reject"
       },
       "right": {
@@ -38971,7 +39023,7 @@
         "rule_type": "HOST",
         "value": "file.daihuo.qq.com",
         "options": [],
-        "line_number": 417,
+        "line_number": 420,
         "raw": "DOMAIN,file.daihuo.qq.com,reject"
       },
       "right": {
@@ -38997,7 +39049,7 @@
         "rule_type": "HOST",
         "value": "firebaselogging-pa.googleapis.com",
         "options": [],
-        "line_number": 418,
+        "line_number": 421,
         "raw": "DOMAIN,firebaselogging-pa.googleapis.com,reject"
       },
       "right": {
@@ -39023,7 +39075,7 @@
         "rule_type": "HOST",
         "value": "fxgate.baidu.com",
         "options": [],
-        "line_number": 422,
+        "line_number": 425,
         "raw": "DOMAIN,fxgate.baidu.com,reject"
       },
       "right": {
@@ -39049,7 +39101,7 @@
         "rule_type": "HOST",
         "value": "gemini.yahoo.com",
         "options": [],
-        "line_number": 431,
+        "line_number": 434,
         "raw": "DOMAIN,gemini.yahoo.com,reject"
       },
       "right": {
@@ -39075,7 +39127,7 @@
         "rule_type": "HOST",
         "value": "geo.yahoo.com",
         "options": [],
-        "line_number": 432,
+        "line_number": 435,
         "raw": "DOMAIN,geo.yahoo.com,reject"
       },
       "right": {
@@ -39101,7 +39153,7 @@
         "rule_type": "HOST",
         "value": "globalapi.ad.xiaomi.com",
         "options": [],
-        "line_number": 437,
+        "line_number": 440,
         "raw": "DOMAIN,globalapi.ad.xiaomi.com,reject"
       },
       "right": {
@@ -39153,7 +39205,7 @@
         "rule_type": "HOST",
         "value": "google-analytics.com",
         "options": [],
-        "line_number": 438,
+        "line_number": 441,
         "raw": "DOMAIN,google-analytics.com,reject"
       },
       "right": {
@@ -39179,7 +39231,7 @@
         "rule_type": "HOST",
         "value": "googleads.g.doubleclick-cn.net",
         "options": [],
-        "line_number": 439,
+        "line_number": 442,
         "raw": "DOMAIN,googleads.g.doubleclick-cn.net,reject"
       },
       "right": {
@@ -39205,7 +39257,7 @@
         "rule_type": "HOST",
         "value": "googleads.g.doubleclick.net",
         "options": [],
-        "line_number": 440,
+        "line_number": 443,
         "raw": "DOMAIN,googleads.g.doubleclick.net,reject"
       },
       "right": {
@@ -39231,7 +39283,7 @@
         "rule_type": "HOST",
         "value": "googleadservices-cn.com",
         "options": [],
-        "line_number": 441,
+        "line_number": 444,
         "raw": "DOMAIN,googleadservices-cn.com,reject"
       },
       "right": {
@@ -39283,7 +39335,7 @@
         "rule_type": "HOST",
         "value": "googleadservices.com",
         "options": [],
-        "line_number": 442,
+        "line_number": 445,
         "raw": "DOMAIN,googleadservices.com,reject"
       },
       "right": {
@@ -39309,7 +39361,7 @@
         "rule_type": "HOST",
         "value": "googletagservices-cn.com",
         "options": [],
-        "line_number": 443,
+        "line_number": 446,
         "raw": "DOMAIN,googletagservices-cn.com,reject"
       },
       "right": {
@@ -39335,7 +39387,7 @@
         "rule_type": "HOST",
         "value": "gvideo.qpic.cn",
         "options": [],
-        "line_number": 449,
+        "line_number": 452,
         "raw": "DOMAIN,gvideo.qpic.cn,reject"
       },
       "right": {
@@ -39361,7 +39413,7 @@
         "rule_type": "HOST",
         "value": "gw5.push.mcp.weibo.cn",
         "options": [],
-        "line_number": 450,
+        "line_number": 453,
         "raw": "DOMAIN,gw5.push.mcp.weibo.cn,reject"
       },
       "right": {
@@ -39387,7 +39439,7 @@
         "rule_type": "HOST",
         "value": "gw6.push.mcp.weibo.cn",
         "options": [],
-        "line_number": 451,
+        "line_number": 454,
         "raw": "DOMAIN,gw6.push.mcp.weibo.cn,reject"
       },
       "right": {
@@ -39413,7 +39465,7 @@
         "rule_type": "HOST",
         "value": "h-adashx.ut.taobao.com",
         "options": [],
-        "line_number": 452,
+        "line_number": 455,
         "raw": "DOMAIN,h-adashx.ut.taobao.com,reject"
       },
       "right": {
@@ -39439,7 +39491,7 @@
         "rule_type": "HOST",
         "value": "h.trace.qq.com",
         "options": [],
-        "line_number": 453,
+        "line_number": 456,
         "raw": "DOMAIN,h.trace.qq.com,reject"
       },
       "right": {
@@ -39465,7 +39517,7 @@
         "rule_type": "HOST",
         "value": "heads-ak.spotify.com.edgesuite.net",
         "options": [],
-        "line_number": 458,
+        "line_number": 461,
         "raw": "DOMAIN,heads-ak.spotify.com.edgesuite.net,reject"
       },
       "right": {
@@ -39491,7 +39543,7 @@
         "rule_type": "HOST",
         "value": "heads-fa.spotify.com",
         "options": [],
-        "line_number": 459,
+        "line_number": 462,
         "raw": "DOMAIN,heads-fa.spotify.com,reject"
       },
       "right": {
@@ -39517,7 +39569,7 @@
         "rule_type": "HOST",
         "value": "hm.baidu.com",
         "options": [],
-        "line_number": 462,
+        "line_number": 465,
         "raw": "DOMAIN,hm.baidu.com,reject"
       },
       "right": {
@@ -39543,7 +39595,7 @@
         "rule_type": "HOST",
         "value": "hmma.baidu.com",
         "options": [],
-        "line_number": 463,
+        "line_number": 466,
         "raw": "DOMAIN,hmma.baidu.com,reject"
       },
       "right": {
@@ -39569,7 +39621,7 @@
         "rule_type": "HOST",
         "value": "httpdns.bcelive.com",
         "options": [],
-        "line_number": 467,
+        "line_number": 470,
         "raw": "DOMAIN,httpdns.bcelive.com,reject"
       },
       "right": {
@@ -39595,7 +39647,7 @@
         "rule_type": "HOST",
         "value": "huichuan-mc.sm.cn",
         "options": [],
-        "line_number": 470,
+        "line_number": 473,
         "raw": "DOMAIN,huichuan-mc.sm.cn,reject"
       },
       "right": {
@@ -39621,7 +39673,7 @@
         "rule_type": "HOST",
         "value": "huichuan.sm.cn",
         "options": [],
-        "line_number": 471,
+        "line_number": 474,
         "raw": "DOMAIN,huichuan.sm.cn,reject"
       },
       "right": {
@@ -39647,7 +39699,7 @@
         "rule_type": "HOST",
         "value": "huodong.weibo.cn",
         "options": [],
-        "line_number": 473,
+        "line_number": 476,
         "raw": "DOMAIN,huodong.weibo.cn,reject"
       },
       "right": {
@@ -39673,7 +39725,7 @@
         "rule_type": "HOST",
         "value": "hybrid.miniapp.taobao.com",
         "options": [],
-        "line_number": 478,
+        "line_number": 481,
         "raw": "DOMAIN,hybrid.miniapp.taobao.com,reject"
       },
       "right": {
@@ -39699,7 +39751,7 @@
         "rule_type": "HOST",
         "value": "iad.apple.com",
         "options": [],
-        "line_number": 483,
+        "line_number": 486,
         "raw": "DOMAIN,iad.apple.com,reject"
       },
       "right": {
@@ -39725,7 +39777,7 @@
         "rule_type": "HOST",
         "value": "iadcontent.apple.com",
         "options": [],
-        "line_number": 485,
+        "line_number": 488,
         "raw": "DOMAIN,iadcontent.apple.com,reject"
       },
       "right": {
@@ -39751,7 +39803,7 @@
         "rule_type": "HOST",
         "value": "iadctest.qwapi.com",
         "options": [],
-        "line_number": 486,
+        "line_number": 489,
         "raw": "DOMAIN,iadctest.qwapi.com,reject"
       },
       "right": {
@@ -39777,7 +39829,7 @@
         "rule_type": "HOST",
         "value": "iadmoo.apple.com",
         "options": [],
-        "line_number": 487,
+        "line_number": 490,
         "raw": "DOMAIN,iadmoo.apple.com,reject"
       },
       "right": {
@@ -39855,7 +39907,7 @@
         "rule_type": "HOST",
         "value": "iadsdk.apple.com",
         "options": [],
-        "line_number": 489,
+        "line_number": 492,
         "raw": "DOMAIN,iadsdk.apple.com,reject"
       },
       "right": {
@@ -39907,7 +39959,7 @@
         "rule_type": "HOST",
         "value": "ifacelog.iqiyi.com",
         "options": [],
-        "line_number": 490,
+        "line_number": 493,
         "raw": "DOMAIN,ifacelog.iqiyi.com,reject"
       },
       "right": {
@@ -39933,7 +39985,7 @@
         "rule_type": "HOST",
         "value": "ifs.tanx.com",
         "options": [],
-        "line_number": 491,
+        "line_number": 494,
         "raw": "DOMAIN,ifs.tanx.com,reject"
       },
       "right": {
@@ -39959,7 +40011,7 @@
         "rule_type": "HOST",
         "value": "ii.gdt.qq.com",
         "options": [],
-        "line_number": 492,
+        "line_number": 495,
         "raw": "DOMAIN,ii.gdt.qq.com,reject"
       },
       "right": {
@@ -39985,7 +40037,7 @@
         "rule_type": "HOST",
         "value": "image-ad.sm.cn",
         "options": [],
-        "line_number": 493,
+        "line_number": 496,
         "raw": "DOMAIN,image-ad.sm.cn,reject"
       },
       "right": {
@@ -40011,7 +40063,7 @@
         "rule_type": "HOST",
         "value": "img-x.jd.com",
         "options": [],
-        "line_number": 498,
+        "line_number": 501,
         "raw": "DOMAIN,img-x.jd.com,reject"
       },
       "right": {
@@ -40037,7 +40089,7 @@
         "rule_type": "HOST",
         "value": "img.adnyg.com.w.kunlungr.com",
         "options": [],
-        "line_number": 499,
+        "line_number": 502,
         "raw": "DOMAIN,img.adnyg.com.w.kunlungr.com,reject"
       },
       "right": {
@@ -40063,7 +40115,7 @@
         "rule_type": "HOST",
         "value": "img2.360buyimg.com",
         "options": [],
-        "line_number": 500,
+        "line_number": 503,
         "raw": "DOMAIN,img2.360buyimg.com,reject"
       },
       "right": {
@@ -40089,7 +40141,7 @@
         "rule_type": "HOST",
         "value": "ios.bugly.qq.com",
         "options": [],
-        "line_number": 508,
+        "line_number": 511,
         "raw": "DOMAIN,ios.bugly.qq.com,reject"
       },
       "right": {
@@ -40115,7 +40167,7 @@
         "rule_type": "HOST",
         "value": "janapi.jd.com",
         "options": [],
-        "line_number": 515,
+        "line_number": 518,
         "raw": "DOMAIN,janapi.jd.com,reject"
       },
       "right": {
@@ -40141,7 +40193,7 @@
         "rule_type": "HOST",
         "value": "jpush.html5.qq.com",
         "options": [],
-        "line_number": 519,
+        "line_number": 522,
         "raw": "DOMAIN,jpush.html5.qq.com,reject"
       },
       "right": {
@@ -40167,7 +40219,7 @@
         "rule_type": "HOST",
         "value": "jswebcollects.kugou.com",
         "options": [],
-        "line_number": 521,
+        "line_number": 524,
         "raw": "DOMAIN,jswebcollects.kugou.com,reject"
       },
       "right": {
@@ -40193,7 +40245,7 @@
         "rule_type": "HOST",
         "value": "kde.qq.com",
         "options": [],
-        "line_number": 522,
+        "line_number": 525,
         "raw": "DOMAIN,kde.qq.com,reject"
       },
       "right": {
@@ -40219,7 +40271,7 @@
         "rule_type": "HOST",
         "value": "kepler.jd.com",
         "options": [],
-        "line_number": 523,
+        "line_number": 526,
         "raw": "DOMAIN,kepler.jd.com,reject"
       },
       "right": {
@@ -40245,7 +40297,7 @@
         "rule_type": "HOST",
         "value": "knicks.jd.com",
         "options": [],
-        "line_number": 526,
+        "line_number": 529,
         "raw": "DOMAIN,knicks.jd.com,reject"
       },
       "right": {
@@ -40271,7 +40323,7 @@
         "rule_type": "HOST",
         "value": "kwpush.kuwo.cn",
         "options": [],
-        "line_number": 531,
+        "line_number": 534,
         "raw": "DOMAIN,kwpush.kuwo.cn,reject"
       },
       "right": {
@@ -40297,7 +40349,7 @@
         "rule_type": "HOST",
         "value": "liveats-vod.video.ptqy.gitv.tv",
         "options": [],
-        "line_number": 542,
+        "line_number": 545,
         "raw": "DOMAIN,liveats-vod.video.ptqy.gitv.tv,reject"
       },
       "right": {
@@ -40323,7 +40375,7 @@
         "rule_type": "HOST",
         "value": "lives.l.ott.video.qq.com",
         "options": [],
-        "line_number": 546,
+        "line_number": 549,
         "raw": "DOMAIN,lives.l.ott.video.qq.com,reject"
       },
       "right": {
@@ -40349,7 +40401,7 @@
         "rule_type": "HOST",
         "value": "livewebbs2pcdn.msstatic.com",
         "options": [],
-        "line_number": 547,
+        "line_number": 550,
         "raw": "DOMAIN,livewebbs2pcdn.msstatic.com,reject"
       },
       "right": {
@@ -40375,7 +40427,7 @@
         "rule_type": "HOST",
         "value": "log.ad.xiaomi.com",
         "options": [],
-        "line_number": 562,
+        "line_number": 565,
         "raw": "DOMAIN,log.ad.xiaomi.com,reject"
       },
       "right": {
@@ -40401,7 +40453,7 @@
         "rule_type": "HOST",
         "value": "log.byteoversea.com",
         "options": [],
-        "line_number": 567,
+        "line_number": 570,
         "raw": "DOMAIN,log.byteoversea.com,reject"
       },
       "right": {
@@ -40427,7 +40479,7 @@
         "rule_type": "HOST",
         "value": "log.fc.yahoo.com",
         "options": [],
-        "line_number": 568,
+        "line_number": 571,
         "raw": "DOMAIN,log.fc.yahoo.com,reject"
       },
       "right": {
@@ -40453,7 +40505,7 @@
         "rule_type": "HOST",
         "value": "log.kuwo.cn",
         "options": [],
-        "line_number": 571,
+        "line_number": 574,
         "raw": "DOMAIN,log.kuwo.cn,reject"
       },
       "right": {
@@ -40479,7 +40531,7 @@
         "rule_type": "HOST",
         "value": "log.stat.kugou.com",
         "options": [],
-        "line_number": 574,
+        "line_number": 577,
         "raw": "DOMAIN,log.stat.kugou.com,reject"
       },
       "right": {
@@ -40505,7 +40557,7 @@
         "rule_type": "HOST",
         "value": "log.tbs.qq.com",
         "options": [],
-        "line_number": 576,
+        "line_number": 579,
         "raw": "DOMAIN,log.tbs.qq.com,reject"
       },
       "right": {
@@ -40531,7 +40583,7 @@
         "rule_type": "HOST",
         "value": "log.web.kugou.com",
         "options": [],
-        "line_number": 578,
+        "line_number": 581,
         "raw": "DOMAIN,log.web.kugou.com,reject"
       },
       "right": {
@@ -40557,7 +40609,7 @@
         "rule_type": "HOST",
         "value": "logs.amap.com",
         "options": [],
-        "line_number": 585,
+        "line_number": 588,
         "raw": "DOMAIN,logs.amap.com,reject"
       },
       "right": {
@@ -40583,7 +40635,7 @@
         "rule_type": "HOST",
         "value": "logtj.kugou.com",
         "options": [],
-        "line_number": 588,
+        "line_number": 591,
         "raw": "DOMAIN,logtj.kugou.com,reject"
       },
       "right": {
@@ -40609,7 +40661,7 @@
         "rule_type": "HOST",
         "value": "logupdate.avlyun.sec.miui.com",
         "options": [],
-        "line_number": 589,
+        "line_number": 592,
         "raw": "DOMAIN,logupdate.avlyun.sec.miui.com,reject"
       },
       "right": {
@@ -40635,7 +40687,7 @@
         "rule_type": "HOST",
         "value": "logwebs.kugou.com",
         "options": [],
-        "line_number": 591,
+        "line_number": 594,
         "raw": "DOMAIN,logwebs.kugou.com,reject"
       },
       "right": {
@@ -40661,7 +40713,7 @@
         "rule_type": "HOST",
         "value": "lookup.api.bsb.baidu.com",
         "options": [],
-        "line_number": 592,
+        "line_number": 595,
         "raw": "DOMAIN,lookup.api.bsb.baidu.com,reject"
       },
       "right": {
@@ -40687,7 +40739,7 @@
         "rule_type": "HOST",
         "value": "luimg.baidu.com",
         "options": [],
-        "line_number": 593,
+        "line_number": 596,
         "raw": "DOMAIN,luimg.baidu.com,reject"
       },
       "right": {
@@ -40713,7 +40765,7 @@
         "rule_type": "HOST",
         "value": "m.atm.youku.com",
         "options": [],
-        "line_number": 596,
+        "line_number": 599,
         "raw": "DOMAIN,m.atm.youku.com,reject"
       },
       "right": {
@@ -40739,7 +40791,7 @@
         "rule_type": "HOST",
         "value": "mapi.m.jd.com",
         "options": [],
-        "line_number": 599,
+        "line_number": 602,
         "raw": "DOMAIN,mapi.m.jd.com,reject"
       },
       "right": {
@@ -40765,7 +40817,7 @@
         "rule_type": "HOST",
         "value": "masdkv6.3g.qq.com",
         "options": [],
-        "line_number": 600,
+        "line_number": 603,
         "raw": "DOMAIN,masdkv6.3g.qq.com,reject"
       },
       "right": {
@@ -40791,7 +40843,7 @@
         "rule_type": "HOST",
         "value": "mazu.m.qq.com",
         "options": [],
-        "line_number": 601,
+        "line_number": 604,
         "raw": "DOMAIN,mazu.m.qq.com,reject"
       },
       "right": {
@@ -40817,7 +40869,7 @@
         "rule_type": "HOST",
         "value": "mbdlog.iqiyi.com",
         "options": [],
-        "line_number": 602,
+        "line_number": 605,
         "raw": "DOMAIN,mbdlog.iqiyi.com,reject"
       },
       "right": {
@@ -40843,7 +40895,7 @@
         "rule_type": "HOST",
         "value": "metrics.icloud.com",
         "options": [],
-        "line_number": 605,
+        "line_number": 608,
         "raw": "DOMAIN,metrics.icloud.com,reject"
       },
       "right": {
@@ -40869,7 +40921,7 @@
         "rule_type": "HOST",
         "value": "metrics.mzstatic.com",
         "options": [],
-        "line_number": 606,
+        "line_number": 609,
         "raw": "DOMAIN,metrics.mzstatic.com,reject"
       },
       "right": {
@@ -40895,7 +40947,7 @@
         "rule_type": "HOST",
         "value": "metrika.yandex.ru",
         "options": [],
-        "line_number": 608,
+        "line_number": 611,
         "raw": "DOMAIN,metrika.yandex.ru,reject"
       },
       "right": {
@@ -40921,7 +40973,7 @@
         "rule_type": "HOST",
         "value": "mi.gdt.qq.com",
         "options": [],
-        "line_number": 609,
+        "line_number": 612,
         "raw": "DOMAIN,mi.gdt.qq.com,reject"
       },
       "right": {
@@ -40947,7 +40999,7 @@
         "rule_type": "HOST",
         "value": "miav-cse.avlyun.com",
         "options": [],
-        "line_number": 610,
+        "line_number": 613,
         "raw": "DOMAIN,miav-cse.avlyun.com,reject"
       },
       "right": {
@@ -40973,7 +41025,7 @@
         "rule_type": "HOST",
         "value": "mini-prog-drm.vodplayvideo.net",
         "options": [],
-        "line_number": 612,
+        "line_number": 615,
         "raw": "DOMAIN,mini-prog-drm.vodplayvideo.net,reject"
       },
       "right": {
@@ -40999,7 +41051,7 @@
         "rule_type": "HOST",
         "value": "miui-fxcse.avlyun.com",
         "options": [],
-        "line_number": 614,
+        "line_number": 617,
         "raw": "DOMAIN,miui-fxcse.avlyun.com,reject"
       },
       "right": {
@@ -41025,7 +41077,7 @@
         "rule_type": "HOST",
         "value": "mobile.events.data.microsoft.com",
         "options": [],
-        "line_number": 623,
+        "line_number": 626,
         "raw": "DOMAIN,mobile.events.data.microsoft.com,reject"
       },
       "right": {
@@ -41051,7 +41103,7 @@
         "rule_type": "HOST",
         "value": "mobilelog.upqzfile.com",
         "options": [],
-        "line_number": 626,
+        "line_number": 629,
         "raw": "DOMAIN,mobilelog.upqzfile.com,reject"
       },
       "right": {
@@ -41077,7 +41129,7 @@
         "rule_type": "HOST",
         "value": "monitor.music.qq.com",
         "options": [],
-        "line_number": 630,
+        "line_number": 633,
         "raw": "DOMAIN,monitor.music.qq.com,reject"
       },
       "right": {
@@ -41103,7 +41155,7 @@
         "rule_type": "HOST",
         "value": "monitor.uu.qq.com",
         "options": [],
-        "line_number": 631,
+        "line_number": 634,
         "raw": "DOMAIN,monitor.uu.qq.com,reject"
       },
       "right": {
@@ -41129,7 +41181,7 @@
         "rule_type": "HOST",
         "value": "mtj.baidu.com",
         "options": [],
-        "line_number": 643,
+        "line_number": 646,
         "raw": "DOMAIN,mtj.baidu.com,reject"
       },
       "right": {
@@ -41155,7 +41207,7 @@
         "rule_type": "HOST",
         "value": "notes-analytics-events.apple.com",
         "options": [],
-        "line_number": 648,
+        "line_number": 651,
         "raw": "DOMAIN,notes-analytics-events.apple.com,reject"
       },
       "right": {
@@ -41181,7 +41233,7 @@
         "rule_type": "HOST",
         "value": "notify.sec.miui.com",
         "options": [],
-        "line_number": 649,
+        "line_number": 652,
         "raw": "DOMAIN,notify.sec.miui.com,reject"
       },
       "right": {
@@ -41207,7 +41259,7 @@
         "rule_type": "HOST",
         "value": "o2o.api.xiaomi.com",
         "options": [],
-        "line_number": 652,
+        "line_number": 655,
         "raw": "DOMAIN,o2o.api.xiaomi.com,reject"
       },
       "right": {
@@ -41233,7 +41285,7 @@
         "rule_type": "HOST",
         "value": "ogads-pa.clients6.google.com",
         "options": [],
-        "line_number": 654,
+        "line_number": 657,
         "raw": "DOMAIN,ogads-pa.clients6.google.com,reject"
       },
       "right": {
@@ -41259,7 +41311,7 @@
         "rule_type": "HOST",
         "value": "orbit.jd.com",
         "options": [],
-        "line_number": 664,
+        "line_number": 667,
         "raw": "DOMAIN,orbit.jd.com,reject"
       },
       "right": {
@@ -41285,7 +41337,7 @@
         "rule_type": "HOST",
         "value": "oth.eve.mdt.qq.com",
         "options": [],
-        "line_number": 666,
+        "line_number": 669,
         "raw": "DOMAIN,oth.eve.mdt.qq.com,reject"
       },
       "right": {
@@ -41311,7 +41363,7 @@
         "rule_type": "HOST",
         "value": "oth.str.mdt.qq.com",
         "options": [],
-        "line_number": 667,
+        "line_number": 670,
         "raw": "DOMAIN,oth.str.mdt.qq.com,reject"
       },
       "right": {
@@ -41337,7 +41389,7 @@
         "rule_type": "HOST",
         "value": "outlookads.live.com",
         "options": [],
-        "line_number": 669,
+        "line_number": 672,
         "raw": "DOMAIN,outlookads.live.com,reject"
       },
       "right": {
@@ -41363,7 +41415,7 @@
         "rule_type": "HOST",
         "value": "p.l.qq.com",
         "options": [],
-        "line_number": 670,
+        "line_number": 673,
         "raw": "DOMAIN,p.l.qq.com,reject"
       },
       "right": {
@@ -41389,7 +41441,7 @@
         "rule_type": "HOST",
         "value": "p2pchunk-table.douyucdn.cn",
         "options": [],
-        "line_number": 676,
+        "line_number": 679,
         "raw": "DOMAIN,p2pchunk-table.douyucdn.cn,reject"
       },
       "right": {
@@ -41415,7 +41467,7 @@
         "rule_type": "HOST",
         "value": "p2plive-ali.douyucdn.cn",
         "options": [],
-        "line_number": 677,
+        "line_number": 680,
         "raw": "DOMAIN,p2plive-ali.douyucdn.cn,reject"
       },
       "right": {
@@ -41441,7 +41493,7 @@
         "rule_type": "HOST",
         "value": "pagead2.googleadservices.com",
         "options": [],
-        "line_number": 686,
+        "line_number": 689,
         "raw": "DOMAIN,pagead2.googleadservices.com,reject"
       },
       "right": {
@@ -41467,7 +41519,7 @@
         "rule_type": "HOST",
         "value": "pagead2.googlesyndication.com",
         "options": [],
-        "line_number": 687,
+        "line_number": 690,
         "raw": "DOMAIN,pagead2.googlesyndication.com,reject"
       },
       "right": {
@@ -41493,7 +41545,7 @@
         "rule_type": "HOST",
         "value": "pcdn.xmcdn.com",
         "options": [],
-        "line_number": 691,
+        "line_number": 694,
         "raw": "DOMAIN,pcdn.xmcdn.com,reject"
       },
       "right": {
@@ -41519,7 +41571,7 @@
         "rule_type": "HOST",
         "value": "pcm-img.zhls.qq.com",
         "options": [],
-        "line_number": 693,
+        "line_number": 696,
         "raw": "DOMAIN,pcm-img.zhls.qq.com,reject"
       },
       "right": {
@@ -41545,7 +41597,7 @@
         "rule_type": "HOST",
         "value": "plbslog.umeng.com",
         "options": [],
-        "line_number": 704,
+        "line_number": 707,
         "raw": "DOMAIN,plbslog.umeng.com,reject"
       },
       "right": {
@@ -41571,7 +41623,7 @@
         "rule_type": "HOST",
         "value": "pms.mb.qq.com",
         "options": [],
-        "line_number": 705,
+        "line_number": 708,
         "raw": "DOMAIN,pms.mb.qq.com,reject"
       },
       "right": {
@@ -41597,7 +41649,7 @@
         "rule_type": "HOST",
         "value": "policy.video.ptqy.gitv.tv",
         "options": [],
-        "line_number": 706,
+        "line_number": 709,
         "raw": "DOMAIN,policy.video.ptqy.gitv.tv,reject"
       },
       "right": {
@@ -41623,7 +41675,7 @@
         "rule_type": "HOST",
         "value": "pos.baidu.com",
         "options": [],
-        "line_number": 707,
+        "line_number": 710,
         "raw": "DOMAIN,pos.baidu.com,reject"
       },
       "right": {
@@ -41649,7 +41701,7 @@
         "rule_type": "HOST",
         "value": "proxy.advp.apple.com",
         "options": [],
-        "line_number": 711,
+        "line_number": 714,
         "raw": "DOMAIN,proxy.advp.apple.com,reject"
       },
       "right": {
@@ -41675,7 +41727,7 @@
         "rule_type": "HOST",
         "value": "public.gdtimg.com",
         "options": [],
-        "line_number": 712,
+        "line_number": 715,
         "raw": "DOMAIN,public.gdtimg.com,reject"
       },
       "right": {
@@ -41701,7 +41753,7 @@
         "rule_type": "HOST",
         "value": "q.i.gdt.qq.com",
         "options": [],
-        "line_number": 713,
+        "line_number": 716,
         "raw": "DOMAIN,q.i.gdt.qq.com,reject"
       },
       "right": {
@@ -41727,7 +41779,7 @@
         "rule_type": "HOST",
         "value": "qn-cdnfile1pcdn.msstatic.com",
         "options": [],
-        "line_number": 716,
+        "line_number": 719,
         "raw": "DOMAIN,qn-cdnfile1pcdn.msstatic.com,reject"
       },
       "right": {
@@ -41753,7 +41805,7 @@
         "rule_type": "HOST",
         "value": "qqdata.ab.qq.com",
         "options": [],
-        "line_number": 717,
+        "line_number": 720,
         "raw": "DOMAIN,qqdata.ab.qq.com,reject"
       },
       "right": {
@@ -41779,7 +41831,7 @@
         "rule_type": "HOST",
         "value": "qzs.gdtimg.com",
         "options": [],
-        "line_number": 718,
+        "line_number": 721,
         "raw": "DOMAIN,qzs.gdtimg.com,reject"
       },
       "right": {
@@ -41805,7 +41857,7 @@
         "rule_type": "HOST",
         "value": "report.tencentmusic.com",
         "options": [],
-        "line_number": 722,
+        "line_number": 726,
         "raw": "DOMAIN,report.tencentmusic.com,reject"
       },
       "right": {
@@ -41831,7 +41883,7 @@
         "rule_type": "HOST",
         "value": "report.tv.kohesport.qq.com",
         "options": [],
-        "line_number": 723,
+        "line_number": 727,
         "raw": "DOMAIN,report.tv.kohesport.qq.com,reject"
       },
       "right": {
@@ -41857,7 +41909,7 @@
         "rule_type": "HOST",
         "value": "resolve.umeng.com",
         "options": [],
-        "line_number": 729,
+        "line_number": 733,
         "raw": "DOMAIN,resolve.umeng.com,reject"
       },
       "right": {
@@ -41883,7 +41935,7 @@
         "rule_type": "HOST",
         "value": "review.gdtimg.com",
         "options": [],
-        "line_number": 731,
+        "line_number": 735,
         "raw": "DOMAIN,review.gdtimg.com,reject"
       },
       "right": {
@@ -41909,7 +41961,7 @@
         "rule_type": "HOST",
         "value": "rpt.gdt.qq.com",
         "options": [],
-        "line_number": 737,
+        "line_number": 741,
         "raw": "DOMAIN,rpt.gdt.qq.com,reject"
       },
       "right": {
@@ -41935,7 +41987,7 @@
         "rule_type": "HOST",
         "value": "safebrowsing.urlsec.qq.com",
         "options": [],
-        "line_number": 747,
+        "line_number": 751,
         "raw": "DOMAIN,safebrowsing.urlsec.qq.com,reject"
       },
       "right": {
@@ -41961,7 +42013,7 @@
         "rule_type": "HOST",
         "value": "sdk-cache.video.ptqy.gitv.tv",
         "options": [],
-        "line_number": 753,
+        "line_number": 758,
         "raw": "DOMAIN,sdk-cache.video.ptqy.gitv.tv,reject"
       },
       "right": {
@@ -41987,7 +42039,7 @@
         "rule_type": "HOST",
         "value": "sdk.e.qq.com",
         "options": [],
-        "line_number": 762,
+        "line_number": 767,
         "raw": "DOMAIN,sdk.e.qq.com,reject"
       },
       "right": {
@@ -42013,7 +42065,7 @@
         "rule_type": "HOST",
         "value": "sdkapp.uve.weibo.com",
         "options": [],
-        "line_number": 769,
+        "line_number": 774,
         "raw": "DOMAIN,sdkapp.uve.weibo.com,reject"
       },
       "right": {
@@ -42039,7 +42091,7 @@
         "rule_type": "HOST",
         "value": "sdkconfig.ad.intl.xiaomi.com",
         "options": [],
-        "line_number": 772,
+        "line_number": 777,
         "raw": "DOMAIN,sdkconfig.ad.intl.xiaomi.com,reject"
       },
       "right": {
@@ -42065,7 +42117,7 @@
         "rule_type": "HOST",
         "value": "sdkconfig.ad.xiaomi.com",
         "options": [],
-        "line_number": 773,
+        "line_number": 778,
         "raw": "DOMAIN,sdkconfig.ad.xiaomi.com,reject"
       },
       "right": {
@@ -42091,7 +42143,7 @@
         "rule_type": "HOST",
         "value": "sdkconfig.video.qq.com",
         "options": [],
-        "line_number": 775,
+        "line_number": 780,
         "raw": "DOMAIN,sdkconfig.video.qq.com,reject"
       },
       "right": {
@@ -42117,7 +42169,7 @@
         "rule_type": "HOST",
         "value": "sdkreport.e.qq.com",
         "options": [],
-        "line_number": 778,
+        "line_number": 784,
         "raw": "DOMAIN,sdkreport.e.qq.com,reject"
       },
       "right": {
@@ -42143,7 +42195,7 @@
         "rule_type": "HOST",
         "value": "securemetrics.apple.com",
         "options": [],
-        "line_number": 785,
+        "line_number": 791,
         "raw": "DOMAIN,securemetrics.apple.com,reject"
       },
       "right": {
@@ -42169,7 +42221,7 @@
         "rule_type": "HOST",
         "value": "securepubads.g.doubleclick.net",
         "options": [],
-        "line_number": 786,
+        "line_number": 792,
         "raw": "DOMAIN,securepubads.g.doubleclick.net,reject"
       },
       "right": {
@@ -42195,7 +42247,7 @@
         "rule_type": "HOST",
         "value": "shouji.sogou.com",
         "options": [],
-        "line_number": 795,
+        "line_number": 802,
         "raw": "DOMAIN,shouji.sogou.com,reject"
       },
       "right": {
@@ -42221,7 +42273,7 @@
         "rule_type": "HOST",
         "value": "skdisplay.jd.com",
         "options": [],
-        "line_number": 797,
+        "line_number": 804,
         "raw": "DOMAIN,skdisplay.jd.com,reject"
       },
       "right": {
@@ -42247,7 +42299,7 @@
         "rule_type": "HOST",
         "value": "sngmta.qq.com",
         "options": [],
-        "line_number": 804,
+        "line_number": 811,
         "raw": "DOMAIN,sngmta.qq.com,reject"
       },
       "right": {
@@ -42273,7 +42325,7 @@
         "rule_type": "HOST",
         "value": "snowflake.qq.com",
         "options": [],
-        "line_number": 805,
+        "line_number": 812,
         "raw": "DOMAIN,snowflake.qq.com,reject"
       },
       "right": {
@@ -42299,7 +42351,7 @@
         "rule_type": "HOST",
         "value": "staging-notify.sec.miui.com",
         "options": [],
-        "line_number": 808,
+        "line_number": 815,
         "raw": "DOMAIN,staging-notify.sec.miui.com,reject"
       },
       "right": {
@@ -42325,7 +42377,7 @@
         "rule_type": "HOST",
         "value": "stat.y.qq.com",
         "options": [],
-        "line_number": 810,
+        "line_number": 817,
         "raw": "DOMAIN,stat.y.qq.com,reject"
       },
       "right": {
@@ -42351,7 +42403,7 @@
         "rule_type": "HOST",
         "value": "static-s.iqiyi.com",
         "options": [],
-        "line_number": 811,
+        "line_number": 818,
         "raw": "DOMAIN,static-s.iqiyi.com,reject"
       },
       "right": {
@@ -42377,7 +42429,7 @@
         "rule_type": "HOST",
         "value": "static.ads-twitter.com",
         "options": [],
-        "line_number": 812,
+        "line_number": 819,
         "raw": "DOMAIN,static.ads-twitter.com,reject"
       },
       "right": {
@@ -42403,7 +42455,7 @@
         "rule_type": "HOST",
         "value": "syh.zybang.com",
         "options": [],
-        "line_number": 823,
+        "line_number": 831,
         "raw": "DOMAIN,syh.zybang.com,reject"
       },
       "right": {
@@ -42429,7 +42481,7 @@
         "rule_type": "HOST",
         "value": "t-dsp.pinduoduo.com",
         "options": [],
-        "line_number": 826,
+        "line_number": 834,
         "raw": "DOMAIN,t-dsp.pinduoduo.com,reject"
       },
       "right": {
@@ -42455,7 +42507,7 @@
         "rule_type": "HOST",
         "value": "t.l.qq.com",
         "options": [],
-        "line_number": 828,
+        "line_number": 836,
         "raw": "DOMAIN,t.l.qq.com,reject"
       },
       "right": {
@@ -42481,7 +42533,7 @@
         "rule_type": "HOST",
         "value": "t.track.ad.xiaomi.com",
         "options": [],
-        "line_number": 830,
+        "line_number": 838,
         "raw": "DOMAIN,t.track.ad.xiaomi.com,reject"
       },
       "right": {
@@ -42507,7 +42559,7 @@
         "rule_type": "HOST",
         "value": "t1.a.market.xiaomi.com",
         "options": [],
-        "line_number": 832,
+        "line_number": 840,
         "raw": "DOMAIN,t1.a.market.xiaomi.com,reject"
       },
       "right": {
@@ -42533,7 +42585,7 @@
         "rule_type": "HOST",
         "value": "t2.a.market.xiaomi.com",
         "options": [],
-        "line_number": 834,
+        "line_number": 842,
         "raw": "DOMAIN,t2.a.market.xiaomi.com,reject"
       },
       "right": {
@@ -42559,7 +42611,7 @@
         "rule_type": "HOST",
         "value": "t3.a.market.xiaomi.com",
         "options": [],
-        "line_number": 836,
+        "line_number": 844,
         "raw": "DOMAIN,t3.a.market.xiaomi.com,reject"
       },
       "right": {
@@ -42585,7 +42637,7 @@
         "rule_type": "HOST",
         "value": "tangram.e.qq.com",
         "options": [],
-        "line_number": 839,
+        "line_number": 847,
         "raw": "DOMAIN,tangram.e.qq.com,reject"
       },
       "right": {
@@ -42611,7 +42663,7 @@
         "rule_type": "HOST",
         "value": "tdc.qq.com",
         "options": [],
-        "line_number": 841,
+        "line_number": 849,
         "raw": "DOMAIN,tdc.qq.com,reject"
       },
       "right": {
@@ -42637,7 +42689,7 @@
         "rule_type": "HOST",
         "value": "test.ad.xiaomi.com",
         "options": [],
-        "line_number": 847,
+        "line_number": 855,
         "raw": "DOMAIN,test.ad.xiaomi.com,reject"
       },
       "right": {
@@ -42663,7 +42715,7 @@
         "rule_type": "HOST",
         "value": "test.e.ad.xiaomi.com",
         "options": [],
-        "line_number": 848,
+        "line_number": 856,
         "raw": "DOMAIN,test.e.ad.xiaomi.com,reject"
       },
       "right": {
@@ -42689,7 +42741,7 @@
         "rule_type": "HOST",
         "value": "tj.b.qq.com",
         "options": [],
-        "line_number": 849,
+        "line_number": 857,
         "raw": "DOMAIN,tj.b.qq.com,reject"
       },
       "right": {
@@ -42715,7 +42767,7 @@
         "rule_type": "HOST",
         "value": "tj.video.qq.com",
         "options": [],
-        "line_number": 850,
+        "line_number": 858,
         "raw": "DOMAIN,tj.video.qq.com,reject"
       },
       "right": {
@@ -42741,7 +42793,7 @@
         "rule_type": "HOST",
         "value": "tmeadcomm.y.qq.com",
         "options": [],
-        "line_number": 854,
+        "line_number": 863,
         "raw": "DOMAIN,tmeadcomm.y.qq.com,reject"
       },
       "right": {
@@ -42767,7 +42819,7 @@
         "rule_type": "HOST",
         "value": "tmfmazu-wangka.m.qq.com",
         "options": [],
-        "line_number": 855,
+        "line_number": 864,
         "raw": "DOMAIN,tmfmazu-wangka.m.qq.com,reject"
       },
       "right": {
@@ -42793,7 +42845,7 @@
         "rule_type": "HOST",
         "value": "tmfmazu.m.qq.com",
         "options": [],
-        "line_number": 856,
+        "line_number": 865,
         "raw": "DOMAIN,tmfmazu.m.qq.com,reject"
       },
       "right": {
@@ -42819,7 +42871,7 @@
         "rule_type": "HOST",
         "value": "tmfsdk.m.qq.com",
         "options": [],
-        "line_number": 857,
+        "line_number": 866,
         "raw": "DOMAIN,tmfsdk.m.qq.com,reject"
       },
       "right": {
@@ -42845,7 +42897,7 @@
         "rule_type": "HOST",
         "value": "tmfsdktcpv4.m.qq.com",
         "options": [],
-        "line_number": 858,
+        "line_number": 867,
         "raw": "DOMAIN,tmfsdktcpv4.m.qq.com,reject"
       },
       "right": {
@@ -42871,7 +42923,7 @@
         "rule_type": "HOST",
         "value": "tpa-hcdn.iqiyi.com",
         "options": [],
-        "line_number": 872,
+        "line_number": 881,
         "raw": "DOMAIN,tpa-hcdn.iqiyi.com,reject"
       },
       "right": {
@@ -42897,7 +42949,7 @@
         "rule_type": "HOST",
         "value": "tpc.googlesyndication-cn.com",
         "options": [],
-        "line_number": 873,
+        "line_number": 882,
         "raw": "DOMAIN,tpc.googlesyndication-cn.com,reject"
       },
       "right": {
@@ -42923,7 +42975,7 @@
         "rule_type": "HOST",
         "value": "tpc.googlesyndication.com",
         "options": [],
-        "line_number": 874,
+        "line_number": 883,
         "raw": "DOMAIN,tpc.googlesyndication.com,reject"
       },
       "right": {
@@ -42949,7 +43001,7 @@
         "rule_type": "HOST",
         "value": "trace.qq.com",
         "options": [],
-        "line_number": 877,
+        "line_number": 886,
         "raw": "DOMAIN,trace.qq.com,reject"
       },
       "right": {
@@ -42975,7 +43027,7 @@
         "rule_type": "HOST",
         "value": "track.lc.quark.cn",
         "options": [],
-        "line_number": 881,
+        "line_number": 890,
         "raw": "DOMAIN,track.lc.quark.cn,reject"
       },
       "right": {
@@ -43001,7 +43053,7 @@
         "rule_type": "HOST",
         "value": "track.uc.cn",
         "options": [],
-        "line_number": 882,
+        "line_number": 891,
         "raw": "DOMAIN,track.uc.cn,reject"
       },
       "right": {
@@ -43027,7 +43079,7 @@
         "rule_type": "HOST",
         "value": "tracker.ai.xiaomi.com",
         "options": [],
-        "line_number": 884,
+        "line_number": 893,
         "raw": "DOMAIN,tracker.ai.xiaomi.com,reject"
       },
       "right": {
@@ -43079,7 +43131,7 @@
         "rule_type": "HOST",
         "value": "tracking.miui.com",
         "options": [],
-        "line_number": 887,
+        "line_number": 896,
         "raw": "DOMAIN,tracking.miui.com,reject"
       },
       "right": {
@@ -43105,7 +43157,7 @@
         "rule_type": "HOST",
         "value": "tracking.rus.miui.com",
         "options": [],
-        "line_number": 888,
+        "line_number": 897,
         "raw": "DOMAIN,tracking.rus.miui.com,reject"
       },
       "right": {
@@ -43131,7 +43183,7 @@
         "rule_type": "HOST",
         "value": "tz.sec.xiaomi.com",
         "options": [],
-        "line_number": 897,
+        "line_number": 907,
         "raw": "DOMAIN,tz.sec.xiaomi.com,reject"
       },
       "right": {
@@ -43157,7 +43209,7 @@
         "rule_type": "HOST",
         "value": "udc.yahoo.com",
         "options": [],
-        "line_number": 899,
+        "line_number": 909,
         "raw": "DOMAIN,udc.yahoo.com,reject"
       },
       "right": {
@@ -43183,7 +43235,7 @@
         "rule_type": "HOST",
         "value": "udcm.yahoo.com",
         "options": [],
-        "line_number": 900,
+        "line_number": 910,
         "raw": "DOMAIN,udcm.yahoo.com,reject"
       },
       "right": {
@@ -43209,7 +43261,7 @@
         "rule_type": "HOST",
         "value": "uedas.qidian.com",
         "options": [],
-        "line_number": 901,
+        "line_number": 911,
         "raw": "DOMAIN,uedas.qidian.com,reject"
       },
       "right": {
@@ -43235,7 +43287,7 @@
         "rule_type": "HOST",
         "value": "ulogs.umeng.com",
         "options": [],
-        "line_number": 905,
+        "line_number": 916,
         "raw": "DOMAIN,ulogs.umeng.com,reject"
       },
       "right": {
@@ -43261,7 +43313,7 @@
         "rule_type": "HOST",
         "value": "ulogs.umengcloud.com",
         "options": [],
-        "line_number": 906,
+        "line_number": 917,
         "raw": "DOMAIN,ulogs.umengcloud.com,reject"
       },
       "right": {
@@ -43287,7 +43339,7 @@
         "rule_type": "HOST",
         "value": "umengacs.m.taobao.com",
         "options": [],
-        "line_number": 907,
+        "line_number": 918,
         "raw": "DOMAIN,umengacs.m.taobao.com,reject"
       },
       "right": {
@@ -43313,7 +43365,7 @@
         "rule_type": "HOST",
         "value": "umengjmacs.m.taobao.com",
         "options": [],
-        "line_number": 908,
+        "line_number": 919,
         "raw": "DOMAIN,umengjmacs.m.taobao.com,reject"
       },
       "right": {
@@ -43339,7 +43391,7 @@
         "rule_type": "HOST",
         "value": "umini.shujupie.com",
         "options": [],
-        "line_number": 909,
+        "line_number": 920,
         "raw": "DOMAIN,umini.shujupie.com,reject"
       },
       "right": {
@@ -43365,7 +43417,7 @@
         "rule_type": "HOST",
         "value": "union-record.oss-cn-zhangjiakou.aliyuncs.com",
         "options": [],
-        "line_number": 911,
+        "line_number": 922,
         "raw": "DOMAIN,union-record.oss-cn-zhangjiakou.aliyuncs.com,reject"
       },
       "right": {
@@ -43389,9 +43441,35 @@
         "category": "reject",
         "policy": "reject",
         "rule_type": "HOST",
+        "value": "union.eff.qq.com",
+        "options": [],
+        "line_number": 923,
+        "raw": "DOMAIN,union.eff.qq.com,reject"
+      },
+      "right": {
+        "source_id": "blackmatrix-china-services-tencent",
+        "source_format": "quantumult-x",
+        "category": "china-services",
+        "policy": "direct",
+        "rule_type": "HOST-SUFFIX",
+        "value": "qq.com",
+        "options": [],
+        "line_number": 1053,
+        "raw": "HOST-SUFFIX,qq.com,Tencent"
+      }
+    },
+    {
+      "kind": "semantic-overlap",
+      "relation": "host-inside-host-suffix",
+      "left": {
+        "source_id": "awavenue-ads",
+        "source_format": "quantumult-x",
+        "category": "reject",
+        "policy": "reject",
+        "rule_type": "HOST",
         "value": "update.avlyun.sec.miui.com",
         "options": [],
-        "line_number": 914,
+        "line_number": 926,
         "raw": "DOMAIN,update.avlyun.sec.miui.com,reject"
       },
       "right": {
@@ -43417,7 +43495,7 @@
         "rule_type": "HOST",
         "value": "uranus.jd.com",
         "options": [],
-        "line_number": 918,
+        "line_number": 930,
         "raw": "DOMAIN,uranus.jd.com,reject"
       },
       "right": {
@@ -43443,7 +43521,7 @@
         "rule_type": "HOST",
         "value": "us.l.qq.com",
         "options": [],
-        "line_number": 919,
+        "line_number": 931,
         "raw": "DOMAIN,us.l.qq.com,reject"
       },
       "right": {
@@ -43469,7 +43547,7 @@
         "rule_type": "HOST",
         "value": "utoken.umeng.com",
         "options": [],
-        "line_number": 921,
+        "line_number": 933,
         "raw": "DOMAIN,utoken.umeng.com,reject"
       },
       "right": {
@@ -43493,9 +43571,35 @@
         "category": "reject",
         "policy": "reject",
         "rule_type": "HOST",
+        "value": "v.gdt.qq.com",
+        "options": [],
+        "line_number": 937,
+        "raw": "DOMAIN,v.gdt.qq.com,reject"
+      },
+      "right": {
+        "source_id": "blackmatrix-china-services-tencent",
+        "source_format": "quantumult-x",
+        "category": "china-services",
+        "policy": "direct",
+        "rule_type": "HOST-SUFFIX",
+        "value": "qq.com",
+        "options": [],
+        "line_number": 1053,
+        "raw": "HOST-SUFFIX,qq.com,Tencent"
+      }
+    },
+    {
+      "kind": "semantic-overlap",
+      "relation": "host-inside-host-suffix",
+      "left": {
+        "source_id": "awavenue-ads",
+        "source_format": "quantumult-x",
+        "category": "reject",
+        "policy": "reject",
+        "rule_type": "HOST",
         "value": "v2.gdt.qq.com",
         "options": [],
-        "line_number": 928,
+        "line_number": 941,
         "raw": "DOMAIN,v2.gdt.qq.com,reject"
       },
       "right": {
@@ -43521,7 +43625,7 @@
         "rule_type": "HOST",
         "value": "v2mi.gdt.qq.com",
         "options": [],
-        "line_number": 930,
+        "line_number": 943,
         "raw": "DOMAIN,v2mi.gdt.qq.com,reject"
       },
       "right": {
@@ -43547,8 +43651,34 @@
         "rule_type": "HOST",
         "value": "v3.gdt.qq.com",
         "options": [],
-        "line_number": 932,
+        "line_number": 945,
         "raw": "DOMAIN,v3.gdt.qq.com,reject"
+      },
+      "right": {
+        "source_id": "blackmatrix-china-services-tencent",
+        "source_format": "quantumult-x",
+        "category": "china-services",
+        "policy": "direct",
+        "rule_type": "HOST-SUFFIX",
+        "value": "qq.com",
+        "options": [],
+        "line_number": 1053,
+        "raw": "HOST-SUFFIX,qq.com,Tencent"
+      }
+    },
+    {
+      "kind": "semantic-overlap",
+      "relation": "host-inside-host-suffix",
+      "left": {
+        "source_id": "awavenue-ads",
+        "source_format": "quantumult-x",
+        "category": "reject",
+        "policy": "reject",
+        "rule_type": "HOST",
+        "value": "v3mi.gdt.qq.com",
+        "options": [],
+        "line_number": 946,
+        "raw": "DOMAIN,v3mi.gdt.qq.com,reject"
       },
       "right": {
         "source_id": "blackmatrix-china-services-tencent",
@@ -43573,7 +43703,7 @@
         "rule_type": "HOST",
         "value": "vd6.l.qq.com",
         "options": [],
-        "line_number": 933,
+        "line_number": 947,
         "raw": "DOMAIN,vd6.l.qq.com,reject"
       },
       "right": {
@@ -43599,7 +43729,7 @@
         "rule_type": "HOST",
         "value": "video-ad.sm.cn",
         "options": [],
-        "line_number": 935,
+        "line_number": 949,
         "raw": "DOMAIN,video-ad.sm.cn,reject"
       },
       "right": {
@@ -43625,7 +43755,7 @@
         "rule_type": "HOST",
         "value": "video-dsp.pddpic.com",
         "options": [],
-        "line_number": 936,
+        "line_number": 950,
         "raw": "DOMAIN,video-dsp.pddpic.com,reject"
       },
       "right": {
@@ -43651,7 +43781,7 @@
         "rule_type": "HOST",
         "value": "video.dispatch.tc.qq.com",
         "options": [],
-        "line_number": 937,
+        "line_number": 951,
         "raw": "DOMAIN,video.dispatch.tc.qq.com,reject"
       },
       "right": {
@@ -43677,7 +43807,7 @@
         "rule_type": "HOST",
         "value": "video.market.xiaomi.com",
         "options": [],
-        "line_number": 938,
+        "line_number": 952,
         "raw": "DOMAIN,video.market.xiaomi.com,reject"
       },
       "right": {
@@ -43703,7 +43833,7 @@
         "rule_type": "HOST",
         "value": "vlive.qqvideo.tc.qq.com",
         "options": [],
-        "line_number": 942,
+        "line_number": 956,
         "raw": "DOMAIN,vlive.qqvideo.tc.qq.com,reject"
       },
       "right": {
@@ -43729,7 +43859,7 @@
         "rule_type": "HOST",
         "value": "w.l.qq.com",
         "options": [],
-        "line_number": 945,
+        "line_number": 959,
         "raw": "DOMAIN,w.l.qq.com,reject"
       },
       "right": {
@@ -43755,7 +43885,7 @@
         "rule_type": "HOST",
         "value": "watson.microsoft.com",
         "options": [],
-        "line_number": 949,
+        "line_number": 963,
         "raw": "DOMAIN,watson.microsoft.com,reject"
       },
       "right": {
@@ -43781,7 +43911,7 @@
         "rule_type": "HOST",
         "value": "watson.telemetry.microsoft.com",
         "options": [],
-        "line_number": 950,
+        "line_number": 964,
         "raw": "DOMAIN,watson.telemetry.microsoft.com,reject"
       },
       "right": {
@@ -43807,7 +43937,7 @@
         "rule_type": "HOST",
         "value": "wcp.taobao.com",
         "options": [],
-        "line_number": 951,
+        "line_number": 965,
         "raw": "DOMAIN,wcp.taobao.com,reject"
       },
       "right": {
@@ -43833,7 +43963,7 @@
         "rule_type": "HOST",
         "value": "weather-analytics-events.apple.com",
         "options": [],
-        "line_number": 952,
+        "line_number": 966,
         "raw": "DOMAIN,weather-analytics-events.apple.com,reject"
       },
       "right": {
@@ -43859,7 +43989,7 @@
         "rule_type": "HOST",
         "value": "weather-analytics-events.apple.com",
         "options": [],
-        "line_number": 952,
+        "line_number": 966,
         "raw": "DOMAIN,weather-analytics-events.apple.com,reject"
       },
       "right": {
@@ -43885,7 +44015,7 @@
         "rule_type": "HOST",
         "value": "win.gdt.qq.com",
         "options": [],
-        "line_number": 959,
+        "line_number": 973,
         "raw": "DOMAIN,win.gdt.qq.com,reject"
       },
       "right": {
@@ -43911,7 +44041,7 @@
         "rule_type": "HOST",
         "value": "wn.x.jd.com",
         "options": [],
-        "line_number": 960,
+        "line_number": 974,
         "raw": "DOMAIN,wn.x.jd.com,reject"
       },
       "right": {
@@ -43937,7 +44067,7 @@
         "rule_type": "HOST",
         "value": "ws-keyboard.shouji.sogou.com",
         "options": [],
-        "line_number": 961,
+        "line_number": 975,
         "raw": "DOMAIN,ws-keyboard.shouji.sogou.com,reject"
       },
       "right": {
@@ -43963,7 +44093,7 @@
         "rule_type": "HOST",
         "value": "ws.sj.qq.com",
         "options": [],
-        "line_number": 962,
+        "line_number": 976,
         "raw": "DOMAIN,ws.sj.qq.com,reject"
       },
       "right": {
@@ -43989,7 +44119,7 @@
         "rule_type": "HOST",
         "value": "wxa.wxs.qq.com",
         "options": [],
-        "line_number": 966,
+        "line_number": 980,
         "raw": "DOMAIN,wxa.wxs.qq.com,reject"
       },
       "right": {
@@ -44015,7 +44145,7 @@
         "rule_type": "HOST",
         "value": "wxa.wxs.qq.com",
         "options": [],
-        "line_number": 966,
+        "line_number": 980,
         "raw": "DOMAIN,wxa.wxs.qq.com,reject"
       },
       "right": {
@@ -44041,7 +44171,7 @@
         "rule_type": "HOST",
         "value": "wxaintpcos.wxqcloud.qq.com.cn",
         "options": [],
-        "line_number": 967,
+        "line_number": 981,
         "raw": "DOMAIN,wxaintpcos.wxqcloud.qq.com.cn,reject"
       },
       "right": {
@@ -44067,7 +44197,7 @@
         "rule_type": "HOST",
         "value": "wximg.wxs.qq.com",
         "options": [],
-        "line_number": 968,
+        "line_number": 982,
         "raw": "DOMAIN,wximg.wxs.qq.com,reject"
       },
       "right": {
@@ -44093,7 +44223,7 @@
         "rule_type": "HOST",
         "value": "wximg.wxs.qq.com",
         "options": [],
-        "line_number": 968,
+        "line_number": 982,
         "raw": "DOMAIN,wximg.wxs.qq.com,reject"
       },
       "right": {
@@ -44119,7 +44249,7 @@
         "rule_type": "HOST",
         "value": "wxsmw.wxs.qq.com",
         "options": [],
-        "line_number": 969,
+        "line_number": 983,
         "raw": "DOMAIN,wxsmw.wxs.qq.com,reject"
       },
       "right": {
@@ -44145,7 +44275,7 @@
         "rule_type": "HOST",
         "value": "wxsmw.wxs.qq.com",
         "options": [],
-        "line_number": 969,
+        "line_number": 983,
         "raw": "DOMAIN,wxsmw.wxs.qq.com,reject"
       },
       "right": {
@@ -44171,7 +44301,7 @@
         "rule_type": "HOST",
         "value": "wxsnsad.tc.qq.com",
         "options": [],
-        "line_number": 970,
+        "line_number": 984,
         "raw": "DOMAIN,wxsnsad.tc.qq.com,reject"
       },
       "right": {
@@ -44197,7 +44327,7 @@
         "rule_type": "HOST",
         "value": "wxsnsdy.tc.qq.com",
         "options": [],
-        "line_number": 971,
+        "line_number": 985,
         "raw": "DOMAIN,wxsnsdy.tc.qq.com,reject"
       },
       "right": {
@@ -44223,7 +44353,7 @@
         "rule_type": "HOST",
         "value": "wxsnsdy.wxs.qq.com",
         "options": [],
-        "line_number": 972,
+        "line_number": 986,
         "raw": "DOMAIN,wxsnsdy.wxs.qq.com,reject"
       },
       "right": {
@@ -44249,7 +44379,7 @@
         "rule_type": "HOST",
         "value": "wxsnsdy.wxs.qq.com",
         "options": [],
-        "line_number": 972,
+        "line_number": 986,
         "raw": "DOMAIN,wxsnsdy.wxs.qq.com,reject"
       },
       "right": {
@@ -44275,7 +44405,7 @@
         "rule_type": "HOST",
         "value": "wxsnsdythumb.wxs.qq.com",
         "options": [],
-        "line_number": 973,
+        "line_number": 987,
         "raw": "DOMAIN,wxsnsdythumb.wxs.qq.com,reject"
       },
       "right": {
@@ -44301,7 +44431,7 @@
         "rule_type": "HOST",
         "value": "wxsnsdythumb.wxs.qq.com",
         "options": [],
-        "line_number": 973,
+        "line_number": 987,
         "raw": "DOMAIN,wxsnsdythumb.wxs.qq.com,reject"
       },
       "right": {
@@ -44327,7 +44457,7 @@
         "rule_type": "HOST",
         "value": "xc.gdt.qq.com",
         "options": [],
-        "line_number": 975,
+        "line_number": 989,
         "raw": "DOMAIN,xc.gdt.qq.com,reject"
       },
       "right": {
@@ -44353,7 +44483,7 @@
         "rule_type": "HOST",
         "value": "xlog.jd.com",
         "options": [],
-        "line_number": 978,
+        "line_number": 992,
         "raw": "DOMAIN,xlog.jd.com,reject"
       },
       "right": {
@@ -44379,7 +44509,7 @@
         "rule_type": "HOST",
         "value": "yk-ssp.ad.youku.com",
         "options": [],
-        "line_number": 983,
+        "line_number": 997,
         "raw": "DOMAIN,yk-ssp.ad.youku.com,reject"
       },
       "right": {
@@ -44405,7 +44535,7 @@
         "rule_type": "HOST",
         "value": "ykad-gateway.youku.com",
         "options": [],
-        "line_number": 986,
+        "line_number": 1000,
         "raw": "DOMAIN,ykad-gateway.youku.com,reject"
       },
       "right": {
@@ -44431,7 +44561,7 @@
         "rule_type": "HOST",
         "value": "yumao.puata.info",
         "options": [],
-        "line_number": 988,
+        "line_number": 1002,
         "raw": "DOMAIN,yumao.puata.info,reject"
       },
       "right": {
@@ -44457,7 +44587,7 @@
         "rule_type": "HOST",
         "value": "zeus.ad.xiaomi.com",
         "options": [],
-        "line_number": 989,
+        "line_number": 1003,
         "raw": "DOMAIN,zeus.ad.xiaomi.com,reject"
       },
       "right": {
@@ -44483,7 +44613,7 @@
         "rule_type": "HOST",
         "value": "zhihu-web-analytics.zhihu.com",
         "options": [],
-        "line_number": 990,
+        "line_number": 1004,
         "raw": "DOMAIN,zhihu-web-analytics.zhihu.com,reject"
       },
       "right": {
@@ -57249,7 +57379,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "a.market.xiaomi.com",
         "options": [],
-        "line_number": 994,
+        "line_number": 1008,
         "raw": "DOMAIN-SUFFIX,a.market.xiaomi.com,reject"
       },
       "right": {
@@ -62434,7 +62564,7 @@
         "rule_type": "HOST",
         "value": "heads-ak.spotify.com.edgesuite.net",
         "options": [],
-        "line_number": 458,
+        "line_number": 461,
         "raw": "DOMAIN,heads-ak.spotify.com.edgesuite.net,reject"
       }
     },
@@ -62460,7 +62590,7 @@
         "rule_type": "HOST",
         "value": "heads-fa.spotify.com",
         "options": [],
-        "line_number": 459,
+        "line_number": 462,
         "raw": "DOMAIN,heads-fa.spotify.com,reject"
       }
     },
@@ -63994,7 +64124,7 @@
         "rule_type": "HOST",
         "value": "ads-api.twitter.com",
         "options": [],
-        "line_number": 106,
+        "line_number": 107,
         "raw": "DOMAIN,ads-api.twitter.com,reject"
       }
     },
@@ -64020,7 +64150,7 @@
         "rule_type": "HOST",
         "value": "static.ads-twitter.com",
         "options": [],
-        "line_number": 812,
+        "line_number": 819,
         "raw": "DOMAIN,static.ads-twitter.com,reject"
       }
     },
@@ -64046,7 +64176,7 @@
         "rule_type": "HOST",
         "value": "an.facebook.com",
         "options": [],
-        "line_number": 222,
+        "line_number": 223,
         "raw": "DOMAIN,an.facebook.com,reject"
       }
     },
@@ -64488,7 +64618,7 @@
         "rule_type": "HOST",
         "value": "ads.google.cn",
         "options": [],
-        "line_number": 121,
+        "line_number": 122,
         "raw": "DOMAIN,ads.google.cn,reject"
       }
     },
@@ -64514,7 +64644,7 @@
         "rule_type": "HOST",
         "value": "adsense.google.cn",
         "options": [],
-        "line_number": 150,
+        "line_number": 151,
         "raw": "DOMAIN,adsense.google.cn,reject"
       }
     },
@@ -64540,7 +64670,7 @@
         "rule_type": "HOST",
         "value": "adservice.google.com",
         "options": [],
-        "line_number": 152,
+        "line_number": 153,
         "raw": "DOMAIN,adservice.google.com,reject"
       }
     },
@@ -64566,7 +64696,7 @@
         "rule_type": "HOST",
         "value": "afs.googlesyndication.com",
         "options": [],
-        "line_number": 209,
+        "line_number": 210,
         "raw": "DOMAIN,afs.googlesyndication.com,reject"
       }
     },
@@ -64592,7 +64722,7 @@
         "rule_type": "HOST",
         "value": "click.googleanalytics.com",
         "options": [],
-        "line_number": 344,
+        "line_number": 347,
         "raw": "DOMAIN,click.googleanalytics.com,reject"
       }
     },
@@ -64618,7 +64748,7 @@
         "rule_type": "HOST",
         "value": "crashlyticsreports-pa.googleapis.com",
         "options": [],
-        "line_number": 368,
+        "line_number": 371,
         "raw": "DOMAIN,crashlyticsreports-pa.googleapis.com,reject"
       }
     },
@@ -64644,7 +64774,7 @@
         "rule_type": "HOST",
         "value": "firebaselogging-pa.googleapis.com",
         "options": [],
-        "line_number": 418,
+        "line_number": 421,
         "raw": "DOMAIN,firebaselogging-pa.googleapis.com,reject"
       }
     },
@@ -64670,7 +64800,7 @@
         "rule_type": "HOST",
         "value": "google-analytics.com",
         "options": [],
-        "line_number": 438,
+        "line_number": 441,
         "raw": "DOMAIN,google-analytics.com,reject"
       }
     },
@@ -64696,7 +64826,7 @@
         "rule_type": "HOST",
         "value": "googleads.g.doubleclick-cn.net",
         "options": [],
-        "line_number": 439,
+        "line_number": 442,
         "raw": "DOMAIN,googleads.g.doubleclick-cn.net,reject"
       }
     },
@@ -64722,7 +64852,7 @@
         "rule_type": "HOST",
         "value": "googleads.g.doubleclick.net",
         "options": [],
-        "line_number": 440,
+        "line_number": 443,
         "raw": "DOMAIN,googleads.g.doubleclick.net,reject"
       }
     },
@@ -64748,7 +64878,7 @@
         "rule_type": "HOST",
         "value": "googleadservices-cn.com",
         "options": [],
-        "line_number": 441,
+        "line_number": 444,
         "raw": "DOMAIN,googleadservices-cn.com,reject"
       }
     },
@@ -64774,7 +64904,7 @@
         "rule_type": "HOST",
         "value": "googleadservices.com",
         "options": [],
-        "line_number": 442,
+        "line_number": 445,
         "raw": "DOMAIN,googleadservices.com,reject"
       }
     },
@@ -64800,7 +64930,7 @@
         "rule_type": "HOST",
         "value": "googletagservices-cn.com",
         "options": [],
-        "line_number": 443,
+        "line_number": 446,
         "raw": "DOMAIN,googletagservices-cn.com,reject"
       }
     },
@@ -64826,7 +64956,7 @@
         "rule_type": "HOST",
         "value": "lh3.googleadsserving.cn",
         "options": [],
-        "line_number": 539,
+        "line_number": 542,
         "raw": "DOMAIN,lh3.googleadsserving.cn,reject"
       }
     },
@@ -64852,7 +64982,7 @@
         "rule_type": "HOST",
         "value": "ogads-pa.clients6.google.com",
         "options": [],
-        "line_number": 654,
+        "line_number": 657,
         "raw": "DOMAIN,ogads-pa.clients6.google.com,reject"
       }
     },
@@ -64878,7 +65008,7 @@
         "rule_type": "HOST",
         "value": "pagead2.googleadservices.com",
         "options": [],
-        "line_number": 686,
+        "line_number": 689,
         "raw": "DOMAIN,pagead2.googleadservices.com,reject"
       }
     },
@@ -64904,7 +65034,7 @@
         "rule_type": "HOST",
         "value": "pagead2.googlesyndication.com",
         "options": [],
-        "line_number": 687,
+        "line_number": 690,
         "raw": "DOMAIN,pagead2.googlesyndication.com,reject"
       }
     },
@@ -64930,7 +65060,7 @@
         "rule_type": "HOST",
         "value": "tpc.googlesyndication-cn.com",
         "options": [],
-        "line_number": 873,
+        "line_number": 882,
         "raw": "DOMAIN,tpc.googlesyndication-cn.com,reject"
       }
     },
@@ -64956,7 +65086,7 @@
         "rule_type": "HOST",
         "value": "tpc.googlesyndication.com",
         "options": [],
-        "line_number": 874,
+        "line_number": 883,
         "raw": "DOMAIN,tpc.googlesyndication.com,reject"
       }
     },
@@ -67452,7 +67582,7 @@
         "rule_type": "HOST",
         "value": "mobile.events.data.microsoft.com",
         "options": [],
-        "line_number": 623,
+        "line_number": 626,
         "raw": "DOMAIN,mobile.events.data.microsoft.com,reject"
       }
     },
@@ -67478,7 +67608,7 @@
         "rule_type": "HOST",
         "value": "watson.microsoft.com",
         "options": [],
-        "line_number": 949,
+        "line_number": 963,
         "raw": "DOMAIN,watson.microsoft.com,reject"
       }
     },
@@ -67504,7 +67634,7 @@
         "rule_type": "HOST",
         "value": "watson.telemetry.microsoft.com",
         "options": [],
-        "line_number": 950,
+        "line_number": 964,
         "raw": "DOMAIN,watson.telemetry.microsoft.com,reject"
       }
     },
@@ -68804,7 +68934,7 @@
         "rule_type": "HOST",
         "value": "heads-ak.spotify.com.edgesuite.net",
         "options": [],
-        "line_number": 458,
+        "line_number": 461,
         "raw": "DOMAIN,heads-ak.spotify.com.edgesuite.net,reject"
       }
     },
@@ -68830,7 +68960,7 @@
         "rule_type": "HOST",
         "value": "heads-fa.spotify.com",
         "options": [],
-        "line_number": 459,
+        "line_number": 462,
         "raw": "DOMAIN,heads-fa.spotify.com,reject"
       }
     },
@@ -69298,7 +69428,7 @@
         "rule_type": "HOST",
         "value": "biz.weibo.com",
         "options": [],
-        "line_number": 305,
+        "line_number": 306,
         "raw": "DOMAIN,biz.weibo.com,reject"
       }
     },
@@ -69324,7 +69454,7 @@
         "rule_type": "HOST",
         "value": "datacollection.uve.weibo.com",
         "options": [],
-        "line_number": 379,
+        "line_number": 382,
         "raw": "DOMAIN,datacollection.uve.weibo.com,reject"
       }
     },
@@ -69350,7 +69480,7 @@
         "rule_type": "HOST",
         "value": "gw5.push.mcp.weibo.cn",
         "options": [],
-        "line_number": 450,
+        "line_number": 453,
         "raw": "DOMAIN,gw5.push.mcp.weibo.cn,reject"
       }
     },
@@ -69376,7 +69506,7 @@
         "rule_type": "HOST",
         "value": "gw6.push.mcp.weibo.cn",
         "options": [],
-        "line_number": 451,
+        "line_number": 454,
         "raw": "DOMAIN,gw6.push.mcp.weibo.cn,reject"
       }
     },
@@ -69402,7 +69532,7 @@
         "rule_type": "HOST",
         "value": "huodong.weibo.cn",
         "options": [],
-        "line_number": 473,
+        "line_number": 476,
         "raw": "DOMAIN,huodong.weibo.cn,reject"
       }
     },
@@ -69428,7 +69558,7 @@
         "rule_type": "HOST",
         "value": "sdkapp.uve.weibo.com",
         "options": [],
-        "line_number": 769,
+        "line_number": 774,
         "raw": "DOMAIN,sdkapp.uve.weibo.com,reject"
       }
     },
@@ -69480,7 +69610,7 @@
         "rule_type": "HOST",
         "value": "ifacelog.iqiyi.com",
         "options": [],
-        "line_number": 490,
+        "line_number": 493,
         "raw": "DOMAIN,ifacelog.iqiyi.com,reject"
       }
     },
@@ -69506,7 +69636,7 @@
         "rule_type": "HOST",
         "value": "mbdlog.iqiyi.com",
         "options": [],
-        "line_number": 602,
+        "line_number": 605,
         "raw": "DOMAIN,mbdlog.iqiyi.com,reject"
       }
     },
@@ -69532,7 +69662,7 @@
         "rule_type": "HOST",
         "value": "static-s.iqiyi.com",
         "options": [],
-        "line_number": 811,
+        "line_number": 818,
         "raw": "DOMAIN,static-s.iqiyi.com,reject"
       }
     },
@@ -69558,7 +69688,7 @@
         "rule_type": "HOST",
         "value": "tpa-hcdn.iqiyi.com",
         "options": [],
-        "line_number": 872,
+        "line_number": 881,
         "raw": "DOMAIN,tpa-hcdn.iqiyi.com,reject"
       }
     },
@@ -69896,7 +70026,7 @@
         "rule_type": "HOST",
         "value": "api-adservices.apple.com",
         "options": [],
-        "line_number": 254,
+        "line_number": 255,
         "raw": "DOMAIN,api-adservices.apple.com,reject"
       }
     },
@@ -70052,7 +70182,7 @@
         "rule_type": "HOST",
         "value": "grs.hicloud.com",
         "options": [],
-        "line_number": 447,
+        "line_number": 450,
         "raw": "DOMAIN,grs.hicloud.com,reject"
       }
     },
@@ -70078,7 +70208,7 @@
         "rule_type": "HOST",
         "value": "logbak.hicloud.com",
         "options": [],
-        "line_number": 581,
+        "line_number": 584,
         "raw": "DOMAIN,logbak.hicloud.com,reject"
       }
     },
@@ -70104,7 +70234,7 @@
         "rule_type": "HOST",
         "value": "logservice.hicloud.com",
         "options": [],
-        "line_number": 586,
+        "line_number": 589,
         "raw": "DOMAIN,logservice.hicloud.com,reject"
       }
     },
@@ -70130,7 +70260,7 @@
         "rule_type": "HOST",
         "value": "logservice1.hicloud.com",
         "options": [],
-        "line_number": 587,
+        "line_number": 590,
         "raw": "DOMAIN,logservice1.hicloud.com,reject"
       }
     },
@@ -70156,7 +70286,7 @@
         "rule_type": "HOST",
         "value": "metrics.data.hicloud.com",
         "options": [],
-        "line_number": 604,
+        "line_number": 607,
         "raw": "DOMAIN,metrics.data.hicloud.com,reject"
       }
     },
@@ -70182,7 +70312,7 @@
         "rule_type": "HOST",
         "value": "metrics.icloud.com",
         "options": [],
-        "line_number": 605,
+        "line_number": 608,
         "raw": "DOMAIN,metrics.icloud.com,reject"
       }
     },
@@ -70208,7 +70338,7 @@
         "rule_type": "HOST",
         "value": "metrics2.data.hicloud.com",
         "options": [],
-        "line_number": 607,
+        "line_number": 610,
         "raw": "DOMAIN,metrics2.data.hicloud.com,reject"
       }
     },
@@ -70234,7 +70364,7 @@
         "rule_type": "HOST-SUFFIX",
         "value": "data.hicloud.com",
         "options": [],
-        "line_number": 999,
+        "line_number": 1013,
         "raw": "DOMAIN-SUFFIX,data.hicloud.com,reject"
       }
     },
@@ -72184,7 +72314,7 @@
         "rule_type": "HOST",
         "value": "ads.google.cn",
         "options": [],
-        "line_number": 121,
+        "line_number": 122,
         "raw": "DOMAIN,ads.google.cn,reject"
       }
     },
@@ -72210,7 +72340,7 @@
         "rule_type": "HOST",
         "value": "adsense.google.cn",
         "options": [],
-        "line_number": 150,
+        "line_number": 151,
         "raw": "DOMAIN,adsense.google.cn,reject"
       }
     },
@@ -72236,7 +72366,7 @@
         "rule_type": "HOST",
         "value": "adservice.google.com",
         "options": [],
-        "line_number": 152,
+        "line_number": 153,
         "raw": "DOMAIN,adservice.google.com,reject"
       }
     },
@@ -72262,7 +72392,7 @@
         "rule_type": "HOST",
         "value": "afs.googlesyndication.com",
         "options": [],
-        "line_number": 209,
+        "line_number": 210,
         "raw": "DOMAIN,afs.googlesyndication.com,reject"
       }
     },
@@ -72288,7 +72418,7 @@
         "rule_type": "HOST",
         "value": "click.googleanalytics.com",
         "options": [],
-        "line_number": 344,
+        "line_number": 347,
         "raw": "DOMAIN,click.googleanalytics.com,reject"
       }
     },
@@ -72314,7 +72444,7 @@
         "rule_type": "HOST",
         "value": "crashlyticsreports-pa.googleapis.com",
         "options": [],
-        "line_number": 368,
+        "line_number": 371,
         "raw": "DOMAIN,crashlyticsreports-pa.googleapis.com,reject"
       }
     },
@@ -72340,7 +72470,7 @@
         "rule_type": "HOST",
         "value": "firebaselogging-pa.googleapis.com",
         "options": [],
-        "line_number": 418,
+        "line_number": 421,
         "raw": "DOMAIN,firebaselogging-pa.googleapis.com,reject"
       }
     },
@@ -72366,7 +72496,7 @@
         "rule_type": "HOST",
         "value": "google-analytics.com",
         "options": [],
-        "line_number": 438,
+        "line_number": 441,
         "raw": "DOMAIN,google-analytics.com,reject"
       }
     },
@@ -72392,7 +72522,7 @@
         "rule_type": "HOST",
         "value": "googleads.g.doubleclick-cn.net",
         "options": [],
-        "line_number": 439,
+        "line_number": 442,
         "raw": "DOMAIN,googleads.g.doubleclick-cn.net,reject"
       }
     },
@@ -72418,7 +72548,7 @@
         "rule_type": "HOST",
         "value": "googleads.g.doubleclick.net",
         "options": [],
-        "line_number": 440,
+        "line_number": 443,
         "raw": "DOMAIN,googleads.g.doubleclick.net,reject"
       }
     },
@@ -72444,7 +72574,7 @@
         "rule_type": "HOST",
         "value": "googleadservices-cn.com",
         "options": [],
-        "line_number": 441,
+        "line_number": 444,
         "raw": "DOMAIN,googleadservices-cn.com,reject"
       }
     },
@@ -72470,7 +72600,7 @@
         "rule_type": "HOST",
         "value": "googleadservices.com",
         "options": [],
-        "line_number": 442,
+        "line_number": 445,
         "raw": "DOMAIN,googleadservices.com,reject"
       }
     },
@@ -72496,7 +72626,7 @@
         "rule_type": "HOST",
         "value": "googletagservices-cn.com",
         "options": [],
-        "line_number": 443,
+        "line_number": 446,
         "raw": "DOMAIN,googletagservices-cn.com,reject"
       }
     },
@@ -72522,7 +72652,7 @@
         "rule_type": "HOST",
         "value": "lh3.googleadsserving.cn",
         "options": [],
-        "line_number": 539,
+        "line_number": 542,
         "raw": "DOMAIN,lh3.googleadsserving.cn,reject"
       }
     },
@@ -72548,7 +72678,7 @@
         "rule_type": "HOST",
         "value": "ogads-pa.clients6.google.com",
         "options": [],
-        "line_number": 654,
+        "line_number": 657,
         "raw": "DOMAIN,ogads-pa.clients6.google.com,reject"
       }
     },
@@ -72574,7 +72704,7 @@
         "rule_type": "HOST",
         "value": "pagead2.googleadservices.com",
         "options": [],
-        "line_number": 686,
+        "line_number": 689,
         "raw": "DOMAIN,pagead2.googleadservices.com,reject"
       }
     },
@@ -72600,7 +72730,7 @@
         "rule_type": "HOST",
         "value": "pagead2.googlesyndication.com",
         "options": [],
-        "line_number": 687,
+        "line_number": 690,
         "raw": "DOMAIN,pagead2.googlesyndication.com,reject"
       }
     },
@@ -72626,7 +72756,7 @@
         "rule_type": "HOST",
         "value": "tpc.googlesyndication-cn.com",
         "options": [],
-        "line_number": 873,
+        "line_number": 882,
         "raw": "DOMAIN,tpc.googlesyndication-cn.com,reject"
       }
     },
@@ -72652,7 +72782,7 @@
         "rule_type": "HOST",
         "value": "tpc.googlesyndication.com",
         "options": [],
-        "line_number": 874,
+        "line_number": 883,
         "raw": "DOMAIN,tpc.googlesyndication.com,reject"
       }
     },
@@ -89578,7 +89708,7 @@
         "rule_type": "HOST",
         "value": "an.facebook.com",
         "options": [],
-        "line_number": 222,
+        "line_number": 223,
         "raw": "DOMAIN,an.facebook.com,reject"
       }
     },
@@ -89656,7 +89786,7 @@
         "rule_type": "HOST",
         "value": "analytics.pinterest.com",
         "options": [],
-        "line_number": 228,
+        "line_number": 229,
         "raw": "DOMAIN,analytics.pinterest.com,reject"
       }
     },
@@ -89682,7 +89812,7 @@
         "rule_type": "HOST",
         "value": "log.pinterest.com",
         "options": [],
-        "line_number": 572,
+        "line_number": 575,
         "raw": "DOMAIN,log.pinterest.com,reject"
       }
     },
@@ -89708,7 +89838,7 @@
         "rule_type": "HOST",
         "value": "widgets.pinterest.com",
         "options": [],
-        "line_number": 957,
+        "line_number": 971,
         "raw": "DOMAIN,widgets.pinterest.com,reject"
       }
     },
@@ -90969,12 +91099,12 @@
       "value": "edgesuite.net"
     }
   ],
-  "conflict_free_rule_count": 12521,
-  "resolved_rule_count": 14180,
+  "conflict_free_rule_count": 12532,
+  "resolved_rule_count": 14194,
   "resolution": {
-    "resolved_rule_count": 14180,
+    "resolved_rule_count": 14194,
     "rejected_rule_count": 374,
-    "resolved_conflict_count": 2603,
+    "resolved_conflict_count": 2608,
     "blackmatrix_preferred_conflict_count": 0,
     "source_preferred_conflict_count": 0,
     "direct_preferred_conflict_count": 0,
@@ -90984,7 +91114,7 @@
     "protective_reject_conflict_count": 29,
     "fallback_conflict_count": 0,
     "priority_override_rule_count": 84,
-    "ordered_overlap_count": 2219,
+    "ordered_overlap_count": 2224,
     "unresolved_conflict_count": 0,
     "decisions": [
       {
@@ -102295,6 +102425,26 @@
           "source_id": "awavenue-ads",
           "category": "reject",
           "rule_type": "HOST",
+          "value": "c.gdt.qq.com",
+          "policy": "reject"
+        },
+        "loser": {
+          "source_id": "blackmatrix-china-services-tencent",
+          "category": "china-services",
+          "rule_type": "HOST-SUFFIX",
+          "value": "qq.com",
+          "policy": "direct"
+        },
+        "reason": "Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules."
+      },
+      {
+        "kind": "semantic-overlap",
+        "relation": "host-inside-host-suffix",
+        "decision": "ordered-overlap",
+        "winner": {
+          "source_id": "awavenue-ads",
+          "category": "reject",
+          "rule_type": "HOST",
           "value": "c.gj.qq.com",
           "policy": "reject"
         },
@@ -102316,6 +102466,26 @@
           "category": "reject",
           "rule_type": "HOST",
           "value": "c2.gdt.qq.com",
+          "policy": "reject"
+        },
+        "loser": {
+          "source_id": "blackmatrix-china-services-tencent",
+          "category": "china-services",
+          "rule_type": "HOST-SUFFIX",
+          "value": "qq.com",
+          "policy": "direct"
+        },
+        "reason": "Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules."
+      },
+      {
+        "kind": "semantic-overlap",
+        "relation": "host-inside-host-suffix",
+        "decision": "ordered-overlap",
+        "winner": {
+          "source_id": "awavenue-ads",
+          "category": "reject",
+          "rule_type": "HOST",
+          "value": "c3.gdt.qq.com",
           "policy": "reject"
         },
         "loser": {
@@ -106635,6 +106805,26 @@
           "source_id": "awavenue-ads",
           "category": "reject",
           "rule_type": "HOST",
+          "value": "union.eff.qq.com",
+          "policy": "reject"
+        },
+        "loser": {
+          "source_id": "blackmatrix-china-services-tencent",
+          "category": "china-services",
+          "rule_type": "HOST-SUFFIX",
+          "value": "qq.com",
+          "policy": "direct"
+        },
+        "reason": "Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules."
+      },
+      {
+        "kind": "semantic-overlap",
+        "relation": "host-inside-host-suffix",
+        "decision": "ordered-overlap",
+        "winner": {
+          "source_id": "awavenue-ads",
+          "category": "reject",
+          "rule_type": "HOST",
           "value": "update.avlyun.sec.miui.com",
           "policy": "reject"
         },
@@ -106715,6 +106905,26 @@
           "source_id": "awavenue-ads",
           "category": "reject",
           "rule_type": "HOST",
+          "value": "v.gdt.qq.com",
+          "policy": "reject"
+        },
+        "loser": {
+          "source_id": "blackmatrix-china-services-tencent",
+          "category": "china-services",
+          "rule_type": "HOST-SUFFIX",
+          "value": "qq.com",
+          "policy": "direct"
+        },
+        "reason": "Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules."
+      },
+      {
+        "kind": "semantic-overlap",
+        "relation": "host-inside-host-suffix",
+        "decision": "ordered-overlap",
+        "winner": {
+          "source_id": "awavenue-ads",
+          "category": "reject",
+          "rule_type": "HOST",
           "value": "v2.gdt.qq.com",
           "policy": "reject"
         },
@@ -106756,6 +106966,26 @@
           "category": "reject",
           "rule_type": "HOST",
           "value": "v3.gdt.qq.com",
+          "policy": "reject"
+        },
+        "loser": {
+          "source_id": "blackmatrix-china-services-tencent",
+          "category": "china-services",
+          "rule_type": "HOST-SUFFIX",
+          "value": "qq.com",
+          "policy": "direct"
+        },
+        "reason": "Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules."
+      },
+      {
+        "kind": "semantic-overlap",
+        "relation": "host-inside-host-suffix",
+        "decision": "ordered-overlap",
+        "winner": {
+          "source_id": "awavenue-ads",
+          "category": "reject",
+          "rule_type": "HOST",
+          "value": "v3mi.gdt.qq.com",
           "policy": "reject"
         },
         "loser": {
@@ -146131,6 +146361,23 @@
           "source_id": "awavenue-ads",
           "category": "reject",
           "rule_type": "HOST",
+          "value": "c.gdt.qq.com",
+          "policy": "reject"
+        },
+        "after": {
+          "source_id": "blackmatrix-china-services-tencent",
+          "category": "china-services",
+          "rule_type": "HOST-SUFFIX",
+          "value": "qq.com",
+          "policy": "direct"
+        },
+        "reason": "Reject rules take precedence over ordinary direct or proxy rules."
+      },
+      {
+        "before": {
+          "source_id": "awavenue-ads",
+          "category": "reject",
+          "rule_type": "HOST",
           "value": "c.gj.qq.com",
           "policy": "reject"
         },
@@ -146149,6 +146396,23 @@
           "category": "reject",
           "rule_type": "HOST",
           "value": "c2.gdt.qq.com",
+          "policy": "reject"
+        },
+        "after": {
+          "source_id": "blackmatrix-china-services-tencent",
+          "category": "china-services",
+          "rule_type": "HOST-SUFFIX",
+          "value": "qq.com",
+          "policy": "direct"
+        },
+        "reason": "Reject rules take precedence over ordinary direct or proxy rules."
+      },
+      {
+        "before": {
+          "source_id": "awavenue-ads",
+          "category": "reject",
+          "rule_type": "HOST",
+          "value": "c3.gdt.qq.com",
           "policy": "reject"
         },
         "after": {
@@ -149820,6 +150084,23 @@
           "source_id": "awavenue-ads",
           "category": "reject",
           "rule_type": "HOST",
+          "value": "union.eff.qq.com",
+          "policy": "reject"
+        },
+        "after": {
+          "source_id": "blackmatrix-china-services-tencent",
+          "category": "china-services",
+          "rule_type": "HOST-SUFFIX",
+          "value": "qq.com",
+          "policy": "direct"
+        },
+        "reason": "Reject rules take precedence over ordinary direct or proxy rules."
+      },
+      {
+        "before": {
+          "source_id": "awavenue-ads",
+          "category": "reject",
+          "rule_type": "HOST",
           "value": "update.avlyun.sec.miui.com",
           "policy": "reject"
         },
@@ -149888,6 +150169,23 @@
           "source_id": "awavenue-ads",
           "category": "reject",
           "rule_type": "HOST",
+          "value": "v.gdt.qq.com",
+          "policy": "reject"
+        },
+        "after": {
+          "source_id": "blackmatrix-china-services-tencent",
+          "category": "china-services",
+          "rule_type": "HOST-SUFFIX",
+          "value": "qq.com",
+          "policy": "direct"
+        },
+        "reason": "Reject rules take precedence over ordinary direct or proxy rules."
+      },
+      {
+        "before": {
+          "source_id": "awavenue-ads",
+          "category": "reject",
+          "rule_type": "HOST",
           "value": "v2.gdt.qq.com",
           "policy": "reject"
         },
@@ -149923,6 +150221,23 @@
           "category": "reject",
           "rule_type": "HOST",
           "value": "v3.gdt.qq.com",
+          "policy": "reject"
+        },
+        "after": {
+          "source_id": "blackmatrix-china-services-tencent",
+          "category": "china-services",
+          "rule_type": "HOST-SUFFIX",
+          "value": "qq.com",
+          "policy": "direct"
+        },
+        "reason": "Reject rules take precedence over ordinary direct or proxy rules."
+      },
+      {
+        "before": {
+          "source_id": "awavenue-ads",
+          "category": "reject",
+          "rule_type": "HOST",
+          "value": "v3mi.gdt.qq.com",
           "policy": "reject"
         },
         "after": {

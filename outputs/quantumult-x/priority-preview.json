@@ -2,8 +2,8 @@
   "mode": "preview-only",
   "active": false,
   "target": "quantumult-x",
-  "ordered_overlap_count": 2219,
-  "live_cross_category_count": 1185,
+  "ordered_overlap_count": 2224,
+  "live_cross_category_count": 1190,
   "discarded_overlap_count": 1034,
   "apple_contract_gap_count": 0,
   "actual_policy_mismatch_count": 3,
@@ -12,7 +12,7 @@
   "review_required_count": 3,
   "unwitnessed_count": 0,
   "status_counts": {
-    "enforced": 1170,
+    "enforced": 1175,
     "enforced-by-specific-service-rule": 4,
     "equivalent-policy": 8,
     "review-required": 3
@@ -55,7 +55,7 @@
         "policy": "reject",
         "rule_type": "HOST",
         "value": "weather-analytics-events.apple.com",
-        "line_number": 952
+        "line_number": 966
       },
       "expected_policy": "苹果服务",
       "actual_policy": "reject"
