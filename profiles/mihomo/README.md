@@ -1,6 +1,6 @@
 # Mihomo 示例配置
 
-[`config.example.yaml`](config.example.yaml) 是一份不含真实订阅和密钥的通用 Mihomo 配置。它使用两个订阅提供者，并引用本仓库生成的 29 个远程 Rule Provider。
+[`config.example.yaml`](config.example.yaml) 是一份不含真实订阅和密钥的通用 Mihomo 配置。它使用两个订阅提供者，并引用本仓库生成的 29 个分类和 4 个优先规则集。
 
 ## 使用方法
 
@@ -32,7 +32,7 @@
 
 业务策略组排在地区测速组之前。地区组从两个订阅中筛选香港、台湾、日本、韩国、新加坡和美国节点，`url-test` 容差设为 `tolerance: 50`（ms）避免频繁抖动切节点；「特殊节点」是全量手选组，包含匹配地区的节点、多地区节点和无地区标签的节点。英文地区短码按字母边界识别，支持 `HK01`、`US-01` 等编号标签；`Australia`、`Business` 等单词中的字母不会被当作地区短码。地区组使用 `url-test`，业务组再引用地区组。模板保留订阅原始节点名称，不额外添加前缀。
 
-策略组主要使用 Orz-3 mini 的彩色图标。「苹果直连」「微软下载」「游戏商店」「游戏下载」使用 Koolson Qure 彩色图标，与 QX 一致。地区测速要求健康检查返回 HTTP 204；如果订阅没有匹配地区，模板不会显式把空组回退到 `DIRECT`，应在客户端检查 provider 内容和节点筛选结果。业务组中是否允许 `DIRECT` 仍由各业务组的 `proxies` 列表决定。
+策略组主要使用 Orz-3 mini 的彩色图标。「苹果直连」「微软下载」「游戏商店」「游戏下载」使用 Koolson Qure 彩色图标，与 QX 一致。地区测速要求健康检查返回 HTTP 204。六个地区组可识别国旗、常用中英文城市名及编号短码。地区组与「特殊节点」使用 [`empty-fallback: REJECT`](https://wiki.metacubex.one/config/proxy-groups/#empty-fallback)。筛选结果为空时会拒绝连接，可在业务策略中改选有节点的地区。空组保护只处理没有候选节点的情况。
 
 「AI」与「苹果服务」默认首选「美国节点」；「苹果直连」「微软下载」和「游戏下载」默认直连；「微软服务」和「游戏商店」默认跟随全球加速。Spotify 跟随「国际媒体」，不再显示独立组。从旧版升级时，保留自己的订阅地址并更新完整模板；手工合并需同步策略组、Rule Provider 和路由规则，并删除旧「海外抖音」「Spotify」策略以及 TikTok Provider 和引用。
 
@@ -42,7 +42,9 @@
 
 每个 Rule Provider 的刷新间隔为 86400 秒，也就是 24 小时。GitHub Actions 每天更新一次仓库中的规则文件，客户端按自己的刷新间隔重新下载。若订阅节点本身经过实测支持 UDP，再把对应 Proxy Provider 的 `override.udp` 从 `false` 改为 `true`，不能仅修改策略组的 UDP 标记。若不支持 UDP，应保持关闭，或对地区敏感的 UDP/443 流量明确阻止并使用 TCP fallback。
 
-维护仓库时，构建后执行 `python tools/ruleforge.py sync-mihomo-profile`，再执行同命令加 `--check` 检查一致性。同步会更新 `BEGIN/END RULEFORGE GENERATED PROVIDERS` 与 `BEGIN/END RULEFORGE GENERATED RULES` 两个托管区块，保留本地网络规则、末尾兜底、订阅、DNS 和策略组。标记缺失、重复或反向时命令会失败。`--output` 可将组装结果写入另一文件供内核验证。
+在 Windows 上，qBittorrent、aria2、Motrix、迅雷及其他指定下载程序通过 `priority-direct` 优先直连，包括访问 GitHub 和 Microsoft 时。拒绝与隐私规则仍排在前面。网盘、远程桌面及局域网工具继续使用后置的 `china-direct`。进程识别要求流量经过本机内核，单看远端设备转发过来的连接无法确定进程名。
+
+维护仓库时，构建后执行 `python tools/ruleforge.py sync-mihomo-profile`，再执行同命令加 `--check` 检查一致性。同步会更新 `BEGIN/END RULEFORGE GENERATED PROVIDERS` 与 `BEGIN/END RULEFORGE GENERATED RULES` 两个托管区块，保留本地网络规则、末尾兜底、订阅、DNS 和策略组。同步前先按新版模板补齐 `rule-providers` 的托管标记与「苹果直连」等策略组。标记缺失、重复、反向或生成规则引用了缺失的规则集及策略组时，同步和 `--check` 都会报错并保留原文件。`--output` 可将组装结果写入另一文件供内核验证。
 
 ## DNS 与 TUN 边界
 

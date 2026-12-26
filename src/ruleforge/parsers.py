@@ -102,6 +102,27 @@ def _unwrap_clash_payload(raw: str, source: Source) -> str | None:
     return raw
 
 
+_DOMAIN_LABEL = re.compile(r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?")
+
+
+def _valid_domain_entry(value: str, rule_type: str) -> bool:
+    # These public domain sets contain DNS hostnames, not bare keywords, IPs
+    # or response status lines. Keep wildcard scope below a literal domain.
+    labels = value.split(".")
+    if len(labels) == 1:
+        # Explicit brand TLDs such as "+.youtube" are valid. Bare status
+        # words such as "Unavailable" should never become host rules.
+        return rule_type == "HOST-SUFFIX" and bool(re.fullmatch(r"[a-z]{2,63}", value))
+    if len(value) > 253 or labels[-1].isdigit():
+        return False
+    for index, label in enumerate(labels):
+        if rule_type == "HOST-WILDCARD" and index < len(labels) - 2 and "**" not in label:
+            label = label.replace("*", "x")
+        if not _DOMAIN_LABEL.fullmatch(label):
+            return False
+    return True
+
+
 def _parse_domain_set_line(stripped: str, raw: str, line_number: int, source: Source) -> tuple[Rule | None, ParseIssue | None]:
     token = stripped
     if token.startswith("+."):
@@ -112,8 +133,8 @@ def _parse_domain_set_line(stripped: str, raw: str, line_number: int, source: So
         rule_type, value = "HOST-WILDCARD", token
     else:
         rule_type, value = "HOST", token
-    value = _normalize_value(rule_type, value)
-    if not value or any(ch in value for ch in " ,\t/\\"):
+    value = value.lower().removesuffix(".")
+    if not _valid_domain_entry(value, rule_type):
         return None, ParseIssue(source.id, line_number, f"invalid domain-set entry: {stripped}", raw)
     return (
         Rule(

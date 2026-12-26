@@ -208,13 +208,15 @@ proxy-groups:
     type: select
     proxies: [全球加速, 香港节点, 台湾节点, 日本节点, 韩国节点, 狮城节点, 美国节点, 特殊节点, DIRECT]
 
+  # An empty region must never silently fall back to a direct connection.
   # Latin country codes require letter boundaries; numbered labels such as HK01 still match.
   - name: 香港节点
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/HK.png"
     type: url-test
     include-all: true
-    filter: "(?i)(香港|港|Hong Kong|HongKong|(?:^|[^a-z])HK(?:[^a-z]|$))"
-    exclude-filter: "(?i)(台湾|台|Taiwan|日本|Japan|韩国|韩|Korea|🇰🇷|新加坡|狮城|狮|坡|Singapore|美国|美|United States|America|(?:^|[^a-z])(?:TW|JP|KR|SG|US)(?:[^a-z]|$))"
+    empty-fallback: REJECT
+    filter: "(?i)(🇭🇰|香港|九[龙龍]|新界|[湾灣]仔|中[环環]|(?:^|[^一-鿿])[港](?:[^一-鿿]|$)|(?:^|[^a-z])(?:HK|Hong[ -]?Kong|Kowloon|Wan Chai)(?:[^a-z]|$))"
+    exclude-filter: "(?i)(🇹🇼|[台臺][湾灣北中南]|新北|高雄|桃[园園]|🇯🇵|日本|[东東]京|大阪|福[冈岡]|名古屋|[横橫][滨濱]|札幌|🇰🇷|[韩韓][国國]|首[尔爾]|釜山|仁川|🇸🇬|新加坡|[狮獅]城|樟宜|🇺🇸|美[国國东東西南北中]|洛杉[矶磯]|[纽紐][约約]|西雅[图圖]|圣何塞|聖荷西|[旧舊]金山|[硅矽]谷|[达達]拉斯|芝加哥|拉斯[维維]加斯|波士[顿頓]|[迈邁]阿密|[凤鳳]凰城|[亚亞]特[兰蘭]大|(?:^|[^一-鿿])[台臺韩韓狮獅坡美](?:[^一-鿿]|$)|(?:^|[^a-z])(?:TW|Taiwan|Taipei|Taichung|Kaohsiung|New Taipei|Taoyuan|JP|Japan|Tokyo|Osaka|Fukuoka|Nagoya|Yokohama|Sapporo|KR|Korea|Seoul|Busan|Incheon|SG|Singapore|Changi|US|USA|United States|America|Los[ -]?Angeles|New[ -]?York|Seattle|San[ -]?Jose|San[ -]?Francisco|Silicon Valley|Dallas|Chicago|Las Vegas|Boston|Miami|Phoenix|Atlanta)(?:[^a-z]|$))"
     url: "https://www.gstatic.com/generate_204"
     interval: 600
     timeout: 5000
@@ -225,8 +227,9 @@ proxy-groups:
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png"
     type: url-test
     include-all: true
-    filter: "(?i)(台湾|台|Taiwan|(?:^|[^a-z])TW(?:[^a-z]|$))"
-    exclude-filter: "(?i)(香港|港|Hong Kong|HongKong|日本|Japan|韩国|韩|Korea|🇰🇷|新加坡|狮城|狮|坡|Singapore|美国|美|United States|America|(?:^|[^a-z])(?:HK|JP|KR|SG|US)(?:[^a-z]|$))"
+    empty-fallback: REJECT
+    filter: "(?i)(🇹🇼|[台臺][湾灣北中南]|新北|高雄|桃[园園]|(?:^|[^一-鿿])[台臺](?:[^一-鿿]|$)|(?:^|[^a-z])(?:TW|Taiwan|Taipei|Taichung|Kaohsiung|New Taipei|Taoyuan)(?:[^a-z]|$))"
+    exclude-filter: "(?i)(🇭🇰|香港|九[龙龍]|新界|[湾灣]仔|中[环環]|🇯🇵|日本|[东東]京|大阪|福[冈岡]|名古屋|[横橫][滨濱]|札幌|🇰🇷|[韩韓][国國]|首[尔爾]|釜山|仁川|🇸🇬|新加坡|[狮獅]城|樟宜|🇺🇸|美[国國东東西南北中]|洛杉[矶磯]|[纽紐][约約]|西雅[图圖]|圣何塞|聖荷西|[旧舊]金山|[硅矽]谷|[达達]拉斯|芝加哥|拉斯[维維]加斯|波士[顿頓]|[迈邁]阿密|[凤鳳]凰城|[亚亞]特[兰蘭]大|(?:^|[^一-鿿])[港韩韓狮獅坡美](?:[^一-鿿]|$)|(?:^|[^a-z])(?:HK|Hong[ -]?Kong|Kowloon|Wan Chai|JP|Japan|Tokyo|Osaka|Fukuoka|Nagoya|Yokohama|Sapporo|KR|Korea|Seoul|Busan|Incheon|SG|Singapore|Changi|US|USA|United States|America|Los[ -]?Angeles|New[ -]?York|Seattle|San[ -]?Jose|San[ -]?Francisco|Silicon Valley|Dallas|Chicago|Las Vegas|Boston|Miami|Phoenix|Atlanta)(?:[^a-z]|$))"
     url: "https://www.gstatic.com/generate_204"
     interval: 600
     timeout: 5000
@@ -237,8 +240,9 @@ proxy-groups:
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png"
     type: url-test
     include-all: true
-    filter: "(?i)(日本|Japan|(?:^|[^a-z])JP(?:[^a-z]|$))"
-    exclude-filter: "(?i)(香港|港|Hong Kong|HongKong|台湾|台|Taiwan|韩国|韩|Korea|🇰🇷|新加坡|狮城|狮|坡|Singapore|美国|美|United States|America|(?:^|[^a-z])(?:HK|TW|KR|SG|US)(?:[^a-z]|$))"
+    empty-fallback: REJECT
+    filter: "(?i)(🇯🇵|日本|[东東]京|大阪|福[冈岡]|名古屋|[横橫][滨濱]|札幌|(?:^|[^a-z])(?:JP|Japan|Tokyo|Osaka|Fukuoka|Nagoya|Yokohama|Sapporo)(?:[^a-z]|$))"
+    exclude-filter: "(?i)(🇭🇰|香港|九[龙龍]|新界|[湾灣]仔|中[环環]|🇹🇼|[台臺][湾灣北中南]|新北|高雄|桃[园園]|🇰🇷|[韩韓][国國]|首[尔爾]|釜山|仁川|🇸🇬|新加坡|[狮獅]城|樟宜|🇺🇸|美[国國东東西南北中]|洛杉[矶磯]|[纽紐][约約]|西雅[图圖]|圣何塞|聖荷西|[旧舊]金山|[硅矽]谷|[达達]拉斯|芝加哥|拉斯[维維]加斯|波士[顿頓]|[迈邁]阿密|[凤鳳]凰城|[亚亞]特[兰蘭]大|(?:^|[^一-鿿])[港台臺韩韓狮獅坡美](?:[^一-鿿]|$)|(?:^|[^a-z])(?:HK|Hong[ -]?Kong|Kowloon|Wan Chai|TW|Taiwan|Taipei|Taichung|Kaohsiung|New Taipei|Taoyuan|KR|Korea|Seoul|Busan|Incheon|SG|Singapore|Changi|US|USA|United States|America|Los[ -]?Angeles|New[ -]?York|Seattle|San[ -]?Jose|San[ -]?Francisco|Silicon Valley|Dallas|Chicago|Las Vegas|Boston|Miami|Phoenix|Atlanta)(?:[^a-z]|$))"
     url: "https://www.gstatic.com/generate_204"
     interval: 600
     timeout: 5000
@@ -249,8 +253,9 @@ proxy-groups:
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/KR.png"
     type: url-test
     include-all: true
-    filter: "(?i)(韩国|韩|Korea|🇰🇷|(?:^|[^a-z])KR(?:[^a-z]|$))"
-    exclude-filter: "(?i)(香港|港|Hong Kong|HongKong|台湾|台|Taiwan|日本|Japan|新加坡|狮城|狮|坡|Singapore|美国|美|United States|America|(?:^|[^a-z])(?:HK|TW|JP|SG|US)(?:[^a-z]|$))"
+    empty-fallback: REJECT
+    filter: "(?i)(🇰🇷|[韩韓][国國]|首[尔爾]|釜山|仁川|(?:^|[^一-鿿])[韩韓](?:[^一-鿿]|$)|(?:^|[^a-z])(?:KR|Korea|Seoul|Busan|Incheon)(?:[^a-z]|$))"
+    exclude-filter: "(?i)(🇭🇰|香港|九[龙龍]|新界|[湾灣]仔|中[环環]|🇹🇼|[台臺][湾灣北中南]|新北|高雄|桃[园園]|🇯🇵|日本|[东東]京|大阪|福[冈岡]|名古屋|[横橫][滨濱]|札幌|🇸🇬|新加坡|[狮獅]城|樟宜|🇺🇸|美[国國东東西南北中]|洛杉[矶磯]|[纽紐][约約]|西雅[图圖]|圣何塞|聖荷西|[旧舊]金山|[硅矽]谷|[达達]拉斯|芝加哥|拉斯[维維]加斯|波士[顿頓]|[迈邁]阿密|[凤鳳]凰城|[亚亞]特[兰蘭]大|(?:^|[^一-鿿])[港台臺狮獅坡美](?:[^一-鿿]|$)|(?:^|[^a-z])(?:HK|Hong[ -]?Kong|Kowloon|Wan Chai|TW|Taiwan|Taipei|Taichung|Kaohsiung|New Taipei|Taoyuan|JP|Japan|Tokyo|Osaka|Fukuoka|Nagoya|Yokohama|Sapporo|SG|Singapore|Changi|US|USA|United States|America|Los[ -]?Angeles|New[ -]?York|Seattle|San[ -]?Jose|San[ -]?Francisco|Silicon Valley|Dallas|Chicago|Las Vegas|Boston|Miami|Phoenix|Atlanta)(?:[^a-z]|$))"
     url: "https://www.gstatic.com/generate_204"
     interval: 600
     timeout: 5000
@@ -261,8 +266,9 @@ proxy-groups:
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png"
     type: url-test
     include-all: true
-    filter: "(?i)(新加坡|狮城|狮|坡|Singapore|(?:^|[^a-z])SG(?:[^a-z]|$))"
-    exclude-filter: "(?i)(香港|港|Hong Kong|HongKong|台湾|台|Taiwan|日本|Japan|韩国|韩|Korea|🇰🇷|美国|美|United States|America|(?:^|[^a-z])(?:HK|TW|JP|KR|US)(?:[^a-z]|$))"
+    empty-fallback: REJECT
+    filter: "(?i)(🇸🇬|新加坡|[狮獅]城|樟宜|(?:^|[^一-鿿])[狮獅坡](?:[^一-鿿]|$)|(?:^|[^a-z])(?:SG|Singapore|Changi)(?:[^a-z]|$))"
+    exclude-filter: "(?i)(🇭🇰|香港|九[龙龍]|新界|[湾灣]仔|中[环環]|🇹🇼|[台臺][湾灣北中南]|新北|高雄|桃[园園]|🇯🇵|日本|[东東]京|大阪|福[冈岡]|名古屋|[横橫][滨濱]|札幌|🇰🇷|[韩韓][国國]|首[尔爾]|釜山|仁川|🇺🇸|美[国國东東西南北中]|洛杉[矶磯]|[纽紐][约約]|西雅[图圖]|圣何塞|聖荷西|[旧舊]金山|[硅矽]谷|[达達]拉斯|芝加哥|拉斯[维維]加斯|波士[顿頓]|[迈邁]阿密|[凤鳳]凰城|[亚亞]特[兰蘭]大|(?:^|[^一-鿿])[港台臺韩韓美](?:[^一-鿿]|$)|(?:^|[^a-z])(?:HK|Hong[ -]?Kong|Kowloon|Wan Chai|TW|Taiwan|Taipei|Taichung|Kaohsiung|New Taipei|Taoyuan|JP|Japan|Tokyo|Osaka|Fukuoka|Nagoya|Yokohama|Sapporo|KR|Korea|Seoul|Busan|Incheon|US|USA|United States|America|Los[ -]?Angeles|New[ -]?York|Seattle|San[ -]?Jose|San[ -]?Francisco|Silicon Valley|Dallas|Chicago|Las Vegas|Boston|Miami|Phoenix|Atlanta)(?:[^a-z]|$))"
     url: "https://www.gstatic.com/generate_204"
     interval: 600
     timeout: 5000
@@ -273,8 +279,9 @@ proxy-groups:
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png"
     type: url-test
     include-all: true
-    filter: "(?i)(美国|美|United States|America|(?:^|[^a-z])US(?:[^a-z]|$))"
-    exclude-filter: "(?i)(香港|港|Hong Kong|HongKong|台湾|台|Taiwan|日本|Japan|韩国|韩|Korea|🇰🇷|新加坡|狮城|狮|坡|Singapore|(?:^|[^a-z])(?:HK|TW|JP|KR|SG)(?:[^a-z]|$))"
+    empty-fallback: REJECT
+    filter: "(?i)(🇺🇸|美[国國东東西南北中]|洛杉[矶磯]|[纽紐][约約]|西雅[图圖]|圣何塞|聖荷西|[旧舊]金山|[硅矽]谷|[达達]拉斯|芝加哥|拉斯[维維]加斯|波士[顿頓]|[迈邁]阿密|[凤鳳]凰城|[亚亞]特[兰蘭]大|(?:^|[^一-鿿])[美](?:[^一-鿿]|$)|(?:^|[^a-z])(?:US|USA|United States|America|Los[ -]?Angeles|New[ -]?York|Seattle|San[ -]?Jose|San[ -]?Francisco|Silicon Valley|Dallas|Chicago|Las Vegas|Boston|Miami|Phoenix|Atlanta)(?:[^a-z]|$))"
+    exclude-filter: "(?i)(🇭🇰|香港|九[龙龍]|新界|[湾灣]仔|中[环環]|🇹🇼|[台臺][湾灣北中南]|新北|高雄|桃[园園]|🇯🇵|日本|[东東]京|大阪|福[冈岡]|名古屋|[横橫][滨濱]|札幌|🇰🇷|[韩韓][国國]|首[尔爾]|釜山|仁川|🇸🇬|新加坡|[狮獅]城|樟宜|(?:^|[^一-鿿])[港台臺韩韓狮獅坡](?:[^一-鿿]|$)|(?:^|[^a-z])(?:HK|Hong[ -]?Kong|Kowloon|Wan Chai|TW|Taiwan|Taipei|Taichung|Kaohsiung|New Taipei|Taoyuan|JP|Japan|Tokyo|Osaka|Fukuoka|Nagoya|Yokohama|Sapporo|KR|Korea|Seoul|Busan|Incheon|SG|Singapore|Changi)(?:[^a-z]|$))"
     url: "https://www.gstatic.com/generate_204"
     interval: 600
     timeout: 5000
@@ -285,13 +292,14 @@ proxy-groups:
     icon: "https://raw.githubusercontent.com/Orz-3/mini/master/Color/Manual.png"
     type: select
     use: [provider-1, provider-2]
+    empty-fallback: REJECT
     # Catch-all for multi-region names and nodes without a region label.
     filter: ".+"
 
 rule-providers:
   # BEGIN RULEFORGE GENERATED PROVIDERS
-  priority-global-media: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/priority/priority-global-media.list", path: ./rule_providers/priority-global-media.list, interval: 86400 }
   priority-direct: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/priority/priority-direct.list", path: ./rule_providers/priority-direct.list, interval: 86400 }
+  priority-global-media: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/priority/priority-global-media.list", path: ./rule_providers/priority-global-media.list, interval: 86400 }
   priority-proxy: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/priority/priority-proxy.list", path: ./rule_providers/priority-proxy.list, interval: 86400 }
   priority-google: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/priority/priority-google.list", path: ./rule_providers/priority-google.list, interval: 86400 }
   direct-exception: { type: http, behavior: classical, format: text, url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/categories/safe/direct-exception.list", path: ./rule_providers/direct-exception.list, interval: 86400 }
@@ -343,8 +351,8 @@ rules:
   - RULE-SET,direct-exception,DIRECT
   - RULE-SET,reject,REJECT
   - RULE-SET,privacy,REJECT
-  - RULE-SET,priority-global-media,国际媒体
   - RULE-SET,priority-direct,DIRECT
+  - RULE-SET,priority-global-media,国际媒体
   - RULE-SET,priority-proxy,全球加速
   - RULE-SET,priority-google,谷歌服务
   - RULE-SET,ai,AI

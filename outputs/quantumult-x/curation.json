@@ -1,7 +1,7 @@
 {
-  "kept_rule_count": 15765,
-  "dropped_rule_count": 1212,
-  "moved_rule_count": 31,
+  "kept_rule_count": 15767,
+  "dropped_rule_count": 1214,
+  "moved_rule_count": 40,
   "dropped": [
     {
       "source_id": "rulego-direct-plus",
@@ -22,6 +22,26 @@
       "line_number": 299,
       "raw": "DOMAIN,beacons.gvt2.com,reject",
       "reason": "business-category-correction"
+    },
+    {
+      "source_id": "awavenue-ads",
+      "category": "reject",
+      "policy": "reject",
+      "rule_type": "HOST",
+      "value": "p2pupdate.gamedl.qq.com",
+      "line_number": 678,
+      "raw": "DOMAIN,p2pupdate.gamedl.qq.com,reject",
+      "reason": "tencent-game-update-exception"
+    },
+    {
+      "source_id": "awavenue-ads",
+      "category": "reject",
+      "policy": "reject",
+      "rule_type": "HOST",
+      "value": "p2pupgrade.gamedl.qq.com",
+      "line_number": 679,
+      "raw": "DOMAIN,p2pupgrade.gamedl.qq.com,reject",
+      "reason": "tencent-game-update-exception"
     },
     {
       "source_id": "rulego-tracking",
@@ -12264,6 +12284,96 @@
       "to_category": "microsoft",
       "to_policy": "微软服务",
       "reason": "microsoft-attachment-service"
+    },
+    {
+      "source_id": "metacubex-apple-cn",
+      "rule_type": "HOST",
+      "value": "amp-api.media.apple.com",
+      "from_category": "apple-cn",
+      "from_policy": "苹果直连",
+      "to_category": "apple",
+      "to_policy": "苹果服务",
+      "reason": "apple-global-service"
+    },
+    {
+      "source_id": "metacubex-apple-cn",
+      "rule_type": "HOST",
+      "value": "guzzoni-apple-com.v.aaplimg.com",
+      "from_category": "apple-cn",
+      "from_policy": "苹果直连",
+      "to_category": "apple",
+      "to_policy": "苹果服务",
+      "reason": "apple-global-service"
+    },
+    {
+      "source_id": "metacubex-apple-cn",
+      "rule_type": "HOST",
+      "value": "guzzoni.apple.com",
+      "from_category": "apple-cn",
+      "from_policy": "苹果直连",
+      "to_category": "apple",
+      "to_policy": "苹果服务",
+      "reason": "apple-global-service"
+    },
+    {
+      "source_id": "metacubex-apple-cn",
+      "rule_type": "HOST",
+      "value": "guzzoni.smoot.apple.com",
+      "from_category": "apple-cn",
+      "from_policy": "苹果直连",
+      "to_category": "apple",
+      "to_policy": "苹果服务",
+      "reason": "apple-global-service"
+    },
+    {
+      "source_id": "metacubex-apple-cn",
+      "rule_type": "HOST",
+      "value": "music.apple.com",
+      "from_category": "apple-cn",
+      "from_policy": "苹果直连",
+      "to_category": "apple",
+      "to_policy": "苹果服务",
+      "reason": "apple-global-service"
+    },
+    {
+      "source_id": "metacubex-apple-cn",
+      "rule_type": "HOST",
+      "value": "probe.siri.apple.com",
+      "from_category": "apple-cn",
+      "from_policy": "苹果直连",
+      "to_category": "apple",
+      "to_policy": "苹果服务",
+      "reason": "apple-global-service"
+    },
+    {
+      "source_id": "metacubex-apple-cn",
+      "rule_type": "HOST",
+      "value": "seed-sequoia.siri.apple.com",
+      "from_category": "apple-cn",
+      "from_policy": "苹果直连",
+      "to_category": "apple",
+      "to_policy": "苹果服务",
+      "reason": "apple-global-service"
+    },
+    {
+      "source_id": "metacubex-apple-cn",
+      "rule_type": "HOST",
+      "value": "seed-swallow.siri.apple.com",
+      "from_category": "apple-cn",
+      "from_policy": "苹果直连",
+      "to_category": "apple",
+      "to_policy": "苹果服务",
+      "reason": "apple-global-service"
+    },
+    {
+      "source_id": "metacubex-apple-cn",
+      "rule_type": "HOST",
+      "value": "seed.siri.apple.com",
+      "from_category": "apple-cn",
+      "from_policy": "苹果直连",
+      "to_category": "apple",
+      "to_policy": "苹果服务",
+      "reason": "apple-global-service"
     },
     {
       "source_id": "blackmatrix-google",

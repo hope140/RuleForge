@@ -1,18 +1,18 @@
 # GENERATED FILE - DO NOT EDIT
 rule-providers:
-  priority-global-media:
-    type: http
-    behavior: classical
-    format: text
-    url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/priority/priority-global-media.list"
-    path: ./rule_providers/priority-global-media.list
-    interval: 86400
   priority-direct:
     type: http
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/priority/priority-direct.list"
     path: ./rule_providers/priority-direct.list
+    interval: 86400
+  priority-global-media:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/hope140/RuleForge/main/outputs/mihomo/priority/priority-global-media.list"
+    path: ./rule_providers/priority-global-media.list
     interval: 86400
   priority-proxy:
     type: http

@@ -63,6 +63,24 @@ class SourceCacheTests(unittest.TestCase):
                 with patch("ruleforge.fetch._download", side_effect=AssertionError("offline")):
                     self.assertEqual(self.build("--offline"), 0)
 
+    def test_domain_sets_reject_error_pages_without_poisoning_good_cache(self):
+        source = replace(self.source, format="domain-set", parser="domain-set")
+        good = b"# rules\n+.youtube\n.example.org\nAPI.Example.org.\n*.cdn.example.org\n"
+        for client in ("quantumult-x", "mihomo"):
+            with patch("ruleforge.fetch._download", return_value=good):
+                valid = fetch_source(source, self.cache, target=client, refresh=True)
+                self.assertFalse(valid.parsed.issues)
+                self.assertEqual(len(valid.parsed.rules), 4)
+            for invalid in (b"<html>\n503\nUnavailable\n", b"404", b"NotFound", b"**",
+                            b"*.com", b"bad..example", b".-bad.example", b"192.0.2.1",
+                            b"+.bad*.example", b"foo.example..", b"example.org\n<html>",
+                            b"z" * 64 + b".example"):
+                with self.subTest(client=client, invalid=invalid):
+                    with patch("ruleforge.fetch._download", return_value=invalid):
+                        self.assertTrue(fetch_source(source, self.cache, target=client, refresh=True).parsed.issues)
+                    cached = fetch_source(source, self.cache, target=client, offline=True)
+                    self.assertEqual(cached.sha256, valid.sha256)
+
     def test_offline_rejects_invalid_utf8_from_legacy_cache(self):
         with patch("ruleforge.fetch._download", return_value=b"DOMAIN,valid.test"):
             fetch_source(self.source, self.cache, refresh=True)

@@ -15,6 +15,15 @@ class RoutingOrderError(ValueError):
     pass
 
 
+# Only dedicated download programs outrank business domains. The rest of
+# china-direct (including cloud drives and remote clients) keeps its position.
+_DIRECT_DOWNLOAD_PROCESSES = frozenset({
+    "qbittorrent.exe", "aria2c.exe", "tinydl64.exe", "tinydl.exe", "teniodl.exe",
+    "downloadsdkserver.exe", "thunder.exe", "bitcomet.exe", "bitcomet_x64.exe",
+    "utorrent.exe", "transmission-qt.exe", "motrix.exe",
+})
+
+
 @dataclass(frozen=True)
 class Duplicate:
     kept: Rule
@@ -168,7 +177,19 @@ class ResolutionResult:
             for constraint in business_constraints
             if category_sort_key(constraint.before.category)
             >= category_sort_key(constraint.after.category)
+            # Older QX profiles load Microsoft before game-download. Keep
+            # their existing priority subscription effective across upgrades.
+            or (constraint.before.source_format == "quantumult-x"
+                and constraint.before.category == "game-download"
+                and constraint.after.category == "microsoft")
         }
+        downloads = {
+            rule for rule in live_rules
+            if rule.category == "china-direct" and rule.policy == "direct"
+            and rule.rule_type == "PROCESS-NAME"
+            and rule.value.casefold() in _DIRECT_DOWNLOAD_PROCESSES
+        }
+        candidates.update(downloads)
         predecessors: dict[Rule, set[Rule]] = {}
         for constraint in business_constraints:
             predecessors.setdefault(constraint.after, set()).add(constraint.before)
@@ -185,7 +206,9 @@ class ResolutionResult:
 
         # Specificity is only a tie-breaker between unconstrained rules. An
         # explicit value/category override may require a suffix before a HOST.
-        stable = sorted(candidates, key=lambda rule: (rule_sort_key(rule), rule.source_id, rule.line_number))
+        stable = sorted(candidates, key=lambda rule: (
+            rule not in downloads, rule_sort_key(rule), rule.source_id, rule.line_number,
+        ))
         rank = {rule: index for index, rule in enumerate(stable)}
         indegree = {rule: 0 for rule in stable}
         successors: dict[Rule, set[Rule]] = {}

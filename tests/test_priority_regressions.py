@@ -44,7 +44,9 @@ class PriorityRegressionTests(unittest.TestCase):
         generated = "# generated\nrules:\n  - RULE-SET,ai,AI\n"
         for newline in ("\n", "\r\n"):
             with self.subTest(newline=repr(newline)):
-                prefix = newline.join(("mixed-port: 7890", "rules:", "  - IP-CIDR,10.0.0.0/8,DIRECT", MIHOMO_RULES_BEGIN))
+                prefix = newline.join(("mixed-port: 7890", "rule-providers:", "  ai: {type: file, path: ./ai.list}",
+                                       "proxy-groups:", "  - name: AI", "    type: select", "    proxies: [DIRECT]",
+                                       "rules:", "  - IP-CIDR,10.0.0.0/8,DIRECT", MIHOMO_RULES_BEGIN))
                 suffix = newline.join((MIHOMO_RULES_END, "  - MATCH,兜底策略", ""))
                 original = prefix + newline + "  - DOMAIN,stale.test,DIRECT" + newline + suffix
                 updated = sync_mihomo_profile(original, generated)
@@ -62,7 +64,11 @@ class PriorityRegressionTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             profile, rules, output = (root / name for name in ("profile.yaml", "rules.yaml", "assembled.yaml"))
-            original = f"rules:\n{MIHOMO_RULES_BEGIN}\n  - DOMAIN,old.test,DIRECT\n{MIHOMO_RULES_END}\n"
+            original = (
+                "rule-providers:\n  ai: {type: file, path: ./ai.list}\n"
+                "proxy-groups:\n  - name: AI\n    type: select\n    proxies: [DIRECT]\n"
+                f"rules:\n{MIHOMO_RULES_BEGIN}\n  - DOMAIN,old.test,DIRECT\n{MIHOMO_RULES_END}\n"
+            )
             profile.write_text(original, encoding="utf-8")
             rules.write_text("rules:\n  - RULE-SET,ai,AI\n", encoding="utf-8")
             args = ["sync-mihomo-profile", "--profile", str(profile), "--rules", str(rules)]
@@ -79,6 +85,42 @@ class PriorityRegressionTests(unittest.TestCase):
         generated = (ROOT / "outputs/mihomo/rules.safe.yaml").read_text(encoding="utf-8")
         providers = (ROOT / "outputs/mihomo/rule-providers.safe.yaml").read_text(encoding="utf-8")
         self.assertEqual(profile, sync_mihomo_profile(profile, generated, providers=providers))
+
+    def test_sync_refuses_incomplete_migrations_before_writing(self) -> None:
+        from contextlib import redirect_stderr
+        from io import StringIO
+        from ruleforge.cli import main
+        from ruleforge.render import MIHOMO_PROVIDERS_BEGIN, MIHOMO_PROVIDERS_END
+
+        mihomo = (ROOT / "profiles/mihomo/config.example.yaml").read_text(encoding="utf-8")
+        qx = (ROOT / "profiles/quantumult-x/config.example.conf").read_text(encoding="utf-8")
+        cases = (
+            ("mihomo", mihomo.replace(MIHOMO_PROVIDERS_BEGIN, "").replace(MIHOMO_PROVIDERS_END, ""),
+             "providers marker"),
+            ("mihomo", mihomo.replace("  - name: 苹果直连", "  - name: 旧苹果组"), "苹果直连"),
+            ("qx", qx.replace("static=苹果直连,", "static=旧苹果组,"), "苹果直连"),
+        )
+        with tempfile.TemporaryDirectory() as temp:
+            profile = Path(temp) / "user.conf"
+            output = Path(temp) / "output"
+            for client, content, message in cases:
+                original = content.replace("\n", "\r\n").encode("utf-8")
+                profile.write_bytes(original)
+                path = ("mihomo/rules.safe.yaml" if client == "mihomo"
+                        else "quantumult-x/filter_remote.safe.conf")
+                for extra in ([], ["--check"], ["--output", str(output)]):
+                    error = StringIO()
+                    with self.subTest(client=client, message=message, args=extra), redirect_stderr(error):
+                        self.assertEqual(main([f"sync-{client}-profile", "--profile", str(profile),
+                                               "--rules", str(ROOT / "outputs" / path), *extra]), 1)
+                        self.assertIn(message, error.getvalue())
+                        self.assertEqual(profile.read_bytes(), original)
+                        self.assertFalse(output.exists())
+
+    def test_rule_set_references_require_matching_definitions(self) -> None:
+        profile = (ROOT / "profiles/mihomo/config.example.yaml").read_text(encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "missing-provider"):
+            sync_mihomo_profile(profile, "rules:\n  - RULE-SET,missing-provider,DIRECT\n")
 
     def test_emitted_priorities_only_contain_surviving_rules(self) -> None:
         for target in ("quantumult-x", "mihomo"):
@@ -130,6 +172,23 @@ class PriorityRegressionTests(unittest.TestCase):
         expected = original + f"{first}\r\n{second}\r\n" + tail
         self.assertEqual(sync_quantumultx_profile(reversed_profile, generated), expected)
         self.assertEqual(sync_quantumultx_profile(expected, generated), expected)
+
+    def test_existing_qx_subscriptions_keep_xbox_downloads_before_microsoft(self) -> None:
+        from route_helpers import qx_routes
+        lines = (ROOT / "outputs/quantumult-x/filter_remote.safe.conf").read_text(encoding="utf-8").splitlines()
+        # Before the region update, the game-download list followed Microsoft.
+        download = next(line for line in lines if "/game-download.list," in line)
+        lines.remove(download)
+        lines.append(download)
+        with tempfile.TemporaryDirectory() as temp:
+            legacy = Path(temp) / "old.conf"
+            legacy.write_text("\n".join(lines), encoding="utf-8")
+            routes = qx_routes(ROOT, legacy)
+            for host in ("assets1.xboxlive.cn", "assets2.xboxlive.cn", "d1.xboxlive.cn", "d2.xboxlive.cn",
+                         "assets1.xboxlive.com", "assets2.xboxlive.com", "xvcf1.xboxlive.com",
+                         "xvcf2.xboxlive.com", "download.xbox.com"):
+                self.assertEqual(simulate_route(routes, RouteProbe(domain=host)).policy, "游戏下载", host)
+            self.assertEqual(simulate_route(routes, RouteProbe(domain="xsts.auth.xboxlive.com")).policy, "微软服务")
 
     def test_emitted_routes_enforce_priority_and_exact_conflict_decisions(self) -> None:
         expected = {
@@ -191,6 +250,26 @@ class PriorityRegressionTests(unittest.TestCase):
             "cn.windowssearch.com": "direct",
             "test.cn.windowssearch.com": "direct",
             "ctldl.windowsupdate.com": "direct",
+            "www.msftconnecttest.com": "direct",
+            "ipv6.msftconnecttest.com": "direct",
+            "dns.msftncsi.com": "direct",
+            "www.msftncsi.com": "direct",
+            "p2pupdate.gamedl.qq.com": "游戏下载",
+            "p2pupgrade.gamedl.qq.com": "游戏下载",
+            "apd-pcdnwxlogin.teg.tencent-cloud.net": "reject",
+            "antigravity.google": "AI",
+            "antigravity.google.com": "AI",
+            "antigravity-pa.googleapis.com": "AI",
+            "cloudcode-pa.googleapis.com": "AI",
+            "guzzoni.apple.com": "苹果服务",
+            "guzzoni.smoot.apple.com": "苹果服务",
+            "seed.siri.apple.com": "苹果服务",
+            "music.apple.com": "苹果服务",
+            "amp-api.media.apple.com": "苹果服务",
+            "apps.apple.com": "苹果直连",
+            "weather-data.apple.com": "苹果直连",
+            "weather-analytics-events.apple.com": "reject",
+            "test-content.icloud.com.cn": "苹果直连",
             "azuremigrate.download.prss.microsoft.com": "direct",
         }
         for target in ("quantumult-x", "mihomo"):
@@ -210,6 +289,15 @@ class PriorityRegressionTests(unittest.TestCase):
                         if result is not None:
                             self.assertNotEqual(result.policy, "direct", host)
                     if target == "mihomo":
+                        for executable in ("aria2c.exe", "Motrix.exe", "TinyDL64.exe", "Thunder.exe"):
+                            for domain in ("github.com", "download.microsoft.com", "tvbtracking.azurewebsites.net"):
+                                match = simulate_route(rules, RouteProbe(process=executable, domain=domain))
+                                self.assertEqual(match.policy, "direct", (executable, domain))
+                            hit = simulate_route(rules, RouteProbe(process=executable, domain="api.statsig.com"))
+                            self.assertEqual(hit.policy, "reject")
+                        for other in ("chrome.exe", "BaiduNetdisk.exe", "aria2c.exe.old"):
+                            self.assertEqual(simulate_route(rules, RouteProbe(process=other, domain="github.com")).policy,
+                                             "GitHub")
                         for executable in (
                             "qbittorrent.exe",
                             "aria2c.exe",

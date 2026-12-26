@@ -25,7 +25,7 @@ RuleForge 收集多个公开项目的代理分流规则，经过统一解析、�
 - [已裁决 Classical 规则](outputs/mihomo/categories/safe/)不包含策略列，具体策略由配置中的 `RULE-SET` 指定。
 - [候选分类规则](outputs/mihomo/categories/candidates/)用于审阅合并和裁决前的候选项。
 - [Rule Provider 片段](outputs/mihomo/rule-providers.safe.yaml)包含 29 个业务分类及按策略拆分的远程 `priority-*` 优先覆盖规则提供者。
-- [路由规则片段](outputs/mihomo/rules.safe.yaml)按业务优先级引用 `priority-*` 与 29 个业务 Rule Provider（零内联细碎规则）。
+- [路由规则片段](outputs/mihomo/rules.safe.yaml)按业务优先级引用 `priority-*` 与 29 个业务 Rule Provider。遇到无法按策略分组的优先规则时，整组保留原内联顺序。
 - [通用配置示例](profiles/mihomo/config.example.yaml)提供双订阅、地区测速组和业务策略组。
 - [构建摘要](outputs/mihomo/build.json)与[冲突报告](outputs/mihomo/conflicts.md)记录 Mihomo 来源的构建结果。
 - [Curation 报告](outputs/mihomo/curation.json)记录共享基础设施排除项和业务分类纠正。
@@ -34,6 +34,8 @@ RuleForge 收集多个公开项目的代理分流规则，经过统一解析、�
 - [AI Curation 清单](curation/ai.drop.list)记录可审计的排除项。
 
 ## Quantumult X 配置示例
+
+升级时请同时合入 [QX 的策略、DNS 和远程过滤器](profiles/quantumult-x/README.md#更新已有配置)或 [Mihomo 的策略组、规则提供者和路由](profiles/mihomo/README.md#规则更新)。仅刷新远程列表不会改变地区筛选、空组处理和 DNS 设置。保留自己的节点订阅与本地证书。
 
 下载 [完整 Quantumult X 配置模板](profiles/quantumult-x/config.example.conf) 后，在 `[server_remote]` 或客户端的节点管理中加入自己的订阅。模板的策略组、DNS、远程重写、本地规则、定时任务和 MITM 分区沿用既有实际模板；公共文件不包含节点订阅、账号信息或本地证书材料。
 
@@ -50,7 +52,7 @@ https://example.invalid/REPLACE_WITH_SUBSCRIPTION_2
 
 模板默认只监听本机，`secret` 为空，TUN 与 IPv6 关闭，DNS 使用 Fake-IP 与 `cache-algorithm: arc`。模板启用 `geodata-mode: true` 与 GeoSite/GeoIP 数据库（24 小时自动更新），使 `GEOSITE,private`、`GEOSITE,cn` 及 `GEOIP,CN`、`GEOIP,CN-WITHOUT-BGP`、`GEOIP,GOOGLE`、`GEOIP,NETFLIX` 等多标签规则均可稳定命中。Proxy Provider 节点 UDP 默认显式关闭，确认服务端支持后再按 provider 开启。业务策略组排在地区测速组之前（`AI` 与 `苹果服务` 默认首选 `美国节点`，`苹果直连` 默认 `DIRECT`，地区测速容差 `tolerance: 50`），保留订阅原始节点名称，策略组图标主要来自 Orz-3 mini，两个游戏组及苹果直连/微软下载使用 Koolson Qure 彩色图标。完整使用说明见 [Mihomo 模板说明](profiles/mihomo/README.md)。
 
-29 个 Mihomo Rule Provider 指向本仓库 `main` 分支，每 86400 秒刷新一次；GeoIP 与 GeoSite 数据也按 24 小时自动更新。Quantumult X 完整模板中的远程规则和重写资源同样统一为每日刷新。
+Mihomo 的 29 个分类和 4 个优先规则集均指向本仓库 `main` 分支，每 86400 秒刷新一次；GeoIP 与 GeoSite 数据也按 24 小时自动更新。Quantumult X 完整模板中的远程规则和重写资源同样统一为每日刷新。
 
 ## 业务分类
 
@@ -63,7 +65,7 @@ https://example.invalid/REPLACE_WITH_SUBSCRIPTION_2
 | `china-direct`、`direct-exception` | `direct` | 国内直连与明确的直连例外 |
 | `ai` | `AI` | OpenAI、Claude、Gemini、Copilot、Windsurf、Cursor、Perplexity、Grok 等 AI 服务（默认首选美国节点） |
 | `apple-cn` | `苹果直连` | Apple 国内 CDN、App Store/iOS 更新与云上贵州（`icloud.com.cn` / `icloud.cn`），默认直连 |
-| `apple` | `苹果服务` | Apple 全球服务、Apple Intelligence、iCloud Private Relay、Apple TV+ 与 Apple News |
+| `apple` | `苹果服务` | Siri、搜索、Apple Music、Apple Intelligence、iCloud Private Relay、Apple TV+ 与 Apple News |
 | `google-voice` | `美国节点` | Google Voice |
 | `google` | `谷歌服务` | Google 相关服务 |
 | `microsoft-download` | 微软下载 | 微软商店及复用同一内容域名的 Windows 下载，默认直连 |
@@ -77,17 +79,19 @@ https://example.invalid/REPLACE_WITH_SUBSCRIPTION_2
 | `youtube` | `YouTube` | YouTube |
 | `netflix` | `Netflix` | Netflix |
 | `game-store` | 游戏商店 | Steam 商店、社区网页及 Epic 商店、账户、启动器和游戏库服务，默认跟随全球加速 |
-| `game-download` | 游戏下载 | Steam、Epic、Xbox、PlayStation、Nintendo、Blizzard、EA 专用内容下载域名及 Steam 客户端更新主机，默认直连 |
+| `game-download` | 游戏下载 | Steam、Epic、Xbox、PlayStation、Nintendo、Blizzard、EA 专用内容下载域名、Steam 客户端更新和两个腾讯游戏更新主机，默认直连 |
 | `china-media` | `港台番剧` | 国内及港台媒体补充规则 |
 | `global-media` | `国际媒体` | 国际流媒体 |
 | `proxy-exception` | `全球加速` | 明确的代理例外 |
 | `proxy` | `全球加速` | 全球代理兜底 |
 
-Mihomo 模板在 AI 规则后使用 `GEOSITE,openai,AI` 覆盖官方 OpenAI 域名，再处理其他业务和代理规则；最后使用 `GEOSITE,cn,DIRECT` 作为中国域名兜底，再依次使用不带 `no-resolve` 的 `GEOIP,CN,DIRECT` 与 `GEOIP,CN-WITHOUT-BGP,DIRECT` 兜底识别未收录在 `GEOSITE,cn` 中的中国大陆 IP 站点（含未在全球公网 BGP 宣告的大陆二级运营商/PCDN/专网 IP；前面 28 个分类规则集中的 IP/ASN/GeoIP 规则均保持 `no-resolve`）。
+Mihomo 模板在 AI 规则后使用 `GEOSITE,openai,AI` 覆盖官方 OpenAI 域名，再处理其他业务和代理规则；最后使用 `GEOSITE,cn,DIRECT` 作为中国域名兜底，再依次使用不带 `no-resolve` 的 `GEOIP,CN,DIRECT` 与 `GEOIP,CN-WITHOUT-BGP,DIRECT` 兜底识别未收录在 `GEOSITE,cn` 中的中国大陆 IP 站点（含未在全球公网 BGP 宣告的大陆二级运营商/PCDN/专网 IP；前面 29 个分类规则集中的 IP/ASN/GeoIP 规则均保持 `no-resolve`）。
 
 Steam 客户端登录和维持会话使用的 `cmp*.steamserver.net` 和 `ext*.steamserver.net` 通过 `direct-exception` 直连。网页登录与社区随「游戏商店」，内容下载与客户端更新随「游戏下载」。
 
 微软下载只新增 `dl.delivery.mp.microsoft.com` 及其子域。微软商店与 Windows 更新共用此 [下载域名](https://learn.microsoft.com/windows/privacy/windows-11-endpoints-non-enterprise-editions)，用到该域名的 Windows 更新也走「微软下载」。Xbox 走这个域名时同样适用；[已明确用途的游戏下载主机](sources/local/custom/game-download.list)归入「游戏下载」，不把整个 Xbox 域名或登录、联机划入直连。TikTok 不再有独立策略，按其他适用规则和兜底处理。
+
+Windows 联网检测域名 `msftconnecttest.com` 和 `msftncsi.com` 在两端直连。仅 `p2pupdate.gamedl.qq.com`、`p2pupgrade.gamedl.qq.com` 两个腾讯更新主机从 AWAvenue 拦截项转入「游戏下载」。其余 PCDN 拦截保持原样。Mihomo 在拒绝与隐私规则之后优先直连 12 个专用 Windows 下载进程，普通浏览器仍按业务域名分流。
 
 ## 生成过程
 
@@ -111,7 +115,7 @@ Steam 客户端登录和维持会话使用的 `cmp*.steamserver.net` 和 `ext*.s
 
 `categories/candidates/` 用于检查候选规则，`categories/safe/` 才是提供给客户端的已裁决版本。
 
-`priority-preview.json` 和 `priority-preview.md` 只用于观察潜在路由变化。预览会过滤已经被其他冲突淘汰的规则；精确域名、更窄后缀或 CIDR 等可以构造可靠样例的差异会列为候选，关键词及受到第三条规则干扰的关系继续标记为待审阅。Apple 自有域名及官方 Apple Intelligence/iCloud 端点统一以“苹果服务”为预期策略，避免 QX 与 Mihomo 分别落入 AI、国际媒体或通用代理；明确的 reject 和 direct-exception 仍然优先。预览文件不会被完整模板或远程片段引用。
+`priority-preview.json` 和 `priority-preview.md` 只用于观察潜在路由变化。预览会过滤已经被其他冲突淘汰的规则；精确域名、更窄后缀或 CIDR 等可以构造可靠样例的差异会列为候选，关键词及受到第三条规则干扰的关系继续标记为待审阅。Apple 国内 CDN 和云上贵州使用「苹果直连」，Siri、搜索、Apple Music 和云端中继使用「苹果服务」。审计分别检查两组的实际命中，明确的拒绝与直连例外仍然优先。预览文件不会被完整模板或远程片段引用。
 
 ## 规则来源
 
@@ -164,9 +168,9 @@ python tools/ruleforge.py preflight --report preflight.md
 
 [Update proxy rules](.github/workflows/update-rules.yml) 每天在 UTC 2 时 17 分运行，对应中国时间 10 时 17 分。也可以从 GitHub Actions 页面手动触发。
 
-工作流先构建两端规则，同步模板并运行回归测试。Mihomo 内核先检查完整模板，再用生成的 Provider 和路由片段启动独立实例。实例从本地 HTTP 服务读取本次构建的规则，逐分类核对实际载入条数和缓存内容，并验证 AI 及全部 28 个安全分类的 DNS 行为（所有 IP / ASN / GeoIP 规则统一带 `no-resolve` 且 CIDR 均已规范化为网络地址）。检查通过后才提交生成结果与模板。单纯的生成时间和缓存状态变化不会产生提交。
+工作流先构建两端规则，同步模板并运行回归测试。Mihomo 内核先检查完整模板，再用生成的 Provider 和路由片段启动独立实例。实例从本地 HTTP 服务读取本次构建的规则，逐分类核对实际载入条数和缓存内容，并验证 AI、29 个分类与优先规则集组合的 DNS 行为（所有 IP / ASN / GeoIP 规则统一带 `no-resolve` 且 CIDR 均已规范化为网络地址）。检查通过后才提交生成结果与模板。单纯的生成时间和缓存状态变化不会产生提交。
 
-生产工作流会在两端构建后，从本次检出的 `main/outputs` 比较已发布和候选的来源条目数及安全分类规则数。任何仍启用的来源或仍生成的安全分类减少至少 10 条且降幅至少 30%，或由非空变空，都会阻止本次发布。缺少构建摘要、应生成的安全分类文件未落盘或文件与记录条数不符时，同样停止发布。双端均无历史产物时会校验首次生成的候选目录。清单新增、移除或停用的来源，以及随清单移除的安全分类，会单独列出。保留的来源 ID 和分类仍会检查降幅。
+生产工作流会在两端构建后，从本次检出的 `main/outputs` 比较已发布和候选的来源条目数、安全分类规则数和优先规则总数。优先文件缺失、条数不符、订阅失效或 Mihomo 优先路由与摘要不符时停止发布。仍启用的来源、仍生成的安全分类或任一端的优先规则总数减少至少 10 条且降幅至少 30%，或由非空变空，都会阻止本次发布。缺少构建摘要、应生成的安全分类文件未落盘或文件与记录条数不符时，同样停止发布。双端均无历史产物时会校验首次生成的候选目录。清单新增、移除或停用的来源，以及随清单移除的安全分类，会单独列出。保留的来源 ID 和分类仍会检查降幅。
 
 被拦时，在对应 Actions 运行的 **Check for rule loss before publishing** 步骤或 Summary 查看客户端、来源 ID 或分类名，以及变更前后的条数。确认属于有意的大幅减少后，可审阅并提交对应的重新生成产物作为新基线。也可在本地用 `python tools/ruleforge.py check-release --baseline /path/to/published/outputs --candidate outputs` 复查。
 

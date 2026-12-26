@@ -24,6 +24,7 @@ def snapshot(root, target, sources, categories):
         },
         "sources": [{"id": name, "rule_count": count} for (name, _), count in sources.items()],
         "enabled_source_count": len(sources),
+        "priority_override_rule_count": 0,
         "safe_categories": [
             {"category": name, "filename": name + ".list", "rule_count": count}
             for name, count in categories.items()
@@ -32,6 +33,14 @@ def snapshot(root, target, sources, categories):
         "parse_issue_count": 0,
         "unresolved_conflict_count": 0,
     }), encoding="utf-8")
+    if target == "mihomo":
+        (directory / "rules.safe.yaml").write_text("rules:\n  - RULE-SET,ai,AI\n", encoding="utf-8")
+        (directory / "rule-providers.safe.yaml").write_text("rule-providers:\n  ai:\n", encoding="utf-8")
+    else:
+        (directory / "filter_remote.safe.conf").write_text(
+            "[filter_remote]\nhttps://example.org/priority-overrides.safe.list,enabled=true\n", encoding="utf-8",
+        )
+        (directory / "priority-overrides.safe.list").write_text("# no overrides\n", encoding="utf-8")
     for name, count in categories.items():
         (safe / (name + ".list")).write_text(
             "# comment\n" + "".join(f"DOMAIN,example{i}.test\n" for i in range(count)),
@@ -83,6 +92,59 @@ class ReleaseGuardTests(unittest.TestCase):
         self.assertEqual(rc, 1)
         self.assertIn("BLOCK mihomo", output)
         self.assertIn("ai.list", output)
+
+    def test_missing_truncated_or_disconnected_priority_resources_block_release(self):
+        for target in TARGETS:
+            snapshot(self.candidate, target, {("sample", "ai"): 2}, {"ai": 2})
+        mihomo = self.candidate / "mihomo"
+        qx = self.candidate / "quantumult-x"
+        qx_build = qx / "build.json"
+        qx_data = json.loads(qx_build.read_text(encoding="utf-8"))
+        qx_data["priority_override_rule_count"] = 1
+        qx_build.write_text(json.dumps(qx_data), encoding="utf-8")
+        (qx / "priority-overrides.safe.list").write_text("host,sample.example,direct\n", encoding="utf-8")
+        (mihomo / "priority").mkdir()
+        priority = mihomo / "priority/priority-direct.list"
+        priority.write_text("DOMAIN,sample.example\n", encoding="utf-8")
+        routes = mihomo / "rules.safe.yaml"
+        routes.write_text("rules:\n  - RULE-SET,priority-direct,DIRECT\n", encoding="utf-8")
+        providers = mihomo / "rule-providers.safe.yaml"
+        providers.write_text("rule-providers:\n  priority-direct:\n", encoding="utf-8")
+        build = mihomo / "build.json"
+        data = json.loads(build.read_text(encoding="utf-8"))
+        data.update(priority_override_rule_count=1, priority_providers=[{
+            "category": "priority-direct", "filename": priority.name,
+            "file": "outputs/mihomo/priority/priority-direct.list", "rule_count": 1, "policy": "DIRECT",
+        }])
+        build.write_text(json.dumps(data), encoding="utf-8")
+        self.assertEqual(self.check_release()[0], 0)
+        for path in (priority, qx / "priority-overrides.safe.list", routes,
+                     providers, qx / "filter_remote.safe.conf"):
+            with self.subTest(path=path.name):
+                original = path.read_bytes()
+                path.unlink()
+                self.assertEqual(self.check_release()[0], 1)
+                path.write_bytes(b"# truncated\n")
+                self.assertEqual(self.check_release()[0], 1)
+                path.write_bytes(original)
+        self.assertEqual(self.check_release()[0], 0)
+
+    def test_legacy_inline_priorities_and_sharp_priority_loss(self):
+        for root in (self.baseline, self.candidate):
+            for target in TARGETS:
+                snapshot(root, target, {("sample", "ai"): 2}, {"ai": 2})
+            count = 21 if root == self.baseline else 10
+            build = root / "mihomo/build.json"
+            data = json.loads(build.read_text(encoding="utf-8"))
+            data["priority_override_rule_count"] = count
+            build.write_text(json.dumps(data), encoding="utf-8")
+            (root / "mihomo/rules.safe.yaml").write_text(
+                "rules:\n" + "".join(f"  - DOMAIN,d{i}.example,DIRECT\n" for i in range(count)),
+                encoding="utf-8",
+            )
+        rc, output = self.check_release()
+        self.assertEqual(rc, 1)
+        self.assertIn("BLOCK mihomo priority rules: 21 → 10", output)
 
     def test_partial_baseline_is_an_error_and_nonempty_category_cannot_vanish(self):
         snapshot(self.baseline, "mihomo", {("tiny", "ai"): 2}, {"ai": 2})

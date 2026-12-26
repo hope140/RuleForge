@@ -2,20 +2,20 @@
   "mode": "preview-only",
   "active": false,
   "target": "mihomo",
-  "ordered_overlap_count": 2124,
-  "live_cross_category_count": 1169,
+  "ordered_overlap_count": 2113,
+  "live_cross_category_count": 1158,
   "discarded_overlap_count": 955,
   "apple_contract_gap_count": 0,
-  "actual_policy_mismatch_count": 2,
+  "actual_policy_mismatch_count": 1,
   "preview_candidate_decision_count": 0,
   "preview_candidate_rule_count": 0,
-  "review_required_count": 2,
+  "review_required_count": 1,
   "unwitnessed_count": 0,
   "status_counts": {
-    "enforced": 1154,
-    "enforced-by-specific-service-rule": 2,
-    "equivalent-policy": 11,
-    "review-required": 2
+    "enforced": 1143,
+    "enforced-by-specific-service-rule": 5,
+    "equivalent-policy": 9,
+    "review-required": 1
   },
   "override_candidates": [],
   "items": [
@@ -59,47 +59,6 @@
       },
       "expected_policy": "苹果服务",
       "actual_policy": "reject"
-    },
-    {
-      "relation": "host-keyword-overlap",
-      "confidence": "high",
-      "method": "value-category-contract",
-      "status": "review-required",
-      "disposition_reason": "third-rule-interference",
-      "reason": "Both rules are retained. An explicit value-category override provides the first-match order.",
-      "probe": {
-        "domain": "gsp4-cn.ls.apple.com.edgekey.net",
-        "ip": null,
-        "process": null,
-        "destination_port": null,
-        "inbound_port": null
-      },
-      "expected_rule": {
-        "source_id": "blackmatrix-apple",
-        "category": "apple",
-        "policy": "苹果服务",
-        "rule_type": "HOST-SUFFIX",
-        "value": "gsp4-cn.ls.apple.com.edgekey.net",
-        "line_number": 788
-      },
-      "compared_rule": {
-        "source_id": "blackmatrix-direct",
-        "category": "china-direct",
-        "policy": "direct",
-        "rule_type": "HOST-KEYWORD",
-        "value": "ls.apple.com",
-        "line_number": 224
-      },
-      "actual_rule": {
-        "source_id": "custom-apple-cn",
-        "category": "apple-cn",
-        "policy": "苹果直连",
-        "rule_type": "HOST",
-        "value": "gsp4-cn.ls.apple.com.edgekey.net",
-        "line_number": 9
-      },
-      "expected_policy": "苹果服务",
-      "actual_policy": "苹果直连"
     }
   ]
 }

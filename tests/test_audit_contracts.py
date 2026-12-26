@@ -171,3 +171,44 @@ class AuditContractTests(unittest.TestCase):
         )
         self.assertEqual(providers_cycle, [])
         self.assertEqual(inline_cycle, (r_direct, r_google, r_direct_2))
+
+    def test_mixed_priority_policies_keep_original_order_and_optional_timestamp(self) -> None:
+        from ruleforge.audit import RoutingConstraint
+        from ruleforge.render import render_mihomo_priority_providers
+        specific = Rule("local", "clash", "custom", "单独策略", "HOST", "api.example.test")
+        broad = Rule("google", "clash", "google", "谷歌服务", "HOST-SUFFIX", "example.test")
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            providers, inline = render_mihomo_priority_providers((broad,), root)
+            self.assertEqual(inline, ())
+            self.assertEqual(providers[0]["rule_count"], 1)
+            self.assertIn(broad.to_mihomo(), (root / "priority-google.list").read_text(encoding="utf-8"))
+            providers, inline = render_mihomo_priority_providers(
+                (specific, broad), root, constraints=(RoutingConstraint(specific, broad, "specific first"),),
+            )
+            self.assertEqual(providers, [])
+            self.assertEqual(inline, (specific, broad))
+            self.assertEqual(list(root.glob("*.list")), [])
+
+    def test_apple_preview_distinguishes_domestic_and_global_policies(self) -> None:
+        from ruleforge.audit import resolve_conflicts
+        from ruleforge.preview import build_priority_preview
+        for wrong, expected in (
+            (Rule("cn", "clash", "apple-cn", "苹果直连", "HOST", "guzzoni.apple.com"), "苹果服务"),
+            (Rule("global", "clash", "apple", "苹果服务", "HOST-SUFFIX", "icloud.com.cn"), "苹果直连"),
+        ):
+            for target in ("mihomo", "quantumult-x"):
+                with self.subTest(host=wrong.value, target=target):
+                    preview = build_priority_preview(resolve_conflicts(audit_rules([wrong])), target=target)
+                    self.assertEqual(preview.apple_contract_gap_count, 1)
+                    self.assertEqual(preview.candidate_rules[0].policy, expected)
+                    self.assertEqual(preview.items[0].actual_rule, wrong)
+
+    def test_tencent_update_exception_is_limited_to_reviewed_source_and_hosts(self) -> None:
+        from ruleforge.curation import curate_rules
+        entry = Rule("awavenue-ads", "clash", "reject", "reject", "HOST", "p2pupdate.gamedl.qq.com")
+        other_source = replace(entry, source_id="independent-list")
+        sibling = replace(entry, value="other.gamedl.qq.com")
+        result = curate_rules([entry, other_source, sibling])
+        self.assertEqual(result.rules, (other_source, sibling))
+        self.assertEqual(result.dropped[0].reason, "tencent-game-update-exception")

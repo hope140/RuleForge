@@ -6,7 +6,9 @@ import ipaddress
 from pathlib import Path
 
 from .audit import Conflict, ConflictDecision, ResolutionResult
+from .curation import APPLE_GLOBAL_ENDPOINTS
 from .model import Rule
+from .render import plan_mihomo_priority_providers
 from .routing import order_rules_for_category_providers, rule_sort_key
 from .runtime import RouteProbe, RouteResult, rule_matches, simulate_route
 
@@ -16,7 +18,10 @@ _NETWORK_RULE_TYPES = {"IP-CIDR", "IP6-CIDR"}
 _AUTO_SPECIFIC_TYPES = {"HOST", "HOST-SUFFIX", "IP-CIDR", "IP6-CIDR"}
 _CONFIDENCE_RANK = {"low": 0, "medium": 1, "high": 2}
 _APPLE_POLICY = "苹果服务"
-_APPLE_POLICIES = frozenset({"苹果服务", "苹果直连"})
+_APPLE_CN_POLICY = "苹果直连"
+_APPLE_POLICIES = frozenset({_APPLE_POLICY, _APPLE_CN_POLICY})
+_APPLE_CN_SUFFIXES = ("apple.com.cn", "cn.apple.com", "icloud.com.cn", "icloud.cn",
+                      "apple-dns.com.cn", "itunesradio.com.cn")
 _APPLE_SERVICE_SUFFIXES = ("apple.com", "icloud.com", "mzstatic.com")
 _APPLE_SERVICE_HOSTS = {
     "apple-relay.cloudflare.com",
@@ -117,14 +122,19 @@ def conflict_probe(conflict: Conflict) -> RouteProbe | None:
     return None
 
 
-def _is_apple_service_probe(probe: RouteProbe | None) -> bool:
+def _expected_apple_policy(probe: RouteProbe | None, domestic_hosts: set[str]) -> str | None:
     if probe is None or not probe.domain:
-        return False
+        return None
     domain = probe.domain.casefold().rstrip(".")
-    return domain in _APPLE_SERVICE_HOSTS or any(
-        domain == suffix or domain.endswith("." + suffix)
-        for suffix in _APPLE_SERVICE_SUFFIXES
-    )
+    if (domain in _APPLE_SERVICE_HOSTS
+            or any(domain == root or domain.endswith("." + root) for root in APPLE_GLOBAL_ENDPOINTS)):
+        return _APPLE_POLICY
+    if (domain in domestic_hosts
+            or any(domain == root or domain.endswith("." + root) for root in _APPLE_CN_SUFFIXES)):
+        return _APPLE_CN_POLICY
+    if any(domain == root or domain.endswith("." + root) for root in _APPLE_SERVICE_SUFFIXES):
+        return _APPLE_POLICY
+    return None
 
 
 def _is_authoritative_youtube_route(
@@ -149,7 +159,7 @@ def _probe_for_rule(rule: Rule) -> RouteProbe | None:
     return None
 
 
-def _apple_contract_rule(rule: Rule) -> Rule:
+def _apple_contract_rule(rule: Rule, policy: str) -> Rule:
     rule_type = (
         "HOST-SUFFIX"
         if rule.rule_type in {"HOST-SUFFIX", "HOST-KEYWORD"}
@@ -158,8 +168,8 @@ def _apple_contract_rule(rule: Rule) -> Rule:
     return Rule(
         source_id="apple-service-contract",
         source_format="contract",
-        category="apple",
-        policy=_APPLE_POLICY,
+        category="apple-cn" if policy == _APPLE_CN_POLICY else "apple",
+        policy=policy,
         rule_type=rule_type,
         value=rule.value,
         raw=f"{rule_type},{rule.value}",
@@ -333,7 +343,15 @@ class PriorityPreviewResult:
 
 def build_priority_preview(resolution: ResolutionResult, *, target: str) -> PriorityPreviewResult:
     live_rules = frozenset(resolution.rules)
+    domestic_hosts = {
+        r.value for r in live_rules if r.category == "apple-cn" and r.rule_type == "HOST"
+    }
     active_priority = resolution.priority_override_rules
+    if target == "mihomo":
+        providers, inline = plan_mihomo_priority_providers(
+            active_priority, constraints=resolution.constraints,
+        )
+        active_priority = tuple(rule for _, _, rules in providers for rule in rules) + inline
     ordered_rules = order_rules_for_category_providers(
         resolution.rules,
         priority_rules=active_priority,
@@ -373,8 +391,8 @@ def build_priority_preview(resolution: ResolutionResult, *, target: str) -> Prio
                 )
             )
         )
-        apple_contract = _is_apple_service_probe(probe) and not security_contract
-        if apple_contract:
+        apple_policy = None if security_contract else _expected_apple_policy(probe, domestic_hosts)
+        if apple_policy:
             confidence, method = "high", "apple-service-contract"
         if probe is None:
             status = "unwitnessed"
@@ -382,12 +400,15 @@ def build_priority_preview(resolution: ResolutionResult, *, target: str) -> Prio
         elif actual is None:
             status = "review-required"
             disposition_reason = "no-current-match"
-        elif apple_contract and actual.policy in _APPLE_POLICIES:
-            status = "enforced" if actual.rule == winner else "equivalent-policy"
+        elif apple_policy and actual.policy == apple_policy and winner.policy != apple_policy:
+            status = "enforced-by-specific-service-rule"
             disposition_reason = "apple-policy-already-active"
-        elif apple_contract and winner.policy not in _APPLE_POLICIES:
+        elif apple_policy and winner.policy != apple_policy:
             status = "review-required"
             disposition_reason = "apple-policy-missing"
+        elif apple_policy and actual.policy in _APPLE_POLICIES and actual.policy != apple_policy:
+            status = "review-required"
+            disposition_reason = "apple-policy-mismatch"
         elif actual.policy == winner.policy:
             status = "enforced" if actual.rule == winner else "equivalent-policy"
             disposition_reason = "expected-policy-already-active"
@@ -433,27 +454,25 @@ def build_priority_preview(resolution: ResolutionResult, *, target: str) -> Prio
     existing_apple_candidate_values = {
         item.expected_rule.value
         for item in issue_items
-        if item.status == "preview-candidate" and item.expected_rule.policy == _APPLE_POLICY
+        if item.status == "preview-candidate" and item.expected_rule.policy in _APPLE_POLICIES
     }
     seen_apple_gaps: set[tuple[str, str]] = set()
     for rule in resolution.rules:
-        if (
-            rule.policy in _APPLE_POLICIES | {"reject"}
-            or rule.category == "direct-exception"
-        ):
+        if rule.policy == "reject" or rule.category == "direct-exception":
             continue
         probe = _probe_for_rule(rule)
-        if not _is_apple_service_probe(probe):
+        policy = _expected_apple_policy(probe, domestic_hosts)
+        if policy is None or rule.policy == policy:
             continue
         actual = simulate_route(ordered_rules, probe)
         if (
             actual is None
-            or actual.policy in _APPLE_POLICIES | {"reject"}
+            or actual.policy in {policy, "reject"}
             or actual.rule.category == "direct-exception"
             or rule.value in existing_apple_candidate_values
         ):
             continue
-        expected = _apple_contract_rule(rule)
+        expected = _apple_contract_rule(rule, policy)
         key = (expected.rule_type, expected.value)
         if key in seen_apple_gaps:
             continue
@@ -472,7 +491,7 @@ def build_priority_preview(resolution: ResolutionResult, *, target: str) -> Prio
                 method="apple-service-contract",
                 status="preview-candidate",
                 disposition_reason="apple-contract-candidate",
-                reason="Apple-related traffic is unified under the Apple service policy.",
+                reason="Apple endpoints must follow the designated domestic or global service policy.",
             )
         )
 
@@ -547,7 +566,7 @@ def render_priority_preview_markdown(result: PriorityPreviewResult, path: str | 
         f"- 目标：`{result.target}`",
         f"- 存活的跨分类重叠：{result.live_cross_category_count}",
         f"- 实际策略不一致：{summary['actual_policy_mismatch_count']}",
-        f"- Apple 统一策略缺口：{summary['apple_contract_gap_count']}",
+        f"- Apple 国内与全球分流缺口：{summary['apple_contract_gap_count']}",
         f"- 可自动生成的候选规则：{len(result.candidate_rules)}",
         f"- 仍需审阅：{summary['review_required_count']}",
         f"- 无法构造验证样例：{summary['unwitnessed_count']}",

@@ -3,8 +3,8 @@ rules:
   - RULE-SET,direct-exception,DIRECT
   - RULE-SET,reject,REJECT
   - RULE-SET,privacy,REJECT
-  - RULE-SET,priority-global-media,国际媒体
   - RULE-SET,priority-direct,DIRECT
+  - RULE-SET,priority-global-media,国际媒体
   - RULE-SET,priority-proxy,全球加速
   - RULE-SET,priority-google,谷歌服务
   - RULE-SET,ai,AI

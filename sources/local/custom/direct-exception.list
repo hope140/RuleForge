@@ -5,3 +5,6 @@ HOST-WILDCARD,ext*.steamserver.net
 # Microsoft Office CDN & Windows certificate trust list updates.
 HOST-SUFFIX,officecdn.microsoft.com
 HOST-SUFFIX,ctldl.windowsupdate.com
+# Windows NCSI HTTP and DNS probes must reflect the local connection.
+HOST-SUFFIX,msftconnecttest.com
+HOST-SUFFIX,msftncsi.com

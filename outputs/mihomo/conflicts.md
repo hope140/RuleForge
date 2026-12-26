@@ -1,23 +1,23 @@
 # RuleForge conflict report
 
-These 2349 entries were evaluated by the business-priority resolver.
+These 2337 entries were evaluated by the business-priority resolver.
 Exact conflicts use security, explicit override, specificity, category semantics and same-category source priority; semantic overlaps retain both rules and record first-match ordering.
 Conflicts that match none of these priorities remain unresolved and are excluded.
 
 ## Summary
 
-- exact-policy: 225
-- semantic-overlap: 2124
-- resolved: 2349
+- exact-policy: 224
+- semantic-overlap: 2113
+- resolved: 2337
 - blackmatrix-preferred: 0
 - source-preferred: 0
 - direct-preferred: 0
 - specific-preferred: 0
-- category-preferred: 129
+- category-preferred: 128
 - value-category-preferred: 67
 - protective-reject: 28
 - fallback: 0
-- ordered-overlap: 2124
+- ordered-overlap: 2113
 - unresolved: 0
 
 ## direct-exception ↔ reject
@@ -2168,9757 +2168,9699 @@ Conflicts that match none of these priorities remain unresolved and are excluded
 - decision: `ordered-overlap` -> `HOST,p2plive-ali.douyucdn.cn -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
 ### 424. semantic-overlap / host-inside-host-suffix
-- left: `HOST,p2pupdate.gamedl.qq.com -> reject (awavenue-ads)`
-- right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
-- decision: `ordered-overlap` -> `HOST,p2pupdate.gamedl.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
-
-### 425. semantic-overlap / host-inside-host-suffix
-- left: `HOST,p2pupgrade.gamedl.qq.com -> reject (awavenue-ads)`
-- right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
-- decision: `ordered-overlap` -> `HOST,p2pupgrade.gamedl.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
-
-### 426. semantic-overlap / host-inside-host-suffix
 - left: `HOST,pcdn.xmcdn.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,xmcdn.com -> direct (restore-direct-china-services)`
 - decision: `ordered-overlap` -> `HOST,pcdn.xmcdn.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 427. semantic-overlap / host-inside-host-suffix
+### 425. semantic-overlap / host-inside-host-suffix
 - left: `HOST,pcm-img.zhls.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,pcm-img.zhls.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 428. semantic-overlap / host-inside-host-suffix
+### 426. semantic-overlap / host-inside-host-suffix
 - left: `HOST,plbslog.umeng.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,umeng.com -> direct (blackmatrix-china-services-alibaba)`
 - decision: `ordered-overlap` -> `HOST,plbslog.umeng.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 429. semantic-overlap / host-inside-host-suffix
+### 427. semantic-overlap / host-inside-host-suffix
 - left: `HOST,pms.mb.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,pms.mb.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 430. semantic-overlap / host-inside-host-suffix
+### 428. semantic-overlap / host-inside-host-suffix
 - left: `HOST,pos.baidu.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,baidu.com -> direct (blackmatrix-china-services-baidu)`
 - decision: `ordered-overlap` -> `HOST,pos.baidu.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 431. semantic-overlap / host-inside-host-suffix
+### 429. semantic-overlap / host-inside-host-suffix
 - left: `HOST,public.gdtimg.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,gdtimg.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,public.gdtimg.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 432. semantic-overlap / host-inside-host-suffix
+### 430. semantic-overlap / host-inside-host-suffix
 - left: `HOST,q.i.gdt.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,q.i.gdt.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 433. semantic-overlap / host-inside-host-suffix
+### 431. semantic-overlap / host-inside-host-suffix
 - left: `HOST,qn-cdnfile1pcdn.msstatic.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,msstatic.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,qn-cdnfile1pcdn.msstatic.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 434. semantic-overlap / host-inside-host-suffix
+### 432. semantic-overlap / host-inside-host-suffix
 - left: `HOST,qqdata.ab.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,qqdata.ab.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 435. semantic-overlap / host-inside-host-suffix
+### 433. semantic-overlap / host-inside-host-suffix
 - left: `HOST,qzs.gdtimg.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,gdtimg.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,qzs.gdtimg.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 436. semantic-overlap / host-inside-host-suffix
+### 434. semantic-overlap / host-inside-host-suffix
 - left: `HOST,report.tencentmusic.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,tencentmusic.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,report.tencentmusic.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 437. semantic-overlap / host-inside-host-suffix
+### 435. semantic-overlap / host-inside-host-suffix
 - left: `HOST,report.tv.kohesport.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,report.tv.kohesport.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 438. semantic-overlap / host-inside-host-suffix
+### 436. semantic-overlap / host-inside-host-suffix
 - left: `HOST,resolve.umeng.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,umeng.com -> direct (blackmatrix-china-services-alibaba)`
 - decision: `ordered-overlap` -> `HOST,resolve.umeng.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 439. semantic-overlap / host-inside-host-suffix
+### 437. semantic-overlap / host-inside-host-suffix
 - left: `HOST,review.gdtimg.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,gdtimg.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,review.gdtimg.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 440. semantic-overlap / host-inside-host-suffix
+### 438. semantic-overlap / host-inside-host-suffix
 - left: `HOST,rpt.gdt.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,rpt.gdt.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 441. semantic-overlap / host-inside-host-suffix
+### 439. semantic-overlap / host-inside-host-suffix
 - left: `HOST,safebrowsing.urlsec.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,safebrowsing.urlsec.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 442. semantic-overlap / host-inside-host-suffix
+### 440. semantic-overlap / host-inside-host-suffix
 - left: `HOST,sdk.e.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,sdk.e.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 443. semantic-overlap / host-inside-host-suffix
+### 441. semantic-overlap / host-inside-host-suffix
 - left: `HOST,sdkapp.uve.weibo.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,weibo.com -> direct (blackmatrix-china-services-sina)`
 - decision: `ordered-overlap` -> `HOST,sdkapp.uve.weibo.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 444. semantic-overlap / host-inside-host-suffix
+### 442. semantic-overlap / host-inside-host-suffix
 - left: `HOST,sdkconfig.ad.intl.xiaomi.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,xiaomi.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,sdkconfig.ad.intl.xiaomi.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 445. semantic-overlap / host-inside-host-suffix
+### 443. semantic-overlap / host-inside-host-suffix
 - left: `HOST,sdkconfig.ad.xiaomi.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,xiaomi.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,sdkconfig.ad.xiaomi.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 446. semantic-overlap / host-inside-host-suffix
+### 444. semantic-overlap / host-inside-host-suffix
 - left: `HOST,sdkconfig.video.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,sdkconfig.video.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 447. semantic-overlap / host-inside-host-suffix
+### 445. semantic-overlap / host-inside-host-suffix
 - left: `HOST,sdkreport.e.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,sdkreport.e.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 448. semantic-overlap / host-inside-host-suffix
+### 446. semantic-overlap / host-inside-host-suffix
 - left: `HOST,shouji.sogou.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,sogou.com -> direct (restore-direct-china-services)`
 - decision: `ordered-overlap` -> `HOST,shouji.sogou.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 449. semantic-overlap / host-inside-host-suffix
+### 447. semantic-overlap / host-inside-host-suffix
 - left: `HOST,skdisplay.jd.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,jd.com -> direct (blackmatrix-china-services-jingdong)`
 - decision: `ordered-overlap` -> `HOST,skdisplay.jd.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 450. semantic-overlap / host-inside-host-suffix
+### 448. semantic-overlap / host-inside-host-suffix
 - left: `HOST,sngmta.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,sngmta.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 451. semantic-overlap / host-inside-host-suffix
+### 449. semantic-overlap / host-inside-host-suffix
 - left: `HOST,snowflake.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,snowflake.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 452. semantic-overlap / host-inside-host-suffix
+### 450. semantic-overlap / host-inside-host-suffix
 - left: `HOST,staging-notify.sec.miui.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,miui.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,staging-notify.sec.miui.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 453. semantic-overlap / host-inside-host-suffix
+### 451. semantic-overlap / host-inside-host-suffix
 - left: `HOST,stat.y.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,stat.y.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 454. semantic-overlap / host-inside-host-suffix
+### 452. semantic-overlap / host-inside-host-suffix
 - left: `HOST,syh.zybang.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,zybang.com -> direct (blackmatrix-china-services-baidu)`
 - decision: `ordered-overlap` -> `HOST,syh.zybang.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 455. semantic-overlap / host-inside-host-suffix
+### 453. semantic-overlap / host-inside-host-suffix
 - left: `HOST,t-dsp.pinduoduo.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,pinduoduo.com -> direct (blackmatrix-china-services-pinduoduo)`
 - decision: `ordered-overlap` -> `HOST,t-dsp.pinduoduo.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 456. semantic-overlap / host-inside-host-suffix
+### 454. semantic-overlap / host-inside-host-suffix
 - left: `HOST,t.l.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,t.l.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 457. semantic-overlap / host-inside-host-suffix
+### 455. semantic-overlap / host-inside-host-suffix
 - left: `HOST,t.track.ad.xiaomi.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,xiaomi.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,t.track.ad.xiaomi.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 458. semantic-overlap / host-inside-host-suffix
+### 456. semantic-overlap / host-inside-host-suffix
 - left: `HOST,t1.a.market.xiaomi.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,xiaomi.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,t1.a.market.xiaomi.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 459. semantic-overlap / host-inside-host-suffix
+### 457. semantic-overlap / host-inside-host-suffix
 - left: `HOST,t2.a.market.xiaomi.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,xiaomi.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,t2.a.market.xiaomi.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 460. semantic-overlap / host-inside-host-suffix
+### 458. semantic-overlap / host-inside-host-suffix
 - left: `HOST,t3.a.market.xiaomi.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,xiaomi.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,t3.a.market.xiaomi.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 461. semantic-overlap / host-inside-host-suffix
+### 459. semantic-overlap / host-inside-host-suffix
 - left: `HOST,tangram.e.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,tangram.e.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 462. semantic-overlap / host-inside-host-suffix
+### 460. semantic-overlap / host-inside-host-suffix
 - left: `HOST,tdc.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,tdc.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 463. semantic-overlap / host-inside-host-suffix
+### 461. semantic-overlap / host-inside-host-suffix
 - left: `HOST,test.ad.xiaomi.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,xiaomi.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,test.ad.xiaomi.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 464. semantic-overlap / host-inside-host-suffix
+### 462. semantic-overlap / host-inside-host-suffix
 - left: `HOST,test.e.ad.xiaomi.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,xiaomi.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,test.e.ad.xiaomi.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 465. semantic-overlap / host-inside-host-suffix
+### 463. semantic-overlap / host-inside-host-suffix
 - left: `HOST,tj.b.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,tj.b.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 466. semantic-overlap / host-inside-host-suffix
+### 464. semantic-overlap / host-inside-host-suffix
 - left: `HOST,tj.video.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,tj.video.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 467. semantic-overlap / host-inside-host-suffix
+### 465. semantic-overlap / host-inside-host-suffix
 - left: `HOST,tmeadcomm.y.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,tmeadcomm.y.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 468. semantic-overlap / host-inside-host-suffix
+### 466. semantic-overlap / host-inside-host-suffix
 - left: `HOST,tmfmazu-wangka.m.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,tmfmazu-wangka.m.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 469. semantic-overlap / host-inside-host-suffix
+### 467. semantic-overlap / host-inside-host-suffix
 - left: `HOST,tmfmazu.m.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,tmfmazu.m.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 470. semantic-overlap / host-inside-host-suffix
+### 468. semantic-overlap / host-inside-host-suffix
 - left: `HOST,tmfsdk.m.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,tmfsdk.m.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 471. semantic-overlap / host-inside-host-suffix
+### 469. semantic-overlap / host-inside-host-suffix
 - left: `HOST,tmfsdktcpv4.m.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,tmfsdktcpv4.m.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 472. semantic-overlap / host-inside-host-suffix
+### 470. semantic-overlap / host-inside-host-suffix
 - left: `HOST,trace.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,trace.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 473. semantic-overlap / host-inside-host-suffix
+### 471. semantic-overlap / host-inside-host-suffix
 - left: `HOST,track.lc.quark.cn -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,quark.cn -> direct (blackmatrix-china-services-alibaba)`
 - decision: `ordered-overlap` -> `HOST,track.lc.quark.cn -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 474. semantic-overlap / host-inside-host-suffix
+### 472. semantic-overlap / host-inside-host-suffix
 - left: `HOST,track.uc.cn -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,uc.cn -> direct (blackmatrix-china-services-alibaba)`
 - decision: `ordered-overlap` -> `HOST,track.uc.cn -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 475. semantic-overlap / host-inside-host-suffix
+### 473. semantic-overlap / host-inside-host-suffix
 - left: `HOST,tracker.ai.xiaomi.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,xiaomi.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,tracker.ai.xiaomi.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 476. semantic-overlap / host-inside-host-suffix
+### 474. semantic-overlap / host-inside-host-suffix
 - left: `HOST,tracking.miui.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,miui.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,tracking.miui.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 477. semantic-overlap / host-inside-host-suffix
+### 475. semantic-overlap / host-inside-host-suffix
 - left: `HOST,tracking.rus.miui.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,miui.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,tracking.rus.miui.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 478. semantic-overlap / host-inside-host-suffix
+### 476. semantic-overlap / host-inside-host-suffix
 - left: `HOST,tz.sec.xiaomi.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,xiaomi.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,tz.sec.xiaomi.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 479. semantic-overlap / host-inside-host-suffix
+### 477. semantic-overlap / host-inside-host-suffix
 - left: `HOST,uedas.qidian.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qidian.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,uedas.qidian.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 480. semantic-overlap / host-inside-host-suffix
+### 478. semantic-overlap / host-inside-host-suffix
 - left: `HOST,ulogs.umeng.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,umeng.com -> direct (blackmatrix-china-services-alibaba)`
 - decision: `ordered-overlap` -> `HOST,ulogs.umeng.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 481. semantic-overlap / host-inside-host-suffix
+### 479. semantic-overlap / host-inside-host-suffix
 - left: `HOST,ulogs.umengcloud.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,umengcloud.com -> direct (blackmatrix-china-services-alibaba)`
 - decision: `ordered-overlap` -> `HOST,ulogs.umengcloud.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 482. semantic-overlap / host-inside-host-suffix
+### 480. semantic-overlap / host-inside-host-suffix
 - left: `HOST,umengacs.m.taobao.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,taobao.com -> direct (blackmatrix-china-services-alibaba)`
 - decision: `ordered-overlap` -> `HOST,umengacs.m.taobao.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 483. semantic-overlap / host-inside-host-suffix
+### 481. semantic-overlap / host-inside-host-suffix
 - left: `HOST,umengjmacs.m.taobao.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,taobao.com -> direct (blackmatrix-china-services-alibaba)`
 - decision: `ordered-overlap` -> `HOST,umengjmacs.m.taobao.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 484. semantic-overlap / host-inside-host-suffix
+### 482. semantic-overlap / host-inside-host-suffix
 - left: `HOST,umini.shujupie.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,shujupie.com -> direct (restore-direct-china-services)`
 - decision: `ordered-overlap` -> `HOST,umini.shujupie.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 485. semantic-overlap / host-inside-host-suffix
+### 483. semantic-overlap / host-inside-host-suffix
 - left: `HOST,union-record.oss-cn-zhangjiakou.aliyuncs.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,aliyuncs.com -> direct (blackmatrix-china-services-alibaba)`
 - decision: `ordered-overlap` -> `HOST,union-record.oss-cn-zhangjiakou.aliyuncs.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 486. semantic-overlap / host-inside-host-suffix
+### 484. semantic-overlap / host-inside-host-suffix
 - left: `HOST,update.avlyun.sec.miui.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,miui.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,update.avlyun.sec.miui.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 487. semantic-overlap / host-inside-host-suffix
+### 485. semantic-overlap / host-inside-host-suffix
 - left: `HOST,uranus.jd.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,jd.com -> direct (blackmatrix-china-services-jingdong)`
 - decision: `ordered-overlap` -> `HOST,uranus.jd.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 488. semantic-overlap / host-inside-host-suffix
+### 486. semantic-overlap / host-inside-host-suffix
 - left: `HOST,us.l.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,us.l.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 489. semantic-overlap / host-inside-host-suffix
+### 487. semantic-overlap / host-inside-host-suffix
 - left: `HOST,utoken.umeng.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,umeng.com -> direct (blackmatrix-china-services-alibaba)`
 - decision: `ordered-overlap` -> `HOST,utoken.umeng.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 490. semantic-overlap / host-inside-host-suffix
+### 488. semantic-overlap / host-inside-host-suffix
 - left: `HOST,v2.gdt.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,v2.gdt.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 491. semantic-overlap / host-inside-host-suffix
+### 489. semantic-overlap / host-inside-host-suffix
 - left: `HOST,v2mi.gdt.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,v2mi.gdt.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 492. semantic-overlap / host-inside-host-suffix
+### 490. semantic-overlap / host-inside-host-suffix
 - left: `HOST,v3.gdt.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,v3.gdt.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 493. semantic-overlap / host-inside-host-suffix
+### 491. semantic-overlap / host-inside-host-suffix
 - left: `HOST,vd6.l.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,vd6.l.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 494. semantic-overlap / host-inside-host-suffix
+### 492. semantic-overlap / host-inside-host-suffix
 - left: `HOST,video-ad.sm.cn -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,sm.cn -> direct (blackmatrix-china-services-alibaba)`
 - decision: `ordered-overlap` -> `HOST,video-ad.sm.cn -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 495. semantic-overlap / host-inside-host-suffix
+### 493. semantic-overlap / host-inside-host-suffix
 - left: `HOST,video-dsp.pddpic.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,pddpic.com -> direct (blackmatrix-china-services-pinduoduo)`
 - decision: `ordered-overlap` -> `HOST,video-dsp.pddpic.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 496. semantic-overlap / host-inside-host-suffix
+### 494. semantic-overlap / host-inside-host-suffix
 - left: `HOST,video.dispatch.tc.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,video.dispatch.tc.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 497. semantic-overlap / host-inside-host-suffix
+### 495. semantic-overlap / host-inside-host-suffix
 - left: `HOST,video.market.xiaomi.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,xiaomi.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,video.market.xiaomi.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 498. semantic-overlap / host-inside-host-suffix
+### 496. semantic-overlap / host-inside-host-suffix
 - left: `HOST,vlive.qqvideo.tc.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,vlive.qqvideo.tc.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 499. semantic-overlap / host-inside-host-suffix
+### 497. semantic-overlap / host-inside-host-suffix
 - left: `HOST,w.l.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,w.l.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 500. semantic-overlap / host-inside-host-suffix
+### 498. semantic-overlap / host-inside-host-suffix
 - left: `HOST,wcp.taobao.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,taobao.com -> direct (blackmatrix-china-services-alibaba)`
 - decision: `ordered-overlap` -> `HOST,wcp.taobao.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 501. semantic-overlap / host-inside-host-suffix
+### 499. semantic-overlap / host-inside-host-suffix
 - left: `HOST,win.gdt.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,win.gdt.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 502. semantic-overlap / host-inside-host-suffix
+### 500. semantic-overlap / host-inside-host-suffix
 - left: `HOST,wn.x.jd.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,jd.com -> direct (blackmatrix-china-services-jingdong)`
 - decision: `ordered-overlap` -> `HOST,wn.x.jd.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 503. semantic-overlap / host-inside-host-suffix
+### 501. semantic-overlap / host-inside-host-suffix
 - left: `HOST,ws-keyboard.shouji.sogou.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,sogou.com -> direct (restore-direct-china-services)`
 - decision: `ordered-overlap` -> `HOST,ws-keyboard.shouji.sogou.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 504. semantic-overlap / host-inside-host-suffix
+### 502. semantic-overlap / host-inside-host-suffix
 - left: `HOST,ws.sj.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,ws.sj.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 505. semantic-overlap / host-inside-host-suffix
+### 503. semantic-overlap / host-inside-host-suffix
 - left: `HOST,wxa.wxs.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,wxa.wxs.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 506. semantic-overlap / host-inside-host-suffix
+### 504. semantic-overlap / host-inside-host-suffix
 - left: `HOST,wxaintpcos.wxqcloud.qq.com.cn -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com.cn -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,wxaintpcos.wxqcloud.qq.com.cn -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 507. semantic-overlap / host-inside-host-suffix
+### 505. semantic-overlap / host-inside-host-suffix
 - left: `HOST,wximg.wxs.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,wximg.wxs.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 508. semantic-overlap / host-inside-host-suffix
+### 506. semantic-overlap / host-inside-host-suffix
 - left: `HOST,wxsmw.wxs.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,wxsmw.wxs.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 509. semantic-overlap / host-inside-host-suffix
+### 507. semantic-overlap / host-inside-host-suffix
 - left: `HOST,wxsnsad.tc.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,wxsnsad.tc.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 510. semantic-overlap / host-inside-host-suffix
+### 508. semantic-overlap / host-inside-host-suffix
 - left: `HOST,wxsnsdy.tc.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,wxsnsdy.tc.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 511. semantic-overlap / host-inside-host-suffix
+### 509. semantic-overlap / host-inside-host-suffix
 - left: `HOST,wxsnsdy.wxs.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,wxsnsdy.wxs.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 512. semantic-overlap / host-inside-host-suffix
+### 510. semantic-overlap / host-inside-host-suffix
 - left: `HOST,wxsnsdythumb.wxs.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,wxsnsdythumb.wxs.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 513. semantic-overlap / host-inside-host-suffix
+### 511. semantic-overlap / host-inside-host-suffix
 - left: `HOST,xc.gdt.qq.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST,xc.gdt.qq.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 514. semantic-overlap / host-inside-host-suffix
+### 512. semantic-overlap / host-inside-host-suffix
 - left: `HOST,xlog.jd.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,jd.com -> direct (blackmatrix-china-services-jingdong)`
 - decision: `ordered-overlap` -> `HOST,xlog.jd.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 515. semantic-overlap / host-inside-host-suffix
+### 513. semantic-overlap / host-inside-host-suffix
 - left: `HOST,yk-ssp.ad.youku.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,youku.com -> direct (blackmatrix-china-services-alibaba)`
 - decision: `ordered-overlap` -> `HOST,yk-ssp.ad.youku.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 516. semantic-overlap / host-inside-host-suffix
+### 514. semantic-overlap / host-inside-host-suffix
 - left: `HOST,ykad-gateway.youku.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,youku.com -> direct (blackmatrix-china-services-alibaba)`
 - decision: `ordered-overlap` -> `HOST,ykad-gateway.youku.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 517. semantic-overlap / host-inside-host-suffix
+### 515. semantic-overlap / host-inside-host-suffix
 - left: `HOST,yumao.puata.info -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,puata.info -> direct (restore-direct-china-services)`
 - decision: `ordered-overlap` -> `HOST,yumao.puata.info -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 518. semantic-overlap / host-inside-host-suffix
+### 516. semantic-overlap / host-inside-host-suffix
 - left: `HOST,zeus.ad.xiaomi.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,xiaomi.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,zeus.ad.xiaomi.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 519. semantic-overlap / host-inside-host-suffix
+### 517. semantic-overlap / host-inside-host-suffix
 - left: `HOST,zhihu-web-analytics.zhihu.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,zhihu.com -> direct (blackmatrix-china-services-zhihu)`
 - decision: `ordered-overlap` -> `HOST,zhihu-web-analytics.zhihu.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 520. semantic-overlap / nested-host-suffix
+### 518. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,a.market.xiaomi.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,xiaomi.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,a.market.xiaomi.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 521. semantic-overlap / nested-host-suffix
+### 519. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,ad.youku.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,youku.com -> direct (blackmatrix-china-services-alibaba)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,ad.youku.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 522. semantic-overlap / nested-host-suffix
+### 520. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,adchina.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,afp.adchina.com -> direct (blackmatrix-china-services-alibaba)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,adchina.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 523. semantic-overlap / nested-host-suffix
+### 521. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,alitui.weibo.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,weibo.com -> direct (blackmatrix-china-services-sina)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,alitui.weibo.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 524. semantic-overlap / nested-host-suffix
+### 522. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,atm.youku.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,youku.com -> direct (blackmatrix-china-services-alibaba)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,atm.youku.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 525. semantic-overlap / nested-host-suffix
+### 523. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,baidu.com -> direct (blackmatrix-china-services-baidu)`
 - right: `HOST-SUFFIX,cpro.baidu.com -> reject (rulego-advertising)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,cpro.baidu.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 526. semantic-overlap / nested-host-suffix
+### 524. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,baidu.com -> direct (blackmatrix-china-services-baidu)`
 - right: `HOST-SUFFIX,pos.baidu.com -> reject (rulego-advertising)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,pos.baidu.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 527. semantic-overlap / nested-host-suffix
+### 525. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,beacon.sina.com.cn -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,sina.com.cn -> direct (blackmatrix-china-services-sina)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,beacon.sina.com.cn -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 528. semantic-overlap / nested-host-suffix
+### 526. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,e.qq.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,e.qq.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 529. semantic-overlap / nested-host-suffix
+### 527. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,gdt.qq.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,gdt.qq.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 530. semantic-overlap / nested-host-suffix
+### 528. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,l.qq.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,l.qq.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 531. semantic-overlap / host-keyword-overlap
+### 529. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,weibo -> direct (blackmatrix-china-services-sina)`
 - right: `HOST-SUFFIX,alitui.weibo.com -> reject (rulego-advertising)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,alitui.weibo.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 532. semantic-overlap / host-keyword-overlap
+### 530. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,weibo -> direct (blackmatrix-china-services-sina)`
 - right: `HOST,adimg.uve.weibo.com -> reject (rulego-advertising)`
 - decision: `ordered-overlap` -> `HOST,adimg.uve.weibo.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 533. semantic-overlap / host-keyword-overlap
+### 531. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,weibo -> direct (blackmatrix-china-services-sina)`
 - right: `HOST,adimg.vue.weibo.com -> reject (rulego-advertising)`
 - decision: `ordered-overlap` -> `HOST,adimg.vue.weibo.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 534. semantic-overlap / host-keyword-overlap
+### 532. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,weibo -> direct (blackmatrix-china-services-sina)`
 - right: `HOST,adstrategy.biz.weibo.com -> reject (rulego-advertising)`
 - decision: `ordered-overlap` -> `HOST,adstrategy.biz.weibo.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 535. semantic-overlap / host-keyword-overlap
+### 533. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,weibo -> direct (blackmatrix-china-services-sina)`
 - right: `HOST,bootpreload.uve.weibo.com -> reject (rulego-advertising)`
 - decision: `ordered-overlap` -> `HOST,bootpreload.uve.weibo.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 536. semantic-overlap / host-keyword-overlap
+### 534. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,weibo -> direct (blackmatrix-china-services-sina)`
 - right: `HOST,biz.weibo.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,biz.weibo.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 537. semantic-overlap / host-keyword-overlap
+### 535. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,weibo -> direct (blackmatrix-china-services-sina)`
 - right: `HOST,datacollection.uve.weibo.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,datacollection.uve.weibo.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 538. semantic-overlap / host-keyword-overlap
+### 536. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,weibo -> direct (blackmatrix-china-services-sina)`
 - right: `HOST,gw5.push.mcp.weibo.cn -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,gw5.push.mcp.weibo.cn -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 539. semantic-overlap / host-keyword-overlap
+### 537. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,weibo -> direct (blackmatrix-china-services-sina)`
 - right: `HOST,gw6.push.mcp.weibo.cn -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,gw6.push.mcp.weibo.cn -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 540. semantic-overlap / host-keyword-overlap
+### 538. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,weibo -> direct (blackmatrix-china-services-sina)`
 - right: `HOST,huodong.weibo.cn -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,huodong.weibo.cn -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 541. semantic-overlap / host-keyword-overlap
+### 539. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,weibo -> direct (blackmatrix-china-services-sina)`
 - right: `HOST,sdkapp.uve.weibo.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,sdkapp.uve.weibo.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
 ## reject ↔ china-streaming
 
-### 542. semantic-overlap / host-inside-host-suffix
+### 540. semantic-overlap / host-inside-host-suffix
 - left: `HOST,t7z.cupid.iqiyi.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,t7z.cupid.iqiyi.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 543. semantic-overlap / host-inside-host-suffix
+### 541. semantic-overlap / host-inside-host-suffix
 - left: `HOST,t7z.cupid.ptqy.gitv.tv -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,gitv.tv -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,t7z.cupid.ptqy.gitv.tv -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 544. semantic-overlap / host-inside-host-suffix
+### 542. semantic-overlap / host-inside-host-suffix
 - left: `HOST,alicoccdncnc-xn.inter.71edge.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,71edge.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,alicoccdncnc-xn.inter.71edge.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 545. semantic-overlap / host-inside-host-suffix
+### 543. semantic-overlap / host-inside-host-suffix
 - left: `HOST,alicoccdnct-xn.inter.71edge.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,71edge.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,alicoccdnct-xn.inter.71edge.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 546. semantic-overlap / host-inside-host-suffix
+### 544. semantic-overlap / host-inside-host-suffix
 - left: `HOST,bdcdncnc.inter.71edge.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,71edge.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,bdcdncnc.inter.71edge.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 547. semantic-overlap / host-inside-host-suffix
+### 545. semantic-overlap / host-inside-host-suffix
 - left: `HOST,ifacelog.iqiyi.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,ifacelog.iqiyi.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 548. semantic-overlap / host-inside-host-suffix
+### 546. semantic-overlap / host-inside-host-suffix
 - left: `HOST,liveats-vod.video.ptqy.gitv.tv -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,gitv.tv -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,liveats-vod.video.ptqy.gitv.tv -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 549. semantic-overlap / host-inside-host-suffix
+### 547. semantic-overlap / host-inside-host-suffix
 - left: `HOST,mbdlog.iqiyi.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,mbdlog.iqiyi.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 550. semantic-overlap / host-inside-host-suffix
+### 548. semantic-overlap / host-inside-host-suffix
 - left: `HOST,policy.video.ptqy.gitv.tv -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,gitv.tv -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,policy.video.ptqy.gitv.tv -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 551. semantic-overlap / host-inside-host-suffix
+### 549. semantic-overlap / host-inside-host-suffix
 - left: `HOST,sdk-cache.video.ptqy.gitv.tv -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,gitv.tv -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,sdk-cache.video.ptqy.gitv.tv -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 552. semantic-overlap / host-inside-host-suffix
+### 550. semantic-overlap / host-inside-host-suffix
 - left: `HOST,static-s.iqiyi.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,static-s.iqiyi.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 553. semantic-overlap / host-inside-host-suffix
+### 551. semantic-overlap / host-inside-host-suffix
 - left: `HOST,tpa-hcdn.iqiyi.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,tpa-hcdn.iqiyi.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 554. semantic-overlap / host-keyword-overlap
+### 552. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST,t7z.cupid.iqiyi.com -> reject (rulego-advertising)`
 - decision: `ordered-overlap` -> `HOST,t7z.cupid.iqiyi.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 555. semantic-overlap / host-keyword-overlap
+### 553. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST,ifacelog.iqiyi.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,ifacelog.iqiyi.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 556. semantic-overlap / host-keyword-overlap
+### 554. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST,mbdlog.iqiyi.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,mbdlog.iqiyi.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 557. semantic-overlap / host-keyword-overlap
+### 555. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST,static-s.iqiyi.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,static-s.iqiyi.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 558. semantic-overlap / host-keyword-overlap
+### 556. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST,tpa-hcdn.iqiyi.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,tpa-hcdn.iqiyi.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 559. semantic-overlap / ip-cidr-overlap
+### 557. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,101.227.97.240/32 -> reject (rulego-advertising)`
 - right: `IP-CIDR,101.224.0.0/13 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `IP-CIDR,101.227.97.240/32 -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 560. semantic-overlap / ip-cidr-overlap
+### 558. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,101.227.200.11/32 -> reject (rulego-advertising)`
 - right: `IP-CIDR,101.224.0.0/13 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `IP-CIDR,101.227.200.11/32 -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 561. semantic-overlap / ip-cidr-overlap
+### 559. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,101.227.200.28/32 -> reject (rulego-advertising)`
 - right: `IP-CIDR,101.224.0.0/13 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `IP-CIDR,101.227.200.28/32 -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
 ## reject ↔ china-direct
 
-### 562. exact-policy / same-rule-different-policy
+### 560. exact-policy / same-rule-different-policy
 - left: `HOST,ad.12306.cn -> reject (rulego-advertising)`
 - right: `HOST,ad.12306.cn -> direct (blackmatrix-direct)`
 - decision: `prefer-reject` -> `HOST,ad.12306.cn -> reject (rulego-advertising)` (Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 563. exact-policy / same-rule-different-policy
+### 561. exact-policy / same-rule-different-policy
 - left: `HOST,errlog.umeng.com -> reject (awavenue-ads)`
 - right: `HOST,errlog.umeng.com -> direct (blackmatrix-direct)`
 - decision: `prefer-reject` -> `HOST,errlog.umeng.com -> reject (awavenue-ads)` (Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 564. exact-policy / same-rule-different-policy
+### 562. exact-policy / same-rule-different-policy
 - left: `HOST,tracking.miui.com -> reject (awavenue-ads)`
 - right: `HOST,tracking.miui.com -> direct (blackmatrix-direct)`
 - decision: `prefer-reject` -> `HOST,tracking.miui.com -> reject (awavenue-ads)` (Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 565. semantic-overlap / host-inside-host-suffix
+### 563. semantic-overlap / host-inside-host-suffix
 - left: `HOST,adsp.xunlei.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,xunlei.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,adsp.xunlei.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 566. semantic-overlap / host-inside-host-suffix
+### 564. semantic-overlap / host-inside-host-suffix
 - left: `HOST,weather-analytics-events.apple.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,weather-analytics-events.apple.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,weather-analytics-events.apple.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 567. semantic-overlap / host-keyword-overlap
+### 565. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,adservice -> reject (rulego-advertising)`
 - right: `HOST-KEYWORD,api-adservices.apple.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,adservice -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 568. semantic-overlap / host-keyword-overlap
+### 566. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,api-adservices.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,api-adservices.apple.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,api-adservices.apple.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 569. semantic-overlap / host-keyword-overlap
+### 567. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,icloud.com -> direct (blackmatrix-direct)`
 - right: `HOST,grs.hicloud.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,grs.hicloud.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 570. semantic-overlap / host-keyword-overlap
+### 568. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,icloud.com -> direct (blackmatrix-direct)`
 - right: `HOST,logbak.hicloud.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,logbak.hicloud.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 571. semantic-overlap / host-keyword-overlap
+### 569. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,icloud.com -> direct (blackmatrix-direct)`
 - right: `HOST,logservice.hicloud.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,logservice.hicloud.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 572. semantic-overlap / host-keyword-overlap
+### 570. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,icloud.com -> direct (blackmatrix-direct)`
 - right: `HOST,logservice1.hicloud.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,logservice1.hicloud.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 573. semantic-overlap / host-keyword-overlap
+### 571. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,icloud.com -> direct (blackmatrix-direct)`
 - right: `HOST,metrics.data.hicloud.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,metrics.data.hicloud.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 574. semantic-overlap / host-keyword-overlap
+### 572. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,icloud.com -> direct (blackmatrix-direct)`
 - right: `HOST,metrics.icloud.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,metrics.icloud.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 575. semantic-overlap / host-keyword-overlap
+### 573. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,icloud.com -> direct (blackmatrix-direct)`
 - right: `HOST,metrics2.data.hicloud.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,metrics2.data.hicloud.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 576. semantic-overlap / host-keyword-overlap
+### 574. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,icloud.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,data.hicloud.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,data.hicloud.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 577. semantic-overlap / host-keyword-overlap
+### 575. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,trip.com -> direct (blackmatrix-direct)`
 - right: `HOST,ma-adx.ctrip.com -> reject (rulego-advertising)`
 - decision: `ordered-overlap` -> `HOST,ma-adx.ctrip.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
 ## reject ↔ proxy
 
-### 578. semantic-overlap / host-inside-host-suffix
+### 576. semantic-overlap / host-inside-host-suffix
 - left: `HOST,mobileads.msn.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,msn.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,mobileads.msn.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 579. semantic-overlap / host-inside-host-suffix
+### 577. semantic-overlap / host-inside-host-suffix
 - left: `HOST,ads.viber.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,viber.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,ads.viber.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 580. semantic-overlap / host-inside-host-suffix
+### 578. semantic-overlap / host-inside-host-suffix
 - left: `HOST,ads-d.viber.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,viber.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,ads-d.viber.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 581. semantic-overlap / host-inside-host-suffix
+### 579. semantic-overlap / host-inside-host-suffix
 - left: `HOST,ads.aws.viber.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,viber.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,ads.aws.viber.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 582. semantic-overlap / host-inside-host-suffix
+### 580. semantic-overlap / host-inside-host-suffix
 - left: `HOST,ads.auctions.yahoo.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,yahoo.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,ads.auctions.yahoo.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 583. semantic-overlap / host-inside-host-suffix
+### 581. semantic-overlap / host-inside-host-suffix
 - left: `HOST,ads.finance.yahoo.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,yahoo.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,ads.finance.yahoo.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 584. semantic-overlap / host-inside-host-suffix
+### 582. semantic-overlap / host-inside-host-suffix
 - left: `HOST,ads.yahoo.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,yahoo.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,ads.yahoo.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 585. semantic-overlap / host-inside-host-suffix
+### 583. semantic-overlap / host-inside-host-suffix
 - left: `HOST,ads.linkedin.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,linkedin.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,ads.linkedin.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 586. semantic-overlap / host-inside-host-suffix
+### 584. semantic-overlap / host-inside-host-suffix
 - left: `HOST,analytics.pointdrive.linkedin.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,linkedin.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,analytics.pointdrive.linkedin.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 587. semantic-overlap / host-inside-host-suffix
+### 585. semantic-overlap / host-inside-host-suffix
 - left: `HOST,analytics.query.yahoo.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,yahoo.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,analytics.query.yahoo.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 588. semantic-overlap / host-inside-host-suffix
+### 586. semantic-overlap / host-inside-host-suffix
 - left: `HOST,browser.events.data.msn.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,msn.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,browser.events.data.msn.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 589. semantic-overlap / host-inside-host-suffix
+### 587. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gemini.yahoo.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,yahoo.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,gemini.yahoo.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 590. semantic-overlap / host-inside-host-suffix
+### 588. semantic-overlap / host-inside-host-suffix
 - left: `HOST,geo.yahoo.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,yahoo.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,geo.yahoo.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 591. semantic-overlap / host-inside-host-suffix
+### 589. semantic-overlap / host-inside-host-suffix
 - left: `HOST,log.fc.yahoo.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,yahoo.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,log.fc.yahoo.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 592. semantic-overlap / host-inside-host-suffix
+### 590. semantic-overlap / host-inside-host-suffix
 - left: `HOST,metrika.yandex.ru -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,yandex.ru -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,metrika.yandex.ru -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 593. semantic-overlap / host-inside-host-suffix
+### 591. semantic-overlap / host-inside-host-suffix
 - left: `HOST,udc.yahoo.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,yahoo.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,udc.yahoo.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 594. semantic-overlap / host-inside-host-suffix
+### 592. semantic-overlap / host-inside-host-suffix
 - left: `HOST,udcm.yahoo.com -> reject (awavenue-ads)`
 - right: `HOST-SUFFIX,yahoo.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,udcm.yahoo.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 595. semantic-overlap / nested-host-suffix
+### 593. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,ads.msn.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,msn.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,ads.msn.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 596. semantic-overlap / nested-host-suffix
+### 594. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,ads1.msn.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,msn.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,ads1.msn.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 597. semantic-overlap / nested-host-suffix
+### 595. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,ads2.msn.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,msn.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,ads2.msn.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 598. semantic-overlap / nested-host-suffix
+### 596. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,adserver.yahoo.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,yahoo.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,adserver.yahoo.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 599. semantic-overlap / nested-host-suffix
+### 597. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,adspecs.yahoo.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,yahoo.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,adspecs.yahoo.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 600. semantic-overlap / nested-host-suffix
+### 598. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,advertising.yahoo.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,yahoo.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,advertising.yahoo.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 601. semantic-overlap / nested-host-suffix
+### 599. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,gemini.yahoo.com -> reject (rulego-advertising)`
 - right: `HOST-SUFFIX,yahoo.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,gemini.yahoo.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 602. semantic-overlap / nested-host-suffix
+### 600. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,msn.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,rads.msn.com -> reject (rulego-advertising)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,rads.msn.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 603. semantic-overlap / host-keyword-overlap
+### 601. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleadservices.com -> reject (rulego-advertising)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleadservices.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 604. semantic-overlap / host-keyword-overlap
+### 602. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleadsserving.cn -> reject (rulego-advertising)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleadsserving.cn -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 605. semantic-overlap / host-keyword-overlap
+### 603. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlesyndication.com -> reject (rulego-advertising)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlesyndication.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 606. semantic-overlap / host-keyword-overlap
+### 604. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googletagservices.com -> reject (rulego-advertising)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googletagservices.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 607. semantic-overlap / host-keyword-overlap
+### 605. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,ads.google.cn -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,ads.google.cn -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 608. semantic-overlap / host-keyword-overlap
+### 606. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,adsense.google.cn -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,adsense.google.cn -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 609. semantic-overlap / host-keyword-overlap
+### 607. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,adservice.google.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,adservice.google.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 610. semantic-overlap / host-keyword-overlap
+### 608. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,afs.googlesyndication.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,afs.googlesyndication.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 611. semantic-overlap / host-keyword-overlap
+### 609. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,click.googleanalytics.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,click.googleanalytics.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 612. semantic-overlap / host-keyword-overlap
+### 610. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,crashlyticsreports-pa.googleapis.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,crashlyticsreports-pa.googleapis.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 613. semantic-overlap / host-keyword-overlap
+### 611. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,firebaselogging-pa.googleapis.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,firebaselogging-pa.googleapis.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 614. semantic-overlap / host-keyword-overlap
+### 612. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,google-analytics.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,google-analytics.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 615. semantic-overlap / host-keyword-overlap
+### 613. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,googleads.g.doubleclick-cn.net -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,googleads.g.doubleclick-cn.net -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 616. semantic-overlap / host-keyword-overlap
+### 614. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,googleads.g.doubleclick.net -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,googleads.g.doubleclick.net -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 617. semantic-overlap / host-keyword-overlap
+### 615. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,googleadservices-cn.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,googleadservices-cn.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 618. semantic-overlap / host-keyword-overlap
+### 616. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,googleadservices.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,googleadservices.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 619. semantic-overlap / host-keyword-overlap
+### 617. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,googletagservices-cn.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,googletagservices-cn.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 620. semantic-overlap / host-keyword-overlap
+### 618. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,lh3.googleadsserving.cn -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,lh3.googleadsserving.cn -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 621. semantic-overlap / host-keyword-overlap
+### 619. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,ogads-pa.clients6.google.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,ogads-pa.clients6.google.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 622. semantic-overlap / host-keyword-overlap
+### 620. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,pagead2.googleadservices.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,pagead2.googleadservices.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 623. semantic-overlap / host-keyword-overlap
+### 621. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,pagead2.googlesyndication.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,pagead2.googlesyndication.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 624. semantic-overlap / host-keyword-overlap
+### 622. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,tpc.googlesyndication-cn.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,tpc.googlesyndication-cn.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 625. semantic-overlap / host-keyword-overlap
+### 623. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,tpc.googlesyndication.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,tpc.googlesyndication.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 626. semantic-overlap / host-keyword-overlap
+### 624. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,.facebook -> 全球加速 (rulego-proxy)`
 - right: `HOST,an.facebook.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,an.facebook.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 627. semantic-overlap / host-keyword-overlap
+### 625. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,.pinterest -> 全球加速 (rulego-proxy)`
 - right: `HOST,ads.pinterest.com -> reject (rulego-advertising)`
 - decision: `ordered-overlap` -> `HOST,ads.pinterest.com -> reject (rulego-advertising)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 628. semantic-overlap / host-keyword-overlap
+### 626. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,.pinterest -> 全球加速 (rulego-proxy)`
 - right: `HOST,analytics.pinterest.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,analytics.pinterest.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 629. semantic-overlap / host-keyword-overlap
+### 627. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,.pinterest -> 全球加速 (rulego-proxy)`
 - right: `HOST,log.pinterest.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,log.pinterest.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 630. semantic-overlap / host-keyword-overlap
+### 628. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,.pinterest -> 全球加速 (rulego-proxy)`
 - right: `HOST,widgets.pinterest.com -> reject (awavenue-ads)`
 - decision: `ordered-overlap` -> `HOST,widgets.pinterest.com -> reject (awavenue-ads)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
 ## privacy ↔ social
 
-### 631. semantic-overlap / host-inside-host-suffix
+### 629. semantic-overlap / host-inside-host-suffix
 - left: `HOST,track.tiara.daum.net -> reject (rulego-tracking)`
 - right: `HOST-SUFFIX,daum.net -> 全球加速 (blackmatrix-social-kakaotalk)`
 - decision: `ordered-overlap` -> `HOST,track.tiara.daum.net -> reject (rulego-tracking)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 632. semantic-overlap / host-inside-host-suffix
+### 630. semantic-overlap / host-inside-host-suffix
 - left: `HOST,track.tiara.kakao.com -> reject (rulego-tracking)`
 - right: `HOST-SUFFIX,kakao.com -> 全球加速 (blackmatrix-social-kakaotalk)`
 - decision: `ordered-overlap` -> `HOST,track.tiara.kakao.com -> reject (rulego-tracking)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
 ## privacy ↔ google
 
-### 633. exact-policy / same-rule-different-policy
+### 631. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,google-analytics.com -> reject (rulego-tracking)`
 - right: `HOST-SUFFIX,google-analytics.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `prefer-reject` -> `HOST-SUFFIX,google-analytics.com -> reject (rulego-tracking)` (Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 634. semantic-overlap / host-inside-host-suffix
+### 632. semantic-overlap / host-inside-host-suffix
 - left: `HOST,google-analytics.com -> 谷歌服务 (restore-published-google)`
 - right: `HOST-SUFFIX,google-analytics.com -> reject (rulego-tracking)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google-analytics.com -> reject (rulego-tracking)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 635. semantic-overlap / host-keyword-overlap
+### 633. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,google-analytics.com -> reject (rulego-tracking)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google-analytics.com -> reject (rulego-tracking)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
 ## privacy ↔ microsoft
 
-### 636. semantic-overlap / host-inside-host-suffix
+### 634. semantic-overlap / host-inside-host-suffix
 - left: `HOST,c.bing.com -> reject (rulego-tracking)`
 - right: `HOST-SUFFIX,bing.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,c.bing.com -> reject (rulego-tracking)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 637. semantic-overlap / host-inside-host-suffix
+### 635. semantic-overlap / host-inside-host-suffix
 - left: `HOST,c.clarity.ms -> reject (rulego-tracking)`
 - right: `HOST-SUFFIX,clarity.ms -> 微软服务 (restore-published-microsoft)`
 - decision: `ordered-overlap` -> `HOST,c.clarity.ms -> reject (rulego-tracking)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 638. semantic-overlap / host-inside-host-suffix
+### 636. semantic-overlap / host-inside-host-suffix
 - left: `HOST,o.clarity.ms -> reject (rulego-tracking)`
 - right: `HOST-SUFFIX,clarity.ms -> 微软服务 (restore-published-microsoft)`
 - decision: `ordered-overlap` -> `HOST,o.clarity.ms -> reject (rulego-tracking)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 639. semantic-overlap / host-inside-host-suffix
+### 637. semantic-overlap / host-inside-host-suffix
 - left: `HOST,www.clarity.ms -> reject (rulego-tracking)`
 - right: `HOST-SUFFIX,clarity.ms -> 微软服务 (restore-published-microsoft)`
 - decision: `ordered-overlap` -> `HOST,www.clarity.ms -> reject (rulego-tracking)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
 ## privacy ↔ global-media
 
-### 640. semantic-overlap / nested-host-suffix
+### 638. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,bam.nr-data.net -> 国际媒体 (blackmatrix-global-media-disney)`
 - right: `HOST-SUFFIX,nr-data.net -> reject (rulego-tracking)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,nr-data.net -> reject (rulego-tracking)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
 ## privacy ↔ china-services
 
-### 641. semantic-overlap / host-inside-host-suffix
+### 639. semantic-overlap / host-inside-host-suffix
 - left: `HOST,flash.sec.miui.com -> reject (rulego-tracking)`
 - right: `HOST-SUFFIX,miui.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,flash.sec.miui.com -> reject (rulego-tracking)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 642. semantic-overlap / host-inside-host-suffix
+### 640. semantic-overlap / host-inside-host-suffix
 - left: `HOST,tracking.intl.miui.com -> reject (rulego-tracking)`
 - right: `HOST-SUFFIX,miui.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,tracking.intl.miui.com -> reject (rulego-tracking)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 643. semantic-overlap / nested-host-suffix
+### 641. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,miui.com -> direct (blackmatrix-china-services-xiaomi)`
 - right: `HOST-SUFFIX,tracking.miui.com -> reject (rulego-tracking)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,tracking.miui.com -> reject (rulego-tracking)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
 ## privacy ↔ china-direct
 
-### 644. semantic-overlap / host-inside-host-suffix
+### 642. semantic-overlap / host-inside-host-suffix
 - left: `HOST,tracking.miui.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,tracking.miui.com -> reject (rulego-tracking)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,tracking.miui.com -> reject (rulego-tracking)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
 ## privacy ↔ proxy
 
-### 645. semantic-overlap / host-inside-host-suffix
+### 643. semantic-overlap / host-inside-host-suffix
 - left: `HOST,c.bing.com -> reject (rulego-tracking)`
 - right: `HOST-SUFFIX,bing.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,c.bing.com -> reject (rulego-tracking)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 646. semantic-overlap / nested-host-suffix
+### 644. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,ads.linkedin.com -> reject (rulego-tracking)`
 - right: `HOST-SUFFIX,linkedin.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,ads.linkedin.com -> reject (rulego-tracking)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
-### 647. semantic-overlap / host-keyword-overlap
+### 645. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google-analytics.com -> reject (rulego-tracking)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google-analytics.com -> reject (rulego-tracking)` (Both rules are retained. Reject rules take precedence over ordinary direct or proxy rules.)
 
 ## ai ↔ developer
 
-### 648. exact-policy / same-rule-different-policy
+### 646. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,grazie.ai -> AI (rulego-ai-supplement)`
 - right: `HOST-SUFFIX,grazie.ai -> 全球加速 (blackmatrix-developer-jetbrains)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,grazie.ai -> 全球加速 (blackmatrix-developer-jetbrains)` (An explicit value-category override applies to this exact conflict.)
 
-### 649. exact-policy / same-rule-different-policy
+### 647. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,jetbrains.ai -> AI (acl4ssr-ai)`
 - right: `HOST-SUFFIX,jetbrains.ai -> 全球加速 (blackmatrix-developer-jetbrains)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,jetbrains.ai -> 全球加速 (blackmatrix-developer-jetbrains)` (An explicit value-category override applies to this exact conflict.)
 
-### 650. semantic-overlap / nested-host-suffix
+### 648. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,grazie.aws.intellij.net -> AI (acl4ssr-ai)`
 - right: `HOST-SUFFIX,intellij.net -> 全球加速 (blackmatrix-developer-jetbrains)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,grazie.aws.intellij.net -> AI (acl4ssr-ai)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
 ## ai ↔ github
 
-### 651. exact-policy / same-rule-different-policy
+### 649. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,githubcopilot.com -> AI (rulego-ai-supplement)`
 - right: `HOST-SUFFIX,githubcopilot.com -> GitHub (blackmatrix-github)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,githubcopilot.com -> AI (rulego-ai-supplement)` (An explicit value-category override applies to this exact conflict.)
 
-### 652. exact-policy / same-rule-different-policy
+### 650. exact-policy / same-rule-different-policy
 - left: `HOST,copilot-telemetry-service.githubusercontent.com -> AI (metacubex-ai)`
 - right: `HOST,copilot-telemetry-service.githubusercontent.com -> GitHub (metacubex-github)`
 - decision: `prefer-value-category` -> `HOST,copilot-telemetry-service.githubusercontent.com -> GitHub (metacubex-github)` (An explicit value-category override applies to this exact conflict.)
 
-### 653. exact-policy / same-rule-different-policy
+### 651. exact-policy / same-rule-different-policy
 - left: `HOST,copilot-telemetry.githubusercontent.com -> AI (metacubex-ai)`
 - right: `HOST,copilot-telemetry.githubusercontent.com -> GitHub (metacubex-github)`
 - decision: `prefer-value-category` -> `HOST,copilot-telemetry.githubusercontent.com -> GitHub (metacubex-github)` (An explicit value-category override applies to this exact conflict.)
 
-### 654. exact-policy / same-rule-different-policy
+### 652. exact-policy / same-rule-different-policy
 - left: `HOST,production-copilot-host-westus.webpubsub.azure.com -> AI (metacubex-ai)`
 - right: `HOST,production-copilot-host-westus.webpubsub.azure.com -> GitHub (metacubex-github)`
 - decision: `prefer-value-category` -> `HOST,production-copilot-host-westus.webpubsub.azure.com -> AI (metacubex-ai)` (An explicit value-category override applies to this exact conflict.)
 
-### 655. exact-policy / same-rule-different-policy
+### 653. exact-policy / same-rule-different-policy
 - left: `HOST,copilot-workspace.githubnext.com -> AI (metacubex-ai)`
 - right: `HOST,copilot-workspace.githubnext.com -> GitHub (restore-published-github)`
 - decision: `prefer-value-category` -> `HOST,copilot-workspace.githubnext.com -> GitHub (restore-published-github)` (An explicit value-category override applies to this exact conflict.)
 
-### 656. semantic-overlap / host-inside-host-suffix
+### 654. semantic-overlap / host-inside-host-suffix
 - left: `HOST,api.githubcopilot.com -> AI (acl4ssr-ai)`
 - right: `HOST-SUFFIX,githubcopilot.com -> GitHub (blackmatrix-github)`
 - decision: `ordered-overlap` -> `HOST,api.githubcopilot.com -> AI (acl4ssr-ai)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 657. semantic-overlap / host-inside-host-suffix
+### 655. semantic-overlap / host-inside-host-suffix
 - left: `HOST,copilot-proxy.githubusercontent.com -> AI (acl4ssr-ai)`
 - right: `HOST-SUFFIX,githubusercontent.com -> GitHub (blackmatrix-github)`
 - decision: `ordered-overlap` -> `HOST,copilot-proxy.githubusercontent.com -> AI (acl4ssr-ai)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 658. semantic-overlap / host-inside-host-suffix
+### 656. semantic-overlap / host-inside-host-suffix
 - left: `HOST,copilot-telemetry-service.githubusercontent.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,githubusercontent.com -> GitHub (blackmatrix-github)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,githubusercontent.com -> GitHub (blackmatrix-github)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 659. semantic-overlap / host-inside-host-suffix
+### 657. semantic-overlap / host-inside-host-suffix
 - left: `HOST,copilot-telemetry.githubusercontent.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,githubusercontent.com -> GitHub (blackmatrix-github)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,githubusercontent.com -> GitHub (blackmatrix-github)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 660. semantic-overlap / host-inside-host-suffix
+### 658. semantic-overlap / host-inside-host-suffix
 - left: `HOST,copilot-workspace.githubnext.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,githubnext.com -> GitHub (blackmatrix-github)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,githubnext.com -> GitHub (blackmatrix-github)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 661. semantic-overlap / host-keyword-overlap
+### 659. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,github -> GitHub (blackmatrix-github)`
 - right: `HOST-SUFFIX,githubcopilot.com -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,githubcopilot.com -> AI (rulego-ai-supplement)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 662. semantic-overlap / host-keyword-overlap
+### 660. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,github -> GitHub (blackmatrix-github)`
 - right: `HOST,api.githubcopilot.com -> AI (acl4ssr-ai)`
 - decision: `ordered-overlap` -> `HOST,api.githubcopilot.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 663. semantic-overlap / host-keyword-overlap
+### 661. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,github -> GitHub (blackmatrix-github)`
 - right: `HOST,copilot-proxy.githubusercontent.com -> AI (acl4ssr-ai)`
 - decision: `ordered-overlap` -> `HOST,copilot-proxy.githubusercontent.com -> AI (acl4ssr-ai)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 664. semantic-overlap / host-keyword-overlap
+### 662. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,github -> GitHub (blackmatrix-github)`
 - right: `HOST,copilot-telemetry-service.githubusercontent.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,github -> GitHub (blackmatrix-github)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 665. semantic-overlap / host-keyword-overlap
+### 663. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,github -> GitHub (blackmatrix-github)`
 - right: `HOST,copilot-telemetry.githubusercontent.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,github -> GitHub (blackmatrix-github)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 666. semantic-overlap / host-keyword-overlap
+### 664. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,github -> GitHub (blackmatrix-github)`
 - right: `HOST,copilot-workspace.githubnext.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,github -> GitHub (blackmatrix-github)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
 ## ai ↔ apple
 
-### 667. exact-policy / same-rule-different-policy
+### 665. exact-policy / same-rule-different-policy
 - left: `HOST,gspe1-ssl.ls.apple.com -> AI (rulego-ai-supplement)`
 - right: `HOST,gspe1-ssl.ls.apple.com -> 苹果服务 (blackmatrix-apple-news)`
 - decision: `prefer-value-category` -> `HOST,gspe1-ssl.ls.apple.com -> 苹果服务 (blackmatrix-apple-news)` (An explicit value-category override applies to this exact conflict.)
 
-### 668. exact-policy / same-rule-different-policy
+### 666. exact-policy / same-rule-different-policy
 - left: `HOST,apple-relay.cloudflare.com -> AI (rulego-ai-supplement)`
 - right: `HOST,apple-relay.cloudflare.com -> 苹果服务 (custom-apple)`
 - decision: `prefer-value-category` -> `HOST,apple-relay.cloudflare.com -> 苹果服务 (custom-apple)` (An explicit value-category override applies to this exact conflict.)
 
-### 669. exact-policy / same-rule-different-policy
+### 667. exact-policy / same-rule-different-policy
 - left: `HOST,cp4.cloudflare.com -> AI (rulego-ai-supplement)`
 - right: `HOST,cp4.cloudflare.com -> 苹果服务 (custom-apple)`
 - decision: `prefer-value-category` -> `HOST,cp4.cloudflare.com -> 苹果服务 (custom-apple)` (An explicit value-category override applies to this exact conflict.)
 
-### 670. exact-policy / same-rule-different-policy
+### 668. exact-policy / same-rule-different-policy
 - left: `HOST,apple-relay.fastly-edge.com -> AI (rulego-ai-supplement)`
 - right: `HOST,apple-relay.fastly-edge.com -> 苹果服务 (restore-published-apple)`
 - decision: `prefer-value-category` -> `HOST,apple-relay.fastly-edge.com -> 苹果服务 (restore-published-apple)` (An explicit value-category override applies to this exact conflict.)
 
-### 671. semantic-overlap / host-inside-host-suffix
+### 669. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gspe1-ssl.ls.apple.com -> AI (rulego-ai-supplement)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
 ## ai ↔ social
 
-### 672. exact-policy / same-rule-different-policy
+### 670. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,grok.com -> AI (rulego-ai-supplement)`
 - right: `HOST-SUFFIX,grok.com -> 全球加速 (blackmatrix-social-twitter)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,grok.com -> AI (rulego-ai-supplement)` (An explicit value-category override applies to this exact conflict.)
 
-### 673. exact-policy / same-rule-different-policy
+### 671. exact-policy / same-rule-different-policy
 - left: `HOST,graph.facebook.com -> AI (rulego-ai-supplement)`
 - right: `HOST,graph.facebook.com -> 全球加速 (blackmatrix-social-whatsapp)`
 - decision: `prefer-value-category` -> `HOST,graph.facebook.com -> 全球加速 (blackmatrix-social-whatsapp)` (An explicit value-category override applies to this exact conflict.)
 
-### 674. semantic-overlap / host-inside-host-suffix
+### 672. semantic-overlap / host-inside-host-suffix
 - left: `HOST,graph.facebook.com -> AI (rulego-ai-supplement)`
 - right: `HOST-SUFFIX,facebook.com -> 全球加速 (blackmatrix-social-facebook)`
 - decision: `ordered-overlap` -> `HOST,graph.facebook.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 675. semantic-overlap / host-inside-host-suffix
+### 673. semantic-overlap / host-inside-host-suffix
 - left: `HOST,imagine.meta.com -> AI (rulego-ai-supplement)`
 - right: `HOST-SUFFIX,meta.com -> 全球加速 (blackmatrix-social-facebook)`
 - decision: `ordered-overlap` -> `HOST,imagine.meta.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 676. semantic-overlap / nested-host-suffix
+### 674. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,ai.meta.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,meta.com -> 全球加速 (blackmatrix-social-facebook)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,ai.meta.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 677. semantic-overlap / nested-host-suffix
+### 675. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,aidemos.meta.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,meta.com -> 全球加速 (blackmatrix-social-facebook)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,aidemos.meta.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 678. semantic-overlap / nested-host-suffix
+### 676. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,grok.x.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,x.com -> 全球加速 (blackmatrix-social-twitter)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,grok.x.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 679. semantic-overlap / host-keyword-overlap
+### 677. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,facebook -> 全球加速 (blackmatrix-social-facebook)`
 - right: `HOST,graph.facebook.com -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST,graph.facebook.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## ai ↔ google
 
-### 680. exact-policy / same-rule-different-policy
+### 678. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,deepmind.com -> AI (blackmatrix-gemini)`
 - right: `HOST-SUFFIX,deepmind.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `prefer-category` -> `HOST-SUFFIX,deepmind.com -> AI (blackmatrix-gemini)` (The configured business-category priority applies to this exact conflict.)
 
-### 681. semantic-overlap / host-inside-host-suffix
+### 679. semantic-overlap / host-inside-host-suffix
 - left: `HOST,ai.google.dev -> AI (blackmatrix-gemini)`
 - right: `HOST-SUFFIX,google.dev -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,ai.google.dev -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 682. semantic-overlap / host-inside-host-suffix
+### 680. semantic-overlap / host-inside-host-suffix
 - left: `HOST,alkalimakersuite-pa.clients6.google.com -> AI (blackmatrix-gemini)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,alkalimakersuite-pa.clients6.google.com -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 683. semantic-overlap / host-inside-host-suffix
+### 681. semantic-overlap / host-inside-host-suffix
 - left: `HOST,makersuite.google.com -> AI (blackmatrix-gemini)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,makersuite.google.com -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 684. semantic-overlap / host-inside-host-suffix
+### 682. semantic-overlap / host-inside-host-suffix
 - left: `HOST,aistudio.google.com -> AI (rulego-ai-supplement)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,aistudio.google.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 685. semantic-overlap / host-inside-host-suffix
+### 683. semantic-overlap / host-inside-host-suffix
 - left: `HOST,alkalicore-pa.clients6.google.com -> AI (rulego-ai-supplement)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,alkalicore-pa.clients6.google.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 686. semantic-overlap / host-inside-host-suffix
+### 684. semantic-overlap / host-inside-host-suffix
 - left: `HOST,bard.google.com -> AI (rulego-ai-supplement)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,bard.google.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 687. semantic-overlap / host-inside-host-suffix
+### 685. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gemini.google.com -> AI (rulego-ai-supplement)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,gemini.google.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 688. semantic-overlap / host-inside-host-suffix
+### 686. semantic-overlap / host-inside-host-suffix
 - left: `HOST,robinfrontend-pa.googleapis.com -> AI (rulego-ai-supplement)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,robinfrontend-pa.googleapis.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 689. semantic-overlap / host-inside-host-suffix
+### 687. semantic-overlap / host-inside-host-suffix
 - left: `HOST,geminiweb-pa.clients.google.com -> AI (acl4ssr-ai)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,geminiweb-pa.clients.google.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 690. semantic-overlap / host-inside-host-suffix
+### 688. semantic-overlap / host-inside-host-suffix
 - left: `HOST,geminiweb-pa.clients6.google.com -> AI (acl4ssr-ai)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,geminiweb-pa.clients6.google.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 691. semantic-overlap / host-inside-host-suffix
+### 689. semantic-overlap / host-inside-host-suffix
 - left: `HOST,generativelanguage.googleapis.com -> AI (acl4ssr-ai)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,generativelanguage.googleapis.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 692. semantic-overlap / host-inside-host-suffix
+### 690. semantic-overlap / host-inside-host-suffix
 - left: `HOST,notebooklm-pa.googleapis.com -> AI (acl4ssr-ai)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,notebooklm-pa.googleapis.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 693. semantic-overlap / host-inside-host-suffix
+### 691. semantic-overlap / host-inside-host-suffix
 - left: `HOST,notebooklm.google.com -> AI (acl4ssr-ai)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,notebooklm.google.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 694. semantic-overlap / host-inside-host-suffix
+### 692. semantic-overlap / host-inside-host-suffix
 - left: `HOST,aicode.clients.google.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,aicode.clients.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 695. semantic-overlap / host-inside-host-suffix
+### 693. semantic-overlap / host-inside-host-suffix
 - left: `HOST,aicode.clients6.google.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,aicode.clients6.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 696. semantic-overlap / host-inside-host-suffix
+### 694. semantic-overlap / host-inside-host-suffix
 - left: `HOST,aicode.googleapis.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,aicode.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 697. semantic-overlap / host-inside-host-suffix
+### 695. semantic-overlap / host-inside-host-suffix
 - left: `HOST,aida.googleapis.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,aida.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 698. semantic-overlap / host-inside-host-suffix
+### 696. semantic-overlap / host-inside-host-suffix
 - left: `HOST,aisandbox-pa.googleapis.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,aisandbox-pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 699. semantic-overlap / host-inside-host-suffix
+### 697. semantic-overlap / host-inside-host-suffix
 - left: `HOST,alkalicore-pa.clients.google.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,alkalicore-pa.clients.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 700. semantic-overlap / host-inside-host-suffix
+### 698. semantic-overlap / host-inside-host-suffix
 - left: `HOST,alkalimakersuite-pa.clients.google.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,alkalimakersuite-pa.clients.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 701. semantic-overlap / host-inside-host-suffix
+### 699. semantic-overlap / host-inside-host-suffix
 - left: `HOST,alkalimakersuiteapplets.pa.clients.google.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,alkalimakersuiteapplets.pa.clients.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 702. semantic-overlap / host-inside-host-suffix
+### 700. semantic-overlap / host-inside-host-suffix
 - left: `HOST,alkalimakersuiteapplets.pa.clients6.google.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,alkalimakersuiteapplets.pa.clients6.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 703. semantic-overlap / host-inside-host-suffix
+### 701. semantic-overlap / host-inside-host-suffix
 - left: `HOST,antigravity-pa.googleapis.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,antigravity-pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 704. semantic-overlap / host-inside-host-suffix
+### 702. semantic-overlap / host-inside-host-suffix
 - left: `HOST,antigravity.googleapis.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,antigravity.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 705. semantic-overlap / host-inside-host-suffix
+### 703. semantic-overlap / host-inside-host-suffix
 - left: `HOST,appsgenaiserver-pa.clients.google.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,appsgenaiserver-pa.clients.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 706. semantic-overlap / host-inside-host-suffix
+### 704. semantic-overlap / host-inside-host-suffix
 - left: `HOST,appsgenaiserver-pa.clients6.google.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,appsgenaiserver-pa.clients6.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 707. semantic-overlap / host-inside-host-suffix
+### 705. semantic-overlap / host-inside-host-suffix
 - left: `HOST,appsgenaiserver-pa.googleapis.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,appsgenaiserver-pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 708. semantic-overlap / host-inside-host-suffix
+### 706. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cloudaicompanion.googleapis.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,cloudaicompanion.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 709. semantic-overlap / host-inside-host-suffix
+### 707. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cloudcode-pa.googleapis.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,cloudcode-pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 710. semantic-overlap / host-inside-host-suffix
+### 708. semantic-overlap / host-inside-host-suffix
 - left: `HOST,daily-cloudcode-pa.googleapis.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,daily-cloudcode-pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 711. semantic-overlap / host-inside-host-suffix
+### 709. semantic-overlap / host-inside-host-suffix
 - left: `HOST,geller-pa.googleapis.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,geller-pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 712. semantic-overlap / host-inside-host-suffix
+### 710. semantic-overlap / host-inside-host-suffix
 - left: `HOST,labstailwind.pa.googleapis.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,labstailwind.pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 713. semantic-overlap / host-inside-host-suffix
+### 711. semantic-overlap / host-inside-host-suffix
 - left: `HOST,notebooklm.googleapis.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,notebooklm.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 714. semantic-overlap / host-inside-host-suffix
+### 712. semantic-overlap / host-inside-host-suffix
 - left: `HOST,proactivebackend-pa.googleapis.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,proactivebackend-pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 715. semantic-overlap / host-inside-host-suffix
+### 713. semantic-overlap / host-inside-host-suffix
 - left: `HOST,webchannel-alkalimakersuite-pa.clients.google.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,webchannel-alkalimakersuite-pa.clients.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 716. semantic-overlap / host-inside-host-suffix
+### 714. semantic-overlap / host-inside-host-suffix
 - left: `HOST,webchannel-alkalimakersuite-pa.clients6.google.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,webchannel-alkalimakersuite-pa.clients6.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 717. semantic-overlap / nested-host-suffix
+### 715. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,ai.google.dev -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,google.dev -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,ai.google.dev -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 718. semantic-overlap / nested-host-suffix
+### 716. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,aicode.googleapis.com -> AI (restore-published-ai)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,aicode.googleapis.com -> AI (restore-published-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 719. semantic-overlap / nested-host-suffix
+### 717. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,aida.googleapis.com -> AI (restore-published-ai)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,aida.googleapis.com -> AI (restore-published-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 720. semantic-overlap / nested-host-suffix
+### 718. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,aisandbox-pa.googleapis.com -> AI (restore-published-ai)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,aisandbox-pa.googleapis.com -> AI (restore-published-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 721. semantic-overlap / nested-host-suffix
+### 719. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,aistudio.google.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,aistudio.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 722. semantic-overlap / nested-host-suffix
+### 720. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,antigravity.google.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,antigravity.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 723. semantic-overlap / nested-host-suffix
+### 721. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,bard.google.com -> AI (blackmatrix-gemini)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,bard.google.com -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 724. semantic-overlap / nested-host-suffix
+### 722. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,flow.google.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,flow.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 725. semantic-overlap / nested-host-suffix
+### 723. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,geller-pa.googleapis.com -> AI (rulego-ai-supplement)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,geller-pa.googleapis.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 726. semantic-overlap / nested-host-suffix
+### 724. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,gemini.google.com -> AI (blackmatrix-gemini)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,gemini.google.com -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 727. semantic-overlap / nested-host-suffix
+### 725. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,gemini.gstatic.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,gstatic.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,gemini.gstatic.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 728. semantic-overlap / nested-host-suffix
+### 726. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,generativelanguage.googleapis.com -> AI (rulego-ai-supplement)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,generativelanguage.googleapis.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 729. semantic-overlap / nested-host-suffix
+### 727. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,jules.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,jules.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 730. semantic-overlap / nested-host-suffix
+### 728. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,labs.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,labs.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 731. semantic-overlap / nested-host-suffix
+### 729. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,makersuite.google.com -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,makersuite.google.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 732. semantic-overlap / nested-host-suffix
+### 730. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,notebook.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,notebook.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 733. semantic-overlap / nested-host-suffix
+### 731. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,notebooklm.google.com -> AI (acl4ssr-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,notebooklm.google.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 734. semantic-overlap / nested-host-suffix
+### 732. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,opal.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,opal.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 735. semantic-overlap / nested-host-suffix
+### 733. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,labstailwind.pa.googleapis.com -> AI (restore-published-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,labstailwind.pa.googleapis.com -> AI (restore-published-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 736. semantic-overlap / nested-host-suffix
+### 734. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,proactivebackend-pa.googleapis.com -> AI (blackmatrix-gemini)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,proactivebackend-pa.googleapis.com -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 737. semantic-overlap / nested-host-suffix
+### 735. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,robinfrontend-pa.googleapis.com -> AI (restore-published-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,robinfrontend-pa.googleapis.com -> AI (restore-published-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 738. semantic-overlap / nested-host-suffix
+### 736. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,stitch.withgoogle.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,withgoogle.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,stitch.withgoogle.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 739. semantic-overlap / host-keyword-overlap
+### 737. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,notebooklm.google -> AI (rulego-ai-supplement)`
 - right: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,notebooklm.google -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 740. semantic-overlap / host-keyword-overlap
+### 738. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,labs.google -> AI (rulego-ai-supplement)`
 - right: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,labs.google -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 741. semantic-overlap / host-keyword-overlap
+### 739. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,ai.google.dev -> AI (blackmatrix-gemini)`
 - decision: `ordered-overlap` -> `HOST,ai.google.dev -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 742. semantic-overlap / host-keyword-overlap
+### 740. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,alkalimakersuite-pa.clients6.google.com -> AI (blackmatrix-gemini)`
 - decision: `ordered-overlap` -> `HOST,alkalimakersuite-pa.clients6.google.com -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 743. semantic-overlap / host-keyword-overlap
+### 741. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,makersuite.google.com -> AI (blackmatrix-gemini)`
 - decision: `ordered-overlap` -> `HOST,makersuite.google.com -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 744. semantic-overlap / host-keyword-overlap
+### 742. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,bard.google.com -> AI (blackmatrix-gemini)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,bard.google.com -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 745. semantic-overlap / host-keyword-overlap
+### 743. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,deepmind.google -> AI (blackmatrix-gemini)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,deepmind.google -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 746. semantic-overlap / host-keyword-overlap
+### 744. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,gemini.google.com -> AI (blackmatrix-gemini)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,gemini.google.com -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 747. semantic-overlap / host-keyword-overlap
+### 745. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,generativeai.google -> AI (blackmatrix-gemini)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,generativeai.google -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 748. semantic-overlap / host-keyword-overlap
+### 746. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,proactivebackend-pa.googleapis.com -> AI (blackmatrix-gemini)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,proactivebackend-pa.googleapis.com -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 749. semantic-overlap / host-keyword-overlap
+### 747. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,makersuite.google.com -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,makersuite.google.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 750. semantic-overlap / host-keyword-overlap
+### 748. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,aistudio.google.com -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST,aistudio.google.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 751. semantic-overlap / host-keyword-overlap
+### 749. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,alkalicore-pa.clients6.google.com -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST,alkalicore-pa.clients6.google.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 752. semantic-overlap / host-keyword-overlap
+### 750. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,antigravity.google -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST,antigravity.google -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 753. semantic-overlap / host-keyword-overlap
+### 751. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,geller-pa.googleapis.com -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,geller-pa.googleapis.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 754. semantic-overlap / host-keyword-overlap
+### 752. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,generativelanguage.googleapis.com -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,generativelanguage.googleapis.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 755. semantic-overlap / host-keyword-overlap
+### 753. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,bard.google.com -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST,bard.google.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 756. semantic-overlap / host-keyword-overlap
+### 754. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,gemini.google.com -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST,gemini.google.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 757. semantic-overlap / host-keyword-overlap
+### 755. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,robinfrontend-pa.googleapis.com -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST,robinfrontend-pa.googleapis.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 758. semantic-overlap / host-keyword-overlap
+### 756. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,geminiweb-pa.clients.google.com -> AI (acl4ssr-ai)`
 - decision: `ordered-overlap` -> `HOST,geminiweb-pa.clients.google.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 759. semantic-overlap / host-keyword-overlap
+### 757. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,geminiweb-pa.clients6.google.com -> AI (acl4ssr-ai)`
 - decision: `ordered-overlap` -> `HOST,geminiweb-pa.clients6.google.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 760. semantic-overlap / host-keyword-overlap
+### 758. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,generativelanguage.googleapis.com -> AI (acl4ssr-ai)`
 - decision: `ordered-overlap` -> `HOST,generativelanguage.googleapis.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 761. semantic-overlap / host-keyword-overlap
+### 759. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,notebooklm-pa.googleapis.com -> AI (acl4ssr-ai)`
 - decision: `ordered-overlap` -> `HOST,notebooklm-pa.googleapis.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 762. semantic-overlap / host-keyword-overlap
+### 760. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,notebooklm.google.com -> AI (acl4ssr-ai)`
 - decision: `ordered-overlap` -> `HOST,notebooklm.google.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 763. semantic-overlap / host-keyword-overlap
+### 761. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,notebooklm.google -> AI (acl4ssr-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,notebooklm.google -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 764. semantic-overlap / host-keyword-overlap
+### 762. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,notebooklm.google.com -> AI (acl4ssr-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,notebooklm.google.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 765. semantic-overlap / host-keyword-overlap
+### 763. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,ai.google.dev -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,ai.google.dev -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 766. semantic-overlap / host-keyword-overlap
+### 764. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,aistudio.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,aistudio.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 767. semantic-overlap / host-keyword-overlap
+### 765. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,antigravity.google -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,antigravity.google -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 768. semantic-overlap / host-keyword-overlap
+### 766. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,antigravity.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,antigravity.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 769. semantic-overlap / host-keyword-overlap
+### 767. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,flow.google -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,flow.google -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 770. semantic-overlap / host-keyword-overlap
+### 768. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,flow.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,flow.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 771. semantic-overlap / host-keyword-overlap
+### 769. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,gemini.google -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,gemini.google -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 772. semantic-overlap / host-keyword-overlap
+### 770. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,jules.google -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,jules.google -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 773. semantic-overlap / host-keyword-overlap
+### 771. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,jules.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,jules.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 774. semantic-overlap / host-keyword-overlap
+### 772. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,labs.google -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,labs.google -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 775. semantic-overlap / host-keyword-overlap
+### 773. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,labs.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,labs.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 776. semantic-overlap / host-keyword-overlap
+### 774. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,notebook.google -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,notebook.google -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 777. semantic-overlap / host-keyword-overlap
+### 775. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,notebook.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,notebook.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 778. semantic-overlap / host-keyword-overlap
+### 776. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,opal.google -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,opal.google -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 779. semantic-overlap / host-keyword-overlap
+### 777. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,opal.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,opal.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 780. semantic-overlap / host-keyword-overlap
+### 778. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,stitch.withgoogle.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,stitch.withgoogle.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 781. semantic-overlap / host-keyword-overlap
+### 779. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,aicode.clients.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,aicode.clients.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 782. semantic-overlap / host-keyword-overlap
+### 780. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,aicode.clients6.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,aicode.clients6.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 783. semantic-overlap / host-keyword-overlap
+### 781. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,aicode.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,aicode.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 784. semantic-overlap / host-keyword-overlap
+### 782. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,aida.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,aida.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 785. semantic-overlap / host-keyword-overlap
+### 783. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,aisandbox-pa.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,aisandbox-pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 786. semantic-overlap / host-keyword-overlap
+### 784. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,alkalicore-pa.clients.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,alkalicore-pa.clients.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 787. semantic-overlap / host-keyword-overlap
+### 785. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,alkalimakersuite-pa.clients.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,alkalimakersuite-pa.clients.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 788. semantic-overlap / host-keyword-overlap
+### 786. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,alkalimakersuiteapplets.pa.clients.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,alkalimakersuiteapplets.pa.clients.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 789. semantic-overlap / host-keyword-overlap
+### 787. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,alkalimakersuiteapplets.pa.clients6.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,alkalimakersuiteapplets.pa.clients6.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 790. semantic-overlap / host-keyword-overlap
+### 788. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,antigravity-pa.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,antigravity-pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 791. semantic-overlap / host-keyword-overlap
+### 789. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,antigravity.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,antigravity.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 792. semantic-overlap / host-keyword-overlap
+### 790. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,appsgenaiserver-pa.clients.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,appsgenaiserver-pa.clients.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 793. semantic-overlap / host-keyword-overlap
+### 791. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,appsgenaiserver-pa.clients6.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,appsgenaiserver-pa.clients6.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 794. semantic-overlap / host-keyword-overlap
+### 792. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,appsgenaiserver-pa.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,appsgenaiserver-pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 795. semantic-overlap / host-keyword-overlap
+### 793. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,cloudaicompanion.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,cloudaicompanion.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 796. semantic-overlap / host-keyword-overlap
+### 794. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,cloudcode-pa.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,cloudcode-pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 797. semantic-overlap / host-keyword-overlap
+### 795. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,daily-cloudcode-pa.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,daily-cloudcode-pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 798. semantic-overlap / host-keyword-overlap
+### 796. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,geller-pa.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,geller-pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 799. semantic-overlap / host-keyword-overlap
+### 797. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,labstailwind.pa.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,labstailwind.pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 800. semantic-overlap / host-keyword-overlap
+### 798. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,notebooklm.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,notebooklm.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 801. semantic-overlap / host-keyword-overlap
+### 799. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,proactivebackend-pa.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,proactivebackend-pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 802. semantic-overlap / host-keyword-overlap
+### 800. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,webchannel-alkalimakersuite-pa.clients.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,webchannel-alkalimakersuite-pa.clients.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 803. semantic-overlap / host-keyword-overlap
+### 801. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,webchannel-alkalimakersuite-pa.clients6.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,webchannel-alkalimakersuite-pa.clients6.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 804. semantic-overlap / host-keyword-overlap
+### 802. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,labstailwind.pa.googleapis.com -> AI (restore-published-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,labstailwind.pa.googleapis.com -> AI (restore-published-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 805. semantic-overlap / host-keyword-overlap
+### 803. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,robinfrontend-pa.googleapis.com -> AI (restore-published-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,robinfrontend-pa.googleapis.com -> AI (restore-published-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 806. semantic-overlap / host-keyword-overlap
+### 804. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,aisandbox-pa.googleapis.com -> AI (restore-published-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,aisandbox-pa.googleapis.com -> AI (restore-published-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 807. semantic-overlap / host-keyword-overlap
+### 805. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,aicode.googleapis.com -> AI (restore-published-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,aicode.googleapis.com -> AI (restore-published-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 808. semantic-overlap / host-keyword-overlap
+### 806. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,aida.googleapis.com -> AI (restore-published-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,aida.googleapis.com -> AI (restore-published-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## ai ↔ microsoft
 
-### 809. exact-policy / same-rule-different-policy
+### 807. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,copilot-stg.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,copilot-stg.com -> 微软服务 (restore-published-microsoft)`
 - decision: `prefer-category` -> `HOST-SUFFIX,copilot-stg.com -> AI (metacubex-ai)` (The configured business-category priority applies to this exact conflict.)
 
-### 810. exact-policy / same-rule-different-policy
+### 808. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,copilot.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,copilot.com -> 微软服务 (restore-published-microsoft)`
 - decision: `prefer-category` -> `HOST-SUFFIX,copilot.com -> AI (metacubex-ai)` (The configured business-category priority applies to this exact conflict.)
 
-### 811. semantic-overlap / host-inside-host-suffix
+### 809. semantic-overlap / host-inside-host-suffix
 - left: `HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net -> AI (blackmatrix-openai)`
 - right: `HOST-SUFFIX,azurefd.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net -> AI (blackmatrix-openai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 812. semantic-overlap / host-inside-host-suffix
+### 810. semantic-overlap / host-inside-host-suffix
 - left: `HOST,openaicomproductionae4b.blob.core.windows.net -> AI (blackmatrix-openai)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,openaicomproductionae4b.blob.core.windows.net -> AI (blackmatrix-openai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 813. semantic-overlap / host-inside-host-suffix
+### 811. semantic-overlap / host-inside-host-suffix
 - left: `HOST,production-openaicom-storage.azureedge.net -> AI (blackmatrix-openai)`
 - right: `HOST-SUFFIX,azureedge.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,production-openaicom-storage.azureedge.net -> AI (blackmatrix-openai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 814. semantic-overlap / host-inside-host-suffix
+### 812. semantic-overlap / host-inside-host-suffix
 - left: `HOST,copilot.microsoft.com -> AI (blackmatrix-copilot)`
 - right: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,copilot.microsoft.com -> AI (blackmatrix-copilot)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 815. semantic-overlap / host-inside-host-suffix
+### 813. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gateway.bingviz.microsoft.net -> AI (blackmatrix-copilot)`
 - right: `HOST-SUFFIX,microsoft.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,gateway.bingviz.microsoft.net -> AI (blackmatrix-copilot)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 816. semantic-overlap / host-inside-host-suffix
+### 814. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gateway.bingviz.microsoftapp.net -> AI (blackmatrix-copilot)`
 - right: `HOST-SUFFIX,microsoftapp.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,gateway.bingviz.microsoftapp.net -> AI (blackmatrix-copilot)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 817. semantic-overlap / host-inside-host-suffix
+### 815. semantic-overlap / host-inside-host-suffix
 - left: `HOST,sydney.bing.com -> AI (blackmatrix-copilot)`
 - right: `HOST-SUFFIX,bing.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,sydney.bing.com -> AI (blackmatrix-copilot)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 818. semantic-overlap / host-inside-host-suffix
+### 816. semantic-overlap / host-inside-host-suffix
 - left: `HOST,openaiapi-site.azureedge.net -> AI (rulego-ai-supplement)`
 - right: `HOST-SUFFIX,azureedge.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,openaiapi-site.azureedge.net -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 819. semantic-overlap / host-inside-host-suffix
+### 817. semantic-overlap / host-inside-host-suffix
 - left: `HOST,openaiassets.blob.core.windows.net -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,openaiassets.blob.core.windows.net -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 820. semantic-overlap / host-inside-host-suffix
+### 818. semantic-overlap / host-inside-host-suffix
 - left: `HOST,production-copilot-host-westus.webpubsub.azure.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,azure.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,production-copilot-host-westus.webpubsub.azure.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 821. semantic-overlap / nested-host-suffix
+### 819. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,ai.azure.com -> AI (acl4ssr-ai)`
 - right: `HOST-SUFFIX,azure.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,ai.azure.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 822. semantic-overlap / nested-host-suffix
+### 820. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,api.microsoftapp.net -> AI (blackmatrix-copilot)`
 - right: `HOST-SUFFIX,microsoftapp.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,api.microsoftapp.net -> AI (blackmatrix-copilot)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 823. semantic-overlap / nested-host-suffix
+### 821. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,azureedge.net -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,openaiapi-site.azureedge.net -> AI (blackmatrix-openai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,openaiapi-site.azureedge.net -> AI (blackmatrix-openai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 824. semantic-overlap / nested-host-suffix
+### 822. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,bing-shopping.microsoft-falcon.io -> AI (blackmatrix-copilot)`
 - right: `HOST-SUFFIX,microsoft-falcon.io -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,bing-shopping.microsoft-falcon.io -> AI (blackmatrix-copilot)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 825. semantic-overlap / nested-host-suffix
+### 823. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,bing.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,edgeservices.bing.com -> AI (blackmatrix-copilot)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,edgeservices.bing.com -> AI (blackmatrix-copilot)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 826. semantic-overlap / nested-host-suffix
+### 824. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,coderabbit.gallery.vsassets.io -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,vsassets.io -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,coderabbit.gallery.vsassets.io -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 827. semantic-overlap / nested-host-suffix
+### 825. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,copilot.cloud.microsoft -> AI (acl4ssr-ai)`
 - right: `HOST-SUFFIX,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,copilot.cloud.microsoft -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 828. semantic-overlap / nested-host-suffix
+### 826. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,copilot.microsoft.com -> AI (acl4ssr-ai)`
 - right: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,copilot.microsoft.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 829. semantic-overlap / host-keyword-overlap
+### 827. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST,copilot.microsoft.com -> AI (blackmatrix-copilot)`
 - decision: `ordered-overlap` -> `HOST,copilot.microsoft.com -> AI (blackmatrix-copilot)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 830. semantic-overlap / host-keyword-overlap
+### 828. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST,gateway.bingviz.microsoft.net -> AI (blackmatrix-copilot)`
 - decision: `ordered-overlap` -> `HOST,gateway.bingviz.microsoft.net -> AI (blackmatrix-copilot)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 831. semantic-overlap / host-keyword-overlap
+### 829. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST,gateway.bingviz.microsoftapp.net -> AI (blackmatrix-copilot)`
 - decision: `ordered-overlap` -> `HOST,gateway.bingviz.microsoftapp.net -> AI (blackmatrix-copilot)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 832. semantic-overlap / host-keyword-overlap
+### 830. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,api.microsoftapp.net -> AI (blackmatrix-copilot)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,api.microsoftapp.net -> AI (blackmatrix-copilot)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 833. semantic-overlap / host-keyword-overlap
+### 831. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,bing-shopping.microsoft-falcon.io -> AI (blackmatrix-copilot)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,bing-shopping.microsoft-falcon.io -> AI (blackmatrix-copilot)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 834. semantic-overlap / host-keyword-overlap
+### 832. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,copilot.cloud.microsoft -> AI (acl4ssr-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,copilot.cloud.microsoft -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 835. semantic-overlap / host-keyword-overlap
+### 833. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,copilot.microsoft.com -> AI (acl4ssr-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,copilot.microsoft.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## ai ↔ china-services
 
-### 836. exact-policy / same-rule-different-policy
+### 834. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,qwen.ai -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,qwen.ai -> direct (blackmatrix-china-services-alibaba)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,qwen.ai -> direct (blackmatrix-china-services-alibaba)` (An explicit value-category override applies to this exact conflict.)
 
 ## ai ↔ china-direct
 
-### 837. semantic-overlap / host-keyword-overlap
+### 835. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,ls.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,gspe1-ssl.ls.apple.com -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST,gspe1-ssl.ls.apple.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## ai ↔ proxy
 
-### 838. exact-policy / same-rule-different-policy
+### 836. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,civitai.com -> AI (custom-ai)`
 - right: `HOST-SUFFIX,civitai.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,civitai.com -> AI (custom-ai)` (The configured business-category priority applies to this exact conflict.)
 
-### 839. exact-policy / same-rule-different-policy
+### 837. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,dify.ai -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,dify.ai -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,dify.ai -> AI (metacubex-ai)` (The configured business-category priority applies to this exact conflict.)
 
-### 840. exact-policy / same-rule-different-policy
+### 838. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,huggingface.co -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,huggingface.co -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,huggingface.co -> AI (metacubex-ai)` (The configured business-category priority applies to this exact conflict.)
 
-### 841. exact-policy / same-rule-different-policy
+### 839. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,perplexity.ai -> AI (rulego-ai-supplement)`
 - right: `HOST-SUFFIX,perplexity.ai -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,perplexity.ai -> AI (rulego-ai-supplement)` (An explicit value-category override applies to this exact conflict.)
 
-### 842. exact-policy / same-rule-different-policy
+### 840. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,poe.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,poe.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,poe.com -> AI (metacubex-ai)` (The configured business-category priority applies to this exact conflict.)
 
-### 843. exact-policy / same-rule-different-policy
+### 841. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,meta.ai -> AI (rulego-ai-supplement)`
 - right: `HOST-SUFFIX,meta.ai -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,meta.ai -> AI (rulego-ai-supplement)` (An explicit value-category override applies to this exact conflict.)
 
-### 844. exact-policy / same-rule-different-policy
+### 842. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,chatgpt.com -> AI (blackmatrix-openai)`
 - right: `HOST-SUFFIX,chatgpt.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,chatgpt.com -> AI (blackmatrix-openai)` (An explicit value-category override applies to this exact conflict.)
 
-### 845. exact-policy / same-rule-different-policy
+### 843. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,openai.com -> AI (blackmatrix-openai)`
 - right: `HOST-SUFFIX,openai.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,openai.com -> AI (blackmatrix-openai)` (An explicit value-category override applies to this exact conflict.)
 
-### 846. exact-policy / same-rule-different-policy
+### 844. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,x.ai -> AI (rulego-ai-supplement)`
 - right: `HOST-SUFFIX,x.ai -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,x.ai -> AI (rulego-ai-supplement)` (An explicit value-category override applies to this exact conflict.)
 
-### 847. exact-policy / same-rule-different-policy
+### 845. exact-policy / same-rule-different-policy
 - left: `HOST,apple-relay.cloudflare.com -> AI (rulego-ai-supplement)`
 - right: `HOST,apple-relay.cloudflare.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,apple-relay.cloudflare.com -> 全球加速 (rulego-proxy)` (An explicit value-category override applies to this exact conflict.)
 
-### 848. exact-policy / same-rule-different-policy
+### 846. exact-policy / same-rule-different-policy
 - left: `HOST,apple-relay.fastly-edge.com -> AI (rulego-ai-supplement)`
 - right: `HOST,apple-relay.fastly-edge.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,apple-relay.fastly-edge.com -> 全球加速 (rulego-proxy)` (An explicit value-category override applies to this exact conflict.)
 
-### 849. exact-policy / same-rule-different-policy
+### 847. exact-policy / same-rule-different-policy
 - left: `HOST,cp4.cloudflare.com -> AI (rulego-ai-supplement)`
 - right: `HOST,cp4.cloudflare.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,cp4.cloudflare.com -> 全球加速 (rulego-proxy)` (An explicit value-category override applies to this exact conflict.)
 
-### 850. exact-policy / same-rule-different-policy
+### 848. exact-policy / same-rule-different-policy
 - left: `HOST,copilot.microsoft.com -> AI (blackmatrix-copilot)`
 - right: `HOST,copilot.microsoft.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,copilot.microsoft.com -> AI (blackmatrix-copilot)` (An explicit value-category override applies to this exact conflict.)
 
-### 851. semantic-overlap / host-inside-host-suffix
+### 849. semantic-overlap / host-inside-host-suffix
 - left: `HOST,copilot.microsoft.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,copilot.microsoft.com -> AI (acl4ssr-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,copilot.microsoft.com -> AI (acl4ssr-ai)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 852. semantic-overlap / host-inside-host-suffix
+### 850. semantic-overlap / host-inside-host-suffix
 - left: `HOST,sydney.bing.com -> AI (blackmatrix-copilot)`
 - right: `HOST-SUFFIX,bing.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,sydney.bing.com -> AI (blackmatrix-copilot)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 853. semantic-overlap / host-inside-host-suffix
+### 851. semantic-overlap / host-inside-host-suffix
 - left: `HOST,copilot-proxy.githubusercontent.com -> AI (acl4ssr-ai)`
 - right: `HOST-SUFFIX,githubusercontent.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,copilot-proxy.githubusercontent.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 854. semantic-overlap / host-inside-host-suffix
+### 852. semantic-overlap / host-inside-host-suffix
 - left: `HOST,copilot-telemetry-service.githubusercontent.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,githubusercontent.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,copilot-telemetry-service.githubusercontent.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 855. semantic-overlap / host-inside-host-suffix
+### 853. semantic-overlap / host-inside-host-suffix
 - left: `HOST,copilot-telemetry.githubusercontent.com -> AI (metacubex-ai)`
 - right: `HOST-SUFFIX,githubusercontent.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,copilot-telemetry.githubusercontent.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 856. semantic-overlap / nested-host-suffix
+### 854. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,bing.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,edgeservices.bing.com -> AI (blackmatrix-copilot)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,edgeservices.bing.com -> AI (blackmatrix-copilot)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 857. semantic-overlap / host-keyword-overlap
+### 855. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,openai -> AI (blackmatrix-openai)`
 - right: `HOST-SUFFIX,openai.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,openai -> AI (blackmatrix-openai)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 858. semantic-overlap / host-keyword-overlap
+### 856. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,notebooklm.google -> AI (rulego-ai-supplement)`
 - right: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,notebooklm.google -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 859. semantic-overlap / host-keyword-overlap
+### 857. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,labs.google -> AI (rulego-ai-supplement)`
 - right: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,labs.google -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 860. semantic-overlap / host-keyword-overlap
+### 858. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,chatgpt -> AI (restore-published-ai)`
 - right: `HOST-SUFFIX,chatgpt.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,chatgpt -> AI (restore-published-ai)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 861. semantic-overlap / host-keyword-overlap
+### 859. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,ai.google.dev -> AI (blackmatrix-gemini)`
 - decision: `ordered-overlap` -> `HOST,ai.google.dev -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 862. semantic-overlap / host-keyword-overlap
+### 860. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alkalimakersuite-pa.clients6.google.com -> AI (blackmatrix-gemini)`
 - decision: `ordered-overlap` -> `HOST,alkalimakersuite-pa.clients6.google.com -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 863. semantic-overlap / host-keyword-overlap
+### 861. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,makersuite.google.com -> AI (blackmatrix-gemini)`
 - decision: `ordered-overlap` -> `HOST,makersuite.google.com -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 864. semantic-overlap / host-keyword-overlap
+### 862. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,bard.google.com -> AI (blackmatrix-gemini)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,bard.google.com -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 865. semantic-overlap / host-keyword-overlap
+### 863. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,deepmind.google -> AI (blackmatrix-gemini)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,deepmind.google -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 866. semantic-overlap / host-keyword-overlap
+### 864. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,gemini.google.com -> AI (blackmatrix-gemini)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,gemini.google.com -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 867. semantic-overlap / host-keyword-overlap
+### 865. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,generativeai.google -> AI (blackmatrix-gemini)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,generativeai.google -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 868. semantic-overlap / host-keyword-overlap
+### 866. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,proactivebackend-pa.googleapis.com -> AI (blackmatrix-gemini)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,proactivebackend-pa.googleapis.com -> AI (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 869. semantic-overlap / host-keyword-overlap
+### 867. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,makersuite.google.com -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,makersuite.google.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 870. semantic-overlap / host-keyword-overlap
+### 868. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,aistudio.google.com -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST,aistudio.google.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 871. semantic-overlap / host-keyword-overlap
+### 869. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alkalicore-pa.clients6.google.com -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST,alkalicore-pa.clients6.google.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 872. semantic-overlap / host-keyword-overlap
+### 870. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,antigravity.google -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST,antigravity.google -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 873. semantic-overlap / host-keyword-overlap
+### 871. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,geller-pa.googleapis.com -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,geller-pa.googleapis.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 874. semantic-overlap / host-keyword-overlap
+### 872. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,generativelanguage.googleapis.com -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,generativelanguage.googleapis.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 875. semantic-overlap / host-keyword-overlap
+### 873. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,bard.google.com -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST,bard.google.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 876. semantic-overlap / host-keyword-overlap
+### 874. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,gemini.google.com -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST,gemini.google.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 877. semantic-overlap / host-keyword-overlap
+### 875. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,robinfrontend-pa.googleapis.com -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST,robinfrontend-pa.googleapis.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 878. semantic-overlap / host-keyword-overlap
+### 876. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,geminiweb-pa.clients.google.com -> AI (acl4ssr-ai)`
 - decision: `ordered-overlap` -> `HOST,geminiweb-pa.clients.google.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 879. semantic-overlap / host-keyword-overlap
+### 877. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,geminiweb-pa.clients6.google.com -> AI (acl4ssr-ai)`
 - decision: `ordered-overlap` -> `HOST,geminiweb-pa.clients6.google.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 880. semantic-overlap / host-keyword-overlap
+### 878. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,generativelanguage.googleapis.com -> AI (acl4ssr-ai)`
 - decision: `ordered-overlap` -> `HOST,generativelanguage.googleapis.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 881. semantic-overlap / host-keyword-overlap
+### 879. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,notebooklm-pa.googleapis.com -> AI (acl4ssr-ai)`
 - decision: `ordered-overlap` -> `HOST,notebooklm-pa.googleapis.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 882. semantic-overlap / host-keyword-overlap
+### 880. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,notebooklm.google.com -> AI (acl4ssr-ai)`
 - decision: `ordered-overlap` -> `HOST,notebooklm.google.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 883. semantic-overlap / host-keyword-overlap
+### 881. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,notebooklm.google -> AI (acl4ssr-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,notebooklm.google -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 884. semantic-overlap / host-keyword-overlap
+### 882. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,notebooklm.google.com -> AI (acl4ssr-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,notebooklm.google.com -> AI (acl4ssr-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 885. semantic-overlap / host-keyword-overlap
+### 883. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,ai.google.dev -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,ai.google.dev -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 886. semantic-overlap / host-keyword-overlap
+### 884. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,aistudio.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,aistudio.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 887. semantic-overlap / host-keyword-overlap
+### 885. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,antigravity.google -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,antigravity.google -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 888. semantic-overlap / host-keyword-overlap
+### 886. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,antigravity.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,antigravity.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 889. semantic-overlap / host-keyword-overlap
+### 887. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,flow.google -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,flow.google -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 890. semantic-overlap / host-keyword-overlap
+### 888. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,flow.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,flow.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 891. semantic-overlap / host-keyword-overlap
+### 889. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,gemini.google -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,gemini.google -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 892. semantic-overlap / host-keyword-overlap
+### 890. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,jules.google -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,jules.google -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 893. semantic-overlap / host-keyword-overlap
+### 891. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,jules.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,jules.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 894. semantic-overlap / host-keyword-overlap
+### 892. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,labs.google -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,labs.google -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 895. semantic-overlap / host-keyword-overlap
+### 893. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,labs.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,labs.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 896. semantic-overlap / host-keyword-overlap
+### 894. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,notebook.google -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,notebook.google -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 897. semantic-overlap / host-keyword-overlap
+### 895. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,notebook.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,notebook.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 898. semantic-overlap / host-keyword-overlap
+### 896. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,opal.google -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,opal.google -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 899. semantic-overlap / host-keyword-overlap
+### 897. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,opal.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,opal.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 900. semantic-overlap / host-keyword-overlap
+### 898. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,stitch.withgoogle.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,stitch.withgoogle.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 901. semantic-overlap / host-keyword-overlap
+### 899. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,aicode.clients.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,aicode.clients.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 902. semantic-overlap / host-keyword-overlap
+### 900. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,aicode.clients6.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,aicode.clients6.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 903. semantic-overlap / host-keyword-overlap
+### 901. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,aicode.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,aicode.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 904. semantic-overlap / host-keyword-overlap
+### 902. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,aida.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,aida.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 905. semantic-overlap / host-keyword-overlap
+### 903. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,aisandbox-pa.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,aisandbox-pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 906. semantic-overlap / host-keyword-overlap
+### 904. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alkalicore-pa.clients.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,alkalicore-pa.clients.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 907. semantic-overlap / host-keyword-overlap
+### 905. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alkalimakersuite-pa.clients.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,alkalimakersuite-pa.clients.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 908. semantic-overlap / host-keyword-overlap
+### 906. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alkalimakersuiteapplets.pa.clients.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,alkalimakersuiteapplets.pa.clients.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 909. semantic-overlap / host-keyword-overlap
+### 907. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alkalimakersuiteapplets.pa.clients6.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,alkalimakersuiteapplets.pa.clients6.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 910. semantic-overlap / host-keyword-overlap
+### 908. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,antigravity-pa.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,antigravity-pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 911. semantic-overlap / host-keyword-overlap
+### 909. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,antigravity.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,antigravity.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 912. semantic-overlap / host-keyword-overlap
+### 910. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,appsgenaiserver-pa.clients.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,appsgenaiserver-pa.clients.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 913. semantic-overlap / host-keyword-overlap
+### 911. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,appsgenaiserver-pa.clients6.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,appsgenaiserver-pa.clients6.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 914. semantic-overlap / host-keyword-overlap
+### 912. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,appsgenaiserver-pa.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,appsgenaiserver-pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 915. semantic-overlap / host-keyword-overlap
+### 913. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,cloudaicompanion.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,cloudaicompanion.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 916. semantic-overlap / host-keyword-overlap
+### 914. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,cloudcode-pa.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,cloudcode-pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 917. semantic-overlap / host-keyword-overlap
+### 915. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,daily-cloudcode-pa.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,daily-cloudcode-pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 918. semantic-overlap / host-keyword-overlap
+### 916. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,geller-pa.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,geller-pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 919. semantic-overlap / host-keyword-overlap
+### 917. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,labstailwind.pa.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,labstailwind.pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 920. semantic-overlap / host-keyword-overlap
+### 918. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,notebooklm.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,notebooklm.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 921. semantic-overlap / host-keyword-overlap
+### 919. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,proactivebackend-pa.googleapis.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,proactivebackend-pa.googleapis.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 922. semantic-overlap / host-keyword-overlap
+### 920. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,webchannel-alkalimakersuite-pa.clients.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,webchannel-alkalimakersuite-pa.clients.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 923. semantic-overlap / host-keyword-overlap
+### 921. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,webchannel-alkalimakersuite-pa.clients6.google.com -> AI (metacubex-ai)`
 - decision: `ordered-overlap` -> `HOST,webchannel-alkalimakersuite-pa.clients6.google.com -> AI (metacubex-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 924. semantic-overlap / host-keyword-overlap
+### 922. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,labstailwind.pa.googleapis.com -> AI (restore-published-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,labstailwind.pa.googleapis.com -> AI (restore-published-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 925. semantic-overlap / host-keyword-overlap
+### 923. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,robinfrontend-pa.googleapis.com -> AI (restore-published-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,robinfrontend-pa.googleapis.com -> AI (restore-published-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 926. semantic-overlap / host-keyword-overlap
+### 924. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,aisandbox-pa.googleapis.com -> AI (restore-published-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,aisandbox-pa.googleapis.com -> AI (restore-published-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 927. semantic-overlap / host-keyword-overlap
+### 925. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,aicode.googleapis.com -> AI (restore-published-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,aicode.googleapis.com -> AI (restore-published-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 928. semantic-overlap / host-keyword-overlap
+### 926. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,aida.googleapis.com -> AI (restore-published-ai)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,aida.googleapis.com -> AI (restore-published-ai)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 929. semantic-overlap / host-keyword-overlap
+### 927. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,.facebook -> 全球加速 (rulego-proxy)`
 - right: `HOST,graph.facebook.com -> AI (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST,graph.facebook.com -> AI (rulego-ai-supplement)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## google-voice ↔ google
 
-### 930. semantic-overlap / host-inside-host-suffix
+### 928. semantic-overlap / host-inside-host-suffix
 - left: `HOST,lens.l.google.com -> 美国节点 (blackmatrix-google-voice)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,lens.l.google.com -> 美国节点 (blackmatrix-google-voice)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 931. semantic-overlap / host-keyword-overlap
+### 929. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,lens.l.google.com -> 美国节点 (blackmatrix-google-voice)`
 - decision: `ordered-overlap` -> `HOST,lens.l.google.com -> 美国节点 (blackmatrix-google-voice)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## google-voice ↔ proxy
 
-### 932. semantic-overlap / host-keyword-overlap
+### 930. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,lens.l.google.com -> 美国节点 (blackmatrix-google-voice)`
 - decision: `ordered-overlap` -> `HOST,lens.l.google.com -> 美国节点 (blackmatrix-google-voice)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## youtube ↔ google
 
-### 933. exact-policy / same-rule-different-policy
+### 931. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,172.110.32.0/21 -> YouTube (blackmatrix-youtube)`
 - right: `IP-CIDR,172.110.32.0/21 -> 谷歌服务 (blackmatrix-google)`
 - decision: `prefer-category` -> `IP-CIDR,172.110.32.0/21 -> YouTube (blackmatrix-youtube)` (The configured business-category priority applies to this exact conflict.)
 
-### 934. exact-policy / same-rule-different-policy
+### 932. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,216.73.80.0/20 -> YouTube (blackmatrix-youtube)`
 - right: `IP-CIDR,216.73.80.0/20 -> 谷歌服务 (blackmatrix-google)`
 - decision: `prefer-category` -> `IP-CIDR,216.73.80.0/20 -> YouTube (blackmatrix-youtube)` (The configured business-category priority applies to this exact conflict.)
 
-### 935. exact-policy / same-rule-different-policy
+### 933. exact-policy / same-rule-different-policy
 - left: `IP6-CIDR,2620:120:e000::/40 -> YouTube (blackmatrix-youtube)`
 - right: `IP6-CIDR,2620:120:e000::/40 -> 谷歌服务 (blackmatrix-google)`
 - decision: `prefer-category` -> `IP6-CIDR,2620:120:e000::/40 -> YouTube (blackmatrix-youtube)` (The configured business-category priority applies to this exact conflict.)
 
-### 936. semantic-overlap / host-inside-host-suffix
+### 934. semantic-overlap / host-inside-host-suffix
 - left: `HOST,yt3.googleusercontent.com -> YouTube (metacubex-youtube)`
 - right: `HOST-SUFFIX,googleusercontent.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,yt3.googleusercontent.com -> YouTube (metacubex-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 937. semantic-overlap / host-inside-host-suffix
+### 935. semantic-overlap / host-inside-host-suffix
 - left: `HOST,redirector.offline-maps.gvt1.com -> 谷歌服务 (restore-published-google)`
 - right: `HOST-SUFFIX,gvt1.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST,redirector.offline-maps.gvt1.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 938. semantic-overlap / host-inside-host-suffix
+### 936. semantic-overlap / host-inside-host-suffix
 - left: `HOST,redirector.gcpcdn.gvt1.com -> 谷歌服务 (restore-published-google)`
 - right: `HOST-SUFFIX,gvt1.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST,redirector.gcpcdn.gvt1.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 939. semantic-overlap / host-inside-host-suffix
+### 937. semantic-overlap / host-inside-host-suffix
 - left: `HOST,dg-meta.video.google.com -> 谷歌服务 (restore-published-google)`
 - right: `HOST-SUFFIX,video.google.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST,dg-meta.video.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 940. semantic-overlap / host-inside-host-suffix
+### 938. semantic-overlap / host-inside-host-suffix
 - left: `HOST,redirector.snap.gvt1.com -> 谷歌服务 (restore-published-google)`
 - right: `HOST-SUFFIX,gvt1.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST,redirector.snap.gvt1.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 941. semantic-overlap / host-inside-host-suffix
+### 939. semantic-overlap / host-inside-host-suffix
 - left: `HOST,beacons.gcp.gvt2.com -> 谷歌服务 (restore-published-google)`
 - right: `HOST-SUFFIX,gvt2.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST,beacons.gcp.gvt2.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 942. semantic-overlap / host-inside-host-suffix
+### 940. semantic-overlap / host-inside-host-suffix
 - left: `HOST,redirector.gvt1.com -> 谷歌服务 (restore-published-google)`
 - right: `HOST-SUFFIX,gvt1.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST,redirector.gvt1.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 943. semantic-overlap / host-inside-host-suffix
+### 941. semantic-overlap / host-inside-host-suffix
 - left: `HOST,beacons2.gvt2.com -> 谷歌服务 (restore-published-google)`
 - right: `HOST-SUFFIX,gvt2.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST,beacons2.gvt2.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 944. semantic-overlap / host-inside-host-suffix
+### 942. semantic-overlap / host-inside-host-suffix
 - left: `HOST,beacons3.gvt2.com -> 谷歌服务 (restore-published-google)`
 - right: `HOST-SUFFIX,gvt2.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST,beacons3.gvt2.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 945. semantic-overlap / host-inside-host-suffix
+### 943. semantic-overlap / host-inside-host-suffix
 - left: `HOST,beacons.gvt2.com -> 谷歌服务 (restore-published-google)`
 - right: `HOST-SUFFIX,gvt2.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST,beacons.gvt2.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 946. semantic-overlap / nested-host-suffix
+### 944. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,beacons.gcp.gvt2.com -> 谷歌服务 (restore-published-google)`
 - right: `HOST-SUFFIX,gvt2.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,beacons.gcp.gvt2.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 947. semantic-overlap / nested-host-suffix
+### 945. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,beacons.gvt2.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,gvt2.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,beacons.gvt2.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 948. semantic-overlap / nested-host-suffix
+### 946. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,beacons2.gvt2.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,gvt2.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,beacons2.gvt2.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 949. semantic-overlap / nested-host-suffix
+### 947. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,beacons3.gvt2.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,gvt2.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,beacons3.gvt2.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 950. semantic-overlap / nested-host-suffix
+### 948. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,dg-meta.video.google.com -> 谷歌服务 (restore-published-google)`
 - right: `HOST-SUFFIX,video.google.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,dg-meta.video.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 951. semantic-overlap / nested-host-suffix
+### 949. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,gcp.gvt2.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,gvt2.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,gcp.gvt2.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 952. semantic-overlap / nested-host-suffix
+### 950. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,video.google.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,video.google.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 953. semantic-overlap / nested-host-suffix
+### 951. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,wide-youtube.l.google.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,wide-youtube.l.google.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 954. semantic-overlap / nested-host-suffix
+### 952. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,youtube-ui.l.google.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,youtube-ui.l.google.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 955. semantic-overlap / nested-host-suffix
+### 953. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,youtube.googleapis.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,youtube.googleapis.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 956. semantic-overlap / nested-host-suffix
+### 954. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,youtubeembeddedplayer.googleapis.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,youtubeembeddedplayer.googleapis.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 957. semantic-overlap / nested-host-suffix
+### 955. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,youtubei.googleapis.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,youtubei.googleapis.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 958. semantic-overlap / nested-host-suffix
+### 956. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,gvt1.com -> YouTube (blackmatrix-youtube)`
 - right: `HOST-SUFFIX,redirector.gcpcdn.gvt1.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,redirector.gcpcdn.gvt1.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 959. semantic-overlap / nested-host-suffix
+### 957. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,gvt1.com -> YouTube (blackmatrix-youtube)`
 - right: `HOST-SUFFIX,redirector.gvt1.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,redirector.gvt1.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 960. semantic-overlap / nested-host-suffix
+### 958. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,gvt1.com -> YouTube (blackmatrix-youtube)`
 - right: `HOST-SUFFIX,redirector.offline-maps.gvt1.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,redirector.offline-maps.gvt1.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 961. semantic-overlap / nested-host-suffix
+### 959. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,gvt1.com -> YouTube (blackmatrix-youtube)`
 - right: `HOST-SUFFIX,redirector.snap.gvt1.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,redirector.snap.gvt1.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 962. semantic-overlap / host-keyword-overlap
+### 960. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,googlevideo.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlevideo.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 963. semantic-overlap / host-keyword-overlap
+### 961. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,video.google.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,video.google.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 964. semantic-overlap / host-keyword-overlap
+### 962. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,wide-youtube.l.google.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,wide-youtube.l.google.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 965. semantic-overlap / host-keyword-overlap
+### 963. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,youtube-ui.l.google.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,youtube-ui.l.google.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 966. semantic-overlap / host-keyword-overlap
+### 964. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,youtube.googleapis.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,youtube.googleapis.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 967. semantic-overlap / host-keyword-overlap
+### 965. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,youtubeembeddedplayer.googleapis.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,youtubeembeddedplayer.googleapis.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 968. semantic-overlap / host-keyword-overlap
+### 966. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,youtubei.googleapis.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,youtubei.googleapis.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 969. semantic-overlap / host-keyword-overlap
+### 967. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,yt3.googleusercontent.com -> YouTube (metacubex-youtube)`
 - decision: `ordered-overlap` -> `HOST,yt3.googleusercontent.com -> YouTube (metacubex-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## youtube ↔ global-media
 
-### 970. exact-policy / same-rule-different-policy
+### 968. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,googlevideo.com -> YouTube (blackmatrix-youtube)`
 - right: `HOST-SUFFIX,googlevideo.com -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,googlevideo.com -> YouTube (blackmatrix-youtube)` (An explicit value-category override applies to this exact conflict.)
 
-### 971. exact-policy / same-rule-different-policy
+### 969. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,withyoutube.com -> YouTube (blackmatrix-youtube)`
 - right: `HOST-SUFFIX,withyoutube.com -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,withyoutube.com -> YouTube (blackmatrix-youtube)` (An explicit value-category override applies to this exact conflict.)
 
-### 972. exact-policy / same-rule-different-policy
+### 970. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,youtu.be -> YouTube (blackmatrix-youtube)`
 - right: `HOST-SUFFIX,youtu.be -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-category` -> `HOST-SUFFIX,youtu.be -> YouTube (blackmatrix-youtube)` (The configured business-category priority applies to this exact conflict.)
 
-### 973. exact-policy / same-rule-different-policy
+### 971. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,youtube.com -> YouTube (blackmatrix-youtube)`
 - right: `HOST-SUFFIX,youtube.com -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,youtube.com -> YouTube (blackmatrix-youtube)` (An explicit value-category override applies to this exact conflict.)
 
-### 974. exact-policy / same-rule-different-policy
+### 972. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,youtubeeducation.com -> YouTube (blackmatrix-youtube)`
 - right: `HOST-SUFFIX,youtubeeducation.com -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,youtubeeducation.com -> YouTube (blackmatrix-youtube)` (An explicit value-category override applies to this exact conflict.)
 
-### 975. exact-policy / same-rule-different-policy
+### 973. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,youtubegaming.com -> YouTube (blackmatrix-youtube)`
 - right: `HOST-SUFFIX,youtubegaming.com -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,youtubegaming.com -> YouTube (blackmatrix-youtube)` (An explicit value-category override applies to this exact conflict.)
 
-### 976. exact-policy / same-rule-different-policy
+### 974. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,youtubekids.com -> YouTube (blackmatrix-youtube)`
 - right: `HOST-SUFFIX,youtubekids.com -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,youtubekids.com -> YouTube (blackmatrix-youtube)` (An explicit value-category override applies to this exact conflict.)
 
-### 977. exact-policy / same-rule-different-policy
+### 975. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,youtube-nocookie.com -> YouTube (blackmatrix-youtube)`
 - right: `HOST-SUFFIX,youtube-nocookie.com -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,youtube-nocookie.com -> YouTube (blackmatrix-youtube)` (An explicit value-category override applies to this exact conflict.)
 
-### 978. exact-policy / same-rule-different-policy
+### 976. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,yt.be -> YouTube (blackmatrix-youtube)`
 - right: `HOST-SUFFIX,yt.be -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-category` -> `HOST-SUFFIX,yt.be -> YouTube (blackmatrix-youtube)` (The configured business-category priority applies to this exact conflict.)
 
-### 979. exact-policy / same-rule-different-policy
+### 977. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,ytimg.com -> YouTube (blackmatrix-youtube)`
 - right: `HOST-SUFFIX,ytimg.com -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-category` -> `HOST-SUFFIX,ytimg.com -> YouTube (blackmatrix-youtube)` (The configured business-category priority applies to this exact conflict.)
 
-### 980. semantic-overlap / host-inside-host-suffix
+### 978. semantic-overlap / host-inside-host-suffix
 - left: `HOST,music.youtube.com -> YouTube (blackmatrix-youtube-music)`
 - right: `HOST-SUFFIX,youtube.com -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST,music.youtube.com -> YouTube (blackmatrix-youtube-music)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 981. semantic-overlap / host-inside-host-suffix
+### 979. semantic-overlap / host-inside-host-suffix
 - left: `HOST,youtubei.googleapis.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,youtubei.googleapis.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,youtubei.googleapis.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 982. semantic-overlap / host-inside-host-suffix
+### 980. semantic-overlap / host-inside-host-suffix
 - left: `HOST,yt3.ggpht.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,ggpht.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,ggpht.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 983. semantic-overlap / nested-host-suffix
+### 981. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,ads.youtube.com -> YouTube (metacubex-youtube)`
 - right: `HOST-SUFFIX,youtube.com -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,ads.youtube.com -> YouTube (metacubex-youtube)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 984. semantic-overlap / host-keyword-overlap
+### 982. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,youtube -> YouTube (blackmatrix-youtube)`
 - right: `HOST-SUFFIX,withyoutube.com -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,youtube -> YouTube (blackmatrix-youtube)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 985. semantic-overlap / host-keyword-overlap
+### 983. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,youtube -> YouTube (blackmatrix-youtube)`
 - right: `HOST-SUFFIX,youtube.com -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,youtube -> YouTube (blackmatrix-youtube)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 986. semantic-overlap / host-keyword-overlap
+### 984. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,youtube -> YouTube (blackmatrix-youtube)`
 - right: `HOST-SUFFIX,youtubeeducation.com -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,youtube -> YouTube (blackmatrix-youtube)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 987. semantic-overlap / host-keyword-overlap
+### 985. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,youtube -> YouTube (blackmatrix-youtube)`
 - right: `HOST-SUFFIX,youtubegaming.com -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,youtube -> YouTube (blackmatrix-youtube)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 988. semantic-overlap / host-keyword-overlap
+### 986. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,youtube -> YouTube (blackmatrix-youtube)`
 - right: `HOST-SUFFIX,youtubekids.com -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,youtube -> YouTube (blackmatrix-youtube)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 989. semantic-overlap / host-keyword-overlap
+### 987. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,youtube -> YouTube (blackmatrix-youtube)`
 - right: `HOST-SUFFIX,youtube-nocookie.com -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,youtube -> YouTube (blackmatrix-youtube)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 990. semantic-overlap / host-keyword-overlap
+### 988. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,youtube -> YouTube (blackmatrix-youtube)`
 - right: `HOST,youtubei.googleapis.com -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,youtube -> YouTube (blackmatrix-youtube)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
 ## youtube ↔ proxy
 
-### 991. exact-policy / same-rule-different-policy
+### 989. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,gvt1.com -> YouTube (blackmatrix-youtube)`
 - right: `HOST-SUFFIX,gvt1.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,gvt1.com -> YouTube (blackmatrix-youtube)` (The configured business-category priority applies to this exact conflict.)
 
-### 992. semantic-overlap / host-keyword-overlap
+### 990. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlevideo.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlevideo.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 993. semantic-overlap / host-keyword-overlap
+### 991. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,video.google.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,video.google.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 994. semantic-overlap / host-keyword-overlap
+### 992. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,wide-youtube.l.google.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,wide-youtube.l.google.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 995. semantic-overlap / host-keyword-overlap
+### 993. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,youtube-ui.l.google.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,youtube-ui.l.google.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 996. semantic-overlap / host-keyword-overlap
+### 994. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,youtube.googleapis.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,youtube.googleapis.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 997. semantic-overlap / host-keyword-overlap
+### 995. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,youtubeembeddedplayer.googleapis.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,youtubeembeddedplayer.googleapis.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 998. semantic-overlap / host-keyword-overlap
+### 996. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,youtubei.googleapis.com -> YouTube (blackmatrix-youtube)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,youtubei.googleapis.com -> YouTube (blackmatrix-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 999. semantic-overlap / host-keyword-overlap
+### 997. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,yt3.googleusercontent.com -> YouTube (metacubex-youtube)`
 - decision: `ordered-overlap` -> `HOST,yt3.googleusercontent.com -> YouTube (metacubex-youtube)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## netflix ↔ global-media
 
-### 1000. exact-policy / same-rule-different-policy
+### 998. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,fast.com -> Netflix (blackmatrix-netflix)`
 - right: `HOST-SUFFIX,fast.com -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-category` -> `HOST-SUFFIX,fast.com -> Netflix (blackmatrix-netflix)` (The configured business-category priority applies to this exact conflict.)
 
-### 1001. exact-policy / same-rule-different-policy
+### 999. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,netflix.com -> Netflix (blackmatrix-netflix)`
 - right: `HOST-SUFFIX,netflix.com -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-category` -> `HOST-SUFFIX,netflix.com -> Netflix (blackmatrix-netflix)` (The configured business-category priority applies to this exact conflict.)
 
-### 1002. exact-policy / same-rule-different-policy
+### 1000. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,netflix.net -> Netflix (blackmatrix-netflix)`
 - right: `HOST-SUFFIX,netflix.net -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-category` -> `HOST-SUFFIX,netflix.net -> Netflix (blackmatrix-netflix)` (The configured business-category priority applies to this exact conflict.)
 
-### 1003. exact-policy / same-rule-different-policy
+### 1001. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,nflxext.com -> Netflix (blackmatrix-netflix)`
 - right: `HOST-SUFFIX,nflxext.com -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-category` -> `HOST-SUFFIX,nflxext.com -> Netflix (blackmatrix-netflix)` (The configured business-category priority applies to this exact conflict.)
 
-### 1004. exact-policy / same-rule-different-policy
+### 1002. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,nflximg.com -> Netflix (blackmatrix-netflix)`
 - right: `HOST-SUFFIX,nflximg.com -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-category` -> `HOST-SUFFIX,nflximg.com -> Netflix (blackmatrix-netflix)` (The configured business-category priority applies to this exact conflict.)
 
-### 1005. exact-policy / same-rule-different-policy
+### 1003. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,nflximg.net -> Netflix (blackmatrix-netflix)`
 - right: `HOST-SUFFIX,nflximg.net -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-category` -> `HOST-SUFFIX,nflximg.net -> Netflix (blackmatrix-netflix)` (The configured business-category priority applies to this exact conflict.)
 
-### 1006. exact-policy / same-rule-different-policy
+### 1004. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,nflxso.net -> Netflix (blackmatrix-netflix)`
 - right: `HOST-SUFFIX,nflxso.net -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-category` -> `HOST-SUFFIX,nflxso.net -> Netflix (blackmatrix-netflix)` (The configured business-category priority applies to this exact conflict.)
 
-### 1007. exact-policy / same-rule-different-policy
+### 1005. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,nflxvideo.net -> Netflix (blackmatrix-netflix)`
 - right: `HOST-SUFFIX,nflxvideo.net -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-category` -> `HOST-SUFFIX,nflxvideo.net -> Netflix (blackmatrix-netflix)` (The configured business-category priority applies to this exact conflict.)
 
-### 1008. exact-policy / same-rule-different-policy
+### 1006. exact-policy / same-rule-different-policy
 - left: `HOST-KEYWORD,netflixdnstest -> Netflix (blackmatrix-netflix)`
 - right: `HOST-KEYWORD,netflixdnstest -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-category` -> `HOST-KEYWORD,netflixdnstest -> Netflix (blackmatrix-netflix)` (The configured business-category priority applies to this exact conflict.)
 
-### 1009. exact-policy / same-rule-different-policy
+### 1007. exact-policy / same-rule-different-policy
 - left: `HOST-KEYWORD,apiproxy-device-prod-nlb- -> Netflix (blackmatrix-netflix)`
 - right: `HOST-KEYWORD,apiproxy-device-prod-nlb- -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-category` -> `HOST-KEYWORD,apiproxy-device-prod-nlb- -> Netflix (blackmatrix-netflix)` (The configured business-category priority applies to this exact conflict.)
 
-### 1010. exact-policy / same-rule-different-policy
+### 1008. exact-policy / same-rule-different-policy
 - left: `HOST-KEYWORD,dualstack.apiproxy- -> Netflix (blackmatrix-netflix)`
 - right: `HOST-KEYWORD,dualstack.apiproxy- -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-category` -> `HOST-KEYWORD,dualstack.apiproxy- -> Netflix (blackmatrix-netflix)` (The configured business-category priority applies to this exact conflict.)
 
-### 1011. semantic-overlap / host-keyword-overlap
+### 1009. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apiproxy-device-prod-nlb- -> Netflix (blackmatrix-netflix)`
 - right: `HOST-KEYWORD,apiproxy-device-prod-nlb- -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,apiproxy-device-prod-nlb- -> Netflix (blackmatrix-netflix)` (Both rules are retained. The configured business-category priority provides the first-match order.)
 
-### 1012. semantic-overlap / host-keyword-overlap
+### 1010. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,dualstack.apiproxy- -> Netflix (blackmatrix-netflix)`
 - right: `HOST-KEYWORD,dualstack.apiproxy- -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,dualstack.apiproxy- -> Netflix (blackmatrix-netflix)` (Both rules are retained. The configured business-category priority provides the first-match order.)
 
-### 1013. semantic-overlap / host-keyword-overlap
+### 1011. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,netflixdnstest -> Netflix (blackmatrix-netflix)`
 - right: `HOST-KEYWORD,netflixdnstest -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,netflixdnstest -> Netflix (blackmatrix-netflix)` (Both rules are retained. The configured business-category priority provides the first-match order.)
 
-### 1014. semantic-overlap / host-keyword-overlap
+### 1012. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,netflixdnstest -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,netflixdnstest0.com -> Netflix (blackmatrix-netflix)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,netflixdnstest0.com -> Netflix (blackmatrix-netflix)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1015. semantic-overlap / host-keyword-overlap
+### 1013. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,netflixdnstest -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,netflixdnstest1.com -> Netflix (blackmatrix-netflix)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,netflixdnstest1.com -> Netflix (blackmatrix-netflix)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1016. semantic-overlap / host-keyword-overlap
+### 1014. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,netflixdnstest -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,netflixdnstest10.com -> Netflix (blackmatrix-netflix)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,netflixdnstest10.com -> Netflix (blackmatrix-netflix)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1017. semantic-overlap / host-keyword-overlap
+### 1015. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,netflixdnstest -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,netflixdnstest2.com -> Netflix (blackmatrix-netflix)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,netflixdnstest2.com -> Netflix (blackmatrix-netflix)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1018. semantic-overlap / host-keyword-overlap
+### 1016. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,netflixdnstest -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,netflixdnstest3.com -> Netflix (blackmatrix-netflix)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,netflixdnstest3.com -> Netflix (blackmatrix-netflix)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1019. semantic-overlap / host-keyword-overlap
+### 1017. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,netflixdnstest -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,netflixdnstest4.com -> Netflix (blackmatrix-netflix)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,netflixdnstest4.com -> Netflix (blackmatrix-netflix)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1020. semantic-overlap / host-keyword-overlap
+### 1018. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,netflixdnstest -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,netflixdnstest5.com -> Netflix (blackmatrix-netflix)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,netflixdnstest5.com -> Netflix (blackmatrix-netflix)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1021. semantic-overlap / host-keyword-overlap
+### 1019. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,netflixdnstest -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,netflixdnstest6.com -> Netflix (blackmatrix-netflix)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,netflixdnstest6.com -> Netflix (blackmatrix-netflix)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1022. semantic-overlap / host-keyword-overlap
+### 1020. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,netflixdnstest -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,netflixdnstest7.com -> Netflix (blackmatrix-netflix)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,netflixdnstest7.com -> Netflix (blackmatrix-netflix)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1023. semantic-overlap / host-keyword-overlap
+### 1021. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,netflixdnstest -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,netflixdnstest8.com -> Netflix (blackmatrix-netflix)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,netflixdnstest8.com -> Netflix (blackmatrix-netflix)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1024. semantic-overlap / host-keyword-overlap
+### 1022. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,netflixdnstest -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,netflixdnstest9.com -> Netflix (blackmatrix-netflix)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,netflixdnstest9.com -> Netflix (blackmatrix-netflix)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1025. semantic-overlap / host-keyword-overlap
+### 1023. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,netflixdnstest -> 国际媒体 (rulego-global-media)`
 - right: `HOST-WILDCARD,netflixdnstest*.com -> Netflix (restore-published-netflix)`
 - decision: `ordered-overlap` -> `HOST-WILDCARD,netflixdnstest*.com -> Netflix (restore-published-netflix)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## telegram ↔ social
 
-### 1026. semantic-overlap / host-keyword-overlap
+### 1024. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,telegram -> 电报代理 (restore-published-telegram)`
 - right: `HOST-SUFFIX,instanttelegram.com -> 全球加速 (blackmatrix-social-facebook)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,instanttelegram.com -> 全球加速 (blackmatrix-social-facebook)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## telegram ↔ proxy
 
-### 1027. exact-policy / same-rule-different-policy
+### 1025. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,cdn-telegram.org -> 电报代理 (blackmatrix-telegram)`
 - right: `HOST-SUFFIX,cdn-telegram.org -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,cdn-telegram.org -> 电报代理 (blackmatrix-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1028. exact-policy / same-rule-different-policy
+### 1026. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,comments.app -> 电报代理 (blackmatrix-telegram)`
 - right: `HOST-SUFFIX,comments.app -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,comments.app -> 电报代理 (blackmatrix-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1029. exact-policy / same-rule-different-policy
+### 1027. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,graph.org -> 电报代理 (blackmatrix-telegram)`
 - right: `HOST-SUFFIX,graph.org -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,graph.org -> 电报代理 (blackmatrix-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1030. exact-policy / same-rule-different-policy
+### 1028. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,legra.ph -> 电报代理 (blackmatrix-telegram)`
 - right: `HOST-SUFFIX,legra.ph -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,legra.ph -> 电报代理 (blackmatrix-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1031. exact-policy / same-rule-different-policy
+### 1029. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,quiz.directory -> 电报代理 (blackmatrix-telegram)`
 - right: `HOST-SUFFIX,quiz.directory -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,quiz.directory -> 电报代理 (blackmatrix-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1032. exact-policy / same-rule-different-policy
+### 1030. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,t.me -> 电报代理 (blackmatrix-telegram)`
 - right: `HOST-SUFFIX,t.me -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,t.me -> 电报代理 (blackmatrix-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1033. exact-policy / same-rule-different-policy
+### 1031. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,tdesktop.com -> 电报代理 (blackmatrix-telegram)`
 - right: `HOST-SUFFIX,tdesktop.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,tdesktop.com -> 电报代理 (blackmatrix-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1034. exact-policy / same-rule-different-policy
+### 1032. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,telegra.ph -> 电报代理 (blackmatrix-telegram)`
 - right: `HOST-SUFFIX,telegra.ph -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,telegra.ph -> 电报代理 (blackmatrix-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1035. exact-policy / same-rule-different-policy
+### 1033. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,telegram.dog -> 电报代理 (blackmatrix-telegram)`
 - right: `HOST-SUFFIX,telegram.dog -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,telegram.dog -> 电报代理 (blackmatrix-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1036. exact-policy / same-rule-different-policy
+### 1034. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,telegram.me -> 电报代理 (blackmatrix-telegram)`
 - right: `HOST-SUFFIX,telegram.me -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,telegram.me -> 电报代理 (blackmatrix-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1037. exact-policy / same-rule-different-policy
+### 1035. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,telegram.org -> 电报代理 (blackmatrix-telegram)`
 - right: `HOST-SUFFIX,telegram.org -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,telegram.org -> 电报代理 (blackmatrix-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1038. exact-policy / same-rule-different-policy
+### 1036. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,telegram.space -> 电报代理 (blackmatrix-telegram)`
 - right: `HOST-SUFFIX,telegram.space -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,telegram.space -> 电报代理 (blackmatrix-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1039. exact-policy / same-rule-different-policy
+### 1037. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,telegram-cdn.org -> 电报代理 (blackmatrix-telegram)`
 - right: `HOST-SUFFIX,telegram-cdn.org -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,telegram-cdn.org -> 电报代理 (blackmatrix-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1040. exact-policy / same-rule-different-policy
+### 1038. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,telesco.pe -> 电报代理 (blackmatrix-telegram)`
 - right: `HOST-SUFFIX,telesco.pe -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,telesco.pe -> 电报代理 (blackmatrix-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1041. exact-policy / same-rule-different-policy
+### 1039. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,tg.dev -> 电报代理 (blackmatrix-telegram)`
 - right: `HOST-SUFFIX,tg.dev -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,tg.dev -> 电报代理 (blackmatrix-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1042. exact-policy / same-rule-different-policy
+### 1040. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,tx.me -> 电报代理 (blackmatrix-telegram)`
 - right: `HOST-SUFFIX,tx.me -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,tx.me -> 电报代理 (blackmatrix-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1043. exact-policy / same-rule-different-policy
+### 1041. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,91.108.56.0/22 -> 电报代理 (restore-published-telegram)`
 - right: `IP-CIDR,91.108.56.0/22 -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `IP-CIDR,91.108.56.0/22 -> 电报代理 (restore-published-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1044. exact-policy / same-rule-different-policy
+### 1042. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,91.108.4.0/22 -> 电报代理 (restore-published-telegram)`
 - right: `IP-CIDR,91.108.4.0/22 -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `IP-CIDR,91.108.4.0/22 -> 电报代理 (restore-published-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1045. exact-policy / same-rule-different-policy
+### 1043. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,91.108.8.0/22 -> 电报代理 (restore-published-telegram)`
 - right: `IP-CIDR,91.108.8.0/22 -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `IP-CIDR,91.108.8.0/22 -> 电报代理 (restore-published-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1046. exact-policy / same-rule-different-policy
+### 1044. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,91.108.16.0/22 -> 电报代理 (restore-published-telegram)`
 - right: `IP-CIDR,91.108.16.0/22 -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `IP-CIDR,91.108.16.0/22 -> 电报代理 (restore-published-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1047. exact-policy / same-rule-different-policy
+### 1045. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,91.108.12.0/22 -> 电报代理 (restore-published-telegram)`
 - right: `IP-CIDR,91.108.12.0/22 -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `IP-CIDR,91.108.12.0/22 -> 电报代理 (restore-published-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1048. exact-policy / same-rule-different-policy
+### 1046. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,149.154.160.0/20 -> 电报代理 (blackmatrix-telegram)`
 - right: `IP-CIDR,149.154.160.0/20 -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `IP-CIDR,149.154.160.0/20 -> 电报代理 (blackmatrix-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1049. exact-policy / same-rule-different-policy
+### 1047. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,91.105.192.0/23 -> 电报代理 (restore-published-telegram)`
 - right: `IP-CIDR,91.105.192.0/23 -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `IP-CIDR,91.105.192.0/23 -> 电报代理 (restore-published-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1050. exact-policy / same-rule-different-policy
+### 1048. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,91.108.20.0/22 -> 电报代理 (restore-published-telegram)`
 - right: `IP-CIDR,91.108.20.0/22 -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `IP-CIDR,91.108.20.0/22 -> 电报代理 (restore-published-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1051. exact-policy / same-rule-different-policy
+### 1049. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,185.76.151.0/24 -> 电报代理 (restore-published-telegram)`
 - right: `IP-CIDR,185.76.151.0/24 -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `IP-CIDR,185.76.151.0/24 -> 电报代理 (restore-published-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1052. exact-policy / same-rule-different-policy
+### 1050. exact-policy / same-rule-different-policy
 - left: `IP6-CIDR,2001:b28:f23d::/48 -> 电报代理 (restore-published-telegram)`
 - right: `IP6-CIDR,2001:b28:f23d::/48 -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `IP6-CIDR,2001:b28:f23d::/48 -> 电报代理 (restore-published-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1053. exact-policy / same-rule-different-policy
+### 1051. exact-policy / same-rule-different-policy
 - left: `IP6-CIDR,2001:b28:f23f::/48 -> 电报代理 (blackmatrix-telegram)`
 - right: `IP6-CIDR,2001:b28:f23f::/48 -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `IP6-CIDR,2001:b28:f23f::/48 -> 电报代理 (blackmatrix-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1054. exact-policy / same-rule-different-policy
+### 1052. exact-policy / same-rule-different-policy
 - left: `IP6-CIDR,2001:67c:4e8::/48 -> 电报代理 (blackmatrix-telegram)`
 - right: `IP6-CIDR,2001:67c:4e8::/48 -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `IP6-CIDR,2001:67c:4e8::/48 -> 电报代理 (blackmatrix-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1055. exact-policy / same-rule-different-policy
+### 1053. exact-policy / same-rule-different-policy
 - left: `IP6-CIDR,2001:b28:f23c::/48 -> 电报代理 (restore-published-telegram)`
 - right: `IP6-CIDR,2001:b28:f23c::/48 -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `IP6-CIDR,2001:b28:f23c::/48 -> 电报代理 (restore-published-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1056. exact-policy / same-rule-different-policy
+### 1054. exact-policy / same-rule-different-policy
 - left: `IP6-CIDR,2a0a:f280::/32 -> 电报代理 (restore-published-telegram)`
 - right: `IP6-CIDR,2a0a:f280::/32 -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `IP6-CIDR,2a0a:f280::/32 -> 电报代理 (restore-published-telegram)` (The configured business-category priority applies to this exact conflict.)
 
-### 1057. semantic-overlap / host-keyword-overlap
+### 1055. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,telegram -> 电报代理 (restore-published-telegram)`
 - right: `HOST-SUFFIX,cdn-telegram.org -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,cdn-telegram.org -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1058. semantic-overlap / host-keyword-overlap
+### 1056. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,telegram -> 电报代理 (restore-published-telegram)`
 - right: `HOST-SUFFIX,telegram.dog -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,telegram.dog -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1059. semantic-overlap / host-keyword-overlap
+### 1057. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,telegram -> 电报代理 (restore-published-telegram)`
 - right: `HOST-SUFFIX,telegram.me -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,telegram.me -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1060. semantic-overlap / host-keyword-overlap
+### 1058. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,telegram -> 电报代理 (restore-published-telegram)`
 - right: `HOST-SUFFIX,telegram.org -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,telegram.org -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1061. semantic-overlap / host-keyword-overlap
+### 1059. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,telegram -> 电报代理 (restore-published-telegram)`
 - right: `HOST-SUFFIX,telegram.space -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,telegram.space -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1062. semantic-overlap / host-keyword-overlap
+### 1060. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,telegram -> 电报代理 (restore-published-telegram)`
 - right: `HOST-SUFFIX,telegram-cdn.org -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,telegram-cdn.org -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1063. semantic-overlap / ip-cidr-overlap
+### 1061. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,91.108.0.0/16 -> 电报代理 (blackmatrix-telegram)`
 - right: `IP-CIDR,91.108.56.0/22 -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `IP-CIDR,91.108.56.0/22 -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1064. semantic-overlap / ip-cidr-overlap
+### 1062. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,91.108.0.0/16 -> 电报代理 (blackmatrix-telegram)`
 - right: `IP-CIDR,91.108.4.0/22 -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `IP-CIDR,91.108.4.0/22 -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1065. semantic-overlap / ip-cidr-overlap
+### 1063. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,91.108.0.0/16 -> 电报代理 (blackmatrix-telegram)`
 - right: `IP-CIDR,91.108.8.0/22 -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `IP-CIDR,91.108.8.0/22 -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1066. semantic-overlap / ip-cidr-overlap
+### 1064. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,91.108.0.0/16 -> 电报代理 (blackmatrix-telegram)`
 - right: `IP-CIDR,91.108.16.0/22 -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `IP-CIDR,91.108.16.0/22 -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1067. semantic-overlap / ip-cidr-overlap
+### 1065. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,91.108.0.0/16 -> 电报代理 (blackmatrix-telegram)`
 - right: `IP-CIDR,91.108.12.0/22 -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `IP-CIDR,91.108.12.0/22 -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1068. semantic-overlap / ip-cidr-overlap
+### 1066. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,91.108.0.0/16 -> 电报代理 (blackmatrix-telegram)`
 - right: `IP-CIDR,91.108.20.0/22 -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `IP-CIDR,91.108.20.0/22 -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1069. semantic-overlap / ip-cidr-overlap
+### 1067. semantic-overlap / ip-cidr-overlap
 - left: `IP6-CIDR,2001:b28:f23c::/47 -> 电报代理 (blackmatrix-telegram)`
 - right: `IP6-CIDR,2001:b28:f23d::/48 -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `IP6-CIDR,2001:b28:f23d::/48 -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1070. semantic-overlap / ip-cidr-overlap
+### 1068. semantic-overlap / ip-cidr-overlap
 - left: `IP6-CIDR,2001:b28:f23c::/47 -> 电报代理 (blackmatrix-telegram)`
 - right: `IP6-CIDR,2001:b28:f23c::/48 -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `IP6-CIDR,2001:b28:f23c::/48 -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1071. semantic-overlap / ip-cidr-overlap
+### 1069. semantic-overlap / ip-cidr-overlap
 - left: `IP6-CIDR,2a0a:f280::/29 -> 电报代理 (blackmatrix-telegram)`
 - right: `IP6-CIDR,2a0a:f280::/32 -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `IP6-CIDR,2a0a:f280::/32 -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1072. semantic-overlap / ip-cidr-overlap
+### 1070. semantic-overlap / ip-cidr-overlap
 - left: `IP6-CIDR,2a0a:f280:203::/48 -> 电报代理 (restore-published-telegram)`
 - right: `IP6-CIDR,2a0a:f280::/32 -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `IP6-CIDR,2a0a:f280:203::/48 -> 电报代理 (restore-published-telegram)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1073. semantic-overlap / ip-cidr-overlap
+### 1071. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,91.108.20.0/23 -> 电报代理 (restore-published-telegram)`
 - right: `IP-CIDR,91.108.20.0/22 -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `IP-CIDR,91.108.20.0/23 -> 电报代理 (restore-published-telegram)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1074. semantic-overlap / ip-cidr-overlap
+### 1072. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,91.108.56.0/23 -> 电报代理 (restore-published-telegram)`
 - right: `IP-CIDR,91.108.56.0/22 -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `IP-CIDR,91.108.56.0/23 -> 电报代理 (restore-published-telegram)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1075. semantic-overlap / ip-cidr-overlap
+### 1073. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,149.154.160.0/22 -> 电报代理 (restore-published-telegram)`
 - right: `IP-CIDR,149.154.160.0/20 -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `IP-CIDR,149.154.160.0/22 -> 电报代理 (restore-published-telegram)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1076. semantic-overlap / ip-cidr-overlap
+### 1074. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,149.154.164.0/22 -> 电报代理 (restore-published-telegram)`
 - right: `IP-CIDR,149.154.160.0/20 -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `IP-CIDR,149.154.164.0/22 -> 电报代理 (restore-published-telegram)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1077. semantic-overlap / ip-cidr-overlap
+### 1075. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,149.154.168.0/22 -> 电报代理 (restore-published-telegram)`
 - right: `IP-CIDR,149.154.160.0/20 -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `IP-CIDR,149.154.168.0/22 -> 电报代理 (restore-published-telegram)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1078. semantic-overlap / ip-cidr-overlap
+### 1076. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,149.154.172.0/22 -> 电报代理 (restore-published-telegram)`
 - right: `IP-CIDR,149.154.160.0/20 -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `IP-CIDR,149.154.172.0/22 -> 电报代理 (restore-published-telegram)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1079. semantic-overlap / ip-cidr-overlap
+### 1077. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,91.108.16.0/21 -> 电报代理 (restore-published-telegram)`
 - right: `IP-CIDR,91.108.16.0/22 -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `IP-CIDR,91.108.16.0/22 -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1080. semantic-overlap / ip-cidr-overlap
+### 1078. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,91.108.16.0/21 -> 电报代理 (restore-published-telegram)`
 - right: `IP-CIDR,91.108.20.0/22 -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `IP-CIDR,91.108.20.0/22 -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1081. semantic-overlap / ip-cidr-overlap
+### 1079. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,91.108.8.0/21 -> 电报代理 (restore-published-telegram)`
 - right: `IP-CIDR,91.108.8.0/22 -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `IP-CIDR,91.108.8.0/22 -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1082. semantic-overlap / ip-cidr-overlap
+### 1080. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,91.108.8.0/21 -> 电报代理 (restore-published-telegram)`
 - right: `IP-CIDR,91.108.12.0/22 -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `IP-CIDR,91.108.12.0/22 -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## developer ↔ global-media
 
-### 1083. semantic-overlap / host-inside-host-suffix
+### 1081. semantic-overlap / host-inside-host-suffix
 - left: `HOST,d2wy8f7a9ursnm.cloudfront.net -> 全球加速 (blackmatrix-developer-docker)`
 - right: `HOST-SUFFIX,d2wy8f7a9ursnm.cloudfront.net -> 国际媒体 (blackmatrix-global-media-abema-tv)`
 - decision: `ordered-overlap` -> `HOST,d2wy8f7a9ursnm.cloudfront.net -> 全球加速 (blackmatrix-developer-docker)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## developer ↔ china-services
 
-### 1084. semantic-overlap / nested-host-suffix
+### 1082. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,aliyuncs.com -> direct (blackmatrix-china-services-alibaba)`
 - right: `HOST-SUFFIX,gitlab-assets.oss-cn-hongkong.aliyuncs.com -> 全球加速 (blackmatrix-developer-gitlab)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,gitlab-assets.oss-cn-hongkong.aliyuncs.com -> 全球加速 (blackmatrix-developer-gitlab)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## github ↔ microsoft
 
-### 1085. semantic-overlap / host-inside-host-suffix
+### 1083. semantic-overlap / host-inside-host-suffix
 - left: `HOST,production-copilot-host-westus.webpubsub.azure.com -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,azure.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,production-copilot-host-westus.webpubsub.azure.com -> GitHub (metacubex-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1086. semantic-overlap / host-inside-host-suffix
+### 1084. semantic-overlap / host-inside-host-suffix
 - left: `HOST,productionresultssa0.blob.core.windows.net -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,productionresultssa0.blob.core.windows.net -> GitHub (metacubex-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1087. semantic-overlap / host-inside-host-suffix
+### 1085. semantic-overlap / host-inside-host-suffix
 - left: `HOST,productionresultssa1.blob.core.windows.net -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,productionresultssa1.blob.core.windows.net -> GitHub (metacubex-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1088. semantic-overlap / host-inside-host-suffix
+### 1086. semantic-overlap / host-inside-host-suffix
 - left: `HOST,productionresultssa10.blob.core.windows.net -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,productionresultssa10.blob.core.windows.net -> GitHub (metacubex-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1089. semantic-overlap / host-inside-host-suffix
+### 1087. semantic-overlap / host-inside-host-suffix
 - left: `HOST,productionresultssa11.blob.core.windows.net -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,productionresultssa11.blob.core.windows.net -> GitHub (metacubex-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1090. semantic-overlap / host-inside-host-suffix
+### 1088. semantic-overlap / host-inside-host-suffix
 - left: `HOST,productionresultssa12.blob.core.windows.net -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,productionresultssa12.blob.core.windows.net -> GitHub (metacubex-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1091. semantic-overlap / host-inside-host-suffix
+### 1089. semantic-overlap / host-inside-host-suffix
 - left: `HOST,productionresultssa13.blob.core.windows.net -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,productionresultssa13.blob.core.windows.net -> GitHub (metacubex-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1092. semantic-overlap / host-inside-host-suffix
+### 1090. semantic-overlap / host-inside-host-suffix
 - left: `HOST,productionresultssa14.blob.core.windows.net -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,productionresultssa14.blob.core.windows.net -> GitHub (metacubex-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1093. semantic-overlap / host-inside-host-suffix
+### 1091. semantic-overlap / host-inside-host-suffix
 - left: `HOST,productionresultssa15.blob.core.windows.net -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,productionresultssa15.blob.core.windows.net -> GitHub (metacubex-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1094. semantic-overlap / host-inside-host-suffix
+### 1092. semantic-overlap / host-inside-host-suffix
 - left: `HOST,productionresultssa16.blob.core.windows.net -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,productionresultssa16.blob.core.windows.net -> GitHub (metacubex-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1095. semantic-overlap / host-inside-host-suffix
+### 1093. semantic-overlap / host-inside-host-suffix
 - left: `HOST,productionresultssa17.blob.core.windows.net -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,productionresultssa17.blob.core.windows.net -> GitHub (metacubex-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1096. semantic-overlap / host-inside-host-suffix
+### 1094. semantic-overlap / host-inside-host-suffix
 - left: `HOST,productionresultssa18.blob.core.windows.net -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,productionresultssa18.blob.core.windows.net -> GitHub (metacubex-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1097. semantic-overlap / host-inside-host-suffix
+### 1095. semantic-overlap / host-inside-host-suffix
 - left: `HOST,productionresultssa19.blob.core.windows.net -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,productionresultssa19.blob.core.windows.net -> GitHub (metacubex-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1098. semantic-overlap / host-inside-host-suffix
+### 1096. semantic-overlap / host-inside-host-suffix
 - left: `HOST,productionresultssa2.blob.core.windows.net -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,productionresultssa2.blob.core.windows.net -> GitHub (metacubex-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1099. semantic-overlap / host-inside-host-suffix
+### 1097. semantic-overlap / host-inside-host-suffix
 - left: `HOST,productionresultssa3.blob.core.windows.net -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,productionresultssa3.blob.core.windows.net -> GitHub (metacubex-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1100. semantic-overlap / host-inside-host-suffix
+### 1098. semantic-overlap / host-inside-host-suffix
 - left: `HOST,productionresultssa4.blob.core.windows.net -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,productionresultssa4.blob.core.windows.net -> GitHub (metacubex-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1101. semantic-overlap / host-inside-host-suffix
+### 1099. semantic-overlap / host-inside-host-suffix
 - left: `HOST,productionresultssa5.blob.core.windows.net -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,productionresultssa5.blob.core.windows.net -> GitHub (metacubex-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1102. semantic-overlap / host-inside-host-suffix
+### 1100. semantic-overlap / host-inside-host-suffix
 - left: `HOST,productionresultssa6.blob.core.windows.net -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,productionresultssa6.blob.core.windows.net -> GitHub (metacubex-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1103. semantic-overlap / host-inside-host-suffix
+### 1101. semantic-overlap / host-inside-host-suffix
 - left: `HOST,productionresultssa7.blob.core.windows.net -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,productionresultssa7.blob.core.windows.net -> GitHub (metacubex-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1104. semantic-overlap / host-inside-host-suffix
+### 1102. semantic-overlap / host-inside-host-suffix
 - left: `HOST,productionresultssa8.blob.core.windows.net -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,productionresultssa8.blob.core.windows.net -> GitHub (metacubex-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1105. semantic-overlap / host-inside-host-suffix
+### 1103. semantic-overlap / host-inside-host-suffix
 - left: `HOST,productionresultssa9.blob.core.windows.net -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,productionresultssa9.blob.core.windows.net -> GitHub (metacubex-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## github ↔ china-services
 
-### 1106. semantic-overlap / nested-host-suffix
+### 1104. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,aliyuncs.com -> direct (blackmatrix-china-services-alibaba)`
 - right: `HOST-SUFFIX,github-avatars.oss-cn-hongkong.aliyuncs.com -> GitHub (blackmatrix-github)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,github-avatars.oss-cn-hongkong.aliyuncs.com -> GitHub (blackmatrix-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## github ↔ proxy
 
-### 1107. exact-policy / same-rule-different-policy
+### 1105. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,git.io -> GitHub (blackmatrix-github)`
 - right: `HOST-SUFFIX,git.io -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,git.io -> GitHub (blackmatrix-github)` (The configured business-category priority applies to this exact conflict.)
 
-### 1108. exact-policy / same-rule-different-policy
+### 1106. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,github.blog -> GitHub (blackmatrix-github)`
 - right: `HOST-SUFFIX,github.blog -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,github.blog -> GitHub (blackmatrix-github)` (An explicit value-category override applies to this exact conflict.)
 
-### 1109. exact-policy / same-rule-different-policy
+### 1107. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,github.com -> GitHub (blackmatrix-github)`
 - right: `HOST-SUFFIX,github.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,github.com -> GitHub (blackmatrix-github)` (An explicit value-category override applies to this exact conflict.)
 
-### 1110. exact-policy / same-rule-different-policy
+### 1108. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,github.io -> GitHub (blackmatrix-github)`
 - right: `HOST-SUFFIX,github.io -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,github.io -> GitHub (blackmatrix-github)` (An explicit value-category override applies to this exact conflict.)
 
-### 1111. exact-policy / same-rule-different-policy
+### 1109. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,githubassets.com -> GitHub (blackmatrix-github)`
 - right: `HOST-SUFFIX,githubassets.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,githubassets.com -> GitHub (blackmatrix-github)` (An explicit value-category override applies to this exact conflict.)
 
-### 1112. exact-policy / same-rule-different-policy
+### 1110. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,githubusercontent.com -> GitHub (blackmatrix-github)`
 - right: `HOST-SUFFIX,githubusercontent.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,githubusercontent.com -> GitHub (blackmatrix-github)` (An explicit value-category override applies to this exact conflict.)
 
-### 1113. semantic-overlap / host-inside-host-suffix
+### 1111. semantic-overlap / host-inside-host-suffix
 - left: `HOST,copilot-telemetry-service.githubusercontent.com -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,githubusercontent.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,copilot-telemetry-service.githubusercontent.com -> GitHub (metacubex-github)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1114. semantic-overlap / host-inside-host-suffix
+### 1112. semantic-overlap / host-inside-host-suffix
 - left: `HOST,copilot-telemetry.githubusercontent.com -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,githubusercontent.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,copilot-telemetry.githubusercontent.com -> GitHub (metacubex-github)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1115. semantic-overlap / nested-host-suffix
+### 1113. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,cafe.github.com -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,github.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,cafe.github.com -> GitHub (metacubex-github)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1116. semantic-overlap / nested-host-suffix
+### 1114. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,collector.github.com -> GitHub (metacubex-github)`
 - right: `HOST-SUFFIX,github.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,collector.github.com -> GitHub (metacubex-github)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1117. semantic-overlap / nested-host-suffix
+### 1115. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,freetls.fastly.net -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,github-atom-io-herokuapp-com.freetls.fastly.net -> GitHub (blackmatrix-github)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,github-atom-io-herokuapp-com.freetls.fastly.net -> GitHub (blackmatrix-github)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1118. semantic-overlap / host-keyword-overlap
+### 1116. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,github -> GitHub (blackmatrix-github)`
 - right: `HOST-SUFFIX,github.blog -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,github -> GitHub (blackmatrix-github)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1119. semantic-overlap / host-keyword-overlap
+### 1117. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,github -> GitHub (blackmatrix-github)`
 - right: `HOST-SUFFIX,github.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,github -> GitHub (blackmatrix-github)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1120. semantic-overlap / host-keyword-overlap
+### 1118. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,github -> GitHub (blackmatrix-github)`
 - right: `HOST-SUFFIX,github.io -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,github -> GitHub (blackmatrix-github)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1121. semantic-overlap / host-keyword-overlap
+### 1119. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,github -> GitHub (blackmatrix-github)`
 - right: `HOST-SUFFIX,githubassets.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,github -> GitHub (blackmatrix-github)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1122. semantic-overlap / host-keyword-overlap
+### 1120. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,github -> GitHub (blackmatrix-github)`
 - right: `HOST-SUFFIX,githubusercontent.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,github -> GitHub (blackmatrix-github)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1123. semantic-overlap / host-keyword-overlap
+### 1121. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,github -> GitHub (blackmatrix-github)`
 - right: `HOST,github.global.ssl.fastly.net -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,github -> GitHub (blackmatrix-github)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
 ## apple-cn ↔ apple
 
-### 1124. exact-policy / same-rule-different-policy
-- left: `HOST,guzzoni.apple.com -> 苹果服务 (rulego-ai-supplement)`
-- right: `HOST,guzzoni.apple.com -> 苹果直连 (metacubex-apple-cn)`
-- decision: `prefer-category` -> `HOST,guzzoni.apple.com -> 苹果直连 (metacubex-apple-cn)` (The configured business-category priority applies to this exact conflict.)
-
-### 1125. exact-policy / same-rule-different-policy
+### 1122. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,apple-dns.com.cn -> 苹果直连 (custom-apple-cn)`
 - right: `HOST-SUFFIX,apple-dns.com.cn -> 苹果服务 (blackmatrix-apple)`
 - decision: `prefer-category` -> `HOST-SUFFIX,apple-dns.com.cn -> 苹果直连 (custom-apple-cn)` (The configured business-category priority applies to this exact conflict.)
 
-### 1126. exact-policy / same-rule-different-policy
+### 1123. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,apple.com.cn -> 苹果直连 (custom-apple-cn)`
 - right: `HOST-SUFFIX,apple.com.cn -> 苹果服务 (blackmatrix-apple)`
 - decision: `prefer-category` -> `HOST-SUFFIX,apple.com.cn -> 苹果直连 (custom-apple-cn)` (The configured business-category priority applies to this exact conflict.)
 
-### 1127. exact-policy / same-rule-different-policy
+### 1124. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,icloud.com.cn -> 苹果直连 (custom-apple-cn)`
 - right: `HOST-SUFFIX,icloud.com.cn -> 苹果服务 (blackmatrix-apple)`
 - decision: `prefer-category` -> `HOST-SUFFIX,icloud.com.cn -> 苹果直连 (custom-apple-cn)` (The configured business-category priority applies to this exact conflict.)
 
-### 1128. exact-policy / same-rule-different-policy
+### 1125. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,itunesradio.com.cn -> 苹果直连 (custom-apple-cn)`
 - right: `HOST-SUFFIX,itunesradio.com.cn -> 苹果服务 (blackmatrix-apple)`
 - decision: `prefer-category` -> `HOST-SUFFIX,itunesradio.com.cn -> 苹果直连 (custom-apple-cn)` (The configured business-category priority applies to this exact conflict.)
 
-### 1129. exact-policy / same-rule-different-policy
+### 1126. exact-policy / same-rule-different-policy
 - left: `HOST,devimages-cdn.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST,devimages-cdn.apple.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - decision: `prefer-category` -> `HOST,devimages-cdn.apple.com -> 苹果直连 (metacubex-apple-cn)` (The configured business-category priority applies to this exact conflict.)
 
-### 1130. exact-policy / same-rule-different-policy
+### 1127. exact-policy / same-rule-different-policy
 - left: `HOST,devstreaming-cdn.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST,devstreaming-cdn.apple.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - decision: `prefer-category` -> `HOST,devstreaming-cdn.apple.com -> 苹果直连 (metacubex-apple-cn)` (The configured business-category priority applies to this exact conflict.)
 
-### 1131. exact-policy / same-rule-different-policy
+### 1128. exact-policy / same-rule-different-policy
 - left: `HOST,itunes.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST,itunes.apple.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - decision: `prefer-category` -> `HOST,itunes.apple.com -> 苹果直连 (metacubex-apple-cn)` (The configured business-category priority applies to this exact conflict.)
 
-### 1132. exact-policy / same-rule-different-policy
+### 1129. exact-policy / same-rule-different-policy
 - left: `HOST,apps.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST,apps.apple.com -> 苹果服务 (blackmatrix-appstore)`
 - decision: `prefer-category` -> `HOST,apps.apple.com -> 苹果直连 (metacubex-apple-cn)` (The configured business-category priority applies to this exact conflict.)
 
-### 1133. semantic-overlap / host-inside-host-suffix
+### 1130. semantic-overlap / host-inside-host-suffix
 - left: `HOST,iadsdk.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,iadsdk.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1134. semantic-overlap / host-inside-host-suffix
-- left: `HOST,guzzoni.apple.com -> 苹果直连 (metacubex-apple-cn)`
-- right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
-- decision: `ordered-overlap` -> `HOST,guzzoni.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
-
-### 1135. semantic-overlap / host-inside-host-suffix
+### 1131. semantic-overlap / host-inside-host-suffix
 - left: `HOST,a1.mzstatic.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,mzstatic.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,a1.mzstatic.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1136. semantic-overlap / host-inside-host-suffix
+### 1132. semantic-overlap / host-inside-host-suffix
 - left: `HOST,a2.mzstatic.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,mzstatic.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,a2.mzstatic.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1137. semantic-overlap / host-inside-host-suffix
+### 1133. semantic-overlap / host-inside-host-suffix
 - left: `HOST,a3.mzstatic.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,mzstatic.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,a3.mzstatic.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1138. semantic-overlap / host-inside-host-suffix
+### 1134. semantic-overlap / host-inside-host-suffix
 - left: `HOST,a4.mzstatic.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,mzstatic.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,a4.mzstatic.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1139. semantic-overlap / host-inside-host-suffix
+### 1135. semantic-overlap / host-inside-host-suffix
 - left: `HOST,a5.mzstatic.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,mzstatic.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,a5.mzstatic.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1140. semantic-overlap / host-inside-host-suffix
+### 1136. semantic-overlap / host-inside-host-suffix
 - left: `HOST,adcdownload.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,adcdownload.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1141. semantic-overlap / host-inside-host-suffix
+### 1137. semantic-overlap / host-inside-host-suffix
 - left: `HOST,adcdownload.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,adcdownload.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1142. semantic-overlap / host-inside-host-suffix
+### 1138. semantic-overlap / host-inside-host-suffix
 - left: `HOST,amp-api-updates.apps.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apps.apple.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - decision: `ordered-overlap` -> `HOST,amp-api-updates.apps.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1143. semantic-overlap / host-inside-host-suffix
+### 1139. semantic-overlap / host-inside-host-suffix
 - left: `HOST,amp-api-updates.apps.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,amp-api-updates.apps.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1144. semantic-overlap / host-inside-host-suffix
-- left: `HOST,amp-api.media.apple.com -> 苹果直连 (metacubex-apple-cn)`
-- right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
-- decision: `ordered-overlap` -> `HOST,amp-api.media.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
-
-### 1145. semantic-overlap / host-inside-host-suffix
+### 1140. semantic-overlap / host-inside-host-suffix
 - left: `HOST,app-site-association.cdn-apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,cdn-apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,app-site-association.cdn-apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1146. semantic-overlap / host-inside-host-suffix
+### 1141. semantic-overlap / host-inside-host-suffix
 - left: `HOST,appldnld.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,appldnld.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1147. semantic-overlap / host-inside-host-suffix
+### 1142. semantic-overlap / host-inside-host-suffix
 - left: `HOST,appldnld.g.aaplimg.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,aaplimg.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,appldnld.g.aaplimg.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1148. semantic-overlap / host-inside-host-suffix
+### 1143. semantic-overlap / host-inside-host-suffix
 - left: `HOST,appleid.cdn-apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,cdn-apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,appleid.cdn-apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1149. semantic-overlap / host-inside-host-suffix
+### 1144. semantic-overlap / host-inside-host-suffix
 - left: `HOST,apps.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apps.apple.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - decision: `ordered-overlap` -> `HOST,apps.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1150. semantic-overlap / host-inside-host-suffix
+### 1145. semantic-overlap / host-inside-host-suffix
 - left: `HOST,apps.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,apps.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1151. semantic-overlap / host-inside-host-suffix
+### 1146. semantic-overlap / host-inside-host-suffix
 - left: `HOST,apps.mzstatic.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apps.mzstatic.com -> 苹果服务 (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST,apps.mzstatic.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1152. semantic-overlap / host-inside-host-suffix
+### 1147. semantic-overlap / host-inside-host-suffix
 - left: `HOST,apps.mzstatic.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,mzstatic.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,apps.mzstatic.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1153. semantic-overlap / host-inside-host-suffix
+### 1148. semantic-overlap / host-inside-host-suffix
 - left: `HOST,bag-cdn.itunes-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,bag-cdn.itunes-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1154. semantic-overlap / host-inside-host-suffix
+### 1149. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cdn-cn1.apple-mapkit.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple-mapkit.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cdn-cn1.apple-mapkit.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1155. semantic-overlap / host-inside-host-suffix
+### 1150. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cdn-cn2.apple-mapkit.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple-mapkit.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cdn-cn2.apple-mapkit.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1156. semantic-overlap / host-inside-host-suffix
+### 1151. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cdn-cn3.apple-mapkit.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple-mapkit.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cdn-cn3.apple-mapkit.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1157. semantic-overlap / host-inside-host-suffix
+### 1152. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cdn-cn4.apple-mapkit.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple-mapkit.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cdn-cn4.apple-mapkit.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1158. semantic-overlap / host-inside-host-suffix
+### 1153. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cdn.apple-mapkit.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple-mapkit.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cdn.apple-mapkit.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1159. semantic-overlap / host-inside-host-suffix
+### 1154. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cdn1.apple-mapkit.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple-mapkit.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cdn1.apple-mapkit.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1160. semantic-overlap / host-inside-host-suffix
+### 1155. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cdn2.apple-mapkit.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple-mapkit.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cdn2.apple-mapkit.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1161. semantic-overlap / host-inside-host-suffix
+### 1156. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cdn3.apple-mapkit.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple-mapkit.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cdn3.apple-mapkit.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1162. semantic-overlap / host-inside-host-suffix
+### 1157. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cdn4.apple-mapkit.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple-mapkit.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cdn4.apple-mapkit.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1163. semantic-overlap / host-inside-host-suffix
+### 1158. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cds-cdn.v.aaplimg.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,aaplimg.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cds-cdn.v.aaplimg.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1164. semantic-overlap / host-inside-host-suffix
+### 1159. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cds.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cds.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1165. semantic-overlap / host-inside-host-suffix
+### 1160. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cds.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cds.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1166. semantic-overlap / host-inside-host-suffix
+### 1161. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cdsassets.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cdsassets.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1167. semantic-overlap / host-inside-host-suffix
+### 1162. semantic-overlap / host-inside-host-suffix
 - left: `HOST,certs.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,certs.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1168. semantic-overlap / host-inside-host-suffix
+### 1163. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cl1-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cl1-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1169. semantic-overlap / host-inside-host-suffix
+### 1164. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cl1.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cl1.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1170. semantic-overlap / host-inside-host-suffix
+### 1165. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cl2-cn.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cl2-cn.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1171. semantic-overlap / host-inside-host-suffix
+### 1166. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cl2.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cl2.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1172. semantic-overlap / host-inside-host-suffix
+### 1167. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cl2.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cl2.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1173. semantic-overlap / host-inside-host-suffix
+### 1168. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cl3-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cl3-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1174. semantic-overlap / host-inside-host-suffix
+### 1169. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cl3.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cl3.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1175. semantic-overlap / host-inside-host-suffix
+### 1170. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cl4-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cl4-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1176. semantic-overlap / host-inside-host-suffix
+### 1171. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cl4-cn.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cl4-cn.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1177. semantic-overlap / host-inside-host-suffix
+### 1172. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cl4.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cl4.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1178. semantic-overlap / host-inside-host-suffix
+### 1173. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cl5-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cl5-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1179. semantic-overlap / host-inside-host-suffix
+### 1174. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cl5.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cl5.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1180. semantic-overlap / host-inside-host-suffix
+### 1175. semantic-overlap / host-inside-host-suffix
 - left: `HOST,clientflow.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,clientflow.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1181. semantic-overlap / host-inside-host-suffix
+### 1176. semantic-overlap / host-inside-host-suffix
 - left: `HOST,clientflow.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,clientflow.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1182. semantic-overlap / host-inside-host-suffix
+### 1177. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cn-smp-paymentservices.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cn-smp-paymentservices.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1183. semantic-overlap / host-inside-host-suffix
+### 1178. semantic-overlap / host-inside-host-suffix
 - left: `HOST,configuration.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,configuration.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1184. semantic-overlap / host-inside-host-suffix
+### 1179. semantic-overlap / host-inside-host-suffix
 - left: `HOST,configuration.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,configuration.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1185. semantic-overlap / host-inside-host-suffix
+### 1180. semantic-overlap / host-inside-host-suffix
 - left: `HOST,crl.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,crl.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1186. semantic-overlap / host-inside-host-suffix
+### 1181. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cstat.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cstat.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1187. semantic-overlap / host-inside-host-suffix
+### 1182. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cstat.cdn-apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,cdn-apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,cstat.cdn-apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1188. semantic-overlap / host-inside-host-suffix
+### 1183. semantic-overlap / host-inside-host-suffix
 - left: `HOST,dd-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,dd-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1189. semantic-overlap / host-inside-host-suffix
+### 1184. semantic-overlap / host-inside-host-suffix
 - left: `HOST,dejavu.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,dejavu.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1190. semantic-overlap / host-inside-host-suffix
+### 1185. semantic-overlap / host-inside-host-suffix
 - left: `HOST,devimages-cdn.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,devimages-cdn.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1191. semantic-overlap / host-inside-host-suffix
+### 1186. semantic-overlap / host-inside-host-suffix
 - left: `HOST,devstreaming-cdn.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,devstreaming-cdn.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1192. semantic-overlap / host-inside-host-suffix
+### 1187. semantic-overlap / host-inside-host-suffix
 - left: `HOST,download.developer.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,download.developer.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1193. semantic-overlap / host-inside-host-suffix
+### 1188. semantic-overlap / host-inside-host-suffix
 - left: `HOST,experiments.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,experiments.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1194. semantic-overlap / host-inside-host-suffix
+### 1189. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gs-loc-cn.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,gs-loc-cn.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1195. semantic-overlap / host-inside-host-suffix
+### 1190. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gs-loc.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,gs-loc.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1196. semantic-overlap / host-inside-host-suffix
+### 1191. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gsp10-ssl-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,gsp10-ssl-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1197. semantic-overlap / host-inside-host-suffix
+### 1192. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gsp11-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,gsp11-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1198. semantic-overlap / host-inside-host-suffix
+### 1193. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gsp12-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,gsp12-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1199. semantic-overlap / host-inside-host-suffix
+### 1194. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gsp13-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,gsp13-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1200. semantic-overlap / host-inside-host-suffix
+### 1195. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gsp4-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,gsp4-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1201. semantic-overlap / host-inside-host-suffix
+### 1196. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1202. semantic-overlap / host-inside-host-suffix
+### 1197. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gsp5-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,gsp5-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1203. semantic-overlap / host-inside-host-suffix
+### 1198. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gsp85-cn-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,gsp85-cn-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1204. semantic-overlap / host-inside-host-suffix
+### 1199. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gspe11-2-cn-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,gspe11-2-cn-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1205. semantic-overlap / host-inside-host-suffix
+### 1200. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gspe19-2-cn-ssl.ls-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,gspe19-2-cn-ssl.ls-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1206. semantic-overlap / host-inside-host-suffix
+### 1201. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gspe19-2-cn-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,gspe19-2-cn-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1207. semantic-overlap / host-inside-host-suffix
+### 1202. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gspe19-cn-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,gspe19-cn-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1208. semantic-overlap / host-inside-host-suffix
+### 1203. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gspe19-cn.ls-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,gspe19-cn.ls-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1209. semantic-overlap / host-inside-host-suffix
+### 1204. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gspe19-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,gspe19-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1210. semantic-overlap / host-inside-host-suffix
+### 1205. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gspe21-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,gspe21-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1211. semantic-overlap / host-inside-host-suffix
+### 1206. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gspe35-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,gspe35-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1212. semantic-overlap / host-inside-host-suffix
+### 1207. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gspe79-cn-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,gspe79-cn-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1213. semantic-overlap / host-inside-host-suffix
-- left: `HOST,guzzoni-apple-com.v.aaplimg.com -> 苹果直连 (metacubex-apple-cn)`
-- right: `HOST-SUFFIX,aaplimg.com -> 苹果服务 (blackmatrix-apple)`
-- decision: `ordered-overlap` -> `HOST,guzzoni-apple-com.v.aaplimg.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
-
-### 1214. semantic-overlap / host-inside-host-suffix
-- left: `HOST,guzzoni.smoot.apple.com -> 苹果直连 (metacubex-apple-cn)`
-- right: `HOST-SUFFIX,smoot.apple.com -> 苹果服务 (rulego-ai-supplement)`
-- decision: `ordered-overlap` -> `HOST,guzzoni.smoot.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
-
-### 1215. semantic-overlap / host-inside-host-suffix
-- left: `HOST,guzzoni.smoot.apple.com -> 苹果直连 (metacubex-apple-cn)`
-- right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
-- decision: `ordered-overlap` -> `HOST,guzzoni.smoot.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
-
-### 1216. semantic-overlap / host-inside-host-suffix
+### 1208. semantic-overlap / host-inside-host-suffix
 - left: `HOST,images.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,images.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1217. semantic-overlap / host-inside-host-suffix
+### 1209. semantic-overlap / host-inside-host-suffix
 - left: `HOST,init-kt.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,init-kt.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1218. semantic-overlap / host-inside-host-suffix
+### 1210. semantic-overlap / host-inside-host-suffix
 - left: `HOST,init-p01md-lb.push-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,init-p01md-lb.push-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1219. semantic-overlap / host-inside-host-suffix
+### 1211. semantic-overlap / host-inside-host-suffix
 - left: `HOST,init-p01md.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,init-p01md.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1220. semantic-overlap / host-inside-host-suffix
+### 1212. semantic-overlap / host-inside-host-suffix
 - left: `HOST,init-p01st-lb.push-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,init-p01st-lb.push-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1221. semantic-overlap / host-inside-host-suffix
+### 1213. semantic-overlap / host-inside-host-suffix
 - left: `HOST,init-p01st.push.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,init-p01st.push.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1222. semantic-overlap / host-inside-host-suffix
+### 1214. semantic-overlap / host-inside-host-suffix
 - left: `HOST,init-s01st-lb.push-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,init-s01st-lb.push-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1223. semantic-overlap / host-inside-host-suffix
+### 1215. semantic-overlap / host-inside-host-suffix
 - left: `HOST,init-s01st.push.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,init-s01st.push.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1224. semantic-overlap / host-inside-host-suffix
+### 1216. semantic-overlap / host-inside-host-suffix
 - left: `HOST,init.ess.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,init.ess.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1225. semantic-overlap / host-inside-host-suffix
+### 1217. semantic-overlap / host-inside-host-suffix
 - left: `HOST,iosapps.itunes.g.aaplimg.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,aaplimg.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,iosapps.itunes.g.aaplimg.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1226. semantic-overlap / host-inside-host-suffix
+### 1218. semantic-overlap / host-inside-host-suffix
 - left: `HOST,ipcdn.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,ipcdn.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1227. semantic-overlap / host-inside-host-suffix
+### 1219. semantic-overlap / host-inside-host-suffix
 - left: `HOST,iphone-ld.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,iphone-ld.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1228. semantic-overlap / host-inside-host-suffix
+### 1220. semantic-overlap / host-inside-host-suffix
 - left: `HOST,iphone-ld.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,iphone-ld.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1229. semantic-overlap / host-inside-host-suffix
+### 1221. semantic-overlap / host-inside-host-suffix
 - left: `HOST,is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1230. semantic-overlap / host-inside-host-suffix
+### 1222. semantic-overlap / host-inside-host-suffix
 - left: `HOST,is1-ssl.mzstatic.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,mzstatic.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,is1-ssl.mzstatic.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1231. semantic-overlap / host-inside-host-suffix
+### 1223. semantic-overlap / host-inside-host-suffix
 - left: `HOST,is1.mzstatic.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,mzstatic.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,is1.mzstatic.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1232. semantic-overlap / host-inside-host-suffix
+### 1224. semantic-overlap / host-inside-host-suffix
 - left: `HOST,is2-ssl.mzstatic.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,mzstatic.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,is2-ssl.mzstatic.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1233. semantic-overlap / host-inside-host-suffix
+### 1225. semantic-overlap / host-inside-host-suffix
 - left: `HOST,is2.mzstatic.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,mzstatic.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,is2.mzstatic.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1234. semantic-overlap / host-inside-host-suffix
+### 1226. semantic-overlap / host-inside-host-suffix
 - left: `HOST,is3-ssl.mzstatic.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,mzstatic.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,is3-ssl.mzstatic.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1235. semantic-overlap / host-inside-host-suffix
+### 1227. semantic-overlap / host-inside-host-suffix
 - left: `HOST,is3.mzstatic.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,mzstatic.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,is3.mzstatic.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1236. semantic-overlap / host-inside-host-suffix
+### 1228. semantic-overlap / host-inside-host-suffix
 - left: `HOST,is4-ssl.mzstatic.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,mzstatic.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,is4-ssl.mzstatic.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1237. semantic-overlap / host-inside-host-suffix
+### 1229. semantic-overlap / host-inside-host-suffix
 - left: `HOST,is4.mzstatic.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,mzstatic.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,is4.mzstatic.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1238. semantic-overlap / host-inside-host-suffix
+### 1230. semantic-overlap / host-inside-host-suffix
 - left: `HOST,is5-ssl.mzstatic.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,mzstatic.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,is5-ssl.mzstatic.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1239. semantic-overlap / host-inside-host-suffix
+### 1231. semantic-overlap / host-inside-host-suffix
 - left: `HOST,is5.mzstatic.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,mzstatic.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,is5.mzstatic.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1240. semantic-overlap / host-inside-host-suffix
+### 1232. semantic-overlap / host-inside-host-suffix
 - left: `HOST,itunes-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,itunes-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1241. semantic-overlap / host-inside-host-suffix
+### 1233. semantic-overlap / host-inside-host-suffix
 - left: `HOST,itunes.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,itunes.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1242. semantic-overlap / host-inside-host-suffix
+### 1234. semantic-overlap / host-inside-host-suffix
 - left: `HOST,itunesconnect.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,itunesconnect.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1243. semantic-overlap / host-inside-host-suffix
+### 1235. semantic-overlap / host-inside-host-suffix
 - left: `HOST,mensura.cdn-apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,cdn-apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,mensura.cdn-apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1244. semantic-overlap / host-inside-host-suffix
+### 1236. semantic-overlap / host-inside-host-suffix
 - left: `HOST,mesu-cdn.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,mesu-cdn.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1245. semantic-overlap / host-inside-host-suffix
+### 1237. semantic-overlap / host-inside-host-suffix
 - left: `HOST,mesu-china.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,mesu-china.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1246. semantic-overlap / host-inside-host-suffix
+### 1238. semantic-overlap / host-inside-host-suffix
 - left: `HOST,mesu.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,mesu.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1247. semantic-overlap / host-inside-host-suffix
+### 1239. semantic-overlap / host-inside-host-suffix
 - left: `HOST,ml.cdn-apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,cdn-apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,ml.cdn-apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1248. semantic-overlap / host-inside-host-suffix
-- left: `HOST,music.apple.com -> 苹果直连 (metacubex-apple-cn)`
-- right: `HOST-SUFFIX,music.apple.com -> 苹果服务 (blackmatrix-apple-music)`
-- decision: `ordered-overlap` -> `HOST,music.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
-
-### 1249. semantic-overlap / host-inside-host-suffix
-- left: `HOST,music.apple.com -> 苹果直连 (metacubex-apple-cn)`
-- right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
-- decision: `ordered-overlap` -> `HOST,music.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
-
-### 1250. semantic-overlap / host-inside-host-suffix
+### 1240. semantic-overlap / host-inside-host-suffix
 - left: `HOST,ocsp.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,ocsp.apple.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - decision: `ordered-overlap` -> `HOST,ocsp.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1251. semantic-overlap / host-inside-host-suffix
+### 1241. semantic-overlap / host-inside-host-suffix
 - left: `HOST,ocsp.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,ocsp.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1252. semantic-overlap / host-inside-host-suffix
+### 1242. semantic-overlap / host-inside-host-suffix
 - left: `HOST,ocsp2.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,ocsp2.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1253. semantic-overlap / host-inside-host-suffix
+### 1243. semantic-overlap / host-inside-host-suffix
 - left: `HOST,oscdn.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,oscdn.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1254. semantic-overlap / host-inside-host-suffix
+### 1244. semantic-overlap / host-inside-host-suffix
 - left: `HOST,oscdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,oscdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1255. semantic-overlap / host-inside-host-suffix
+### 1245. semantic-overlap / host-inside-host-suffix
 - left: `HOST,osxapps.itunes.g.aaplimg.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,aaplimg.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,osxapps.itunes.g.aaplimg.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1256. semantic-overlap / host-inside-host-suffix
+### 1246. semantic-overlap / host-inside-host-suffix
 - left: `HOST,pancake.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,pancake.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1257. semantic-overlap / host-inside-host-suffix
+### 1247. semantic-overlap / host-inside-host-suffix
 - left: `HOST,pba0.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,pba0.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1258. semantic-overlap / host-inside-host-suffix
-- left: `HOST,probe.siri.apple.com -> 苹果直连 (metacubex-apple-cn)`
-- right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
-- decision: `ordered-overlap` -> `HOST,probe.siri.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
-
-### 1259. semantic-overlap / host-inside-host-suffix
+### 1248. semantic-overlap / host-inside-host-suffix
 - left: `HOST,prod-support.apple-support.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,prod-support.apple-support.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1260. semantic-overlap / host-inside-host-suffix
+### 1249. semantic-overlap / host-inside-host-suffix
 - left: `HOST,publicassets.cdn-apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,cdn-apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,publicassets.cdn-apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1261. semantic-overlap / host-inside-host-suffix
+### 1250. semantic-overlap / host-inside-host-suffix
 - left: `HOST,s.mzstatic.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,mzstatic.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,s.mzstatic.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1262. semantic-overlap / host-inside-host-suffix
-- left: `HOST,seed-sequoia.siri.apple.com -> 苹果直连 (metacubex-apple-cn)`
-- right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
-- decision: `ordered-overlap` -> `HOST,seed-sequoia.siri.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
-
-### 1263. semantic-overlap / host-inside-host-suffix
-- left: `HOST,seed-swallow.siri.apple.com -> 苹果直连 (metacubex-apple-cn)`
-- right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
-- decision: `ordered-overlap` -> `HOST,seed-swallow.siri.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
-
-### 1264. semantic-overlap / host-inside-host-suffix
-- left: `HOST,seed.siri.apple.com -> 苹果直连 (metacubex-apple-cn)`
-- right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
-- decision: `ordered-overlap` -> `HOST,seed.siri.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
-
-### 1265. semantic-overlap / host-inside-host-suffix
+### 1251. semantic-overlap / host-inside-host-suffix
 - left: `HOST,sequoia.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,sequoia.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1266. semantic-overlap / host-inside-host-suffix
+### 1252. semantic-overlap / host-inside-host-suffix
 - left: `HOST,sh-pod2-smp-device.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,sh-pod2-smp-device.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1267. semantic-overlap / host-inside-host-suffix
+### 1253. semantic-overlap / host-inside-host-suffix
 - left: `HOST,shazam-insights.cdn-apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,cdn-apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,shazam-insights.cdn-apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1268. semantic-overlap / host-inside-host-suffix
+### 1254. semantic-overlap / host-inside-host-suffix
 - left: `HOST,smp-device-content.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,smp-device-content.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1269. semantic-overlap / host-inside-host-suffix
+### 1255. semantic-overlap / host-inside-host-suffix
 - left: `HOST,static.gc.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,static.gc.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1270. semantic-overlap / host-inside-host-suffix
+### 1256. semantic-overlap / host-inside-host-suffix
 - left: `HOST,stocks-sparkline-lb.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,stocks-sparkline-lb.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1271. semantic-overlap / host-inside-host-suffix
+### 1257. semantic-overlap / host-inside-host-suffix
 - left: `HOST,stocks-sparkline.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,stocks-sparkline.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1272. semantic-overlap / host-inside-host-suffix
+### 1258. semantic-overlap / host-inside-host-suffix
 - left: `HOST,store.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,store.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1273. semantic-overlap / host-inside-host-suffix
+### 1259. semantic-overlap / host-inside-host-suffix
 - left: `HOST,store.apple.com.edgekey.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,store.apple.com.edgekey.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,store.apple.com.edgekey.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1274. semantic-overlap / host-inside-host-suffix
+### 1260. semantic-overlap / host-inside-host-suffix
 - left: `HOST,store.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,store.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1275. semantic-overlap / host-inside-host-suffix
+### 1261. semantic-overlap / host-inside-host-suffix
 - left: `HOST,store.storeimages.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,store.storeimages.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1276. semantic-overlap / host-inside-host-suffix
+### 1262. semantic-overlap / host-inside-host-suffix
 - left: `HOST,store.storeimages.cdn-apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,cdn-apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,store.storeimages.cdn-apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1277. semantic-overlap / host-inside-host-suffix
+### 1263. semantic-overlap / host-inside-host-suffix
 - left: `HOST,support-china.apple-support.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,support-china.apple-support.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1278. semantic-overlap / host-inside-host-suffix
+### 1264. semantic-overlap / host-inside-host-suffix
 - left: `HOST,support.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,support.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1279. semantic-overlap / host-inside-host-suffix
+### 1265. semantic-overlap / host-inside-host-suffix
 - left: `HOST,swallow-apple-com.v.aaplimg.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,aaplimg.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,swallow-apple-com.v.aaplimg.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1280. semantic-overlap / host-inside-host-suffix
+### 1266. semantic-overlap / host-inside-host-suffix
 - left: `HOST,swallow.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,swallow.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1281. semantic-overlap / host-inside-host-suffix
+### 1267. semantic-overlap / host-inside-host-suffix
 - left: `HOST,swcatalog-cdn.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,swcatalog-cdn.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1282. semantic-overlap / host-inside-host-suffix
+### 1268. semantic-overlap / host-inside-host-suffix
 - left: `HOST,swcatalog.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,swcatalog.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1283. semantic-overlap / host-inside-host-suffix
+### 1269. semantic-overlap / host-inside-host-suffix
 - left: `HOST,swcdn.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,swcdn.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1284. semantic-overlap / host-inside-host-suffix
+### 1270. semantic-overlap / host-inside-host-suffix
 - left: `HOST,swcdn.g.aaplimg.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,aaplimg.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,swcdn.g.aaplimg.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1285. semantic-overlap / host-inside-host-suffix
+### 1271. semantic-overlap / host-inside-host-suffix
 - left: `HOST,swdist.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,swdist.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1286. semantic-overlap / host-inside-host-suffix
+### 1272. semantic-overlap / host-inside-host-suffix
 - left: `HOST,swdist.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,swdist.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1287. semantic-overlap / host-inside-host-suffix
+### 1273. semantic-overlap / host-inside-host-suffix
 - left: `HOST,swscan-cdn.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,swscan-cdn.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1288. semantic-overlap / host-inside-host-suffix
+### 1274. semantic-overlap / host-inside-host-suffix
 - left: `HOST,swscan.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,swscan.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1289. semantic-overlap / host-inside-host-suffix
+### 1275. semantic-overlap / host-inside-host-suffix
 - left: `HOST,sylvan.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,sylvan.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1290. semantic-overlap / host-inside-host-suffix
+### 1276. semantic-overlap / host-inside-host-suffix
 - left: `HOST,tj-pod1-smp-device.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,tj-pod1-smp-device.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1291. semantic-overlap / host-inside-host-suffix
+### 1277. semantic-overlap / host-inside-host-suffix
 - left: `HOST,updates-http.cdn-apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,cdn-apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,updates-http.cdn-apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1292. semantic-overlap / host-inside-host-suffix
+### 1278. semantic-overlap / host-inside-host-suffix
 - left: `HOST,updates-http.cdn-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,updates-http.cdn-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1293. semantic-overlap / host-inside-host-suffix
+### 1279. semantic-overlap / host-inside-host-suffix
 - left: `HOST,updates.cdn-apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,cdn-apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,updates.cdn-apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1294. semantic-overlap / host-inside-host-suffix
+### 1280. semantic-overlap / host-inside-host-suffix
 - left: `HOST,valid.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,valid.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1295. semantic-overlap / host-inside-host-suffix
+### 1281. semantic-overlap / host-inside-host-suffix
 - left: `HOST,valid.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,valid.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1296. semantic-overlap / host-inside-host-suffix
+### 1282. semantic-overlap / host-inside-host-suffix
 - left: `HOST,weather-data.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,weather-data.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1297. semantic-overlap / host-inside-host-suffix
+### 1283. semantic-overlap / host-inside-host-suffix
 - left: `HOST,weather-data.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,weather-data.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1298. semantic-overlap / host-inside-host-suffix
+### 1284. semantic-overlap / host-inside-host-suffix
 - left: `HOST,weather-map.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,weather-map.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1299. semantic-overlap / host-inside-host-suffix
+### 1285. semantic-overlap / host-inside-host-suffix
 - left: `HOST,weather-map2.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,weather-map2.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1300. semantic-overlap / host-inside-host-suffix
+### 1286. semantic-overlap / host-inside-host-suffix
 - left: `HOST,weatherkit.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,weatherkit.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1301. semantic-overlap / host-inside-host-suffix
+### 1287. semantic-overlap / host-inside-host-suffix
 - left: `HOST,www.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,www.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1302. semantic-overlap / host-inside-host-suffix
+### 1288. semantic-overlap / host-inside-host-suffix
 - left: `HOST,www.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,www.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1303. semantic-overlap / host-inside-host-suffix
+### 1289. semantic-overlap / host-inside-host-suffix
 - left: `HOST,xp.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,xp.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1304. semantic-overlap / host-inside-host-suffix
+### 1290. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gsp4-cn.ls.apple.com.edgekey.net -> 苹果直连 (custom-apple-cn)`
 - right: `HOST-SUFFIX,gsp4-cn.ls.apple.com.edgekey.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,gsp4-cn.ls.apple.com.edgekey.net -> 苹果直连 (custom-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1305. semantic-overlap / host-inside-host-suffix
+### 1291. semantic-overlap / host-inside-host-suffix
 - left: `HOST,iosapps.itunes.apple.com -> 苹果直连 (custom-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,iosapps.itunes.apple.com -> 苹果直连 (custom-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1306. semantic-overlap / host-inside-host-suffix
+### 1292. semantic-overlap / host-inside-host-suffix
 - left: `HOST,osxapps.itunes.apple.com -> 苹果直连 (custom-apple-cn)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,osxapps.itunes.apple.com -> 苹果直连 (custom-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1307. semantic-overlap / nested-host-suffix
+### 1293. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST-SUFFIX,cn.apple.com -> 苹果直连 (custom-apple-cn)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,cn.apple.com -> 苹果直连 (custom-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1308. semantic-overlap / nested-host-suffix
+### 1294. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,icloud.com.cn -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST-SUFFIX,mail.icloud.com.cn -> 苹果直连 (custom-apple-cn)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mail.icloud.com.cn -> 苹果直连 (custom-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1309. semantic-overlap / host-keyword-overlap
+### 1295. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple-support.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,prod-support.apple-support.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,prod-support.apple-support.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1310. semantic-overlap / host-keyword-overlap
+### 1296. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple-support.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,support-china.apple-support.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,support-china.apple-support.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1311. semantic-overlap / host-keyword-overlap
+### 1297. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,adcdownload.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,adcdownload.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1312. semantic-overlap / host-keyword-overlap
+### 1298. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,bag-cdn.itunes-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,bag-cdn.itunes-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1313. semantic-overlap / host-keyword-overlap
+### 1299. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,cds.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,cds.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1314. semantic-overlap / host-keyword-overlap
+### 1300. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,cl1-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,cl1-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1315. semantic-overlap / host-keyword-overlap
+### 1301. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,cl3-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,cl3-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1316. semantic-overlap / host-keyword-overlap
+### 1302. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,cl4-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,cl4-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1317. semantic-overlap / host-keyword-overlap
+### 1303. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,cl5-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,cl5-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1318. semantic-overlap / host-keyword-overlap
+### 1304. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,clientflow.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,clientflow.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1319. semantic-overlap / host-keyword-overlap
+### 1305. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,configuration.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,configuration.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1320. semantic-overlap / host-keyword-overlap
+### 1306. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,dd-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,dd-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1321. semantic-overlap / host-keyword-overlap
+### 1307. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,gspe19-2-cn-ssl.ls-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,gspe19-2-cn-ssl.ls-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1322. semantic-overlap / host-keyword-overlap
+### 1308. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,gspe19-cn.ls-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,gspe19-cn.ls-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1323. semantic-overlap / host-keyword-overlap
+### 1309. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,init-p01md-lb.push-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,init-p01md-lb.push-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1324. semantic-overlap / host-keyword-overlap
+### 1310. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,init-p01st-lb.push-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,init-p01st-lb.push-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1325. semantic-overlap / host-keyword-overlap
+### 1311. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,init-s01st-lb.push-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,init-s01st-lb.push-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1326. semantic-overlap / host-keyword-overlap
+### 1312. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,iphone-ld.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,iphone-ld.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1327. semantic-overlap / host-keyword-overlap
+### 1313. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1328. semantic-overlap / host-keyword-overlap
+### 1314. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,itunes-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,itunes-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1329. semantic-overlap / host-keyword-overlap
+### 1315. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,mesu-cdn.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,mesu-cdn.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1330. semantic-overlap / host-keyword-overlap
+### 1316. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,mesu-china.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,mesu-china.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1331. semantic-overlap / host-keyword-overlap
+### 1317. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,oscdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,oscdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1332. semantic-overlap / host-keyword-overlap
+### 1318. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,stocks-sparkline-lb.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,stocks-sparkline-lb.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1333. semantic-overlap / host-keyword-overlap
+### 1319. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,store.storeimages.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,store.storeimages.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1334. semantic-overlap / host-keyword-overlap
+### 1320. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,swcatalog-cdn.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,swcatalog-cdn.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1335. semantic-overlap / host-keyword-overlap
+### 1321. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,swdist.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,swdist.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1336. semantic-overlap / host-keyword-overlap
+### 1322. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,swscan-cdn.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,swscan-cdn.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1337. semantic-overlap / host-keyword-overlap
+### 1323. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,updates-http.cdn-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,updates-http.cdn-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1338. semantic-overlap / host-keyword-overlap
+### 1324. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,valid.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,valid.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1339. semantic-overlap / host-keyword-overlap
+### 1325. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,weather-data.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,weather-data.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1340. semantic-overlap / host-keyword-overlap
+### 1326. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.edgekey.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,cl2.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,cl2.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1341. semantic-overlap / host-keyword-overlap
+### 1327. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.edgekey.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1342. semantic-overlap / host-keyword-overlap
+### 1328. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.edgekey.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,images.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,images.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1343. semantic-overlap / host-keyword-overlap
+### 1329. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.edgekey.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,store.apple.com.edgekey.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,store.apple.com.edgekey.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1344. semantic-overlap / host-keyword-overlap
+### 1330. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.edgekey.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,store.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,store.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1345. semantic-overlap / host-keyword-overlap
+### 1331. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.edgekey.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,www.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,www.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1346. semantic-overlap / host-keyword-overlap
+### 1332. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,apple.com.edgekey.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,gsp4-cn.ls.apple.com.edgekey.net -> 苹果直连 (custom-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,gsp4-cn.ls.apple.com.edgekey.net -> 苹果直连 (custom-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1347. semantic-overlap / host-keyword-overlap
+### 1333. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,smp-device -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,sh-pod2-smp-device.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,sh-pod2-smp-device.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1348. semantic-overlap / host-keyword-overlap
+### 1334. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,smp-device -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,smp-device-content.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,smp-device-content.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1349. semantic-overlap / host-keyword-overlap
+### 1335. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,smp-device -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,tj-pod1-smp-device.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,tj-pod1-smp-device.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## apple-cn ↔ microsoft
 
-### 1350. semantic-overlap / host-inside-host-suffix
+### 1336. semantic-overlap / host-inside-host-suffix
 - left: `HOST,adcdownload.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,adcdownload.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1351. semantic-overlap / host-inside-host-suffix
+### 1337. semantic-overlap / host-inside-host-suffix
 - left: `HOST,bag-cdn.itunes-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,bag-cdn.itunes-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1352. semantic-overlap / host-inside-host-suffix
+### 1338. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cds.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,cds.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1353. semantic-overlap / host-inside-host-suffix
+### 1339. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cl1-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,cl1-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1354. semantic-overlap / host-inside-host-suffix
+### 1340. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cl2.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,cl2.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1355. semantic-overlap / host-inside-host-suffix
+### 1341. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cl3-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,cl3-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1356. semantic-overlap / host-inside-host-suffix
+### 1342. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cl4-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,cl4-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1357. semantic-overlap / host-inside-host-suffix
+### 1343. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cl5-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,cl5-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1358. semantic-overlap / host-inside-host-suffix
+### 1344. semantic-overlap / host-inside-host-suffix
 - left: `HOST,clientflow.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,clientflow.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1359. semantic-overlap / host-inside-host-suffix
+### 1345. semantic-overlap / host-inside-host-suffix
 - left: `HOST,configuration.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,configuration.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1360. semantic-overlap / host-inside-host-suffix
+### 1346. semantic-overlap / host-inside-host-suffix
 - left: `HOST,dd-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,dd-cdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1361. semantic-overlap / host-inside-host-suffix
+### 1347. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1362. semantic-overlap / host-inside-host-suffix
+### 1348. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gspe19-2-cn-ssl.ls-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,gspe19-2-cn-ssl.ls-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1363. semantic-overlap / host-inside-host-suffix
+### 1349. semantic-overlap / host-inside-host-suffix
 - left: `HOST,gspe19-cn.ls-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,gspe19-cn.ls-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1364. semantic-overlap / host-inside-host-suffix
+### 1350. semantic-overlap / host-inside-host-suffix
 - left: `HOST,images.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,images.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1365. semantic-overlap / host-inside-host-suffix
+### 1351. semantic-overlap / host-inside-host-suffix
 - left: `HOST,init-p01md-lb.push-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,init-p01md-lb.push-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1366. semantic-overlap / host-inside-host-suffix
+### 1352. semantic-overlap / host-inside-host-suffix
 - left: `HOST,init-p01st-lb.push-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,init-p01st-lb.push-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1367. semantic-overlap / host-inside-host-suffix
+### 1353. semantic-overlap / host-inside-host-suffix
 - left: `HOST,init-s01st-lb.push-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,init-s01st-lb.push-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1368. semantic-overlap / host-inside-host-suffix
+### 1354. semantic-overlap / host-inside-host-suffix
 - left: `HOST,iphone-ld.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,iphone-ld.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1369. semantic-overlap / host-inside-host-suffix
+### 1355. semantic-overlap / host-inside-host-suffix
 - left: `HOST,is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1370. semantic-overlap / host-inside-host-suffix
+### 1356. semantic-overlap / host-inside-host-suffix
 - left: `HOST,itunes-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,itunes-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1371. semantic-overlap / host-inside-host-suffix
+### 1357. semantic-overlap / host-inside-host-suffix
 - left: `HOST,mesu-cdn.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,mesu-cdn.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1372. semantic-overlap / host-inside-host-suffix
+### 1358. semantic-overlap / host-inside-host-suffix
 - left: `HOST,mesu-china.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,mesu-china.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1373. semantic-overlap / host-inside-host-suffix
+### 1359. semantic-overlap / host-inside-host-suffix
 - left: `HOST,oscdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,oscdn.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1374. semantic-overlap / host-inside-host-suffix
+### 1360. semantic-overlap / host-inside-host-suffix
 - left: `HOST,prod-support.apple-support.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,prod-support.apple-support.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1375. semantic-overlap / host-inside-host-suffix
+### 1361. semantic-overlap / host-inside-host-suffix
 - left: `HOST,stocks-sparkline-lb.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,stocks-sparkline-lb.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1376. semantic-overlap / host-inside-host-suffix
+### 1362. semantic-overlap / host-inside-host-suffix
 - left: `HOST,store.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,store.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1377. semantic-overlap / host-inside-host-suffix
+### 1363. semantic-overlap / host-inside-host-suffix
 - left: `HOST,store.storeimages.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,store.storeimages.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1378. semantic-overlap / host-inside-host-suffix
+### 1364. semantic-overlap / host-inside-host-suffix
 - left: `HOST,support-china.apple-support.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,support-china.apple-support.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1379. semantic-overlap / host-inside-host-suffix
+### 1365. semantic-overlap / host-inside-host-suffix
 - left: `HOST,swcatalog-cdn.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,swcatalog-cdn.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1380. semantic-overlap / host-inside-host-suffix
+### 1366. semantic-overlap / host-inside-host-suffix
 - left: `HOST,swdist.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,swdist.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1381. semantic-overlap / host-inside-host-suffix
+### 1367. semantic-overlap / host-inside-host-suffix
 - left: `HOST,swscan-cdn.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,swscan-cdn.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1382. semantic-overlap / host-inside-host-suffix
+### 1368. semantic-overlap / host-inside-host-suffix
 - left: `HOST,updates-http.cdn-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,updates-http.cdn-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1383. semantic-overlap / host-inside-host-suffix
+### 1369. semantic-overlap / host-inside-host-suffix
 - left: `HOST,valid.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,valid.origin-apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1384. semantic-overlap / host-inside-host-suffix
+### 1370. semantic-overlap / host-inside-host-suffix
 - left: `HOST,weather-data.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,weather-data.apple.com.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1385. semantic-overlap / host-inside-host-suffix
+### 1371. semantic-overlap / host-inside-host-suffix
 - left: `HOST,www.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,www.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## apple-cn ↔ china-direct
 
-### 1386. exact-policy / same-rule-different-policy
+### 1372. exact-policy / same-rule-different-policy
 - left: `HOST,init.ess.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST,init.ess.apple.com -> direct (blackmatrix-direct)`
 - decision: `prefer-value-category` -> `HOST,init.ess.apple.com -> 苹果直连 (metacubex-apple-cn)` (An explicit value-category override applies to this exact conflict.)
 
-### 1387. exact-policy / same-rule-different-policy
+### 1373. exact-policy / same-rule-different-policy
 - left: `HOST,itunes.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST,itunes.apple.com -> direct (blackmatrix-direct)`
 - decision: `prefer-value-category` -> `HOST,itunes.apple.com -> 苹果直连 (metacubex-apple-cn)` (An explicit value-category override applies to this exact conflict.)
 
-### 1388. exact-policy / same-rule-different-policy
+### 1374. exact-policy / same-rule-different-policy
 - left: `HOST,smp-device-content.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST,smp-device-content.apple.com -> direct (blackmatrix-direct)`
 - decision: `prefer-value-category` -> `HOST,smp-device-content.apple.com -> 苹果直连 (metacubex-apple-cn)` (An explicit value-category override applies to this exact conflict.)
 
-### 1389. semantic-overlap / host-inside-host-suffix
+### 1375. semantic-overlap / host-inside-host-suffix
 - left: `HOST,weather-data.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,weather-data.apple.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,weather-data.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1390. semantic-overlap / host-inside-host-suffix
+### 1376. semantic-overlap / host-inside-host-suffix
 - left: `HOST,weather-map.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST-SUFFIX,weather-map.apple.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,weather-map.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1391. semantic-overlap / host-keyword-overlap
+### 1377. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,ess.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,init.ess.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,init.ess.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1392. semantic-overlap / host-keyword-overlap
+### 1378. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,icloud.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,icloud.com.cn -> 苹果直连 (custom-apple-cn)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,icloud.com.cn -> 苹果直连 (custom-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1393. semantic-overlap / host-keyword-overlap
+### 1379. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,icloud.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,mail.icloud.com.cn -> 苹果直连 (custom-apple-cn)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mail.icloud.com.cn -> 苹果直连 (custom-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1394. semantic-overlap / host-keyword-overlap
+### 1380. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,ls.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,gsp10-ssl-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,gsp10-ssl-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1395. semantic-overlap / host-keyword-overlap
+### 1381. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,ls.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,gsp11-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,gsp11-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1396. semantic-overlap / host-keyword-overlap
+### 1382. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,ls.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,gsp12-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,gsp12-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1397. semantic-overlap / host-keyword-overlap
+### 1383. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,ls.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,gsp13-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,gsp13-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1398. semantic-overlap / host-keyword-overlap
+### 1384. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,ls.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,gsp4-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,gsp4-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1399. semantic-overlap / host-keyword-overlap
+### 1385. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,ls.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1400. semantic-overlap / host-keyword-overlap
+### 1386. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,ls.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,gsp5-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,gsp5-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1401. semantic-overlap / host-keyword-overlap
+### 1387. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,ls.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,gsp85-cn-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,gsp85-cn-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1402. semantic-overlap / host-keyword-overlap
+### 1388. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,ls.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,gspe11-2-cn-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,gspe11-2-cn-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1403. semantic-overlap / host-keyword-overlap
+### 1389. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,ls.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,gspe19-2-cn-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,gspe19-2-cn-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1404. semantic-overlap / host-keyword-overlap
+### 1390. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,ls.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,gspe19-cn-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,gspe19-cn-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1405. semantic-overlap / host-keyword-overlap
+### 1391. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,ls.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,gspe19-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,gspe19-cn.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1406. semantic-overlap / host-keyword-overlap
+### 1392. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,ls.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,gspe21-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,gspe21-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1407. semantic-overlap / host-keyword-overlap
+### 1393. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,ls.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,gspe35-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,gspe35-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1408. semantic-overlap / host-keyword-overlap
+### 1394. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,ls.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,gspe79-cn-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,gspe79-cn-ssl.ls.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1409. semantic-overlap / host-keyword-overlap
+### 1395. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,ls.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,gsp4-cn.ls.apple.com.edgekey.net -> 苹果直连 (custom-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,gsp4-cn.ls.apple.com.edgekey.net -> 苹果直连 (custom-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1410. semantic-overlap / host-keyword-overlap
+### 1396. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,push.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,init-p01st.push.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,init-p01st.push.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1411. semantic-overlap / host-keyword-overlap
+### 1397. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,push.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,init-s01st.push.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - decision: `ordered-overlap` -> `HOST,init-s01st.push.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
 ## apple-cn ↔ proxy
 
-### 1412. exact-policy / same-rule-different-policy
+### 1398. exact-policy / same-rule-different-policy
 - left: `HOST,apps.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST,apps.apple.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,apps.apple.com -> 苹果直连 (metacubex-apple-cn)` (An explicit value-category override applies to this exact conflict.)
 
-### 1413. exact-policy / same-rule-different-policy
+### 1399. exact-policy / same-rule-different-policy
 - left: `HOST,itunes.apple.com -> 苹果直连 (metacubex-apple-cn)`
 - right: `HOST,itunes.apple.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,itunes.apple.com -> 苹果直连 (metacubex-apple-cn)` (An explicit value-category override applies to this exact conflict.)
 
-### 1414. semantic-overlap / host-inside-host-suffix
-- left: `HOST,guzzoni.smoot.apple.com -> 苹果直连 (metacubex-apple-cn)`
-- right: `HOST-SUFFIX,smoot.apple.com -> 全球加速 (rulego-proxy)`
-- decision: `ordered-overlap` -> `HOST,guzzoni.smoot.apple.com -> 苹果直连 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
-
 ## apple ↔ google
 
-### 1415. exact-policy / same-rule-different-policy
+### 1400. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,crashlytics.com -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST-SUFFIX,crashlytics.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `prefer-category` -> `HOST-SUFFIX,crashlytics.com -> 谷歌服务 (blackmatrix-google)` (The configured business-category priority applies to this exact conflict.)
 
-### 1416. semantic-overlap / host-inside-host-suffix
+### 1401. semantic-overlap / host-inside-host-suffix
 - left: `HOST,firebase-settings.crashlytics.com -> 谷歌服务 (restore-published-google)`
 - right: `HOST-SUFFIX,crashlytics.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,firebase-settings.crashlytics.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1417. semantic-overlap / host-inside-host-suffix
+### 1402. semantic-overlap / host-inside-host-suffix
 - left: `HOST,update.crashlytics.com -> 谷歌服务 (restore-published-google)`
 - right: `HOST-SUFFIX,crashlytics.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST,update.crashlytics.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1418. semantic-overlap / nested-host-suffix
+### 1403. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,crashlytics.com -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST-SUFFIX,firebase-settings.crashlytics.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,firebase-settings.crashlytics.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1419. semantic-overlap / nested-host-suffix
+### 1404. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,crashlytics.com -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST-SUFFIX,update.crashlytics.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,update.crashlytics.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## apple ↔ microsoft
 
-### 1420. exact-policy / same-rule-different-policy
+### 1405. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `prefer-category` -> `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)` (The configured business-category priority applies to this exact conflict.)
 
-### 1421. semantic-overlap / host-inside-host-suffix
+### 1406. semantic-overlap / host-inside-host-suffix
 - left: `HOST,e16991.b.akamaiedge.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST-SUFFIX,b.akamaiedge.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,e16991.b.akamaiedge.net -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1422. semantic-overlap / nested-host-suffix
+### 1407. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,mail.me.com.akadns.net -> 苹果服务 (restore-published-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mail.me.com.akadns.net -> 苹果服务 (restore-published-apple)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1423. semantic-overlap / nested-host-suffix
+### 1408. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,akadns.net -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,me.com.akadns.net -> 苹果服务 (restore-published-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,me.com.akadns.net -> 苹果服务 (restore-published-apple)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## apple ↔ global-media
 
-### 1424. exact-policy / same-rule-different-policy
+### 1409. exact-policy / same-rule-different-policy
 - left: `HOST,tv.applemusic.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - right: `HOST,tv.applemusic.com -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-value-category` -> `HOST,tv.applemusic.com -> 苹果服务 (blackmatrix-apple-proxy)` (An explicit value-category override applies to this exact conflict.)
 
-### 1425. exact-policy / same-rule-different-policy
+### 1410. exact-policy / same-rule-different-policy
 - left: `HOST,play-edge.itunes.apple.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - right: `HOST,play-edge.itunes.apple.com -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-value-category` -> `HOST,play-edge.itunes.apple.com -> 苹果服务 (blackmatrix-apple-proxy)` (An explicit value-category override applies to this exact conflict.)
 
-### 1426. exact-policy / same-rule-different-policy
+### 1411. exact-policy / same-rule-different-policy
 - left: `HOST,uts-api.itunes.apple.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - right: `HOST,uts-api.itunes.apple.com -> 国际媒体 (rulego-global-media)`
 - decision: `prefer-value-category` -> `HOST,uts-api.itunes.apple.com -> 苹果服务 (blackmatrix-apple-proxy)` (An explicit value-category override applies to this exact conflict.)
 
-### 1427. semantic-overlap / host-inside-host-suffix
+### 1412. semantic-overlap / host-inside-host-suffix
 - left: `HOST,play-edge.itunes.apple.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,play-edge.itunes.apple.com -> 苹果服务 (blackmatrix-apple-media)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,play-edge.itunes.apple.com -> 苹果服务 (blackmatrix-apple-media)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1428. semantic-overlap / host-inside-host-suffix
+### 1413. semantic-overlap / host-inside-host-suffix
 - left: `HOST,play-edge.itunes.apple.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1429. semantic-overlap / host-inside-host-suffix
+### 1414. semantic-overlap / host-inside-host-suffix
 - left: `HOST,tv.applemusic.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,applemusic.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,applemusic.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1430. semantic-overlap / host-inside-host-suffix
+### 1415. semantic-overlap / host-inside-host-suffix
 - left: `HOST,uts-api.itunes.apple.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1431. semantic-overlap / host-inside-host-suffix
+### 1416. semantic-overlap / host-inside-host-suffix
 - left: `HOST,linear.tv.apple.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,tv.apple.com -> 苹果服务 (blackmatrix-apple-media)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,tv.apple.com -> 苹果服务 (blackmatrix-apple-media)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1432. semantic-overlap / host-inside-host-suffix
+### 1417. semantic-overlap / host-inside-host-suffix
 - left: `HOST,linear.tv.apple.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
 ## apple ↔ china-direct
 
-### 1433. exact-policy / same-rule-different-policy
+### 1418. exact-policy / same-rule-different-policy
 - left: `HOST,itunes.apple.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - right: `HOST,itunes.apple.com -> direct (blackmatrix-direct)`
 - decision: `prefer-value-category` -> `HOST,itunes.apple.com -> 苹果服务 (blackmatrix-apple-proxy)` (An explicit value-category override applies to this exact conflict.)
 
-### 1434. exact-policy / same-rule-different-policy
+### 1419. exact-policy / same-rule-different-policy
 - left: `HOST-KEYWORD,buy.itunes.apple.com -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST-KEYWORD,buy.itunes.apple.com -> direct (blackmatrix-direct)`
 - decision: `prefer-value-category` -> `HOST-KEYWORD,buy.itunes.apple.com -> 苹果服务 (blackmatrix-apple)` (An explicit value-category override applies to this exact conflict.)
 
-### 1435. semantic-overlap / host-inside-host-suffix
+### 1420. semantic-overlap / host-inside-host-suffix
 - left: `HOST,init.ess.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1436. semantic-overlap / host-inside-host-suffix
+### 1421. semantic-overlap / host-inside-host-suffix
 - left: `HOST,itunes.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1437. semantic-overlap / host-inside-host-suffix
+### 1422. semantic-overlap / host-inside-host-suffix
 - left: `HOST,smp-device-content.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1438. semantic-overlap / host-inside-host-suffix
+### 1423. semantic-overlap / host-inside-host-suffix
 - left: `HOST,time.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1439. semantic-overlap / nested-host-suffix
+### 1424. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST-SUFFIX,weather-analytics-events.apple.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1440. semantic-overlap / nested-host-suffix
+### 1425. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST-SUFFIX,weather-data.apple.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1441. semantic-overlap / nested-host-suffix
+### 1426. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST-SUFFIX,weather-map.apple.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1442. semantic-overlap / host-keyword-overlap
+### 1427. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,buy.itunes.apple.com -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST-KEYWORD,buy.itunes.apple.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,buy.itunes.apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1443. semantic-overlap / host-keyword-overlap
+### 1428. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,smp-device -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,smp-device-content.apple.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,smp-device -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1444. semantic-overlap / host-keyword-overlap
+### 1429. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,icloud.com.akadns.net -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST-KEYWORD,icloud.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,icloud.com.akadns.net -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1445. semantic-overlap / host-keyword-overlap
+### 1430. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,amp-api.podcasts.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,amp-api.podcasts.apple.com -> 苹果服务 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,amp-api.podcasts.apple.com -> 苹果服务 (rulego-proxy)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1446. semantic-overlap / host-keyword-overlap
+### 1431. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,gsa.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,gsa.apple.com -> 苹果服务 (custom-apple)`
 - decision: `ordered-overlap` -> `HOST,gsa.apple.com -> 苹果服务 (custom-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1447. semantic-overlap / host-keyword-overlap
+### 1432. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,icloud.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,gateway.icloud.com -> 苹果服务 (rulego-ai-supplement)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,gateway.icloud.com -> 苹果服务 (rulego-ai-supplement)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1448. semantic-overlap / host-keyword-overlap
+### 1433. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,icloud.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,applemx-icloud.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,applemx-icloud.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1449. semantic-overlap / host-keyword-overlap
+### 1434. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,icloud.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,icloud.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,icloud.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1450. semantic-overlap / host-keyword-overlap
+### 1435. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,icloud.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,icloud.com.cn -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,icloud.com.cn -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1451. semantic-overlap / host-keyword-overlap
+### 1436. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,icloud.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,ios-icloud.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,ios-icloud.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1452. semantic-overlap / host-keyword-overlap
+### 1437. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,icloud.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,wwwicloud.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,wwwicloud.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1453. semantic-overlap / host-keyword-overlap
+### 1438. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,icloud.com -> direct (blackmatrix-direct)`
 - right: `HOST,mask-api.icloud.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - decision: `ordered-overlap` -> `HOST,mask-api.icloud.com -> 苹果服务 (blackmatrix-apple-proxy)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1454. semantic-overlap / host-keyword-overlap
+### 1439. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,icloud.com -> direct (blackmatrix-direct)`
 - right: `HOST,mask-h2.icloud.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - decision: `ordered-overlap` -> `HOST,mask-h2.icloud.com -> 苹果服务 (blackmatrix-apple-proxy)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1455. semantic-overlap / host-keyword-overlap
+### 1440. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,icloud.com -> direct (blackmatrix-direct)`
 - right: `HOST,mask.icloud.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - decision: `ordered-overlap` -> `HOST,mask.icloud.com -> 苹果服务 (blackmatrix-apple-proxy)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1456. semantic-overlap / host-keyword-overlap
+### 1441. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,ls.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,gsp4-cn.ls.apple.com.edgekey.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,gsp4-cn.ls.apple.com.edgekey.net -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1457. semantic-overlap / host-keyword-overlap
+### 1442. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,ls.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,ls.apple.com.edgesuite.net -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,ls.apple.com.edgesuite.net -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1458. semantic-overlap / host-keyword-overlap
+### 1443. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,ls.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,gspe1-ssl.ls.apple.com -> 苹果服务 (blackmatrix-apple-news)`
 - decision: `ordered-overlap` -> `HOST,gspe1-ssl.ls.apple.com -> 苹果服务 (blackmatrix-apple-news)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
 ## apple ↔ proxy
 
-### 1459. exact-policy / same-rule-different-policy
+### 1444. exact-policy / same-rule-different-policy
 - left: `HOST,testflight.apple.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - right: `HOST,testflight.apple.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,testflight.apple.com -> 苹果服务 (blackmatrix-apple-proxy)` (An explicit value-category override applies to this exact conflict.)
 
-### 1460. exact-policy / same-rule-different-policy
+### 1445. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,appsto.re -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST-SUFFIX,appsto.re -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,appsto.re -> 苹果服务 (blackmatrix-apple)` (The configured business-category priority applies to this exact conflict.)
 
-### 1461. exact-policy / same-rule-different-policy
+### 1446. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,smoot.apple.com -> 苹果服务 (rulego-ai-supplement)`
 - right: `HOST-SUFFIX,smoot.apple.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,smoot.apple.com -> 苹果服务 (rulego-ai-supplement)` (An explicit value-category override applies to this exact conflict.)
 
-### 1462. exact-policy / same-rule-different-policy
+### 1447. exact-policy / same-rule-different-policy
 - left: `HOST,books.itunes.apple.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - right: `HOST,books.itunes.apple.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,books.itunes.apple.com -> 苹果服务 (blackmatrix-apple-proxy)` (An explicit value-category override applies to this exact conflict.)
 
-### 1463. exact-policy / same-rule-different-policy
+### 1448. exact-policy / same-rule-different-policy
 - left: `HOST,lookup-api.apple.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - right: `HOST,lookup-api.apple.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,lookup-api.apple.com -> 苹果服务 (blackmatrix-apple-proxy)` (An explicit value-category override applies to this exact conflict.)
 
-### 1464. exact-policy / same-rule-different-policy
+### 1449. exact-policy / same-rule-different-policy
 - left: `HOST,apple-relay.apple.com -> 苹果服务 (rulego-ai-supplement)`
 - right: `HOST,apple-relay.apple.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,apple-relay.apple.com -> 苹果服务 (rulego-ai-supplement)` (An explicit value-category override applies to this exact conflict.)
 
-### 1465. exact-policy / same-rule-different-policy
+### 1450. exact-policy / same-rule-different-policy
 - left: `HOST,apple-relay.cloudflare.com -> 苹果服务 (custom-apple)`
 - right: `HOST,apple-relay.cloudflare.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,apple-relay.cloudflare.com -> 苹果服务 (custom-apple)` (An explicit value-category override applies to this exact conflict.)
 
-### 1466. exact-policy / same-rule-different-policy
+### 1451. exact-policy / same-rule-different-policy
 - left: `HOST,apple-relay.fastly-edge.com -> 苹果服务 (restore-published-apple)`
 - right: `HOST,apple-relay.fastly-edge.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,apple-relay.fastly-edge.com -> 苹果服务 (restore-published-apple)` (An explicit value-category override applies to this exact conflict.)
 
-### 1467. exact-policy / same-rule-different-policy
+### 1452. exact-policy / same-rule-different-policy
 - left: `HOST,cp4.cloudflare.com -> 苹果服务 (custom-apple)`
 - right: `HOST,cp4.cloudflare.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,cp4.cloudflare.com -> 苹果服务 (custom-apple)` (An explicit value-category override applies to this exact conflict.)
 
-### 1468. exact-policy / same-rule-different-policy
+### 1453. exact-policy / same-rule-different-policy
 - left: `HOST,apps.apple.com -> 苹果服务 (blackmatrix-appstore)`
 - right: `HOST,apps.apple.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,apps.apple.com -> 苹果服务 (blackmatrix-appstore)` (An explicit value-category override applies to this exact conflict.)
 
-### 1469. exact-policy / same-rule-different-policy
+### 1454. exact-policy / same-rule-different-policy
 - left: `HOST,itunes.apple.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - right: `HOST,itunes.apple.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,itunes.apple.com -> 苹果服务 (blackmatrix-apple-proxy)` (An explicit value-category override applies to this exact conflict.)
 
-### 1470. exact-policy / same-rule-different-policy
+### 1455. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,apple.news -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST-SUFFIX,apple.news -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,apple.news -> 苹果服务 (blackmatrix-apple)` (An explicit value-category override applies to this exact conflict.)
 
-### 1471. exact-policy / same-rule-different-policy
+### 1456. exact-policy / same-rule-different-policy
 - left: `HOST,news-assets.apple.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - right: `HOST,news-assets.apple.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,news-assets.apple.com -> 苹果服务 (blackmatrix-apple-proxy)` (An explicit value-category override applies to this exact conflict.)
 
-### 1472. exact-policy / same-rule-different-policy
+### 1457. exact-policy / same-rule-different-policy
 - left: `HOST,news-client.apple.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - right: `HOST,news-client.apple.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,news-client.apple.com -> 苹果服务 (blackmatrix-apple-proxy)` (An explicit value-category override applies to this exact conflict.)
 
-### 1473. exact-policy / same-rule-different-policy
+### 1458. exact-policy / same-rule-different-policy
 - left: `HOST,news-client-search.apple.com -> 苹果服务 (blackmatrix-apple-news)`
 - right: `HOST,news-client-search.apple.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,news-client-search.apple.com -> 苹果服务 (blackmatrix-apple-news)` (An explicit value-category override applies to this exact conflict.)
 
-### 1474. exact-policy / same-rule-different-policy
+### 1459. exact-policy / same-rule-different-policy
 - left: `HOST,news-edge.apple.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - right: `HOST,news-edge.apple.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,news-edge.apple.com -> 苹果服务 (blackmatrix-apple-proxy)` (An explicit value-category override applies to this exact conflict.)
 
-### 1475. exact-policy / same-rule-different-policy
+### 1460. exact-policy / same-rule-different-policy
 - left: `HOST,news-events.apple.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - right: `HOST,news-events.apple.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,news-events.apple.com -> 苹果服务 (blackmatrix-apple-proxy)` (An explicit value-category override applies to this exact conflict.)
 
-### 1476. exact-policy / same-rule-different-policy
+### 1461. exact-policy / same-rule-different-policy
 - left: `HOST,apple.comscoreresearch.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - right: `HOST,apple.comscoreresearch.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,apple.comscoreresearch.com -> 苹果服务 (blackmatrix-apple-proxy)` (An explicit value-category override applies to this exact conflict.)
 
-### 1477. semantic-overlap / host-inside-host-suffix
+### 1462. semantic-overlap / host-inside-host-suffix
 - left: `HOST,apple-relay.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1478. semantic-overlap / host-inside-host-suffix
+### 1463. semantic-overlap / host-inside-host-suffix
 - left: `HOST,apps.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,apps.apple.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apps.apple.com -> 苹果服务 (blackmatrix-apple-proxy)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1479. semantic-overlap / host-inside-host-suffix
+### 1464. semantic-overlap / host-inside-host-suffix
 - left: `HOST,apps.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1480. semantic-overlap / host-inside-host-suffix
+### 1465. semantic-overlap / host-inside-host-suffix
+- left: `HOST,guzzoni.smoot.apple.com -> 苹果服务 (metacubex-apple-cn)`
+- right: `HOST-SUFFIX,smoot.apple.com -> 全球加速 (rulego-proxy)`
+- decision: `ordered-overlap` -> `HOST,guzzoni.smoot.apple.com -> 苹果服务 (metacubex-apple-cn)` (Both rules are retained. An explicit value-category override provides the first-match order.)
+
+### 1466. semantic-overlap / host-inside-host-suffix
 - left: `HOST,itunes.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1481. semantic-overlap / host-inside-host-suffix
+### 1467. semantic-overlap / host-inside-host-suffix
 - left: `HOST,news-client-search.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1482. semantic-overlap / host-inside-host-suffix
+### 1468. semantic-overlap / host-inside-host-suffix
 - left: `HOST,api-glb-sea.smoot.apple.com -> 苹果服务 (blackmatrix-apple-proxy)`
 - right: `HOST-SUFFIX,smoot.apple.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,api-glb-sea.smoot.apple.com -> 苹果服务 (blackmatrix-apple-proxy)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1483. semantic-overlap / host-inside-host-suffix
+### 1469. semantic-overlap / host-inside-host-suffix
 - left: `HOST,apple.comscoreresearch.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,apple.comscoreresearch.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.comscoreresearch.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1484. semantic-overlap / host-inside-host-suffix
+### 1470. semantic-overlap / host-inside-host-suffix
 - left: `HOST,books.itunes.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1485. semantic-overlap / host-inside-host-suffix
+### 1471. semantic-overlap / host-inside-host-suffix
 - left: `HOST,lookup-api.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1486. semantic-overlap / host-inside-host-suffix
+### 1472. semantic-overlap / host-inside-host-suffix
 - left: `HOST,news-assets.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,news-assets.apple.com -> 苹果服务 (blackmatrix-apple-media)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,news-assets.apple.com -> 苹果服务 (blackmatrix-apple-media)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1487. semantic-overlap / host-inside-host-suffix
+### 1473. semantic-overlap / host-inside-host-suffix
 - left: `HOST,news-assets.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1488. semantic-overlap / host-inside-host-suffix
+### 1474. semantic-overlap / host-inside-host-suffix
 - left: `HOST,news-client.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,news-client.apple.com -> 苹果服务 (blackmatrix-apple-media)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,news-client.apple.com -> 苹果服务 (blackmatrix-apple-media)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1489. semantic-overlap / host-inside-host-suffix
+### 1475. semantic-overlap / host-inside-host-suffix
 - left: `HOST,news-client.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1490. semantic-overlap / host-inside-host-suffix
+### 1476. semantic-overlap / host-inside-host-suffix
 - left: `HOST,news-edge.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,news-edge.apple.com -> 苹果服务 (blackmatrix-apple-media)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,news-edge.apple.com -> 苹果服务 (blackmatrix-apple-media)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1491. semantic-overlap / host-inside-host-suffix
+### 1477. semantic-overlap / host-inside-host-suffix
 - left: `HOST,news-edge.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1492. semantic-overlap / host-inside-host-suffix
+### 1478. semantic-overlap / host-inside-host-suffix
 - left: `HOST,news-events.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,news-events.apple.com -> 苹果服务 (blackmatrix-apple-media)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,news-events.apple.com -> 苹果服务 (blackmatrix-apple-media)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1493. semantic-overlap / host-inside-host-suffix
+### 1479. semantic-overlap / host-inside-host-suffix
 - left: `HOST,news-events.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1494. semantic-overlap / host-inside-host-suffix
+### 1480. semantic-overlap / host-inside-host-suffix
 - left: `HOST,testflight.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1495. semantic-overlap / host-inside-host-suffix
+### 1481. semantic-overlap / host-inside-host-suffix
 - left: `HOST,beta.music.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,music.apple.com -> 苹果服务 (blackmatrix-apple-music)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,music.apple.com -> 苹果服务 (blackmatrix-apple-music)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1496. semantic-overlap / host-inside-host-suffix
+### 1482. semantic-overlap / host-inside-host-suffix
 - left: `HOST,beta.music.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1497. semantic-overlap / host-inside-host-suffix
+### 1483. semantic-overlap / host-inside-host-suffix
 - left: `HOST,facetime.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1498. semantic-overlap / host-inside-host-suffix
+### 1484. semantic-overlap / host-inside-host-suffix
 - left: `HOST,radio.itunes.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1499. semantic-overlap / host-inside-host-suffix
+### 1485. semantic-overlap / host-inside-host-suffix
 - left: `HOST,books.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1500. semantic-overlap / host-inside-host-suffix
+### 1486. semantic-overlap / host-inside-host-suffix
 - left: `HOST,tv.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,tv.apple.com -> 苹果服务 (blackmatrix-apple-media)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,tv.apple.com -> 苹果服务 (blackmatrix-apple-media)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1501. semantic-overlap / host-inside-host-suffix
+### 1487. semantic-overlap / host-inside-host-suffix
 - left: `HOST,tv.apple.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1502. semantic-overlap / nested-host-suffix
+### 1488. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST-SUFFIX,smoot.apple.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apple.com -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1503. semantic-overlap / host-keyword-overlap
+### 1489. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,testflight -> 苹果服务 (blackmatrix-apple)`
 - right: `HOST,testflight.apple.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,testflight -> 苹果服务 (blackmatrix-apple)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
 ## social ↔ google
 
-### 1504. semantic-overlap / nested-host-suffix
+### 1490. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,discord-attachments-uploads-prd.storage.googleapis.com -> 全球加速 (blackmatrix-social-discord)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,discord-attachments-uploads-prd.storage.googleapis.com -> 全球加速 (blackmatrix-social-discord)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1505. semantic-overlap / nested-host-suffix
+### 1491. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,discordapp.page.link -> 全球加速 (blackmatrix-social-discord)`
 - right: `HOST-SUFFIX,page.link -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,discordapp.page.link -> 全球加速 (blackmatrix-social-discord)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1506. semantic-overlap / host-keyword-overlap
+### 1492. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,discord-attachments-uploads-prd.storage.googleapis.com -> 全球加速 (blackmatrix-social-discord)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,discord-attachments-uploads-prd.storage.googleapis.com -> 全球加速 (blackmatrix-social-discord)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## google ↔ global-media
 
-### 1507. semantic-overlap / host-inside-host-suffix
+### 1493. semantic-overlap / host-inside-host-suffix
 - left: `HOST,youtubei.googleapis.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1508. semantic-overlap / host-keyword-overlap
+### 1494. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,googlevideo.com -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1509. semantic-overlap / host-keyword-overlap
+### 1495. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,youtubei.googleapis.com -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
 ## google ↔ china-services
 
-### 1510. semantic-overlap / host-keyword-overlap
+### 1496. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,gmail -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,qingmail.cn -> direct (blackmatrix-china-services-sina)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,qingmail.cn -> direct (blackmatrix-china-services-sina)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1511. semantic-overlap / host-keyword-overlap
+### 1497. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,gmail -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,qingmail.com -> direct (blackmatrix-china-services-sina)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,qingmail.com -> direct (blackmatrix-china-services-sina)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## google ↔ china-direct
 
-### 1512. semantic-overlap / host-inside-host-suffix
+### 1498. semantic-overlap / host-inside-host-suffix
 - left: `HOST,alt1-mtalk.google.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,alt1-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1513. semantic-overlap / host-inside-host-suffix
+### 1499. semantic-overlap / host-inside-host-suffix
 - left: `HOST,alt2-mtalk.google.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,alt2-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1514. semantic-overlap / host-inside-host-suffix
+### 1500. semantic-overlap / host-inside-host-suffix
 - left: `HOST,alt3-mtalk.google.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,alt3-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1515. semantic-overlap / host-inside-host-suffix
+### 1501. semantic-overlap / host-inside-host-suffix
 - left: `HOST,alt4-mtalk.google.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,alt4-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1516. semantic-overlap / host-inside-host-suffix
+### 1502. semantic-overlap / host-inside-host-suffix
 - left: `HOST,alt5-mtalk.google.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,alt5-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1517. semantic-overlap / host-inside-host-suffix
+### 1503. semantic-overlap / host-inside-host-suffix
 - left: `HOST,alt6-mtalk.google.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,alt6-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1518. semantic-overlap / host-inside-host-suffix
+### 1504. semantic-overlap / host-inside-host-suffix
 - left: `HOST,alt7-mtalk.google.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,alt7-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1519. semantic-overlap / host-inside-host-suffix
+### 1505. semantic-overlap / host-inside-host-suffix
 - left: `HOST,alt8-mtalk.google.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,alt8-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1520. semantic-overlap / host-inside-host-suffix
+### 1506. semantic-overlap / host-inside-host-suffix
 - left: `HOST,mtalk.google.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST,mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1521. semantic-overlap / host-keyword-overlap
+### 1507. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,alt1-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt1-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1522. semantic-overlap / host-keyword-overlap
+### 1508. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,alt2-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt2-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1523. semantic-overlap / host-keyword-overlap
+### 1509. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,alt3-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt3-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1524. semantic-overlap / host-keyword-overlap
+### 1510. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,alt4-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt4-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1525. semantic-overlap / host-keyword-overlap
+### 1511. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,alt5-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt5-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1526. semantic-overlap / host-keyword-overlap
+### 1512. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,alt6-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt6-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1527. semantic-overlap / host-keyword-overlap
+### 1513. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,alt7-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt7-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1528. semantic-overlap / host-keyword-overlap
+### 1514. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,alt8-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt8-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1529. semantic-overlap / host-keyword-overlap
+### 1515. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST,mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## google ↔ proxy
 
-### 1530. exact-policy / same-rule-different-policy
+### 1516. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,apigee.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,apigee.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,apigee.com -> 谷歌服务 (blackmatrix-google)` (The configured business-category priority applies to this exact conflict.)
 
-### 1531. exact-policy / same-rule-different-policy
+### 1517. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,appspot.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,appspot.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,appspot.com -> 谷歌服务 (blackmatrix-google)` (An explicit value-category override applies to this exact conflict.)
 
-### 1532. exact-policy / same-rule-different-policy
+### 1518. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,blogger.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,blogger.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,blogger.com -> 谷歌服务 (blackmatrix-google)` (The configured business-category priority applies to this exact conflict.)
 
-### 1533. exact-policy / same-rule-different-policy
+### 1519. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,gvt0.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,gvt0.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,gvt0.com -> 谷歌服务 (blackmatrix-google)` (The configured business-category priority applies to this exact conflict.)
 
-### 1534. exact-policy / same-rule-different-policy
+### 1520. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,gvt3.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,gvt3.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,gvt3.com -> 谷歌服务 (blackmatrix-google)` (The configured business-category priority applies to this exact conflict.)
 
-### 1535. exact-policy / same-rule-different-policy
+### 1521. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,xn--ngstr-lra8j.com -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,xn--ngstr-lra8j.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,xn--ngstr-lra8j.com -> 谷歌服务 (blackmatrix-google)` (The configured business-category priority applies to this exact conflict.)
 
-### 1536. exact-policy / same-rule-different-policy
+### 1522. exact-policy / same-rule-different-policy
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)` (The configured business-category priority applies to this exact conflict.)
 
-### 1537. exact-policy / same-rule-different-policy
+### 1523. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,go.dev -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,go.dev -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,go.dev -> 谷歌服务 (blackmatrix-google)` (The configured business-category priority applies to this exact conflict.)
 
-### 1538. exact-policy / same-rule-different-policy
+### 1524. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,golang.org -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,golang.org -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,golang.org -> 谷歌服务 (blackmatrix-google)` (The configured business-category priority applies to this exact conflict.)
 
-### 1539. semantic-overlap / host-inside-host-suffix
+### 1525. semantic-overlap / host-inside-host-suffix
 - left: `HOST,redirector.offline-maps.gvt1.com -> 谷歌服务 (restore-published-google)`
 - right: `HOST-SUFFIX,gvt1.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,redirector.offline-maps.gvt1.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1540. semantic-overlap / host-inside-host-suffix
+### 1526. semantic-overlap / host-inside-host-suffix
 - left: `HOST,redirector.xn--ngstr-lra8j.com -> 谷歌服务 (restore-published-google)`
 - right: `HOST-SUFFIX,xn--ngstr-lra8j.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,redirector.xn--ngstr-lra8j.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1541. semantic-overlap / host-inside-host-suffix
+### 1527. semantic-overlap / host-inside-host-suffix
 - left: `HOST,redirector.gcpcdn.gvt1.com -> 谷歌服务 (restore-published-google)`
 - right: `HOST-SUFFIX,gvt1.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,redirector.gcpcdn.gvt1.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1542. semantic-overlap / host-inside-host-suffix
+### 1528. semantic-overlap / host-inside-host-suffix
 - left: `HOST,redirector.snap.gvt1.com -> 谷歌服务 (restore-published-google)`
 - right: `HOST-SUFFIX,gvt1.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,redirector.snap.gvt1.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1543. semantic-overlap / host-inside-host-suffix
+### 1529. semantic-overlap / host-inside-host-suffix
 - left: `HOST,redirector.gvt1.com -> 谷歌服务 (restore-published-google)`
 - right: `HOST-SUFFIX,gvt1.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,redirector.gvt1.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1544. semantic-overlap / nested-host-suffix
+### 1530. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,go.dev -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,pkg.go.dev -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,pkg.go.dev -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1545. semantic-overlap / nested-host-suffix
+### 1531. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,gvt1.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,redirector.gcpcdn.gvt1.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,redirector.gcpcdn.gvt1.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1546. semantic-overlap / nested-host-suffix
+### 1532. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,gvt1.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,redirector.gvt1.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,redirector.gvt1.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1547. semantic-overlap / nested-host-suffix
+### 1533. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,gvt1.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,redirector.offline-maps.gvt1.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,redirector.offline-maps.gvt1.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1548. semantic-overlap / nested-host-suffix
+### 1534. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,gvt1.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,redirector.snap.gvt1.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,redirector.snap.gvt1.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1549. semantic-overlap / nested-host-suffix
+### 1535. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,redirector.xn--ngstr-lra8j.com -> 谷歌服务 (restore-published-google)`
 - right: `HOST-SUFFIX,xn--ngstr-lra8j.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,redirector.xn--ngstr-lra8j.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1550. semantic-overlap / host-keyword-overlap
+### 1536. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,appspot -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-SUFFIX,appspot.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,appspot -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1551. semantic-overlap / host-keyword-overlap
+### 1537. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,blogspot -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-KEYWORD,.blogspot -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,blogspot -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 1552. semantic-overlap / host-keyword-overlap
+### 1538. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)`
 - right: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,google -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. The configured business-category priority provides the first-match order.)
 
-### 1553. semantic-overlap / host-keyword-overlap
+### 1539. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,googlesource -> 谷歌服务 (restore-published-google)`
 - right: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,googlesource -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1554. semantic-overlap / host-keyword-overlap
+### 1540. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,apis.google.com -> 谷歌服务 (blackmatrix-gemini)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,apis.google.com -> 谷歌服务 (blackmatrix-gemini)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1555. semantic-overlap / host-keyword-overlap
+### 1541. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,adgoogle.net -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,adgoogle.net -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1556. semantic-overlap / host-keyword-overlap
+### 1542. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,avail.googleflights.net -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,avail.googleflights.net -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1557. semantic-overlap / host-keyword-overlap
+### 1543. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,blog.google -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,blog.google -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1558. semantic-overlap / host-keyword-overlap
+### 1544. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,clickserver.googleads.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,clickserver.googleads.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1559. semantic-overlap / host-keyword-overlap
+### 1545. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,ggoogle.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,ggoogle.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1560. semantic-overlap / host-keyword-overlap
+### 1546. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google-analytics-cn.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google-analytics-cn.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1561. semantic-overlap / host-keyword-overlap
+### 1547. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google-analytics.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google-analytics.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1562. semantic-overlap / host-keyword-overlap
+### 1548. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google-syndication.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google-syndication.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1563. semantic-overlap / host-keyword-overlap
+### 1549. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.ad -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.ad -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1564. semantic-overlap / host-keyword-overlap
+### 1550. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.ae -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.ae -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1565. semantic-overlap / host-keyword-overlap
+### 1551. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.al -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.al -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1566. semantic-overlap / host-keyword-overlap
+### 1552. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.am -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.am -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1567. semantic-overlap / host-keyword-overlap
+### 1553. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.as -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.as -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1568. semantic-overlap / host-keyword-overlap
+### 1554. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.at -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.at -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1569. semantic-overlap / host-keyword-overlap
+### 1555. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.az -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.az -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1570. semantic-overlap / host-keyword-overlap
+### 1556. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.ba -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.ba -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1571. semantic-overlap / host-keyword-overlap
+### 1557. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.be -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.be -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1572. semantic-overlap / host-keyword-overlap
+### 1558. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.berlin -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.berlin -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1573. semantic-overlap / host-keyword-overlap
+### 1559. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.bf -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.bf -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1574. semantic-overlap / host-keyword-overlap
+### 1560. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.bg -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.bg -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1575. semantic-overlap / host-keyword-overlap
+### 1561. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.bi -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.bi -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1576. semantic-overlap / host-keyword-overlap
+### 1562. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.bj -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.bj -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1577. semantic-overlap / host-keyword-overlap
+### 1563. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.bs -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.bs -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1578. semantic-overlap / host-keyword-overlap
+### 1564. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.bt -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.bt -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1579. semantic-overlap / host-keyword-overlap
+### 1565. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.by -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.by -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1580. semantic-overlap / host-keyword-overlap
+### 1566. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.ca -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.ca -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1581. semantic-overlap / host-keyword-overlap
+### 1567. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.cat -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.cat -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1582. semantic-overlap / host-keyword-overlap
+### 1568. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.cd -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.cd -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1583. semantic-overlap / host-keyword-overlap
+### 1569. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.cf -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.cf -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1584. semantic-overlap / host-keyword-overlap
+### 1570. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.cg -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.cg -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1585. semantic-overlap / host-keyword-overlap
+### 1571. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.ch -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.ch -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1586. semantic-overlap / host-keyword-overlap
+### 1572. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.ci -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.ci -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1587. semantic-overlap / host-keyword-overlap
+### 1573. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.cl -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.cl -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1588. semantic-overlap / host-keyword-overlap
+### 1574. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.cm -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.cm -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1589. semantic-overlap / host-keyword-overlap
+### 1575. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.cn -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.cn -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1590. semantic-overlap / host-keyword-overlap
+### 1576. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.ao -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.ao -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1591. semantic-overlap / host-keyword-overlap
+### 1577. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.bw -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.bw -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1592. semantic-overlap / host-keyword-overlap
+### 1578. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.ck -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.ck -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1593. semantic-overlap / host-keyword-overlap
+### 1579. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.cr -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.cr -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1594. semantic-overlap / host-keyword-overlap
+### 1580. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.id -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.id -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1595. semantic-overlap / host-keyword-overlap
+### 1581. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.il -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.il -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1596. semantic-overlap / host-keyword-overlap
+### 1582. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.in -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.in -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1597. semantic-overlap / host-keyword-overlap
+### 1583. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.jp -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.jp -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1598. semantic-overlap / host-keyword-overlap
+### 1584. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.ke -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.ke -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1599. semantic-overlap / host-keyword-overlap
+### 1585. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.kr -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.kr -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1600. semantic-overlap / host-keyword-overlap
+### 1586. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.ls -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.ls -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1601. semantic-overlap / host-keyword-overlap
+### 1587. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.ma -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.ma -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1602. semantic-overlap / host-keyword-overlap
+### 1588. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.mz -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.mz -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1603. semantic-overlap / host-keyword-overlap
+### 1589. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.nz -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.nz -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1604. semantic-overlap / host-keyword-overlap
+### 1590. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.th -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.th -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1605. semantic-overlap / host-keyword-overlap
+### 1591. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.tz -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.tz -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1606. semantic-overlap / host-keyword-overlap
+### 1592. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.ug -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.ug -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1607. semantic-overlap / host-keyword-overlap
+### 1593. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.uk -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.uk -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1608. semantic-overlap / host-keyword-overlap
+### 1594. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.uz -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.uz -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1609. semantic-overlap / host-keyword-overlap
+### 1595. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.ve -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.ve -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1610. semantic-overlap / host-keyword-overlap
+### 1596. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.vi -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.vi -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1611. semantic-overlap / host-keyword-overlap
+### 1597. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.za -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.za -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1612. semantic-overlap / host-keyword-overlap
+### 1598. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.zm -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.zm -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1613. semantic-overlap / host-keyword-overlap
+### 1599. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co.zw -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co.zw -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1614. semantic-overlap / host-keyword-overlap
+### 1600. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1615. semantic-overlap / host-keyword-overlap
+### 1601. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.af -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.af -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1616. semantic-overlap / host-keyword-overlap
+### 1602. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.ag -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.ag -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1617. semantic-overlap / host-keyword-overlap
+### 1603. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.ai -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.ai -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1618. semantic-overlap / host-keyword-overlap
+### 1604. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.ar -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.ar -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1619. semantic-overlap / host-keyword-overlap
+### 1605. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.au -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.au -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1620. semantic-overlap / host-keyword-overlap
+### 1606. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.bd -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.bd -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1621. semantic-overlap / host-keyword-overlap
+### 1607. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.bh -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.bh -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1622. semantic-overlap / host-keyword-overlap
+### 1608. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.bn -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.bn -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1623. semantic-overlap / host-keyword-overlap
+### 1609. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.bo -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.bo -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1624. semantic-overlap / host-keyword-overlap
+### 1610. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.br -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.br -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1625. semantic-overlap / host-keyword-overlap
+### 1611. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.bz -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.bz -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1626. semantic-overlap / host-keyword-overlap
+### 1612. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.co -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.co -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1627. semantic-overlap / host-keyword-overlap
+### 1613. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.cu -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.cu -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1628. semantic-overlap / host-keyword-overlap
+### 1614. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.cy -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.cy -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1629. semantic-overlap / host-keyword-overlap
+### 1615. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.do -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.do -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1630. semantic-overlap / host-keyword-overlap
+### 1616. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.ec -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.ec -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1631. semantic-overlap / host-keyword-overlap
+### 1617. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.eg -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.eg -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1632. semantic-overlap / host-keyword-overlap
+### 1618. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.et -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.et -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1633. semantic-overlap / host-keyword-overlap
+### 1619. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.fj -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.fj -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1634. semantic-overlap / host-keyword-overlap
+### 1620. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.gh -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.gh -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1635. semantic-overlap / host-keyword-overlap
+### 1621. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.gi -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.gi -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1636. semantic-overlap / host-keyword-overlap
+### 1622. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.gt -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.gt -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1637. semantic-overlap / host-keyword-overlap
+### 1623. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.hk -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.hk -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1638. semantic-overlap / host-keyword-overlap
+### 1624. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.jm -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.jm -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1639. semantic-overlap / host-keyword-overlap
+### 1625. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.kh -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.kh -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1640. semantic-overlap / host-keyword-overlap
+### 1626. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.kw -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.kw -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1641. semantic-overlap / host-keyword-overlap
+### 1627. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.lb -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.lb -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1642. semantic-overlap / host-keyword-overlap
+### 1628. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.ly -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.ly -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1643. semantic-overlap / host-keyword-overlap
+### 1629. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.mm -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.mm -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1644. semantic-overlap / host-keyword-overlap
+### 1630. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.mt -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.mt -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1645. semantic-overlap / host-keyword-overlap
+### 1631. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.mx -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.mx -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1646. semantic-overlap / host-keyword-overlap
+### 1632. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.my -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.my -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1647. semantic-overlap / host-keyword-overlap
+### 1633. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.na -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.na -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1648. semantic-overlap / host-keyword-overlap
+### 1634. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.ng -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.ng -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1649. semantic-overlap / host-keyword-overlap
+### 1635. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.ni -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.ni -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1650. semantic-overlap / host-keyword-overlap
+### 1636. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.np -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.np -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1651. semantic-overlap / host-keyword-overlap
+### 1637. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.om -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.om -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1652. semantic-overlap / host-keyword-overlap
+### 1638. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.pa -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.pa -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1653. semantic-overlap / host-keyword-overlap
+### 1639. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.pe -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.pe -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1654. semantic-overlap / host-keyword-overlap
+### 1640. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.pg -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.pg -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1655. semantic-overlap / host-keyword-overlap
+### 1641. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.ph -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.ph -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1656. semantic-overlap / host-keyword-overlap
+### 1642. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.pk -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.pk -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1657. semantic-overlap / host-keyword-overlap
+### 1643. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.pr -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.pr -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1658. semantic-overlap / host-keyword-overlap
+### 1644. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.py -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.py -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1659. semantic-overlap / host-keyword-overlap
+### 1645. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.qa -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.qa -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1660. semantic-overlap / host-keyword-overlap
+### 1646. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.sa -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.sa -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1661. semantic-overlap / host-keyword-overlap
+### 1647. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.sb -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.sb -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1662. semantic-overlap / host-keyword-overlap
+### 1648. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.sg -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.sg -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1663. semantic-overlap / host-keyword-overlap
+### 1649. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.sl -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.sl -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1664. semantic-overlap / host-keyword-overlap
+### 1650. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.sv -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.sv -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1665. semantic-overlap / host-keyword-overlap
+### 1651. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.tj -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.tj -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1666. semantic-overlap / host-keyword-overlap
+### 1652. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.tr -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.tr -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1667. semantic-overlap / host-keyword-overlap
+### 1653. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.tw -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.tw -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1668. semantic-overlap / host-keyword-overlap
+### 1654. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.ua -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.ua -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1669. semantic-overlap / host-keyword-overlap
+### 1655. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.uy -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.uy -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1670. semantic-overlap / host-keyword-overlap
+### 1656. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.vc -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.vc -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1671. semantic-overlap / host-keyword-overlap
+### 1657. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.com.vn -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.com.vn -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1672. semantic-overlap / host-keyword-overlap
+### 1658. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.cv -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.cv -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1673. semantic-overlap / host-keyword-overlap
+### 1659. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.cz -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.cz -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1674. semantic-overlap / host-keyword-overlap
+### 1660. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.de -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.de -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1675. semantic-overlap / host-keyword-overlap
+### 1661. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.dev -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.dev -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1676. semantic-overlap / host-keyword-overlap
+### 1662. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.dj -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.dj -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1677. semantic-overlap / host-keyword-overlap
+### 1663. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.dk -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.dk -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1678. semantic-overlap / host-keyword-overlap
+### 1664. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.dm -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.dm -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1679. semantic-overlap / host-keyword-overlap
+### 1665. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.dz -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.dz -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1680. semantic-overlap / host-keyword-overlap
+### 1666. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.ee -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.ee -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1681. semantic-overlap / host-keyword-overlap
+### 1667. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.es -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.es -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1682. semantic-overlap / host-keyword-overlap
+### 1668. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.fi -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.fi -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1683. semantic-overlap / host-keyword-overlap
+### 1669. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.fm -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.fm -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1684. semantic-overlap / host-keyword-overlap
+### 1670. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.fr -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.fr -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1685. semantic-overlap / host-keyword-overlap
+### 1671. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.ga -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.ga -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1686. semantic-overlap / host-keyword-overlap
+### 1672. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.ge -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.ge -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1687. semantic-overlap / host-keyword-overlap
+### 1673. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.gg -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.gg -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1688. semantic-overlap / host-keyword-overlap
+### 1674. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.gl -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.gl -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1689. semantic-overlap / host-keyword-overlap
+### 1675. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.gm -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.gm -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1690. semantic-overlap / host-keyword-overlap
+### 1676. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.gr -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.gr -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1691. semantic-overlap / host-keyword-overlap
+### 1677. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.gy -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.gy -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1692. semantic-overlap / host-keyword-overlap
+### 1678. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.hn -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.hn -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1693. semantic-overlap / host-keyword-overlap
+### 1679. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.hr -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.hr -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1694. semantic-overlap / host-keyword-overlap
+### 1680. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.ht -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.ht -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1695. semantic-overlap / host-keyword-overlap
+### 1681. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.hu -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.hu -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1696. semantic-overlap / host-keyword-overlap
+### 1682. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.ie -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.ie -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1697. semantic-overlap / host-keyword-overlap
+### 1683. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.im -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.im -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1698. semantic-overlap / host-keyword-overlap
+### 1684. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.iq -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.iq -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1699. semantic-overlap / host-keyword-overlap
+### 1685. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.is -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.is -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1700. semantic-overlap / host-keyword-overlap
+### 1686. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.it -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.it -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1701. semantic-overlap / host-keyword-overlap
+### 1687. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.je -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.je -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1702. semantic-overlap / host-keyword-overlap
+### 1688. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.jo -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.jo -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1703. semantic-overlap / host-keyword-overlap
+### 1689. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.kg -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.kg -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1704. semantic-overlap / host-keyword-overlap
+### 1690. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.ki -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.ki -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1705. semantic-overlap / host-keyword-overlap
+### 1691. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.kz -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.kz -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1706. semantic-overlap / host-keyword-overlap
+### 1692. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.la -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.la -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1707. semantic-overlap / host-keyword-overlap
+### 1693. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.li -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.li -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1708. semantic-overlap / host-keyword-overlap
+### 1694. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.lk -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.lk -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1709. semantic-overlap / host-keyword-overlap
+### 1695. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.lt -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.lt -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1710. semantic-overlap / host-keyword-overlap
+### 1696. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.lu -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.lu -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1711. semantic-overlap / host-keyword-overlap
+### 1697. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.lv -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.lv -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1712. semantic-overlap / host-keyword-overlap
+### 1698. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.md -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.md -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1713. semantic-overlap / host-keyword-overlap
+### 1699. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.me -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.me -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1714. semantic-overlap / host-keyword-overlap
+### 1700. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.mg -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.mg -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1715. semantic-overlap / host-keyword-overlap
+### 1701. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.mk -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.mk -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1716. semantic-overlap / host-keyword-overlap
+### 1702. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.ml -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.ml -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1717. semantic-overlap / host-keyword-overlap
+### 1703. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.mn -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.mn -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1718. semantic-overlap / host-keyword-overlap
+### 1704. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.ms -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.ms -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1719. semantic-overlap / host-keyword-overlap
+### 1705. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.mu -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.mu -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1720. semantic-overlap / host-keyword-overlap
+### 1706. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.mv -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.mv -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1721. semantic-overlap / host-keyword-overlap
+### 1707. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.mw -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.mw -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1722. semantic-overlap / host-keyword-overlap
+### 1708. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.ne -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.ne -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1723. semantic-overlap / host-keyword-overlap
+### 1709. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.net -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.net -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1724. semantic-overlap / host-keyword-overlap
+### 1710. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.nl -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.nl -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1725. semantic-overlap / host-keyword-overlap
+### 1711. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.no -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.no -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1726. semantic-overlap / host-keyword-overlap
+### 1712. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.nr -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.nr -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1727. semantic-overlap / host-keyword-overlap
+### 1713. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.nu -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.nu -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1728. semantic-overlap / host-keyword-overlap
+### 1714. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.org -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.org -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1729. semantic-overlap / host-keyword-overlap
+### 1715. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.pl -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.pl -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1730. semantic-overlap / host-keyword-overlap
+### 1716. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.pn -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.pn -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1731. semantic-overlap / host-keyword-overlap
+### 1717. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.ps -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.ps -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1732. semantic-overlap / host-keyword-overlap
+### 1718. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.pt -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.pt -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1733. semantic-overlap / host-keyword-overlap
+### 1719. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.ro -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.ro -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1734. semantic-overlap / host-keyword-overlap
+### 1720. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.rs -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.rs -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1735. semantic-overlap / host-keyword-overlap
+### 1721. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.ru -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.ru -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1736. semantic-overlap / host-keyword-overlap
+### 1722. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.rw -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.rw -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1737. semantic-overlap / host-keyword-overlap
+### 1723. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.sc -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.sc -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1738. semantic-overlap / host-keyword-overlap
+### 1724. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.se -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.se -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1739. semantic-overlap / host-keyword-overlap
+### 1725. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.sh -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.sh -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1740. semantic-overlap / host-keyword-overlap
+### 1726. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.si -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.si -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1741. semantic-overlap / host-keyword-overlap
+### 1727. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.sk -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.sk -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1742. semantic-overlap / host-keyword-overlap
+### 1728. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.sm -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.sm -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1743. semantic-overlap / host-keyword-overlap
+### 1729. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.sn -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.sn -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1744. semantic-overlap / host-keyword-overlap
+### 1730. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.so -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.so -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1745. semantic-overlap / host-keyword-overlap
+### 1731. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.sr -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.sr -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1746. semantic-overlap / host-keyword-overlap
+### 1732. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.st -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.st -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1747. semantic-overlap / host-keyword-overlap
+### 1733. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.td -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.td -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1748. semantic-overlap / host-keyword-overlap
+### 1734. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.tg -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.tg -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1749. semantic-overlap / host-keyword-overlap
+### 1735. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.tl -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.tl -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1750. semantic-overlap / host-keyword-overlap
+### 1736. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.tm -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.tm -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1751. semantic-overlap / host-keyword-overlap
+### 1737. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.tn -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.tn -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1752. semantic-overlap / host-keyword-overlap
+### 1738. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.to -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.to -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1753. semantic-overlap / host-keyword-overlap
+### 1739. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.tt -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.tt -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1754. semantic-overlap / host-keyword-overlap
+### 1740. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.ventures -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.ventures -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1755. semantic-overlap / host-keyword-overlap
+### 1741. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.vg -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.vg -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1756. semantic-overlap / host-keyword-overlap
+### 1742. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.vu -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.vu -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1757. semantic-overlap / host-keyword-overlap
+### 1743. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.ws -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.ws -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1758. semantic-overlap / host-keyword-overlap
+### 1744. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleacquisitionmigration.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleacquisitionmigration.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1759. semantic-overlap / host-keyword-overlap
+### 1745. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleadapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleadapis.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1760. semantic-overlap / host-keyword-overlap
+### 1746. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleadservices-cn.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleadservices-cn.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1761. semantic-overlap / host-keyword-overlap
+### 1747. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleadservices.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleadservices.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1762. semantic-overlap / host-keyword-overlap
+### 1748. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleanalytics.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleanalytics.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1763. semantic-overlap / host-keyword-overlap
+### 1749. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleapis-cn.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleapis-cn.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1764. semantic-overlap / host-keyword-overlap
+### 1750. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleapis.cn -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleapis.cn -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1765. semantic-overlap / host-keyword-overlap
+### 1751. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleapis.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1766. semantic-overlap / host-keyword-overlap
+### 1752. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleapps-cn.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleapps-cn.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1767. semantic-overlap / host-keyword-overlap
+### 1753. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleapps.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleapps.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1768. semantic-overlap / host-keyword-overlap
+### 1754. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlearth.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlearth.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1769. semantic-overlap / host-keyword-overlap
+### 1755. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleblog.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleblog.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1770. semantic-overlap / host-keyword-overlap
+### 1756. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlebot.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlebot.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1771. semantic-overlap / host-keyword-overlap
+### 1757. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlecapital.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlecapital.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1772. semantic-overlap / host-keyword-overlap
+### 1758. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlecert.net -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlecert.net -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1773. semantic-overlap / host-keyword-overlap
+### 1759. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlecnapps.cn -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlecnapps.cn -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1774. semantic-overlap / host-keyword-overlap
+### 1760. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlecode.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlecode.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1775. semantic-overlap / host-keyword-overlap
+### 1761. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlecommerce.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlecommerce.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1776. semantic-overlap / host-keyword-overlap
+### 1762. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlecompare.co.uk -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlecompare.co.uk -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1777. semantic-overlap / host-keyword-overlap
+### 1763. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googledanmark.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googledanmark.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1778. semantic-overlap / host-keyword-overlap
+### 1764. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googledomains.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googledomains.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1779. semantic-overlap / host-keyword-overlap
+### 1765. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlee.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlee.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1780. semantic-overlap / host-keyword-overlap
+### 1766. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleearth.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleearth.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1781. semantic-overlap / host-keyword-overlap
+### 1767. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlefiber.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlefiber.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1782. semantic-overlap / host-keyword-overlap
+### 1768. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlefiber.net -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlefiber.net -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1783. semantic-overlap / host-keyword-overlap
+### 1769. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlefinland.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlefinland.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1784. semantic-overlap / host-keyword-overlap
+### 1770. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleflights-cn.net -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleflights-cn.net -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1785. semantic-overlap / host-keyword-overlap
+### 1771. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlemail.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlemail.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1786. semantic-overlap / host-keyword-overlap
+### 1772. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlemaps.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlemaps.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1787. semantic-overlap / host-keyword-overlap
+### 1773. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlemashups.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlemashups.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1788. semantic-overlap / host-keyword-overlap
+### 1774. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleoptimize-cn.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleoptimize-cn.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1789. semantic-overlap / host-keyword-overlap
+### 1775. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleoptimize.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleoptimize.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1790. semantic-overlap / host-keyword-overlap
+### 1776. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlepagecreator.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlepagecreator.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1791. semantic-overlap / host-keyword-overlap
+### 1777. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlephotos.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlephotos.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1792. semantic-overlap / host-keyword-overlap
+### 1778. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleplay.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleplay.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1793. semantic-overlap / host-keyword-overlap
+### 1779. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleplus.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleplus.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1794. semantic-overlap / host-keyword-overlap
+### 1780. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlescholar.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlescholar.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1795. semantic-overlap / host-keyword-overlap
+### 1781. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlesource.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlesource.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1796. semantic-overlap / host-keyword-overlap
+### 1782. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlestore.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlestore.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1797. semantic-overlap / host-keyword-overlap
+### 1783. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlesverige.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlesverige.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1798. semantic-overlap / host-keyword-overlap
+### 1784. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlesyndication-cn.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlesyndication-cn.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1799. semantic-overlap / host-keyword-overlap
+### 1785. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlesyndication.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlesyndication.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1800. semantic-overlap / host-keyword-overlap
+### 1786. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googletagmanager-cn.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googletagmanager-cn.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1801. semantic-overlap / host-keyword-overlap
+### 1787. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googletagmanager.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googletagmanager.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1802. semantic-overlap / host-keyword-overlap
+### 1788. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googletagservices-cn.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googletagservices-cn.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1803. semantic-overlap / host-keyword-overlap
+### 1789. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googletagservices.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googletagservices.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1804. semantic-overlap / host-keyword-overlap
+### 1790. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googletraveladservices-cn.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googletraveladservices-cn.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1805. semantic-overlap / host-keyword-overlap
+### 1791. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googletraveladservices.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googletraveladservices.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1806. semantic-overlap / host-keyword-overlap
+### 1792. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlevads-cn.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlevads-cn.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1807. semantic-overlap / host-keyword-overlap
+### 1793. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleventures.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleventures.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1808. semantic-overlap / host-keyword-overlap
+### 1794. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,igoogle.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,igoogle.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1809. semantic-overlap / host-keyword-overlap
+### 1795. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,qpx.googleflights.net -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,qpx.googleflights.net -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1810. semantic-overlap / host-keyword-overlap
+### 1796. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,registry.google -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,registry.google -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1811. semantic-overlap / host-keyword-overlap
+### 1797. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,thegooglestore.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,thegooglestore.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1812. semantic-overlap / host-keyword-overlap
+### 1798. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,thinkwithgoogle.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,thinkwithgoogle.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1813. semantic-overlap / host-keyword-overlap
+### 1799. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,withgoogle.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,withgoogle.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1814. semantic-overlap / host-keyword-overlap
+### 1800. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googledrive.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googledrive.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1815. semantic-overlap / host-keyword-overlap
+### 1801. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleusercontent.com -> 谷歌服务 (blackmatrix-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleusercontent.com -> 谷歌服务 (blackmatrix-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1816. semantic-overlap / host-keyword-overlap
+### 1802. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,earth-pa.clients6.google.com -> 谷歌服务 (blackmatrix-google-earth)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,earth-pa.clients6.google.com -> 谷歌服务 (blackmatrix-google-earth)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1817. semantic-overlap / host-keyword-overlap
+### 1803. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,earth.google.com -> 谷歌服务 (blackmatrix-google-earth)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,earth.google.com -> 谷歌服务 (blackmatrix-google-earth)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1818. semantic-overlap / host-keyword-overlap
+### 1804. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,kh.google.com -> 谷歌服务 (blackmatrix-google-earth)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,kh.google.com -> 谷歌服务 (blackmatrix-google-earth)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1819. semantic-overlap / host-keyword-overlap
+### 1805. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,khm.google.com -> 谷歌服务 (blackmatrix-google-earth)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,khm.google.com -> 谷歌服务 (blackmatrix-google-earth)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1820. semantic-overlap / host-keyword-overlap
+### 1806. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,khm.googleapis.com -> 谷歌服务 (blackmatrix-google-earth)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,khm.googleapis.com -> 谷歌服务 (blackmatrix-google-earth)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1821. semantic-overlap / host-keyword-overlap
+### 1807. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,khm0.google.com -> 谷歌服务 (blackmatrix-google-earth)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,khm0.google.com -> 谷歌服务 (blackmatrix-google-earth)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1822. semantic-overlap / host-keyword-overlap
+### 1808. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,khm0.googleapis.com -> 谷歌服务 (blackmatrix-google-earth)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,khm0.googleapis.com -> 谷歌服务 (blackmatrix-google-earth)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1823. semantic-overlap / host-keyword-overlap
+### 1809. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,khm1.google.com -> 谷歌服务 (blackmatrix-google-earth)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,khm1.google.com -> 谷歌服务 (blackmatrix-google-earth)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1824. semantic-overlap / host-keyword-overlap
+### 1810. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,khm1.googleapis.com -> 谷歌服务 (blackmatrix-google-earth)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,khm1.googleapis.com -> 谷歌服务 (blackmatrix-google-earth)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1825. semantic-overlap / host-keyword-overlap
+### 1811. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,khm2.google.com -> 谷歌服务 (blackmatrix-google-earth)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,khm2.google.com -> 谷歌服务 (blackmatrix-google-earth)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1826. semantic-overlap / host-keyword-overlap
+### 1812. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,khm2.googleapis.com -> 谷歌服务 (blackmatrix-google-earth)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,khm2.googleapis.com -> 谷歌服务 (blackmatrix-google-earth)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1827. semantic-overlap / host-keyword-overlap
+### 1813. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,khm3.google.com -> 谷歌服务 (blackmatrix-google-earth)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,khm3.google.com -> 谷歌服务 (blackmatrix-google-earth)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1828. semantic-overlap / host-keyword-overlap
+### 1814. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,khm3.googleapis.com -> 谷歌服务 (blackmatrix-google-earth)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,khm3.googleapis.com -> 谷歌服务 (blackmatrix-google-earth)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1829. semantic-overlap / host-keyword-overlap
+### 1815. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,khmdb.google.com -> 谷歌服务 (blackmatrix-google-earth)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,khmdb.google.com -> 谷歌服务 (blackmatrix-google-earth)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1830. semantic-overlap / host-keyword-overlap
+### 1816. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,khmdb.googleapis.com -> 谷歌服务 (blackmatrix-google-earth)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,khmdb.googleapis.com -> 谷歌服务 (blackmatrix-google-earth)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1831. semantic-overlap / host-keyword-overlap
+### 1817. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,mw1.google.com -> 谷歌服务 (blackmatrix-google-earth)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mw1.google.com -> 谷歌服务 (blackmatrix-google-earth)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1832. semantic-overlap / host-keyword-overlap
+### 1818. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,www.googleapis.com -> 谷歌服务 (custom-google)`
 - decision: `ordered-overlap` -> `HOST,www.googleapis.com -> 谷歌服务 (custom-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1833. semantic-overlap / host-keyword-overlap
+### 1819. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,docs.google.com -> 谷歌服务 (custom-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,docs.google.com -> 谷歌服务 (custom-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1834. semantic-overlap / host-keyword-overlap
+### 1820. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,drive.google.com -> 谷歌服务 (custom-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,drive.google.com -> 谷歌服务 (custom-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1835. semantic-overlap / host-keyword-overlap
+### 1821. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,google-ohttp-relay-safebrowsing.fastly-edge.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,google-ohttp-relay-safebrowsing.fastly-edge.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1836. semantic-overlap / host-keyword-overlap
+### 1822. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,firebasedynamiclinks-ipv4.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,firebasedynamiclinks-ipv4.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1837. semantic-overlap / host-keyword-overlap
+### 1823. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,firebasedynamiclinks-ipv6.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,firebasedynamiclinks-ipv6.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1838. semantic-overlap / host-keyword-overlap
+### 1824. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,firebaseperusertopics-pa.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,firebaseperusertopics-pa.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1839. semantic-overlap / host-keyword-overlap
+### 1825. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,firebaseappdistribution.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,firebaseappdistribution.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1840. semantic-overlap / host-keyword-overlap
+### 1826. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,firebaseinappmessaging.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,firebaseinappmessaging.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1841. semantic-overlap / host-keyword-overlap
+### 1827. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,crashlyticsreports-pa.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,crashlyticsreports-pa.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1842. semantic-overlap / host-keyword-overlap
+### 1828. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,firebaseinstallations.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,firebaseinstallations.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1843. semantic-overlap / host-keyword-overlap
+### 1829. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,performanceparameters.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,performanceparameters.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1844. semantic-overlap / host-keyword-overlap
+### 1830. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,redirector.c.bigcache.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,redirector.c.bigcache.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1845. semantic-overlap / host-keyword-overlap
+### 1831. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,firebasedynamiclinks.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,firebasedynamiclinks.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1846. semantic-overlap / host-keyword-overlap
+### 1832. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,firebaseremoteconfig.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,firebaseremoteconfig.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1847. semantic-overlap / host-keyword-overlap
+### 1833. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,firebaseapptesters.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,firebaseapptesters.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1848. semantic-overlap / host-keyword-overlap
+### 1834. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,firebaselogging-pa.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,firebaselogging-pa.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1849. semantic-overlap / host-keyword-overlap
+### 1835. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,ssl-google-analytics.l.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,ssl-google-analytics.l.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1850. semantic-overlap / host-keyword-overlap
+### 1836. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,www-google-analytics.l.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,www-google-analytics.l.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1851. semantic-overlap / host-keyword-overlap
+### 1837. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,www-googletagmanager.l.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,www-googletagmanager.l.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1852. semantic-overlap / host-keyword-overlap
+### 1838. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,cache-management-prod.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,cache-management-prod.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1853. semantic-overlap / host-keyword-overlap
+### 1839. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,pagead-googlehosted.l.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,pagead-googlehosted.l.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1854. semantic-overlap / host-keyword-overlap
+### 1840. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,firebaseappcheck.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,firebaseappcheck.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1855. semantic-overlap / host-keyword-overlap
+### 1841. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,preprod-publicca.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,preprod-publicca.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1856. semantic-overlap / host-keyword-overlap
+### 1842. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,download.tensorflow.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,download.tensorflow.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1857. semantic-overlap / host-keyword-overlap
+### 1843. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,firebaselogging.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,firebaselogging.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1858. semantic-overlap / host-keyword-overlap
+### 1844. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,safebrowsing-cache.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,safebrowsing-cache.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1859. semantic-overlap / host-keyword-overlap
+### 1845. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.googleusercontent.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.googleusercontent.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1860. semantic-overlap / host-keyword-overlap
+### 1846. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,c.android.clients.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,c.android.clients.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1861. semantic-overlap / host-keyword-overlap
+### 1847. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,redirector.c.chat.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,redirector.c.chat.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1862. semantic-overlap / host-keyword-overlap
+### 1848. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,redirector.c.mail.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,redirector.c.mail.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1863. semantic-overlap / host-keyword-overlap
+### 1849. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,redirector.c.pack.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,redirector.c.pack.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1864. semantic-overlap / host-keyword-overlap
+### 1850. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,redirector.c.play.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,redirector.c.play.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1865. semantic-overlap / host-keyword-overlap
+### 1851. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,clickserver.googleads.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,clickserver.googleads.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1866. semantic-overlap / host-keyword-overlap
+### 1852. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,gstaticadssl.l.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,gstaticadssl.l.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1867. semantic-overlap / host-keyword-overlap
+### 1853. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,android.googlesource.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,android.googlesource.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1868. semantic-overlap / host-keyword-overlap
+### 1854. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,dg-meta.video.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,dg-meta.video.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1869. semantic-overlap / host-keyword-overlap
+### 1855. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,download.mlcc.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,download.mlcc.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1870. semantic-overlap / host-keyword-overlap
+### 1856. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,fontfiles.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,fontfiles.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1871. semantic-overlap / host-keyword-overlap
+### 1857. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,googlesyndication-cn.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,googlesyndication-cn.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1872. semantic-overlap / host-keyword-overlap
+### 1858. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,googletagservices-cn.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,googletagservices-cn.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1873. semantic-overlap / host-keyword-overlap
+### 1859. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,mtalk-staging.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,mtalk-staging.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1874. semantic-overlap / host-keyword-overlap
+### 1860. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,translate.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,translate.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1875. semantic-overlap / host-keyword-overlap
+### 1861. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,avail.googleflights.net -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,avail.googleflights.net -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1876. semantic-overlap / host-keyword-overlap
+### 1862. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,firebase.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,firebase.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1877. semantic-overlap / host-keyword-overlap
+### 1863. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,google-analytics-cn.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,google-analytics-cn.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1878. semantic-overlap / host-keyword-overlap
+### 1864. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,googleadservices-cn.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,googleadservices-cn.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1879. semantic-overlap / host-keyword-overlap
+### 1865. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,googletagmanager-cn.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,googletagmanager-cn.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1880. semantic-overlap / host-keyword-overlap
+### 1866. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,publicca.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,publicca.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1881. semantic-overlap / host-keyword-overlap
+### 1867. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,cache.pack.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,cache.pack.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1882. semantic-overlap / host-keyword-overlap
+### 1868. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,googleoptimize-cn.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,googleoptimize-cn.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1883. semantic-overlap / host-keyword-overlap
+### 1869. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,googlesyndication.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,googlesyndication.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1884. semantic-overlap / host-keyword-overlap
+### 1870. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,googletagservices.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,googletagservices.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1885. semantic-overlap / host-keyword-overlap
+### 1871. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,imasdk.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,imasdk.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1886. semantic-overlap / host-keyword-overlap
+### 1872. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,pki-goog.l.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,pki-goog.l.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1887. semantic-overlap / host-keyword-overlap
+### 1873. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,qpx.googleflights.net -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,qpx.googleflights.net -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1888. semantic-overlap / host-keyword-overlap
+### 1874. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.ar -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.ar -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1889. semantic-overlap / host-keyword-overlap
+### 1875. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.au -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.au -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1890. semantic-overlap / host-keyword-overlap
+### 1876. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.bo -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.bo -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1891. semantic-overlap / host-keyword-overlap
+### 1877. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.br -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.br -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1892. semantic-overlap / host-keyword-overlap
+### 1878. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.co -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.co -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1893. semantic-overlap / host-keyword-overlap
+### 1879. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.cu -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.cu -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1894. semantic-overlap / host-keyword-overlap
+### 1880. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.do -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.do -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1895. semantic-overlap / host-keyword-overlap
+### 1881. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.ec -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.ec -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1896. semantic-overlap / host-keyword-overlap
+### 1882. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.eg -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.eg -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1897. semantic-overlap / host-keyword-overlap
+### 1883. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.gt -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.gt -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1898. semantic-overlap / host-keyword-overlap
+### 1884. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.hk -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.hk -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1899. semantic-overlap / host-keyword-overlap
+### 1885. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.ly -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.ly -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1900. semantic-overlap / host-keyword-overlap
+### 1886. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.mx -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.mx -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1901. semantic-overlap / host-keyword-overlap
+### 1887. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.my -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.my -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1902. semantic-overlap / host-keyword-overlap
+### 1888. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.ni -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.ni -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1903. semantic-overlap / host-keyword-overlap
+### 1889. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.pa -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.pa -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1904. semantic-overlap / host-keyword-overlap
+### 1890. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.pe -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.pe -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1905. semantic-overlap / host-keyword-overlap
+### 1891. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.ph -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.ph -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1906. semantic-overlap / host-keyword-overlap
+### 1892. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.pk -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.pk -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1907. semantic-overlap / host-keyword-overlap
+### 1893. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.pr -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.pr -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1908. semantic-overlap / host-keyword-overlap
+### 1894. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.py -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.py -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1909. semantic-overlap / host-keyword-overlap
+### 1895. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.sg -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.sg -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1910. semantic-overlap / host-keyword-overlap
+### 1896. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.sv -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.sv -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1911. semantic-overlap / host-keyword-overlap
+### 1897. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.tr -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.tr -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1912. semantic-overlap / host-keyword-overlap
+### 1898. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.tw -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.tw -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1913. semantic-overlap / host-keyword-overlap
+### 1899. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.ua -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.ua -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1914. semantic-overlap / host-keyword-overlap
+### 1900. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.uy -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.uy -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1915. semantic-overlap / host-keyword-overlap
+### 1901. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com.vn -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com.vn -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1916. semantic-overlap / host-keyword-overlap
+### 1902. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,adservice.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,adservice.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1917. semantic-overlap / host-keyword-overlap
+### 1903. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,analytics.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,analytics.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1918. semantic-overlap / host-keyword-overlap
+### 1904. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,fonts.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,fonts.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1919. semantic-overlap / host-keyword-overlap
+### 1905. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,google-analytics.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,google-analytics.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1920. semantic-overlap / host-keyword-overlap
+### 1906. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,googleadservices.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,googleadservices.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1921. semantic-overlap / host-keyword-overlap
+### 1907. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,googleflights-cn.net -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,googleflights-cn.net -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1922. semantic-overlap / host-keyword-overlap
+### 1908. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,googletagmanager.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,googletagmanager.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1923. semantic-overlap / host-keyword-overlap
+### 1909. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,mtalk-dev.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,mtalk-dev.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1924. semantic-overlap / host-keyword-overlap
+### 1910. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.co.cr -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.co.cr -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1925. semantic-overlap / host-keyword-overlap
+### 1911. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.co.id -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.co.id -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1926. semantic-overlap / host-keyword-overlap
+### 1912. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.co.il -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.co.il -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1927. semantic-overlap / host-keyword-overlap
+### 1913. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.co.in -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.co.in -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1928. semantic-overlap / host-keyword-overlap
+### 1914. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.co.jp -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.co.jp -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1929. semantic-overlap / host-keyword-overlap
+### 1915. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.co.kr -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.co.kr -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1930. semantic-overlap / host-keyword-overlap
+### 1916. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.co.nz -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.co.nz -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1931. semantic-overlap / host-keyword-overlap
+### 1917. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.co.th -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.co.th -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1932. semantic-overlap / host-keyword-overlap
+### 1918. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.co.uk -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.co.uk -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1933. semantic-overlap / host-keyword-overlap
+### 1919. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.co.ve -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.co.ve -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1934. semantic-overlap / host-keyword-overlap
+### 1920. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.co.za -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.co.za -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1935. semantic-overlap / host-keyword-overlap
+### 1921. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.l.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.l.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1936. semantic-overlap / host-keyword-overlap
+### 1922. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,clients1.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,clients1.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1937. semantic-overlap / host-keyword-overlap
+### 1923. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,googleanalytics.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,googleanalytics.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1938. semantic-overlap / host-keyword-overlap
+### 1924. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,wear.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,wear.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1939. semantic-overlap / host-keyword-overlap
+### 1925. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,googleoptimize.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,googleoptimize.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1940. semantic-overlap / host-keyword-overlap
+### 1926. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.cat -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.cat -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1941. semantic-overlap / host-keyword-overlap
+### 1927. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1942. semantic-overlap / host-keyword-overlap
+### 1928. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,tac.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,tac.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1943. semantic-overlap / host-keyword-overlap
+### 1929. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,googleapis-cn.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,googleapis-cn.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1944. semantic-overlap / host-keyword-overlap
+### 1930. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,googleapps-cn.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,googleapps-cn.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1945. semantic-overlap / host-keyword-overlap
+### 1931. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,googlevads-cn.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,googlevads-cn.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1946. semantic-overlap / host-keyword-overlap
+### 1932. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,mtalk4.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,mtalk4.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1947. semantic-overlap / host-keyword-overlap
+### 1933. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.ae -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.ae -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1948. semantic-overlap / host-keyword-overlap
+### 1934. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.at -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.at -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1949. semantic-overlap / host-keyword-overlap
+### 1935. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.be -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.be -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1950. semantic-overlap / host-keyword-overlap
+### 1936. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.bg -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.bg -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1951. semantic-overlap / host-keyword-overlap
+### 1937. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.ca -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.ca -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1952. semantic-overlap / host-keyword-overlap
+### 1938. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.ch -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.ch -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1953. semantic-overlap / host-keyword-overlap
+### 1939. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.cl -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.cl -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1954. semantic-overlap / host-keyword-overlap
+### 1940. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.cn -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.cn -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1955. semantic-overlap / host-keyword-overlap
+### 1941. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.cz -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.cz -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1956. semantic-overlap / host-keyword-overlap
+### 1942. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.de -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.de -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1957. semantic-overlap / host-keyword-overlap
+### 1943. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.dk -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.dk -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1958. semantic-overlap / host-keyword-overlap
+### 1944. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.es -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.es -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1959. semantic-overlap / host-keyword-overlap
+### 1945. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.fi -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.fi -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1960. semantic-overlap / host-keyword-overlap
+### 1946. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.fr -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.fr -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1961. semantic-overlap / host-keyword-overlap
+### 1947. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.gr -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.gr -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1962. semantic-overlap / host-keyword-overlap
+### 1948. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.hn -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.hn -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1963. semantic-overlap / host-keyword-overlap
+### 1949. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.hr -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.hr -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1964. semantic-overlap / host-keyword-overlap
+### 1950. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.hu -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.hu -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1965. semantic-overlap / host-keyword-overlap
+### 1951. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.is -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.is -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1966. semantic-overlap / host-keyword-overlap
+### 1952. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.it -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.it -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1967. semantic-overlap / host-keyword-overlap
+### 1953. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.li -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.li -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1968. semantic-overlap / host-keyword-overlap
+### 1954. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.lt -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.lt -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1969. semantic-overlap / host-keyword-overlap
+### 1955. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.lu -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.lu -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1970. semantic-overlap / host-keyword-overlap
+### 1956. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.lv -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.lv -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1971. semantic-overlap / host-keyword-overlap
+### 1957. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.nl -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.nl -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1972. semantic-overlap / host-keyword-overlap
+### 1958. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.no -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.no -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1973. semantic-overlap / host-keyword-overlap
+### 1959. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.pl -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.pl -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1974. semantic-overlap / host-keyword-overlap
+### 1960. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.pt -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.pt -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1975. semantic-overlap / host-keyword-overlap
+### 1961. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.ro -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.ro -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1976. semantic-overlap / host-keyword-overlap
+### 1962. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.ru -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.ru -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1977. semantic-overlap / host-keyword-overlap
+### 1963. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.se -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.se -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1978. semantic-overlap / host-keyword-overlap
+### 1964. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.si -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.si -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1979. semantic-overlap / host-keyword-overlap
+### 1965. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,scholar.google.sk -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,scholar.google.sk -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1980. semantic-overlap / host-keyword-overlap
+### 1966. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,tools.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,tools.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1981. semantic-overlap / host-keyword-overlap
+### 1967. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,pki.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST,pki.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1982. semantic-overlap / host-keyword-overlap
+### 1968. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,c.android.clients.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,c.android.clients.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1983. semantic-overlap / host-keyword-overlap
+### 1969. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,redirector.c.chat.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,redirector.c.chat.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1984. semantic-overlap / host-keyword-overlap
+### 1970. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,redirector.c.mail.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,redirector.c.mail.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1985. semantic-overlap / host-keyword-overlap
+### 1971. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,redirector.c.pack.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,redirector.c.pack.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1986. semantic-overlap / host-keyword-overlap
+### 1972. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,redirector.c.play.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,redirector.c.play.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1987. semantic-overlap / host-keyword-overlap
+### 1973. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,ssl-google-analytics.l.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,ssl-google-analytics.l.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1988. semantic-overlap / host-keyword-overlap
+### 1974. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,www-google-analytics.l.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,www-google-analytics.l.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1989. semantic-overlap / host-keyword-overlap
+### 1975. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,www-googletagmanager.l.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,www-googletagmanager.l.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1990. semantic-overlap / host-keyword-overlap
+### 1976. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,pagead-googlehosted.l.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,pagead-googlehosted.l.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1991. semantic-overlap / host-keyword-overlap
+### 1977. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,download.tensorflow.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,download.tensorflow.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1992. semantic-overlap / host-keyword-overlap
+### 1978. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleadapis.l.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleadapis.l.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1993. semantic-overlap / host-keyword-overlap
+### 1979. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,gstaticadssl.l.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,gstaticadssl.l.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1994. semantic-overlap / host-keyword-overlap
+### 1980. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,dg-meta.video.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,dg-meta.video.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1995. semantic-overlap / host-keyword-overlap
+### 1981. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,download.mlcc.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,download.mlcc.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1996. semantic-overlap / host-keyword-overlap
+### 1982. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,partnerad.l.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,partnerad.l.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1997. semantic-overlap / host-keyword-overlap
+### 1983. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,cache.pack.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,cache.pack.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1998. semantic-overlap / host-keyword-overlap
+### 1984. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,pki-goog.l.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,pki-goog.l.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 1999. semantic-overlap / host-keyword-overlap
+### 1985. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.ar -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.ar -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2000. semantic-overlap / host-keyword-overlap
+### 1986. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.au -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.au -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2001. semantic-overlap / host-keyword-overlap
+### 1987. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.bo -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.bo -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2002. semantic-overlap / host-keyword-overlap
+### 1988. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.br -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.br -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2003. semantic-overlap / host-keyword-overlap
+### 1989. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.co -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.co -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2004. semantic-overlap / host-keyword-overlap
+### 1990. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.cu -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.cu -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2005. semantic-overlap / host-keyword-overlap
+### 1991. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.do -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.do -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2006. semantic-overlap / host-keyword-overlap
+### 1992. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.ec -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.ec -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2007. semantic-overlap / host-keyword-overlap
+### 1993. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.eg -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.eg -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2008. semantic-overlap / host-keyword-overlap
+### 1994. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.gt -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.gt -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2009. semantic-overlap / host-keyword-overlap
+### 1995. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.hk -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.hk -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2010. semantic-overlap / host-keyword-overlap
+### 1996. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.ly -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.ly -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2011. semantic-overlap / host-keyword-overlap
+### 1997. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.mx -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.mx -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2012. semantic-overlap / host-keyword-overlap
+### 1998. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.my -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.my -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2013. semantic-overlap / host-keyword-overlap
+### 1999. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.ni -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.ni -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2014. semantic-overlap / host-keyword-overlap
+### 2000. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.pa -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.pa -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2015. semantic-overlap / host-keyword-overlap
+### 2001. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.pe -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.pe -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2016. semantic-overlap / host-keyword-overlap
+### 2002. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.ph -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.ph -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2017. semantic-overlap / host-keyword-overlap
+### 2003. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.pk -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.pk -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2018. semantic-overlap / host-keyword-overlap
+### 2004. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.pr -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.pr -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2019. semantic-overlap / host-keyword-overlap
+### 2005. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.py -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.py -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2020. semantic-overlap / host-keyword-overlap
+### 2006. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.sg -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.sg -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2021. semantic-overlap / host-keyword-overlap
+### 2007. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.sv -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.sv -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2022. semantic-overlap / host-keyword-overlap
+### 2008. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.tr -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.tr -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2023. semantic-overlap / host-keyword-overlap
+### 2009. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.tw -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.tw -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2024. semantic-overlap / host-keyword-overlap
+### 2010. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.ua -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.ua -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2025. semantic-overlap / host-keyword-overlap
+### 2011. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.uy -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.uy -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2026. semantic-overlap / host-keyword-overlap
+### 2012. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com.vn -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com.vn -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2027. semantic-overlap / host-keyword-overlap
+### 2013. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.co.cr -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.co.cr -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2028. semantic-overlap / host-keyword-overlap
+### 2014. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.co.id -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.co.id -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2029. semantic-overlap / host-keyword-overlap
+### 2015. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.co.il -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.co.il -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2030. semantic-overlap / host-keyword-overlap
+### 2016. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.co.in -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.co.in -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2031. semantic-overlap / host-keyword-overlap
+### 2017. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.co.jp -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.co.jp -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2032. semantic-overlap / host-keyword-overlap
+### 2018. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.co.kr -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.co.kr -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2033. semantic-overlap / host-keyword-overlap
+### 2019. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.co.nz -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.co.nz -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2034. semantic-overlap / host-keyword-overlap
+### 2020. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.co.th -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.co.th -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2035. semantic-overlap / host-keyword-overlap
+### 2021. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.co.uk -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.co.uk -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2036. semantic-overlap / host-keyword-overlap
+### 2022. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.co.ve -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.co.ve -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2037. semantic-overlap / host-keyword-overlap
+### 2023. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.co.za -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.co.za -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2038. semantic-overlap / host-keyword-overlap
+### 2024. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.l.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.l.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2039. semantic-overlap / host-keyword-overlap
+### 2025. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,pagead.l.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,pagead.l.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2040. semantic-overlap / host-keyword-overlap
+### 2026. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,tools.l.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,tools.l.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2041. semantic-overlap / host-keyword-overlap
+### 2027. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,dl.l.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,dl.l.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2042. semantic-overlap / host-keyword-overlap
+### 2028. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,crashlyticsreports-pa.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,crashlyticsreports-pa.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2043. semantic-overlap / host-keyword-overlap
+### 2029. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,performanceparameters.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,performanceparameters.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2044. semantic-overlap / host-keyword-overlap
+### 2030. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,cache-management-prod.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,cache-management-prod.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2045. semantic-overlap / host-keyword-overlap
+### 2031. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,play-games.googleusercontent.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,play-games.googleusercontent.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2046. semantic-overlap / host-keyword-overlap
+### 2032. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,blogger.googleusercontent.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,blogger.googleusercontent.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2047. semantic-overlap / host-keyword-overlap
+### 2033. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,clientservices.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,clientservices.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2048. semantic-overlap / host-keyword-overlap
+### 2034. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,play-lh.googleusercontent.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,play-lh.googleusercontent.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2049. semantic-overlap / host-keyword-overlap
+### 2035. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,safebrowsing-cache.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,safebrowsing-cache.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2050. semantic-overlap / host-keyword-overlap
+### 2036. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,marketingplatform.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,marketingplatform.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2051. semantic-overlap / host-keyword-overlap
+### 2037. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,safebrowsing.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,safebrowsing.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2052. semantic-overlap / host-keyword-overlap
+### 2038. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,analytics-alv.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,analytics-alv.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2053. semantic-overlap / host-keyword-overlap
+### 2039. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,fontfiles.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,fontfiles.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2054. semantic-overlap / host-keyword-overlap
+### 2040. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,play-fe.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,play-fe.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2055. semantic-overlap / host-keyword-overlap
+### 2041. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,services.googleapis.cn -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,services.googleapis.cn -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2056. semantic-overlap / host-keyword-overlap
+### 2042. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,imasdk.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,imasdk.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2057. semantic-overlap / host-keyword-overlap
+### 2043. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,update.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,update.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2058. semantic-overlap / host-keyword-overlap
+### 2044. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,adservice.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,adservice.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2059. semantic-overlap / host-keyword-overlap
+### 2045. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,fonts.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,fonts.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2060. semantic-overlap / host-keyword-overlap
+### 2046. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,mobileads.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mobileads.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2061. semantic-overlap / host-keyword-overlap
+### 2047. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,firebase.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,firebase.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2062. semantic-overlap / host-keyword-overlap
+### 2048. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,mail-ads.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mail-ads.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2063. semantic-overlap / host-keyword-overlap
+### 2049. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,play.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,play.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2064. semantic-overlap / host-keyword-overlap
+### 2050. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,wear.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,wear.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2065. semantic-overlap / host-keyword-overlap
+### 2051. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,fcmatch.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,fcmatch.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2066. semantic-overlap / host-keyword-overlap
+### 2052. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.cat -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.cat -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2067. semantic-overlap / host-keyword-overlap
+### 2053. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2068. semantic-overlap / host-keyword-overlap
+### 2054. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,tac.googleapis.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,tac.googleapis.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2069. semantic-overlap / host-keyword-overlap
+### 2055. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.ae -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.ae -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2070. semantic-overlap / host-keyword-overlap
+### 2056. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.at -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.at -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2071. semantic-overlap / host-keyword-overlap
+### 2057. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.be -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.be -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2072. semantic-overlap / host-keyword-overlap
+### 2058. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.bg -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.bg -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2073. semantic-overlap / host-keyword-overlap
+### 2059. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.ca -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.ca -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2074. semantic-overlap / host-keyword-overlap
+### 2060. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.ch -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.ch -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2075. semantic-overlap / host-keyword-overlap
+### 2061. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.cl -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.cl -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2076. semantic-overlap / host-keyword-overlap
+### 2062. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.cn -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.cn -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2077. semantic-overlap / host-keyword-overlap
+### 2063. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.cz -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.cz -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2078. semantic-overlap / host-keyword-overlap
+### 2064. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.de -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.de -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2079. semantic-overlap / host-keyword-overlap
+### 2065. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.dk -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.dk -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2080. semantic-overlap / host-keyword-overlap
+### 2066. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.es -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.es -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2081. semantic-overlap / host-keyword-overlap
+### 2067. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.fi -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.fi -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2082. semantic-overlap / host-keyword-overlap
+### 2068. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.fr -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.fr -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2083. semantic-overlap / host-keyword-overlap
+### 2069. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.gr -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.gr -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2084. semantic-overlap / host-keyword-overlap
+### 2070. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.hn -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.hn -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2085. semantic-overlap / host-keyword-overlap
+### 2071. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.hr -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.hr -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2086. semantic-overlap / host-keyword-overlap
+### 2072. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.hu -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.hu -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2087. semantic-overlap / host-keyword-overlap
+### 2073. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.is -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.is -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2088. semantic-overlap / host-keyword-overlap
+### 2074. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.it -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.it -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2089. semantic-overlap / host-keyword-overlap
+### 2075. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.li -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.li -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2090. semantic-overlap / host-keyword-overlap
+### 2076. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.lt -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.lt -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2091. semantic-overlap / host-keyword-overlap
+### 2077. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.lu -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.lu -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2092. semantic-overlap / host-keyword-overlap
+### 2078. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.lv -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.lv -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2093. semantic-overlap / host-keyword-overlap
+### 2079. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.nl -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.nl -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2094. semantic-overlap / host-keyword-overlap
+### 2080. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.no -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.no -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2095. semantic-overlap / host-keyword-overlap
+### 2081. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.pl -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.pl -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2096. semantic-overlap / host-keyword-overlap
+### 2082. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.pt -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.pt -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2097. semantic-overlap / host-keyword-overlap
+### 2083. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.ro -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.ro -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2098. semantic-overlap / host-keyword-overlap
+### 2084. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.ru -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.ru -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2099. semantic-overlap / host-keyword-overlap
+### 2085. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.se -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.se -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2100. semantic-overlap / host-keyword-overlap
+### 2086. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.si -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.si -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2101. semantic-overlap / host-keyword-overlap
+### 2087. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,scholar.google.sk -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,scholar.google.sk -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2102. semantic-overlap / host-keyword-overlap
+### 2088. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,tools.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,tools.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2103. semantic-overlap / host-keyword-overlap
+### 2089. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,play.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,play.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2104. semantic-overlap / host-keyword-overlap
+### 2090. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,dl.google.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,dl.google.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2105. semantic-overlap / host-keyword-overlap
+### 2091. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,adtrafficquality.google -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,adtrafficquality.google -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2106. semantic-overlap / host-keyword-overlap
+### 2092. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google-access.net -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google-access.net -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2107. semantic-overlap / host-keyword-overlap
+### 2093. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleads-cn.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleads-cn.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2108. semantic-overlap / host-keyword-overlap
+### 2094. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googleads.com -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googleads.com -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2109. semantic-overlap / host-keyword-overlap
+### 2095. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlezip.net -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlezip.net -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2110. semantic-overlap / host-keyword-overlap
+### 2096. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,google.co -> 谷歌服务 (restore-published-google)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,google.co -> 谷歌服务 (restore-published-google)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## game-download ↔ microsoft
 
-### 2111. semantic-overlap / host-inside-host-suffix
+### 2097. semantic-overlap / host-inside-host-suffix
 - left: `HOST,assets1.xboxlive.com -> 游戏下载 (custom-game-download)`
 - right: `HOST-SUFFIX,xboxlive.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,assets1.xboxlive.com -> 游戏下载 (custom-game-download)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2112. semantic-overlap / host-inside-host-suffix
+### 2098. semantic-overlap / host-inside-host-suffix
 - left: `HOST,assets2.xboxlive.com -> 游戏下载 (custom-game-download)`
 - right: `HOST-SUFFIX,xboxlive.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,assets2.xboxlive.com -> 游戏下载 (custom-game-download)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2113. semantic-overlap / host-inside-host-suffix
+### 2099. semantic-overlap / host-inside-host-suffix
 - left: `HOST,assets1.xboxlive.cn -> 游戏下载 (custom-game-download)`
 - right: `HOST-SUFFIX,xboxlive.cn -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,assets1.xboxlive.cn -> 游戏下载 (custom-game-download)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2114. semantic-overlap / host-inside-host-suffix
+### 2100. semantic-overlap / host-inside-host-suffix
 - left: `HOST,assets2.xboxlive.cn -> 游戏下载 (custom-game-download)`
 - right: `HOST-SUFFIX,xboxlive.cn -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,assets2.xboxlive.cn -> 游戏下载 (custom-game-download)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2115. semantic-overlap / host-inside-host-suffix
+### 2101. semantic-overlap / host-inside-host-suffix
 - left: `HOST,d1.xboxlive.cn -> 游戏下载 (custom-game-download)`
 - right: `HOST-SUFFIX,xboxlive.cn -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,d1.xboxlive.cn -> 游戏下载 (custom-game-download)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2116. semantic-overlap / host-inside-host-suffix
+### 2102. semantic-overlap / host-inside-host-suffix
 - left: `HOST,d2.xboxlive.cn -> 游戏下载 (custom-game-download)`
 - right: `HOST-SUFFIX,xboxlive.cn -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,d2.xboxlive.cn -> 游戏下载 (custom-game-download)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2117. semantic-overlap / host-inside-host-suffix
+### 2103. semantic-overlap / host-inside-host-suffix
 - left: `HOST,xvcf1.xboxlive.com -> 游戏下载 (custom-game-download)`
 - right: `HOST-SUFFIX,xboxlive.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,xvcf1.xboxlive.com -> 游戏下载 (custom-game-download)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2118. semantic-overlap / host-inside-host-suffix
+### 2104. semantic-overlap / host-inside-host-suffix
 - left: `HOST,xvcf2.xboxlive.com -> 游戏下载 (custom-game-download)`
 - right: `HOST-SUFFIX,xboxlive.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,xvcf2.xboxlive.com -> 游戏下载 (custom-game-download)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2119. semantic-overlap / host-inside-host-suffix
+### 2105. semantic-overlap / host-inside-host-suffix
 - left: `HOST,download.xbox.com -> 游戏下载 (custom-game-download)`
 - right: `HOST-SUFFIX,xbox.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,download.xbox.com -> 游戏下载 (custom-game-download)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## game-download ↔ game-store
 
-### 2120. semantic-overlap / host-inside-host-suffix
+### 2106. semantic-overlap / host-inside-host-suffix
 - left: `HOST,client-update.steamstatic.com -> 游戏下载 (custom-game-download)`
 - right: `HOST-SUFFIX,steamstatic.com -> 游戏商店 (custom-game-store)`
 - decision: `ordered-overlap` -> `HOST,client-update.steamstatic.com -> 游戏下载 (custom-game-download)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2121. semantic-overlap / host-inside-host-suffix
+### 2107. semantic-overlap / host-inside-host-suffix
 - left: `HOST,client-update.fastly.steamstatic.com -> 游戏下载 (custom-game-download)`
 - right: `HOST-SUFFIX,steamstatic.com -> 游戏商店 (custom-game-store)`
 - decision: `ordered-overlap` -> `HOST,client-update.fastly.steamstatic.com -> 游戏下载 (custom-game-download)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2122. semantic-overlap / host-inside-host-suffix
+### 2108. semantic-overlap / host-inside-host-suffix
 - left: `HOST,client-update.akamai.steamstatic.com -> 游戏下载 (custom-game-download)`
 - right: `HOST-SUFFIX,steamstatic.com -> 游戏商店 (custom-game-store)`
 - decision: `ordered-overlap` -> `HOST,client-update.akamai.steamstatic.com -> 游戏下载 (custom-game-download)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
+## game-download ↔ china-services
+
+### 2109. semantic-overlap / host-inside-host-suffix
+- left: `HOST,p2pupdate.gamedl.qq.com -> 游戏下载 (custom-game-download)`
+- right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
+- decision: `ordered-overlap` -> `HOST,p2pupdate.gamedl.qq.com -> 游戏下载 (custom-game-download)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
+
+### 2110. semantic-overlap / host-inside-host-suffix
+- left: `HOST,p2pupgrade.gamedl.qq.com -> 游戏下载 (custom-game-download)`
+- right: `HOST-SUFFIX,qq.com -> direct (blackmatrix-china-services-tencent)`
+- decision: `ordered-overlap` -> `HOST,p2pupgrade.gamedl.qq.com -> 游戏下载 (custom-game-download)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
+
 ## game-download ↔ china-direct
 
-### 2123. exact-policy / same-rule-different-policy
+### 2111. exact-policy / same-rule-different-policy
 - left: `HOST,origin-a.akamaihd.net -> 游戏下载 (custom-game-download)`
 - right: `HOST,origin-a.akamaihd.net -> direct (blackmatrix-direct)`
 - decision: `prefer-category` -> `HOST,origin-a.akamaihd.net -> 游戏下载 (custom-game-download)` (The configured business-category priority applies to this exact conflict.)
 
 ## game-download ↔ proxy
 
-### 2124. exact-policy / same-rule-different-policy
+### 2112. exact-policy / same-rule-different-policy
 - left: `HOST,assets1.xboxlive.com -> 游戏下载 (custom-game-download)`
 - right: `HOST,assets1.xboxlive.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,assets1.xboxlive.com -> 游戏下载 (custom-game-download)` (An explicit value-category override applies to this exact conflict.)
 
-### 2125. exact-policy / same-rule-different-policy
+### 2113. exact-policy / same-rule-different-policy
 - left: `HOST,assets2.xboxlive.com -> 游戏下载 (custom-game-download)`
 - right: `HOST,assets2.xboxlive.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST,assets2.xboxlive.com -> 游戏下载 (custom-game-download)` (An explicit value-category override applies to this exact conflict.)
 
 ## microsoft-download ↔ microsoft
 
-### 2126. semantic-overlap / nested-host-suffix
+### 2114. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,dl.delivery.mp.microsoft.com -> 微软下载 (custom-microsoft-download)`
 - right: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,dl.delivery.mp.microsoft.com -> 微软下载 (custom-microsoft-download)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
-### 2127. semantic-overlap / host-keyword-overlap
+### 2115. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,dl.delivery.mp.microsoft.com -> 微软下载 (custom-microsoft-download)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,dl.delivery.mp.microsoft.com -> 微软下载 (custom-microsoft-download)` (Both rules are retained. An explicit value-category override provides the first-match order.)
 
 ## microsoft ↔ global-media
 
-### 2128. semantic-overlap / host-inside-host-suffix
+### 2116. semantic-overlap / host-inside-host-suffix
 - left: `HOST,tvbtracking.azurewebsites.net -> 国际媒体 (blackmatrix-global-media-tvb)`
 - right: `HOST-SUFFIX,azurewebsites.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,tvbtracking.azurewebsites.net -> 国际媒体 (blackmatrix-global-media-tvb)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## microsoft ↔ china-direct
 
-### 2129. semantic-overlap / host-inside-host-suffix
+### 2117. semantic-overlap / host-inside-host-suffix
 - left: `HOST,res-1.cdn.office.net -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,office.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,res-1.cdn.office.net -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2130. semantic-overlap / host-inside-host-suffix
+### 2118. semantic-overlap / host-inside-host-suffix
 - left: `HOST,res-2.cdn.office.net -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,office.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,res-2.cdn.office.net -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2131. semantic-overlap / host-inside-host-suffix
+### 2119. semantic-overlap / host-inside-host-suffix
 - left: `HOST,res-h3.public.cdn.office.net -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,office.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,res-h3.public.cdn.office.net -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2132. semantic-overlap / host-inside-host-suffix
+### 2120. semantic-overlap / host-inside-host-suffix
 - left: `HOST,res.cdn.office.net -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,office.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,res.cdn.office.net -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2133. semantic-overlap / nested-host-suffix
+### 2121. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,azuremigrate.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,azuremigrate.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2134. semantic-overlap / nested-host-suffix
+### 2122. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,azuremigratetest.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,azuremigratetest.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2135. semantic-overlap / nested-host-suffix
+### 2123. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,azurestackhub.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,azurestackhub.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2136. semantic-overlap / nested-host-suffix
+### 2124. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,azurestackhubuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,azurestackhubuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2137. semantic-overlap / nested-host-suffix
+### 2125. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,b.c2r.ts.cdn.office.net -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,office.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,b.c2r.ts.cdn.office.net -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2138. semantic-overlap / nested-host-suffix
+### 2126. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,cbdstest.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,cbdstest.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2139. semantic-overlap / nested-host-suffix
+### 2127. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,cn.windowssearch.com -> direct (custom-china-direct)`
 - right: `HOST-SUFFIX,windowssearch.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,cn.windowssearch.com -> direct (custom-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2140. semantic-overlap / nested-host-suffix
+### 2128. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,collaborate.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,collaborate.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2141. semantic-overlap / nested-host-suffix
+### 2129. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,collaborateppe.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,collaborateppe.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2142. semantic-overlap / nested-host-suffix
+### 2130. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,dreamspark.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,dreamspark.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2143. semantic-overlap / nested-host-suffix
+### 2131. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,dreamsparkuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,dreamsparkuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2144. semantic-overlap / nested-host-suffix
+### 2132. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,f.c2r.ts.cdn.office.net -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,office.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,f.c2r.ts.cdn.office.net -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2145. semantic-overlap / nested-host-suffix
+### 2133. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,itacademy.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,itacademy.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2146. semantic-overlap / nested-host-suffix
+### 2134. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,itacademyuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,itacademyuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2147. semantic-overlap / nested-host-suffix
+### 2135. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,lex.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,lex.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2148. semantic-overlap / nested-host-suffix
+### 2136. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,lexuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,lexuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2149. semantic-overlap / nested-host-suffix
+### 2137. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,mbs.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - right: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mbs.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2150. semantic-overlap / nested-host-suffix
+### 2138. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,mpnbenefits.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mpnbenefits.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2151. semantic-overlap / nested-host-suffix
+### 2139. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,mpnbenefitsrtl.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mpnbenefitsrtl.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2152. semantic-overlap / nested-host-suffix
+### 2140. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,mpnbenefitsrtluat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mpnbenefitsrtluat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2153. semantic-overlap / nested-host-suffix
+### 2141. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,msdn.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,msdn.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2154. semantic-overlap / nested-host-suffix
+### 2142. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,msdprod-ad.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,msdprod-ad.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2155. semantic-overlap / nested-host-suffix
+### 2143. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,msproduct.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,msproduct.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2156. semantic-overlap / nested-host-suffix
+### 2144. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,myvs.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,myvs.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2157. semantic-overlap / nested-host-suffix
+### 2145. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,oemsoc.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,oemsoc.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2158. semantic-overlap / nested-host-suffix
+### 2146. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,oemsocuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,oemsocuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2159. semantic-overlap / nested-host-suffix
+### 2147. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,officemkt.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,officemkt.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2160. semantic-overlap / nested-host-suffix
+### 2148. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,officemktuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,officemktuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2161. semantic-overlap / nested-host-suffix
+### 2149. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,osrelease.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,osrelease.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2162. semantic-overlap / nested-host-suffix
+### 2150. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,rsm.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,rsm.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2163. semantic-overlap / nested-host-suffix
+### 2151. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,sdx.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,sdx.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2164. semantic-overlap / nested-host-suffix
+### 2152. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,software.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,software.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2165. semantic-overlap / nested-host-suffix
+### 2153. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,storecorefulfillment.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,storecorefulfillment.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2166. semantic-overlap / nested-host-suffix
+### 2154. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,storeedge.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,storeedge.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2167. semantic-overlap / nested-host-suffix
+### 2155. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,surface.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,surface.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2168. semantic-overlap / nested-host-suffix
+### 2156. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,surface.downloads.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,surface.downloads.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2169. semantic-overlap / nested-host-suffix
+### 2157. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,vlportal.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,vlportal.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2170. semantic-overlap / nested-host-suffix
+### 2158. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,volic.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,volic.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2171. semantic-overlap / nested-host-suffix
+### 2159. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,vscode.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,vscode.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2172. semantic-overlap / nested-host-suffix
+### 2160. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,vz.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,vz.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2173. semantic-overlap / nested-host-suffix
+### 2161. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,windbg.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,windbg.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2174. semantic-overlap / host-keyword-overlap
+### 2162. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,azuremigrate.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,azuremigrate.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2175. semantic-overlap / host-keyword-overlap
+### 2163. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,azuremigratetest.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,azuremigratetest.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2176. semantic-overlap / host-keyword-overlap
+### 2164. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,azurestackhub.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,azurestackhub.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2177. semantic-overlap / host-keyword-overlap
+### 2165. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,azurestackhubuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,azurestackhubuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2178. semantic-overlap / host-keyword-overlap
+### 2166. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,cbdstest.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,cbdstest.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2179. semantic-overlap / host-keyword-overlap
+### 2167. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,collaborate.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,collaborate.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2180. semantic-overlap / host-keyword-overlap
+### 2168. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,collaborateppe.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,collaborateppe.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2181. semantic-overlap / host-keyword-overlap
+### 2169. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,dreamspark.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,dreamspark.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2182. semantic-overlap / host-keyword-overlap
+### 2170. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,dreamsparkuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,dreamsparkuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2183. semantic-overlap / host-keyword-overlap
+### 2171. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,itacademy.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,itacademy.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2184. semantic-overlap / host-keyword-overlap
+### 2172. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,itacademyuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,itacademyuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2185. semantic-overlap / host-keyword-overlap
+### 2173. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,lex.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,lex.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2186. semantic-overlap / host-keyword-overlap
+### 2174. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,lexuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,lexuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2187. semantic-overlap / host-keyword-overlap
+### 2175. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,mbs.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mbs.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2188. semantic-overlap / host-keyword-overlap
+### 2176. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,mpnbenefits.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mpnbenefits.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2189. semantic-overlap / host-keyword-overlap
+### 2177. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,mpnbenefitsrtl.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mpnbenefitsrtl.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2190. semantic-overlap / host-keyword-overlap
+### 2178. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,mpnbenefitsrtluat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,mpnbenefitsrtluat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2191. semantic-overlap / host-keyword-overlap
+### 2179. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,msdn.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,msdn.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2192. semantic-overlap / host-keyword-overlap
+### 2180. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,msdprod-ad.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,msdprod-ad.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2193. semantic-overlap / host-keyword-overlap
+### 2181. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,msproduct.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,msproduct.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2194. semantic-overlap / host-keyword-overlap
+### 2182. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,myvs.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,myvs.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2195. semantic-overlap / host-keyword-overlap
+### 2183. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,oemsoc.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,oemsoc.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2196. semantic-overlap / host-keyword-overlap
+### 2184. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,oemsocuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,oemsocuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2197. semantic-overlap / host-keyword-overlap
+### 2185. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,officemkt.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,officemkt.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2198. semantic-overlap / host-keyword-overlap
+### 2186. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,officemktuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,officemktuat.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2199. semantic-overlap / host-keyword-overlap
+### 2187. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,osrelease.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,osrelease.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2200. semantic-overlap / host-keyword-overlap
+### 2188. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,rsm.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,rsm.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2201. semantic-overlap / host-keyword-overlap
+### 2189. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,sdx.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,sdx.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2202. semantic-overlap / host-keyword-overlap
+### 2190. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,software.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,software.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2203. semantic-overlap / host-keyword-overlap
+### 2191. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,storecorefulfillment.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,storecorefulfillment.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2204. semantic-overlap / host-keyword-overlap
+### 2192. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,storeedge.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,storeedge.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2205. semantic-overlap / host-keyword-overlap
+### 2193. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,surface.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,surface.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2206. semantic-overlap / host-keyword-overlap
+### 2194. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,surface.downloads.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,surface.downloads.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2207. semantic-overlap / host-keyword-overlap
+### 2195. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,vlportal.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,vlportal.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2208. semantic-overlap / host-keyword-overlap
+### 2196. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,volic.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,volic.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2209. semantic-overlap / host-keyword-overlap
+### 2197. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,vscode.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,vscode.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2210. semantic-overlap / host-keyword-overlap
+### 2198. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,vz.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,vz.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2211. semantic-overlap / host-keyword-overlap
+### 2199. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,windbg.download.prss.microsoft.com -> direct (restore-direct-china-direct)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,windbg.download.prss.microsoft.com -> direct (restore-direct-china-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## microsoft ↔ proxy
 
-### 2212. exact-policy / same-rule-different-policy
+### 2200. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,aka.ms -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,aka.ms -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,aka.ms -> 微软服务 (blackmatrix-microsoft)` (The configured business-category priority applies to this exact conflict.)
 
-### 2213. exact-policy / same-rule-different-policy
+### 2201. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,onedrive.live.com -> 微软服务 (blackmatrix-onedrive)`
 - right: `HOST-SUFFIX,onedrive.live.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,onedrive.live.com -> 微软服务 (blackmatrix-onedrive)` (The configured business-category priority applies to this exact conflict.)
 
-### 2214. exact-policy / same-rule-different-policy
+### 2202. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,bing.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,bing.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,bing.com -> 微软服务 (blackmatrix-microsoft)` (The configured business-category priority applies to this exact conflict.)
 
-### 2215. exact-policy / same-rule-different-policy
+### 2203. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,msn.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,msn.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,msn.com -> 微软服务 (blackmatrix-microsoft)` (The configured business-category priority applies to this exact conflict.)
 
-### 2216. semantic-overlap / host-inside-host-suffix
+### 2204. semantic-overlap / host-inside-host-suffix
 - left: `HOST,copilot.microsoft.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,microsoft.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,copilot.microsoft.com -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2217. semantic-overlap / host-inside-host-suffix
+### 2205. semantic-overlap / host-inside-host-suffix
 - left: `HOST,assets1.xboxlive.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,xboxlive.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,assets1.xboxlive.com -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2218. semantic-overlap / host-inside-host-suffix
+### 2206. semantic-overlap / host-inside-host-suffix
 - left: `HOST,assets2.xboxlive.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,xboxlive.com -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,assets2.xboxlive.com -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2219. semantic-overlap / host-inside-host-suffix
+### 2207. semantic-overlap / host-inside-host-suffix
 - left: `HOST,az416426.vo.msecnd.net -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,msecnd.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,az416426.vo.msecnd.net -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2220. semantic-overlap / host-inside-host-suffix
+### 2208. semantic-overlap / host-inside-host-suffix
 - left: `HOST,az668014.vo.msecnd.net -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,msecnd.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST,az668014.vo.msecnd.net -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2221. semantic-overlap / nested-host-suffix
+### 2209. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,live.com -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,onedrive.live.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,onedrive.live.com -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2222. semantic-overlap / nested-host-suffix
+### 2210. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,msn.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,storage.msn.com -> 微软服务 (blackmatrix-onedrive)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,storage.msn.com -> 微软服务 (blackmatrix-onedrive)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2223. semantic-overlap / nested-host-suffix
+### 2211. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,streaming.mediaservices.windows.net -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,windows.net -> 微软服务 (blackmatrix-microsoft)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,streaming.mediaservices.windows.net -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2224. semantic-overlap / host-keyword-overlap
+### 2212. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,microsoft -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST,copilot.microsoft.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,copilot.microsoft.com -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2225. semantic-overlap / host-keyword-overlap
+### 2213. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,onedrive -> 微软服务 (blackmatrix-microsoft)`
 - right: `HOST-SUFFIX,onedrive.live.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,onedrive.live.com -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## china-media ↔ global-media
 
-### 2226. exact-policy / same-rule-different-policy
+### 2214. exact-policy / same-rule-different-policy
 - left: `HOST,cache.video.iqiyi.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST,cache.video.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - decision: `prefer-category` -> `HOST,cache.video.iqiyi.com -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2227. exact-policy / same-rule-different-policy
+### 2215. exact-policy / same-rule-different-policy
 - left: `HOST,api.biliapi.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST,api.biliapi.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,api.biliapi.com -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2228. exact-policy / same-rule-different-policy
+### 2216. exact-policy / same-rule-different-policy
 - left: `HOST,api.biliapi.net -> 港台番剧 (rulego-china-media)`
 - right: `HOST,api.biliapi.net -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,api.biliapi.net -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2229. exact-policy / same-rule-different-policy
+### 2217. exact-policy / same-rule-different-policy
 - left: `HOST,api.bilibili.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST,api.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,api.bilibili.com -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2230. exact-policy / same-rule-different-policy
+### 2218. exact-policy / same-rule-different-policy
 - left: `HOST,app.biliapi.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST,app.biliapi.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,app.biliapi.com -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2231. exact-policy / same-rule-different-policy
+### 2219. exact-policy / same-rule-different-policy
 - left: `HOST,app.biliapi.net -> 港台番剧 (rulego-china-media)`
 - right: `HOST,app.biliapi.net -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,app.biliapi.net -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2232. exact-policy / same-rule-different-policy
+### 2220. exact-policy / same-rule-different-policy
 - left: `HOST,app.bilibili.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST,app.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,app.bilibili.com -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2233. exact-policy / same-rule-different-policy
+### 2221. exact-policy / same-rule-different-policy
 - left: `HOST,grpc.biliapi.net -> 港台番剧 (rulego-china-media)`
 - right: `HOST,grpc.biliapi.net -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,grpc.biliapi.net -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2234. exact-policy / same-rule-different-policy
+### 2222. exact-policy / same-rule-different-policy
 - left: `HOST,m.bilibili.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST,m.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,m.bilibili.com -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2235. exact-policy / same-rule-different-policy
+### 2223. exact-policy / same-rule-different-policy
 - left: `HOST,mobileso.bz.mgtv.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST,mobileso.bz.mgtv.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,mobileso.bz.mgtv.com -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2236. exact-policy / same-rule-different-policy
+### 2224. exact-policy / same-rule-different-policy
 - left: `HOST,upos-hz-mirrorakam.akamaized.net -> 港台番剧 (rulego-china-media)`
 - right: `HOST,upos-hz-mirrorakam.akamaized.net -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,upos-hz-mirrorakam.akamaized.net -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2237. exact-policy / same-rule-different-policy
+### 2225. exact-policy / same-rule-different-policy
 - left: `HOST,www.bilibili.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST,www.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST,www.bilibili.com -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2238. exact-policy / same-rule-different-policy
+### 2226. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,api.mgtv.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,api.mgtv.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST-SUFFIX,api.mgtv.com -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2239. exact-policy / same-rule-different-policy
+### 2227. exact-policy / same-rule-different-policy
 - left: `HOST-KEYWORD,cn-hk-eq-bcache- -> 港台番剧 (rulego-china-media)`
 - right: `HOST-KEYWORD,cn-hk-eq-bcache- -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `HOST-KEYWORD,cn-hk-eq-bcache- -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2240. exact-policy / same-rule-different-policy
+### 2228. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,116.211.202.206/32 -> 港台番剧 (rulego-china-media)`
 - right: `IP-CIDR,116.211.202.206/32 -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `IP-CIDR,116.211.202.206/32 -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2241. exact-policy / same-rule-different-policy
+### 2229. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,116.211.202.216/32 -> 港台番剧 (rulego-china-media)`
 - right: `IP-CIDR,116.211.202.216/32 -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `prefer-category` -> `IP-CIDR,116.211.202.216/32 -> 港台番剧 (rulego-china-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2242. semantic-overlap / host-keyword-overlap
+### 2230. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,cn-hk-eq-bcache- -> 港台番剧 (rulego-china-media)`
 - right: `HOST-KEYWORD,cn-hk-eq-bcache- -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `ordered-overlap` -> `HOST-KEYWORD,cn-hk-eq-bcache- -> 港台番剧 (rulego-china-media)` (Both rules are retained. The configured business-category priority provides the first-match order.)
 
 ## china-media ↔ china-streaming
 
-### 2243. semantic-overlap / host-inside-host-suffix
+### 2231. semantic-overlap / host-inside-host-suffix
 - left: `HOST,api.biliapi.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,biliapi.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,api.biliapi.com -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2244. semantic-overlap / host-inside-host-suffix
+### 2232. semantic-overlap / host-inside-host-suffix
 - left: `HOST,api.biliapi.net -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,biliapi.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,api.biliapi.net -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2245. semantic-overlap / host-inside-host-suffix
+### 2233. semantic-overlap / host-inside-host-suffix
 - left: `HOST,api.bilibili.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,bilibili.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,api.bilibili.com -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2246. semantic-overlap / host-inside-host-suffix
+### 2234. semantic-overlap / host-inside-host-suffix
 - left: `HOST,app.biliapi.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,biliapi.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,app.biliapi.com -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2247. semantic-overlap / host-inside-host-suffix
+### 2235. semantic-overlap / host-inside-host-suffix
 - left: `HOST,app.biliapi.net -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,biliapi.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,app.biliapi.net -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2248. semantic-overlap / host-inside-host-suffix
+### 2236. semantic-overlap / host-inside-host-suffix
 - left: `HOST,app.bilibili.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,bilibili.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,app.bilibili.com -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2249. semantic-overlap / host-inside-host-suffix
+### 2237. semantic-overlap / host-inside-host-suffix
 - left: `HOST,grpc.biliapi.net -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,biliapi.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,grpc.biliapi.net -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2250. semantic-overlap / host-inside-host-suffix
+### 2238. semantic-overlap / host-inside-host-suffix
 - left: `HOST,m.bilibili.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,bilibili.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,m.bilibili.com -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2251. semantic-overlap / host-inside-host-suffix
+### 2239. semantic-overlap / host-inside-host-suffix
 - left: `HOST,upos-hz-mirrorakam.akamaized.net -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,upos-hz-mirrorakam.akamaized.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,upos-hz-mirrorakam.akamaized.net -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2252. semantic-overlap / host-inside-host-suffix
+### 2240. semantic-overlap / host-inside-host-suffix
 - left: `HOST,www.bilibili.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,bilibili.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,www.bilibili.com -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2253. semantic-overlap / host-inside-host-suffix
+### 2241. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cache.video.iqiyi.com -> 港台番剧 (rulego-china-media)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,cache.video.iqiyi.com -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2254. semantic-overlap / host-keyword-overlap
+### 2242. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST,cache.video.iqiyi.com -> 港台番剧 (rulego-china-media)`
 - decision: `ordered-overlap` -> `HOST,cache.video.iqiyi.com -> 港台番剧 (rulego-china-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## global-media ↔ china-streaming
 
-### 2255. exact-policy / same-rule-different-policy
+### 2243. exact-policy / same-rule-different-policy
 - left: `HOST,p-bstarstatic.akamaized.net -> 国际媒体 (rulego-global-media)`
 - right: `HOST,p-bstarstatic.akamaized.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `prefer-category` -> `HOST,p-bstarstatic.akamaized.net -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2256. exact-policy / same-rule-different-policy
+### 2244. exact-policy / same-rule-different-policy
 - left: `HOST,p.bstarstatic.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST,p.bstarstatic.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `prefer-category` -> `HOST,p.bstarstatic.com -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2257. exact-policy / same-rule-different-policy
+### 2245. exact-policy / same-rule-different-policy
 - left: `HOST,upos-bstar-mirrorakam.akamaized.net -> 国际媒体 (rulego-global-media)`
 - right: `HOST,upos-bstar-mirrorakam.akamaized.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `prefer-category` -> `HOST,upos-bstar-mirrorakam.akamaized.net -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2258. exact-policy / same-rule-different-policy
+### 2246. exact-policy / same-rule-different-policy
 - left: `HOST,upos-bstar1-mirrorakam.akamaized.net -> 国际媒体 (rulego-global-media)`
 - right: `HOST,upos-bstar1-mirrorakam.akamaized.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `prefer-category` -> `HOST,upos-bstar1-mirrorakam.akamaized.net -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2259. exact-policy / same-rule-different-policy
+### 2247. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,bilibili.tv -> 国际媒体 (custom-global-media)`
 - right: `HOST-SUFFIX,bilibili.tv -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `prefer-category` -> `HOST-SUFFIX,bilibili.tv -> 国际媒体 (custom-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2260. exact-policy / same-rule-different-policy
+### 2248. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,biliintl.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,biliintl.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `prefer-category` -> `HOST-SUFFIX,biliintl.com -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2261. exact-policy / same-rule-different-policy
+### 2249. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,iq.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,iq.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `HOST-SUFFIX,iq.com -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2262. exact-policy / same-rule-different-policy
+### 2250. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,103.44.56.0/22 -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `IP-CIDR,103.44.56.0/22 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,103.44.56.0/22 -> 国际媒体 (blackmatrix-global-media-asian)` (The configured business-category priority applies to this exact conflict.)
 
-### 2263. exact-policy / same-rule-different-policy
+### 2251. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,103.5.34.153/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,103.5.34.153/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,103.5.34.153/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2264. exact-policy / same-rule-different-policy
+### 2252. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,104.109.129.153/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,104.109.129.153/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,104.109.129.153/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2265. exact-policy / same-rule-different-policy
+### 2253. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,110.238.107.47/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,110.238.107.47/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,110.238.107.47/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2266. exact-policy / same-rule-different-policy
+### 2254. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,118.26.120.0/24 -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `IP-CIDR,118.26.120.0/24 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,118.26.120.0/24 -> 国际媒体 (blackmatrix-global-media-asian)` (The configured business-category priority applies to this exact conflict.)
 
-### 2267. exact-policy / same-rule-different-policy
+### 2255. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,118.26.32.0/23 -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `IP-CIDR,118.26.32.0/23 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,118.26.32.0/23 -> 国际媒体 (blackmatrix-global-media-asian)` (The configured business-category priority applies to this exact conflict.)
 
-### 2268. exact-policy / same-rule-different-policy
+### 2256. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,203.211.4.169/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,203.211.4.169/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,203.211.4.169/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2269. exact-policy / same-rule-different-policy
+### 2257. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,203.211.4.193/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,203.211.4.193/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,203.211.4.193/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2270. exact-policy / same-rule-different-policy
+### 2258. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,203.74.95.131/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,203.74.95.131/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,203.74.95.131/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2271. exact-policy / same-rule-different-policy
+### 2259. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,203.74.95.139/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,203.74.95.139/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,203.74.95.139/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2272. exact-policy / same-rule-different-policy
+### 2260. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,203.74.95.153/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,203.74.95.153/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,203.74.95.153/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2273. exact-policy / same-rule-different-policy
+### 2261. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,210.201.32.11/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,210.201.32.11/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,210.201.32.11/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2274. exact-policy / same-rule-different-policy
+### 2262. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,210.201.32.8/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,210.201.32.8/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,210.201.32.8/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2275. exact-policy / same-rule-different-policy
+### 2263. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,210.71.227.200/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,210.71.227.200/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,210.71.227.200/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2276. exact-policy / same-rule-different-policy
+### 2264. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,210.71.227.202/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,210.71.227.202/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,210.71.227.202/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2277. exact-policy / same-rule-different-policy
+### 2265. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,23.211.15.99/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,23.211.15.99/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,23.211.15.99/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2278. exact-policy / same-rule-different-policy
+### 2266. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,23.40.241.251/32 -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `IP-CIDR,23.40.241.251/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,23.40.241.251/32 -> 国际媒体 (blackmatrix-global-media-asian)` (The configured business-category priority applies to this exact conflict.)
 
-### 2279. exact-policy / same-rule-different-policy
+### 2267. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,23.40.242.10/32 -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - right: `IP-CIDR,23.40.242.10/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,23.40.242.10/32 -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (The configured business-category priority applies to this exact conflict.)
 
-### 2280. exact-policy / same-rule-different-policy
+### 2268. exact-policy / same-rule-different-policy
 - left: `IP-CIDR,23.53.32.88/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,23.53.32.88/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `prefer-category` -> `IP-CIDR,23.53.32.88/32 -> 国际媒体 (rulego-global-media)` (The configured business-category priority applies to this exact conflict.)
 
-### 2281. semantic-overlap / host-inside-host-suffix
+### 2269. semantic-overlap / host-inside-host-suffix
 - left: `HOST,api.biliapi.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,biliapi.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,api.biliapi.com -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2282. semantic-overlap / host-inside-host-suffix
+### 2270. semantic-overlap / host-inside-host-suffix
 - left: `HOST,api.biliapi.net -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,biliapi.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,api.biliapi.net -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2283. semantic-overlap / host-inside-host-suffix
+### 2271. semantic-overlap / host-inside-host-suffix
 - left: `HOST,api.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,bilibili.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,api.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2284. semantic-overlap / host-inside-host-suffix
+### 2272. semantic-overlap / host-inside-host-suffix
 - left: `HOST,app.biliapi.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,biliapi.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,app.biliapi.com -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2285. semantic-overlap / host-inside-host-suffix
+### 2273. semantic-overlap / host-inside-host-suffix
 - left: `HOST,app.biliapi.net -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,biliapi.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,app.biliapi.net -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2286. semantic-overlap / host-inside-host-suffix
+### 2274. semantic-overlap / host-inside-host-suffix
 - left: `HOST,app.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,bilibili.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,app.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2287. semantic-overlap / host-inside-host-suffix
+### 2275. semantic-overlap / host-inside-host-suffix
 - left: `HOST,grpc.biliapi.net -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,biliapi.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,grpc.biliapi.net -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2288. semantic-overlap / host-inside-host-suffix
+### 2276. semantic-overlap / host-inside-host-suffix
 - left: `HOST,m.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,bilibili.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,m.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2289. semantic-overlap / host-inside-host-suffix
+### 2277. semantic-overlap / host-inside-host-suffix
 - left: `HOST,upos-hz-mirrorakam.akamaized.net -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,upos-hz-mirrorakam.akamaized.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,upos-hz-mirrorakam.akamaized.net -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2290. semantic-overlap / host-inside-host-suffix
+### 2278. semantic-overlap / host-inside-host-suffix
 - left: `HOST,www.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,bilibili.com -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,www.bilibili.com -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2291. semantic-overlap / host-inside-host-suffix
+### 2279. semantic-overlap / host-inside-host-suffix
 - left: `HOST,cache.video.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,cache.video.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2292. semantic-overlap / host-inside-host-suffix
+### 2280. semantic-overlap / host-inside-host-suffix
 - left: `HOST,apm-misaka.biliapi.net -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,biliapi.net -> direct (blackmatrix-china-streaming-bilibili)`
 - decision: `ordered-overlap` -> `HOST,apm-misaka.biliapi.net -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2293. semantic-overlap / host-inside-host-suffix
+### 2281. semantic-overlap / host-inside-host-suffix
 - left: `HOST,intl.iqiyi.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,intl.iqiyi.com -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2294. semantic-overlap / host-inside-host-suffix
+### 2282. semantic-overlap / host-inside-host-suffix
 - left: `HOST,intl-rcd.iqiyi.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,intl-rcd.iqiyi.com -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2295. semantic-overlap / host-inside-host-suffix
+### 2283. semantic-overlap / host-inside-host-suffix
 - left: `HOST,intl-subscription.iqiyi.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,intl-subscription.iqiyi.com -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2296. semantic-overlap / host-inside-host-suffix
+### 2284. semantic-overlap / host-inside-host-suffix
 - left: `HOST,akmcdnoversea-tw.inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,akmcdnoversea-tw.inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2297. semantic-overlap / host-inside-host-suffix
+### 2285. semantic-overlap / host-inside-host-suffix
 - left: `HOST,akmcdnoversea-tw.inter.ptqy.gitv.tv -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,gitv.tv -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,akmcdnoversea-tw.inter.ptqy.gitv.tv -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2298. semantic-overlap / host-inside-host-suffix
+### 2286. semantic-overlap / host-inside-host-suffix
 - left: `HOST,chuangcachecdnoversea-tw.inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,chuangcachecdnoversea-tw.inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2299. semantic-overlap / host-inside-host-suffix
+### 2287. semantic-overlap / host-inside-host-suffix
 - left: `HOST,chuangcachecdnoversea-tw.inter.ptqy.gitv.tv -> 国际媒体 (blackmatrix-global-media-asian)`
 - right: `HOST-SUFFIX,gitv.tv -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST,chuangcachecdnoversea-tw.inter.ptqy.gitv.tv -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2300. semantic-overlap / nested-host-suffix
+### 2288. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2301. semantic-overlap / nested-host-suffix
+### 2289. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,intl-rcd.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,intl-rcd.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2302. semantic-overlap / nested-host-suffix
+### 2290. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,intl-subscription.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,intl-subscription.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2303. semantic-overlap / nested-host-suffix
+### 2291. semantic-overlap / nested-host-suffix
 - left: `HOST-SUFFIX,intl.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - right: `HOST-SUFFIX,iqiyi.com -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,intl.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2304. semantic-overlap / host-keyword-overlap
+### 2292. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST,intl.iqiyi.com -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST,intl.iqiyi.com -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2305. semantic-overlap / host-keyword-overlap
+### 2293. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST,intl-rcd.iqiyi.com -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST,intl-rcd.iqiyi.com -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2306. semantic-overlap / host-keyword-overlap
+### 2294. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST,intl-subscription.iqiyi.com -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST,intl-subscription.iqiyi.com -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2307. semantic-overlap / host-keyword-overlap
+### 2295. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST,cache.video.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - decision: `ordered-overlap` -> `HOST,cache.video.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2308. semantic-overlap / host-keyword-overlap
+### 2296. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST-SUFFIX,inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2309. semantic-overlap / host-keyword-overlap
+### 2297. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST-SUFFIX,intl-rcd.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,intl-rcd.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2310. semantic-overlap / host-keyword-overlap
+### 2298. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST-SUFFIX,intl-subscription.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,intl-subscription.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2311. semantic-overlap / host-keyword-overlap
+### 2299. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST-SUFFIX,intl.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,intl.iqiyi.com -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2312. semantic-overlap / host-keyword-overlap
+### 2300. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST,akmcdnoversea-tw.inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `ordered-overlap` -> `HOST,akmcdnoversea-tw.inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2313. semantic-overlap / host-keyword-overlap
+### 2301. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,qiyi -> direct (blackmatrix-china-streaming-iqiyi)`
 - right: `HOST,chuangcachecdnoversea-tw.inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-asian)`
 - decision: `ordered-overlap` -> `HOST,chuangcachecdnoversea-tw.inter.iqiyi.com -> 国际媒体 (blackmatrix-global-media-asian)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2314. semantic-overlap / ip-cidr-overlap
+### 2302. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,118.26.32.178/32 -> 国际媒体 (rulego-global-media)`
 - right: `IP-CIDR,118.26.32.0/23 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `IP-CIDR,118.26.32.178/32 -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2315. semantic-overlap / ip-cidr-overlap
+### 2303. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,118.26.32.162/32 -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - right: `IP-CIDR,118.26.32.0/23 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `IP-CIDR,118.26.32.162/32 -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2316. semantic-overlap / ip-cidr-overlap
+### 2304. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,23.211.15.0/24 -> 国际媒体 (blackmatrix-global-media-iqiyi-intl)`
 - right: `IP-CIDR,23.211.15.99/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `IP-CIDR,23.211.15.99/32 -> direct (blackmatrix-china-streaming-iqiyi)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2317. semantic-overlap / ip-cidr-overlap
+### 2305. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,203.74.95.128/28 -> 国际媒体 (restore-published-global-media)`
 - right: `IP-CIDR,203.74.95.131/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `IP-CIDR,203.74.95.131/32 -> direct (blackmatrix-china-streaming-iqiyi)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2318. semantic-overlap / ip-cidr-overlap
+### 2306. semantic-overlap / ip-cidr-overlap
 - left: `IP-CIDR,203.74.95.128/28 -> 国际媒体 (restore-published-global-media)`
 - right: `IP-CIDR,203.74.95.139/32 -> direct (blackmatrix-china-streaming-iqiyi)`
 - decision: `ordered-overlap` -> `IP-CIDR,203.74.95.139/32 -> direct (blackmatrix-china-streaming-iqiyi)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## global-media ↔ china-direct
 
-### 2319. semantic-overlap / host-keyword-overlap
+### 2307. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,trip.com -> direct (blackmatrix-direct)`
 - right: `HOST-SUFFIX,disneychannelroadtrip.com -> 国际媒体 (blackmatrix-global-media-disney)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,disneychannelroadtrip.com -> 国际媒体 (blackmatrix-global-media-disney)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## global-media ↔ proxy
 
-### 2320. exact-policy / same-rule-different-policy
+### 2308. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,abc.com -> 国际媒体 (blackmatrix-global-media-disney)`
 - right: `HOST-SUFFIX,abc.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,abc.com -> 国际媒体 (blackmatrix-global-media-disney)` (The configured business-category priority applies to this exact conflict.)
 
-### 2321. exact-policy / same-rule-different-policy
+### 2309. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,naver.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,naver.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,naver.com -> 国际媒体 (rulego-global-media)` (An explicit value-category override applies to this exact conflict.)
 
-### 2322. exact-policy / same-rule-different-policy
+### 2310. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,now.com -> 国际媒体 (blackmatrix-global-media-hbo)`
 - right: `HOST-SUFFIX,now.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST-SUFFIX,now.com -> 国际媒体 (blackmatrix-global-media-hbo)` (The configured business-category priority applies to this exact conflict.)
 
-### 2323. semantic-overlap / host-inside-host-suffix
+### 2311. semantic-overlap / host-inside-host-suffix
 - left: `HOST,api.viu.now.com -> 国际媒体 (rulego-global-media)`
 - right: `HOST-SUFFIX,now.com -> 全球加速 (rulego-proxy)`
 - decision: `ordered-overlap` -> `HOST,api.viu.now.com -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2324. semantic-overlap / host-keyword-overlap
+### 2312. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,googlevideo.com -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST-SUFFIX,googlevideo.com -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2325. semantic-overlap / host-keyword-overlap
+### 2313. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,youtubei.googleapis.com -> 国际媒体 (rulego-global-media)`
 - decision: `ordered-overlap` -> `HOST,youtubei.googleapis.com -> 国际媒体 (rulego-global-media)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## game-store ↔ china-direct
 
-### 2326. semantic-overlap / host-inside-host-suffix
+### 2314. semantic-overlap / host-inside-host-suffix
 - left: `HOST,account-public-service-prod03.ol.epicgames.com -> 游戏商店 (custom-game-store)`
 - right: `HOST-SUFFIX,ol.epicgames.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,account-public-service-prod03.ol.epicgames.com -> 游戏商店 (custom-game-store)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2327. semantic-overlap / host-inside-host-suffix
+### 2315. semantic-overlap / host-inside-host-suffix
 - left: `HOST,launcher-public-service-prod06.ol.epicgames.com -> 游戏商店 (custom-game-store)`
 - right: `HOST-SUFFIX,ol.epicgames.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,launcher-public-service-prod06.ol.epicgames.com -> 游戏商店 (custom-game-store)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2328. semantic-overlap / host-inside-host-suffix
+### 2316. semantic-overlap / host-inside-host-suffix
 - left: `HOST,entitlement-public-service-prod08.ol.epicgames.com -> 游戏商店 (custom-game-store)`
 - right: `HOST-SUFFIX,ol.epicgames.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,entitlement-public-service-prod08.ol.epicgames.com -> 游戏商店 (custom-game-store)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2329. semantic-overlap / host-inside-host-suffix
+### 2317. semantic-overlap / host-inside-host-suffix
 - left: `HOST,catalog-public-service-prod06.ol.epicgames.com -> 游戏商店 (custom-game-store)`
 - right: `HOST-SUFFIX,ol.epicgames.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,catalog-public-service-prod06.ol.epicgames.com -> 游戏商店 (custom-game-store)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2330. semantic-overlap / host-inside-host-suffix
+### 2318. semantic-overlap / host-inside-host-suffix
 - left: `HOST,orderprocessor-public-service-ecomprod01.ol.epicgames.com -> 游戏商店 (custom-game-store)`
 - right: `HOST-SUFFIX,ol.epicgames.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,orderprocessor-public-service-ecomprod01.ol.epicgames.com -> 游戏商店 (custom-game-store)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2331. semantic-overlap / host-inside-host-suffix
+### 2319. semantic-overlap / host-inside-host-suffix
 - left: `HOST,launcherwaitingroom-public-service-prod06.ol.epicgames.com -> 游戏商店 (custom-game-store)`
 - right: `HOST-SUFFIX,ol.epicgames.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,launcherwaitingroom-public-service-prod06.ol.epicgames.com -> 游戏商店 (custom-game-store)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2332. semantic-overlap / host-inside-host-suffix
+### 2320. semantic-overlap / host-inside-host-suffix
 - left: `HOST,launcher-website-prod07.ol.epicgames.com -> 游戏商店 (custom-game-store)`
 - right: `HOST-SUFFIX,ol.epicgames.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,launcher-website-prod07.ol.epicgames.com -> 游戏商店 (custom-game-store)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2333. semantic-overlap / host-inside-host-suffix
+### 2321. semantic-overlap / host-inside-host-suffix
 - left: `HOST,accounts.launcher-website-prod07.ol.epicgames.com -> 游戏商店 (custom-game-store)`
 - right: `HOST-SUFFIX,ol.epicgames.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,accounts.launcher-website-prod07.ol.epicgames.com -> 游戏商店 (custom-game-store)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2334. semantic-overlap / host-inside-host-suffix
+### 2322. semantic-overlap / host-inside-host-suffix
 - left: `HOST,accountportal-website-prod07.ol.epicgames.com -> 游戏商店 (custom-game-store)`
 - right: `HOST-SUFFIX,ol.epicgames.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,accountportal-website-prod07.ol.epicgames.com -> 游戏商店 (custom-game-store)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## game-store ↔ proxy
 
-### 2335. exact-policy / same-rule-different-policy
+### 2323. exact-policy / same-rule-different-policy
 - left: `HOST-SUFFIX,steamcommunity.com -> 游戏商店 (custom-game-store)`
 - right: `HOST-SUFFIX,steamcommunity.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-value-category` -> `HOST-SUFFIX,steamcommunity.com -> 游戏商店 (custom-game-store)` (An explicit value-category override applies to this exact conflict.)
 
 ## china-services ↔ proxy
 
-### 2336. semantic-overlap / host-inside-host-suffix
+### 2324. semantic-overlap / host-inside-host-suffix
 - left: `HOST,login.alibaba.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,alibaba.com -> direct (blackmatrix-china-services-alibaba)`
 - decision: `ordered-overlap` -> `HOST,login.alibaba.com -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2337. semantic-overlap / host-inside-host-suffix
+### 2325. semantic-overlap / host-inside-host-suffix
 - left: `HOST,merchant-rating.alibaba.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,alibaba.com -> direct (blackmatrix-china-services-alibaba)`
 - decision: `ordered-overlap` -> `HOST,merchant-rating.alibaba.com -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2338. semantic-overlap / host-inside-host-suffix
+### 2326. semantic-overlap / host-inside-host-suffix
 - left: `HOST,c.mi.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,mi.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,c.mi.com -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2339. semantic-overlap / host-inside-host-suffix
+### 2327. semantic-overlap / host-inside-host-suffix
 - left: `HOST,new.c.mi.com -> 全球加速 (rulego-proxy)`
 - right: `HOST-SUFFIX,mi.com -> direct (blackmatrix-china-services-xiaomi)`
 - decision: `ordered-overlap` -> `HOST,new.c.mi.com -> 全球加速 (rulego-proxy)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
 ## china-direct ↔ proxy
 
-### 2340. exact-policy / same-rule-different-policy
+### 2328. exact-policy / same-rule-different-policy
 - left: `HOST,itunes.apple.com -> direct (blackmatrix-direct)`
 - right: `HOST,itunes.apple.com -> 全球加速 (rulego-proxy)`
 - decision: `prefer-category` -> `HOST,itunes.apple.com -> direct (blackmatrix-direct)` (The configured business-category priority applies to this exact conflict.)
 
-### 2341. semantic-overlap / host-keyword-overlap
+### 2329. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alt1-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt1-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2342. semantic-overlap / host-keyword-overlap
+### 2330. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alt2-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt2-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2343. semantic-overlap / host-keyword-overlap
+### 2331. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alt3-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt3-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2344. semantic-overlap / host-keyword-overlap
+### 2332. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alt4-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt4-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2345. semantic-overlap / host-keyword-overlap
+### 2333. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alt5-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt5-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2346. semantic-overlap / host-keyword-overlap
+### 2334. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alt6-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt6-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2347. semantic-overlap / host-keyword-overlap
+### 2335. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alt7-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt7-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2348. semantic-overlap / host-keyword-overlap
+### 2336. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,alt8-mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,alt8-mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)
 
-### 2349. semantic-overlap / host-keyword-overlap
+### 2337. semantic-overlap / host-keyword-overlap
 - left: `HOST-KEYWORD,google -> 全球加速 (rulego-proxy)`
 - right: `HOST,mtalk.google.com -> direct (blackmatrix-direct)`
 - decision: `ordered-overlap` -> `HOST,mtalk.google.com -> direct (blackmatrix-direct)` (Both rules are retained. A more specific rule must be evaluated before its broader overlap.)

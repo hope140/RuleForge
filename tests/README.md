@@ -22,11 +22,12 @@
 - 两端应区分微软服务、微软下载和已知 Xbox 下载主机。Steam 的 CM 会话直连，网页登录、社区和商店随游戏商店，内容下载和客户端更新随游戏下载。保留 Epic 商店与下载边界及已有微软直连例外；Mihomo 的 qBittorrent 和 aria2 进程仍直连。
 - Mihomo 模板的生成区块必须与 `rules.safe.yaml` 一致；同步需保留区块外配置和换行，拒绝缺失、重复或反向标记。CI 构建、同步后再运行回归和内核检查。
 - 优先规则预览应过滤已淘汰规则，为存活重叠生成域名或 CIDR 样例，并把第三条规则干扰留在待审阅状态。
-- Apple 服务统一契约应把 Apple Intelligence、iCloud 和 Apple 内容端点归入苹果服务，同时保留 reject 与 direct-exception 的安全优先级。
+- Apple 审计必须区分苹果直连与苹果服务。验证云上贵州、App Store 下载、Siri、搜索、Apple Music 与中继主机，并保留拒绝和直连例外。
 - GitHub Copilot、Grok、Bing/Copilot、gvt1、Netflix/Apple 共享基础设施、Prime Video 和 Trae/MarsCode 的业务边界应通过生成后的路由样例复核。
 - 共享基础设施根域审计应记录 category、rule、risk、reason 和 source_id，并允许明确的服务 hostname 继续参与正常审计。
-- 地区筛选同时验证 include/exclude，保留 `HK01` 等编号标签，混合地区节点由「特殊节点」手选。`Australia`、`Business`、`每日专线` 等词不得造成短码或单字误匹配。
+- 域名列表拒绝 HTML、状态文本和非法主机名。坏刷新保留现有缓存。两端发布前校验混合策略文件或优先规则集、订阅和路由引用，缺项时停止发布。
+- 地区筛选同时验证国旗、常见城市名与 include/exclude，保留 `HK01` 等编号标签，混合地区节点由「特殊节点」手选。`Australia`、`Business`、`每日专线` 等词不得造成短码或单字误匹配。
 
-CI 使用固定版本的 Mihomo 启动独立实例，以本次生成的 Provider 和路由片段加载 28 个规则文件，并核对每个分类的载入条数和文件内容。设置 `RULEFORGE_MIHOMO_BIN` 后，本地运行单元测试也会用该内核和回环 DNS 服务验证 AI 分类以及全部 28 个 safe provider 组合的 DNS 行为（确认前序 IP/ASN/GeoIP 规则均携带 `no-resolve`，不会提前触发域名解析）。`RULEFORGE_GEODATA_DIR` 可指定已有的地理数据目录（支持 `geoip.metadb`、`Country.mmdb` 与 `ASN.mmdb`）。
+CI 使用固定版本的 Mihomo 启动独立实例，以本次生成的 Provider 和路由片段加载 29 个分类文件与 4 个优先规则文件，并核对每个分类的载入条数和文件内容。设置 `RULEFORGE_MIHOMO_BIN` 后，本地运行单元测试也会用该内核和回环 DNS 服务验证 AI 分类以及全部分类和优先规则集组合的 DNS 行为（确认前序 IP/ASN/GeoIP 规则均携带 `no-resolve`，不会提前触发域名解析）。`RULEFORGE_GEODATA_DIR` 可指定已有的地理数据目录（支持 `geoip.metadb`、`Country.mmdb` 与 `ASN.mmdb`）。
 
 静态生成、route simulator 和 Mihomo 配置测试不等于 Quantumult X 或真实 Mihomo 客户端运行验证；客户端导入、订阅兼容性、节点 UDP 能力和真实业务页面仍需单独验收。

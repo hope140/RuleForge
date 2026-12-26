@@ -145,10 +145,11 @@ class MihomoDNSRuntimeTests(unittest.TestCase):
         self.assertIn(HOST, probe(control), "control did not observe the destination DNS lookup")
 
     def test_all_safe_providers_skip_dns_before_later_domain_match(self) -> None:
-        safe_dir = ROOT / "outputs/mihomo/categories/safe"
+        output = ROOT / "outputs/mihomo"
         combined = "\n".join(
             line
-            for path in sorted(safe_dir.glob("*.list"))
+            for folder in ("priority", "categories/safe")
+            for path in sorted((output / folder).glob("*.list"))
             for line in path.read_text(encoding="utf-8").splitlines()
             if line.strip() and not line.startswith("#")
         ) + "\n"

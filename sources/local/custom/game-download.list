@@ -21,6 +21,9 @@ HOST,assets1.xboxlive.cn
 HOST,assets2.xboxlive.cn
 HOST,d1.xboxlive.cn
 HOST,d2.xboxlive.cn
+# Tencent game updates only. Keep other PCDN and tracking endpoints blocked.
+HOST,p2pupdate.gamedl.qq.com
+HOST,p2pupgrade.gamedl.qq.com
 HOST,xvcf1.xboxlive.com
 HOST,xvcf2.xboxlive.com
 HOST,download.xbox.com

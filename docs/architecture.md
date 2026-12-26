@@ -57,9 +57,9 @@ Quantumult X 与 Mihomo 各自使用原生来源清单，但共享规范化、�
 
 审计还会检查共享基础设施根域，例如 `amazonaws.com`、`azure.com`、`digicert.com` 和 `onetrust.com`。专用分类直接声明这些根域时记录 high-risk warning，宽泛策略分类则降为 medium；位于根域下的明确业务 hostname 不会仅因后缀相同而被标记。已确认的 Netflix、Apple、Prime Video 宽规则通过 Curation 从正式安全产物中排除；`categories/candidates/` 保留 Curation 前去重后的规则，供审阅来源差异。
 
-跨分类优先规则只从裁决后仍然存活的约束双方生成，已淘汰规则不得重新进入正式优先文件。提升某条业务规则时，递归纳入它仍存活的业务前驱，并对这些规则做稳定拓扑排序；无约束的规则继续按具体程度等既有顺序排列。渲染器和预览保留裁决顺序，不再重新按具体程度排序。业务约束有环时构建失败。`direct-exception`、`reject`、`privacy` 是两端固定的安全前缀，不参与可移动业务规则的拓扑排序。Mihomo 的内联规则按 `类型,值,策略,选项` 渲染，Classical Provider 仍保持无策略列。
+跨分类优先规则只从裁决后仍然存活的规则生成。Mihomo 提前处理指定下载进程，QX 保留兼容旧微软分类顺序的 Xbox 下载主机。提升某条业务规则时，递归纳入它仍存活的业务前驱，并对这些规则做稳定拓扑排序；无约束的规则继续按具体程度等既有顺序排列。Mihomo 在不破坏约束时按策略合并优先规则。若策略未登记或合并后形成环，整组按原顺序内联。预览与实际渲染使用同一分组计划。原始业务约束有环时构建失败。`direct-exception`、`reject`、`privacy` 是两端固定的安全前缀，不参与可移动业务规则的拓扑排序。Mihomo 的内联规则按 `类型,值,策略,选项` 渲染，Classical Provider 仍保持无策略列。
 
-QX 用 `sync-qx-profile` 同步示例模板的整个远程过滤器段，Mihomo 用 `sync-mihomo-profile` 同步标记之间的路由区块。CI 在构建和同步后运行产物回归，并用 Mihomo 内核检查该端模板及组装配置。
+QX 用 `sync-qx-profile` 同步示例模板的整个远程过滤器段，Mihomo 用 `sync-mihomo-profile` 同步标记之间的规则提供者和路由区块。两个命令都在写入前检查生成规则引用的策略，Mihomo 另外检查规则提供者。CI 在构建和同步后运行产物回归，并用 Mihomo 内核检查该端模板及组装配置。
 
 ## 优先规则预览
 
@@ -67,7 +67,7 @@ QX 用 `sync-qx-profile` 同步示例模板的整个远程过滤器段，Mihomo 
 
 预期策略与实际策略不同时，只有明确安全契约或更具体的 HOST、HOST-SUFFIX、CIDR 规则直接被比较规则挡住，才会进入候选列表。涉及关键词、宽泛规则或第三条更早规则的情况继续标记为待审阅。
 
-预览层同时执行 Apple 服务统一契约：`apple.com`、`icloud.com`、`mzstatic.com` 体系以及 Apple 官方使用的 Private Cloud Compute 中继端点都归入“苹果服务”，即使上游将其登记为 AI、国际媒体、直连或通用代理。明确的 reject 与 direct-exception 高于 Apple 契约。预览负责报告偏差。已确认的两个 Apple 中继主机 apple-relay.cloudflare.com 和 cp4.cloudflare.com 已登记为两端清单的本地补充，由正式构建纳入苹果服务。
+Apple 国内 CDN 的具体主机和云上贵州后缀应命中「苹果直连」。Siri、搜索、Apple Music、Apple Intelligence 中继和全球 iCloud 服务应命中「苹果服务」。预览按主机区分这两种策略，并保留拒绝与直连例外的优先级。
 
 所有预览均带有 `active: false`，在正式启用阶段完成前不得被 QX 或 Mihomo 模板引用。
 

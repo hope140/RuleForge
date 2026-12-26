@@ -242,6 +242,11 @@ COPILOT_HOSTS = frozenset({
 })
 UPSTREAM_MARKER_HOST = "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
 GOOGLE_FCM_HOSTS = frozenset({"mtalk.google.com", *(f"alt{i}-mtalk.google.com" for i in range(1, 9))})
+APPLE_GLOBAL_ENDPOINTS = frozenset({
+    "guzzoni.apple.com", "guzzoni-apple-com.v.aaplimg.com",
+    "siri.apple.com", "smoot.apple.com", "music.apple.com", "amp-api.media.apple.com",
+})
+TENCENT_GAME_UPDATE_HOSTS = frozenset({"p2pupdate.gamedl.qq.com", "p2pupgrade.gamedl.qq.com"})
 INTERNATIONAL_MEDIA_SUFFIXES = ("wetv.vip", "wetvinfo.com", "joox.com", "i-joox.com", "sanook.com")
 AI_GENERIC_KEYWORDS = frozenset({
     "datadog", "sentry", "sift", "codex", "colab", "developerprofiles", "antigravity",
@@ -407,6 +412,11 @@ class CurationResult:
 
 
 def _drop_reason(rule: Rule, policy: CurationPolicy) -> str | None:
+    # Only the reviewed AWAvenue entries overlap our game download list.
+    # An independent reject source must still win over the game policy.
+    if (rule.source_id == "awavenue-ads" and rule.category == "reject"
+            and rule.rule_type == "HOST" and rule.value in TENCENT_GAME_UPDATE_HOSTS):
+        return "tencent-game-update-exception"
     # A shared EC2/CloudFront pool cannot identify Netflix or social apps by
     # destination IP. Preserve explicit /32 host endpoints, while domains still
     # select the dedicated category.
@@ -527,6 +537,11 @@ def curate_rules(
         move = active_policy.category_reclassifications.get(
             (rule.category, rule.rule_type, rule.value)
         )
+        # The China CDN source also lists Siri, Search and Music services.
+        if (rule.category == "apple-cn" and rule.rule_type in {"HOST", "HOST-SUFFIX"}
+                and any(rule.value == host or rule.value.endswith("." + host)
+                        for host in APPLE_GLOBAL_ENDPOINTS)):
+            move = ("apple", "苹果服务", "apple-global-service")
         # Corporate Tencent lists also include its overseas media products.
         # Classify the product domains before deduplication or broad direct
         # rules can erase their dedicated regional streaming strategy.

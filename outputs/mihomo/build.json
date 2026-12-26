@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T17:56:38.847139+00:00",
+  "generated_at_utc": "2026-12-26T05:06:54.932762+00:00",
   "generator_version": "0.1.1",
   "manifest": {
     "schema_version": 1,
@@ -1275,65 +1275,65 @@
   },
   "source_count": 124,
   "enabled_source_count": 124,
-  "parsed_rule_count": 16675,
-  "curated_rule_count": 15464,
-  "curation_drop_count": 1211,
-  "curation_move_count": 30,
-  "candidate_kept_rule_count": 15747,
-  "kept_rule_count": 14571,
-  "safe_rule_count": 14110,
-  "resolved_rule_count": 14110,
-  "conflicted_rule_count": 2104,
-  "duplicate_count": 893,
-  "conflict_count": 2349,
-  "resolved_conflict_count": 2349,
+  "parsed_rule_count": 16679,
+  "curated_rule_count": 15466,
+  "curation_drop_count": 1213,
+  "curation_move_count": 39,
+  "candidate_kept_rule_count": 15751,
+  "kept_rule_count": 14572,
+  "safe_rule_count": 14111,
+  "resolved_rule_count": 14111,
+  "conflicted_rule_count": 2095,
+  "duplicate_count": 894,
+  "conflict_count": 2337,
+  "resolved_conflict_count": 2337,
   "blackmatrix_preferred_conflict_count": 0,
   "source_preferred_conflict_count": 0,
   "direct_preferred_conflict_count": 0,
   "specific_preferred_conflict_count": 0,
-  "category_preferred_conflict_count": 129,
+  "category_preferred_conflict_count": 128,
   "value_category_preferred_conflict_count": 67,
   "protective_reject_conflict_count": 28,
   "fallback_conflict_count": 0,
-  "ordered_overlap_count": 2124,
-  "routing_constraint_count": 2124,
-  "priority_override_rule_count": 75,
+  "ordered_overlap_count": 2113,
+  "routing_constraint_count": 2113,
+  "priority_override_rule_count": 87,
   "unresolved_conflict_count": 0,
   "shared_infrastructure_risk_count": 17,
   "resolution": {
-    "resolved_rule_count": 14110,
-    "rejected_rule_count": 218,
-    "resolved_conflict_count": 2349,
+    "resolved_rule_count": 14111,
+    "rejected_rule_count": 217,
+    "resolved_conflict_count": 2337,
     "blackmatrix_preferred_conflict_count": 0,
     "source_preferred_conflict_count": 0,
     "direct_preferred_conflict_count": 0,
     "specific_preferred_conflict_count": 0,
-    "category_preferred_conflict_count": 129,
+    "category_preferred_conflict_count": 128,
     "value_category_preferred_conflict_count": 67,
     "protective_reject_conflict_count": 28,
     "fallback_conflict_count": 0,
-    "priority_override_rule_count": 75,
-    "ordered_overlap_count": 2124,
+    "priority_override_rule_count": 87,
+    "ordered_overlap_count": 2113,
     "unresolved_conflict_count": 0
   },
   "priority_preview": {
     "mode": "preview-only",
     "active": false,
     "target": "mihomo",
-    "ordered_overlap_count": 2124,
-    "live_cross_category_count": 1169,
+    "ordered_overlap_count": 2113,
+    "live_cross_category_count": 1158,
     "discarded_overlap_count": 955,
     "apple_contract_gap_count": 0,
-    "actual_policy_mismatch_count": 2,
+    "actual_policy_mismatch_count": 1,
     "preview_candidate_decision_count": 0,
     "preview_candidate_rule_count": 0,
-    "review_required_count": 2,
+    "review_required_count": 1,
     "unwitnessed_count": 0,
     "status_counts": {
-      "enforced": 1154,
-      "enforced-by-specific-service-rule": 2,
-      "equivalent-policy": 11,
-      "review-required": 2
+      "enforced": 1143,
+      "enforced-by-specific-service-rule": 5,
+      "equivalent-policy": 9,
+      "review-required": 1
     }
   },
   "candidate_categories": [
@@ -1345,7 +1345,7 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 25,
+      "rule_count": 27,
       "source_count": 2
     },
     {
@@ -1510,7 +1510,7 @@
       "policies": [
         "游戏下载"
       ],
-      "rule_count": 29,
+      "rule_count": 31,
       "source_count": 1
     },
     {
@@ -1666,7 +1666,7 @@
       "policies": [
         "direct"
       ],
-      "rule_count": 24,
+      "rule_count": 26,
       "source_count": 2
     },
     {
@@ -1677,7 +1677,7 @@
       "policies": [
         "reject"
       ],
-      "rule_count": 1871,
+      "rule_count": 1869,
       "source_count": 2
     },
     {
@@ -1787,7 +1787,7 @@
       "policies": [
         "苹果直连"
       ],
-      "rule_count": 174,
+      "rule_count": 165,
       "source_count": 2
     },
     {
@@ -1798,8 +1798,8 @@
       "policies": [
         "苹果服务"
       ],
-      "rule_count": 1641,
-      "source_count": 9
+      "rule_count": 1649,
+      "source_count": 10
     },
     {
       "category": "social",
@@ -1831,7 +1831,7 @@
       "policies": [
         "游戏下载"
       ],
-      "rule_count": 29,
+      "rule_count": 31,
       "source_count": 1
     },
     {
@@ -1980,18 +1980,18 @@
   ],
   "priority_providers": [
     {
+      "category": "priority-direct",
+      "file": "outputs/mihomo/priority/priority-direct.list",
+      "filename": "priority-direct.list",
+      "policy": "DIRECT",
+      "rule_count": 68
+    },
+    {
       "category": "priority-global-media",
       "file": "outputs/mihomo/priority/priority-global-media.list",
       "filename": "priority-global-media.list",
       "policy": "国际媒体",
       "rule_count": 1
-    },
-    {
-      "category": "priority-direct",
-      "file": "outputs/mihomo/priority/priority-direct.list",
-      "filename": "priority-direct.list",
-      "policy": "DIRECT",
-      "rule_count": 56
     },
     {
       "category": "priority-proxy",
@@ -2024,9 +2024,9 @@
       "id": "custom-direct-exception",
       "url": "local:custom/direct-exception.list",
       "resolved_url": "local:custom/direct-exception.list",
-      "sha256": "a72fd93f68e2e5ab2d40817979023e029ad30faa7332f21f05e2e80cc836e073",
+      "sha256": "1f1cda1c09999b464fcc7f9422e8d3ef6450a98c165f0c1ed2bf0ad54003a744",
       "from_cache": false,
-      "rule_count": 4,
+      "rule_count": 6,
       "issue_count": 0
     },
     {
@@ -2627,9 +2627,9 @@
       "id": "custom-game-download",
       "url": "local:custom/game-download.list",
       "resolved_url": "local:custom/game-download.list",
-      "sha256": "7c129085ea29b4758350e30f2aed6c9701b1b37db2ff1d24dd86c64d4c2b6777",
+      "sha256": "0e9cd7f2c20d11f18f17007c3a17175a65278a3e00b222e74f8c3d1a1bcc9c5e",
       "from_cache": false,
-      "rule_count": 29,
+      "rule_count": 31,
       "issue_count": 0
     },
     {

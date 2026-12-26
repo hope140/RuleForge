@@ -27,7 +27,8 @@ class ProfileDNSTests(unittest.TestCase):
         self.assertIn("no-system\n", qx_dns)
         self.assertIn("no-ipv6\n", qx_dns)
         self.assertIn("prefer-doh3\n", qx_dns)
-        self.assertIn("doh-server=https://doh.pub/dns-query\n", qx_dns)
+        self.assertEqual([line for line in qx_dns.splitlines() if line.startswith("doh-server=")],
+                         ["doh-server=https://doh.pub/dns-query, https://doh.360.cn/dns-query"])
         self.assertIn("server=119.29.29.29\n", qx_dns)
         self.assertIn("server=180.184.1.1\n", qx_dns)
 
@@ -35,6 +36,9 @@ class ProfileDNSTests(unittest.TestCase):
         mihomo = (ROOT / "profiles/mihomo/config.example.yaml").read_text(encoding="utf-8")
         qx = (ROOT / "profiles/quantumult-x/config.example.conf").read_text(encoding="utf-8")
         self.assertIn("\ngeodata-mode: true\n", mihomo)
+        for block in mihomo.split("  - name: ")[1:]:
+            if "    type: url-test\n" in block or block.startswith("特殊节点\n"):
+                self.assertIn("    empty-fallback: REJECT\n", block)
         self.assertIn("  strict-route: true\n", mihomo)
         self.assertIn('    - "tcp://any:53"\n', mihomo)
         self.assertIn("\nsniffer:\n  enable: true\n  force-dns-mapping: true\n  parse-pure-ip: true\n  override-destination: true\n", mihomo)
@@ -102,12 +106,31 @@ class MihomoRegionFilterTests(unittest.TestCase):
         for node in (
             "Australia 01", "Austria 01", "Russia 01", "Business 01",
             "Ukraine 01", "ASGARD 01", "Network 01", "myJPClient 01",
+            "完美专线", "全平台解锁", "大陆入口",
         ):
             with self.subTest(node=node):
                 self.assertEqual(self.matching_regions(node), [])
 
+    def test_flags_and_city_names_are_consistent_on_both_clients(self) -> None:
+        for region, nodes in {
+            "香港节点": ("🇭🇰 01", "九龙", "Kowloon"),
+            "台湾节点": ("🇹🇼 01", "臺北", "Taipei 02"),
+            "日本节点": ("🇯🇵 01", "東京", "大阪", "Tokyo 1"),
+            "韩国节点": ("🇰🇷 01", "首尔", "Seoul 1"),
+            "狮城节点": ("🇸🇬 01", "樟宜", "Changi 1"),
+            "美国节点": ("🇺🇸 洛杉矶 01", "🇺🇸 纽约 02", "🇺🇸 03", "USA 04",
+                        "Los Angeles", "New York 1", "西雅图", "San Jose"),
+        }.items():
+            for node in nodes:
+                with self.subTest(node=node):
+                    self.assertEqual(self.matching_regions(node), [region])
+        for node in ("🇺🇸 东京", "🇯🇵-🇭🇰", "台湾 Los Angeles", "Seoul SG02", "Changi HK"):
+            with self.subTest(node=node):
+                self.assertEqual(self.matching_regions(node), [])
+
     def test_descriptive_words_do_not_exclude_correct_region(self) -> None:
-        for node in ("Hong Kong Business 01", "香港 HK 每日专线", "香港 Network 01"):
+        for node in ("Hong Kong Business 01", "香港 HK 每日专线", "香港 Network 01",
+                     "香港 全平台解锁", "🇭🇰 完美专线 01"):
             with self.subTest(node=node):
                 self.assertEqual(self.matching_regions(node), ["香港节点"])
 
